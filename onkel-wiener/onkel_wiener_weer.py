@@ -114,7 +114,7 @@ def main():
         if g['icoon'] == 'regen': g['icoon_kaart'] = 'wolk'
         extra = []
         if g.get('sneeuw_cm', 0) >= 1: extra.append(f"{g['sneeuw_cm']} cm")
-        elif g.get('zon_uur', 0) >= 1: extra.append(f"{g['zon_uur']} u zon")
+        elif g['icoon'] in ('zon', 'zonwolk') and g.get('zon_uur', 0) >= 1: extra.append(f"{g['zon_uur']} u zon")
         if extra: g['extra'] = extra[0]
     nu = datetime.date.today()
     datum = f"{DAGEN[nu.weekday()]} {nu.day} {MAANDEN[nu.month - 1]}"
