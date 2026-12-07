@@ -11,22 +11,26 @@
  },
  "scenes": [
   {
-   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
   },
   {
-   "tekst": "Het woord van vandaag is: Kaiserwetter",
-   "spraak": "Het woord van vandaag is: Kaiserwetter!"
+   "tekst": "Das Wort von heute: Kaiserwetter",
+   "spraak": "Das Wort von heute: Kaiserwetter!",
+   "nl": "Het woord van vandaag: Kaiserwetter"
   },
   {
-   "tekst": "Strakblauwe lucht en volop zon. Weer voor een keizer!",
+   "tekst": "Blauer Himmel und Sonne pur. Ein Wetter wie für den Kaiser!",
+   "nl": "Strakblauwe lucht en volop zon. Weer voor een keizer!",
    "kaart": {
     "kop": "Kaiserwetter",
     "groot": "= stralend blauw skiweer"
    }
   },
   {
-   "tekst": "Zeg maar na: „Heute ist Kaiserwetter!”",
-   "spraak": "Zeg maar na: Heute ist Kaiserwetter!",
+   "tekst": "Sprich mir nach: „Heute ist Kaiserwetter!“",
+   "spraak": "Sprich mir nach: Heute ist Kaiserwetter!",
+   "nl": "Zeg me na: „Vandaag is het stralend weer!”",
    "kaart": {
     "kop": "Zeg maar na",
     "groot": "Heute ist Kaiserwetter!",
@@ -34,7 +38,8 @@
    }
   },
   {
-   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
   }
  ],
  "muziek": "../muziek/almhuettn-liacht.mp3"

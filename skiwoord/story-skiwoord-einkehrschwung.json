@@ -11,22 +11,26 @@
  },
  "scenes": [
   {
-   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
   },
   {
-   "tekst": "Het woord van vandaag is: Einkehrschwung",
-   "spraak": "Het woord van vandaag is: Einkehrschwung!"
+   "tekst": "Das Wort von heute: Einkehrschwung",
+   "spraak": "Das Wort von heute: Einkehrschwung!",
+   "nl": "Het woord van vandaag: Einkehrschwung"
   },
   {
-   "tekst": "De mooiste bocht van de dag: die naar de hut, voor iets lekkers!",
+   "tekst": "Der schönste Schwung des Tages: direkt zur Hütte, auf eine gute Jause!",
+   "nl": "De mooiste bocht van de dag: recht naar de hut, voor iets lekkers!",
    "kaart": {
     "kop": "Einkehrschwung",
     "groot": "= de bocht naar de hut"
    }
   },
   {
-   "tekst": "Zeg maar na: „Zeit für einen Einkehrschwung!”",
-   "spraak": "Zeg maar na: Zeit für einen Einkehrschwung!",
+   "tekst": "Sprich mir nach: „Zeit für einen Einkehrschwung!“",
+   "spraak": "Sprich mir nach: Zeit für einen Einkehrschwung!",
+   "nl": "Zeg me na: „Tijd voor een stop bij de hut!”",
    "kaart": {
     "kop": "Zeg maar na",
     "groot": "Zeit für einen Einkehrschwung!",
@@ -34,7 +38,8 @@
    }
   },
   {
-   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
   }
  ],
  "muziek": "../muziek/abendrot-zirland.mp3"

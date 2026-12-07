@@ -11,22 +11,26 @@
  },
  "scenes": [
   {
-   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
   },
   {
-   "tekst": "Het woord van vandaag is: Sessellift",
-   "spraak": "Het woord van vandaag is: Sessellift!"
+   "tekst": "Das Wort von heute: Sessellift",
+   "spraak": "Das Wort von heute: Sessellift!",
+   "nl": "Het woord van vandaag: Sessellift"
   },
   {
-   "tekst": "Sessel betekent stoel. Lekker zitten en genieten van het uitzicht!",
+   "tekst": "Ein Sessel ist ein Stuhl. Hinsetzen und die Aussicht genießen!",
+   "nl": "Een Sessel is een stoel. Lekker zitten en genieten van het uitzicht!",
    "kaart": {
     "kop": "Sessellift",
     "groot": "= de stoeltjeslift"
    }
   },
   {
-   "tekst": "Zeg maar na: „Wir nehmen den Sessellift.”",
-   "spraak": "Zeg maar na: Wir nehmen den Sessellift.",
+   "tekst": "Sprich mir nach: „Wir nehmen den Sessellift.“",
+   "spraak": "Sprich mir nach: Wir nehmen den Sessellift.",
+   "nl": "Zeg me na: „Wij nemen de stoeltjeslift.”",
    "kaart": {
     "kop": "Zeg maar na",
     "groot": "Wir nehmen den Sessellift.",
@@ -34,7 +38,8 @@
    }
   },
   {
-   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
   }
  ],
  "muziek": "../muziek/auf-die-planai.mp3"

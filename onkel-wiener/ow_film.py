@@ -3,8 +3,8 @@ Elk filmpje eindigt op "Tschüss!" (vaste regel van Robbert)."""
 import argparse, json, os, random, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEM = 'de-DE-FlorianMultilingualNeural'
-STEM_OPTS = ['--rate=+6%', '--pitch=+8Hz', '--volume=+10%']
+STEM = 'de-AT-JonasNeural'          # Oostenrijks Duits; de filmpjes krijgen Nederlandse ondertiteling ('nl' per scene)
+STEM_OPTS = ['--rate=+4%', '--volume=+10%']
 
 def argumenten(beschrijving):
     ap = argparse.ArgumentParser(description=beschrijving)
@@ -28,7 +28,7 @@ def trim(mp3, wav):
                     '-ar', '44100', wav], check=True)
 
 def maak(cfg, a):
-    """cfg['scenes'][i] = {'tekst': ballon, 'spraak': stem (optioneel, anders = tekst), 'kaart': {...}}"""
+    """cfg['scenes'][i] = {'tekst': ballon (Duits), 'nl': ondertitel, 'spraak': stem (optioneel, anders = tekst), 'kaart': {...}}"""
     if a.fonts: os.environ['SKI_FONTS'] = a.fonts.rstrip('\\/') + os.sep
     muziek = a.muziek
     if os.path.isdir(muziek):

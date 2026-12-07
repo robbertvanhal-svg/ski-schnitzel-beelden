@@ -11,22 +11,26 @@
  },
  "scenes": [
   {
-   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
   },
   {
-   "tekst": "Het woord van vandaag is: Talabfahrt",
-   "spraak": "Het woord van vandaag is: Talabfahrt!"
+   "tekst": "Das Wort von heute: Talabfahrt",
+   "spraak": "Das Wort von heute: Talabfahrt!",
+   "nl": "Het woord van vandaag: Talabfahrt"
   },
   {
-   "tekst": "De laatste run van de dag: helemaal terug naar het dorp!",
+   "tekst": "Die letzte Abfahrt des Tages: ganz hinunter bis ins Dorf!",
+   "nl": "De laatste afdaling van de dag: helemaal naar beneden tot in het dorp!",
    "kaart": {
     "kop": "Talabfahrt",
     "groot": "= de afdaling naar het dal"
    }
   },
   {
-   "tekst": "Zeg maar na: „Die letzte Talabfahrt des Tages.”",
-   "spraak": "Zeg maar na: Die letzte Talabfahrt des Tages.",
+   "tekst": "Sprich mir nach: „Die letzte Talabfahrt des Tages.“",
+   "spraak": "Sprich mir nach: Die letzte Talabfahrt des Tages.",
+   "nl": "Zeg me na: „De laatste afdaling van de dag.”",
    "kaart": {
     "kop": "Zeg maar na",
     "groot": "Die letzte Talabfahrt des Tages.",
@@ -34,7 +38,8 @@
    }
   },
   {
-   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
   }
  ],
  "muziek": "../muziek/oesterreich-ausm-bilderbuch.mp3"

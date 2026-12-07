@@ -11,22 +11,26 @@
  },
  "scenes": [
   {
-   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
   },
   {
-   "tekst": "Het woord van vandaag is: Pferdeschlitten",
-   "spraak": "Het woord van vandaag is: Pferdeschlitten!"
+   "tekst": "Das Wort von heute: Pferdeschlitten",
+   "spraak": "Das Wort von heute: Pferdeschlitten!",
+   "nl": "Het woord van vandaag: Pferdeschlitten"
   },
   {
-   "tekst": "Onder een warme deken door de sneeuw. Romantischer wordt het niet!",
+   "tekst": "Unter einer warmen Decke durch den Schnee. Romantischer geht es nicht!",
+   "nl": "Onder een warme deken door de sneeuw. Romantischer wordt het niet!",
    "kaart": {
     "kop": "Pferdeschlitten",
     "groot": "= de paardenslee"
    }
   },
   {
-   "tekst": "Zeg maar na: „Eine Fahrt mit dem Pferdeschlitten.”",
-   "spraak": "Zeg maar na: Eine Fahrt mit dem Pferdeschlitten.",
+   "tekst": "Sprich mir nach: „Eine Fahrt mit dem Pferdeschlitten.“",
+   "spraak": "Sprich mir nach: Eine Fahrt mit dem Pferdeschlitten.",
+   "nl": "Zeg me na: „Een ritje met de paardenslee.”",
    "kaart": {
     "kop": "Zeg maar na",
     "groot": "Eine Fahrt mit dem Pferdeschlitten.",
@@ -34,7 +38,8 @@
    }
   },
   {
-   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
   }
  ],
  "muziek": "../muziek/die-berge-leuchten.mp3"

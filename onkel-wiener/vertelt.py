@@ -3,7 +3,7 @@ Gebruik: python vertelt.py config.json uit.mp4
 config: {"kicker": "SKIWOORD VAN DE DAG", "titel": "Skiwoord met Onkel Wiener", "muziek": "pad.mp3", "bron": "",
          "paneel": {"type": "foto", "beeld": "pad.png", "woord": "Einkehrschwung", "woord_vanaf": 1}
                  of {"type": "bergen", "items": [{"naam", "cm"}], "eerste_scene": 1},
-         "scenes": [{"tekst": "ballontekst", "kaart": {"kop", "groot", "onder"} (optioneel)}],
+         "scenes": [{"tekst": "ballontekst", "nl": "Nederlandse ondertitel (optioneel)", "kaart": {"kop", "groot", "onder"} (optioneel)}],
          "stem": optioneel [pad per scene]  -> duur per scene volgt de stem}
 Wordt aangeroepen door onkel_wiener_skiwoord.py en onkel_wiener_sneeuw.py.
 """
@@ -75,6 +75,7 @@ d.text((W / 2, y + 12), '*', font=F('Alegreya.ttf', 30), fill=RED, anchor='mm');
 ctext(d, y, cfg['titel'], fit(cfg['titel'], 'AlfaSlabOne-Regular.ttf', 64, 960), RED)
 
 # ---------- paneel (bovenste helft): PX,PY,PW,PH
+HEEFT_NL = any(sc.get('nl') for sc in scenes)
 PX, PY, PW, PH = 55, 335, 970, 560
 d.rounded_rectangle([PX + 8, PY + 8, PX + PW + 8, PY + PH + 8], 22, fill=(190, 170, 135))
 def ease(u): u = max(0.0, min(1.0, u)); return 1 - (1 - u) ** 3
@@ -121,7 +122,7 @@ if pan['type'] == 'foto':
 else:  # bergen: sneeuwverwachting, een berg per gebied; de sneeuw groeit als het gebied aan de beurt is
     items = pan['items']; NI = len(items); es = pan.get('eerste_scene', 1)
     mx = max(1, max(i['cm'] for i in items)); colw = (PW - 60) / NI
-    BASEY = PH - 96; MAXH = 175
+    BASEY = PH - 96; MAXH = min(175, BASEY - 255)
     best = max(range(NI), key=lambda k: items[k]['cm'])
     sky = Image.new('RGBA', (PW, PH)); sg = ImageDraw.Draw(sky)
     for yy in range(PH):
@@ -275,6 +276,18 @@ def bubble(txt):
     yy = 25
     for l in lines: g.text((35, yy), l, font=f, fill=BROWN); yy += 56
     return im
+
+# ---------- Nederlandse ondertiteling (donkere balk onderin, links van de kaart, onderkant op SUB_Y)
+def ondertitel(txt):
+    f = F('Alegreya.ttf', 37); g0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    lines = wrap(g0, txt, f, 500)
+    bw = int(max(g0.textlength(l, font=f) for l in lines)) + 44; bh = len(lines) * 44 + 24
+    im = Image.new('RGBA', (bw, bh), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
+    g.rounded_rectangle([0, 0, bw - 1, bh - 1], 16, fill=(40, 28, 18, 228))
+    for j, l in enumerate(lines): g.text((bw / 2, 12 + j * 44), l, font=f, fill=(255, 248, 230, 255), anchor='mt')
+    return im
+subs = [ondertitel(s['nl']) if s.get('nl') else None for s in scenes]
+SUB_Y = 1666
 bubbles = [bubble(s['tekst']) for s in scenes]
 BX = 300
 
@@ -345,6 +358,8 @@ for i in range(N):
     fig = face_img(mouth, bk).rotate(sway, resample=Image.BICUBIC, center=NECK)
     fr.alpha_composite(fig, (int(WX + drift), int(WY + breath + rise)))
     fr.alpha_composite(TABLE)
+    if subs[seg] is not None and ts > 0.08:
+        sb = subs[seg]; fr.alpha_composite(sb, (int(50 + (556 - sb.width) / 2), SUB_Y - sb.height))
     def put_bubble(bimg, alpha, dy):
         if alpha <= 0.01: return
         L = bimg

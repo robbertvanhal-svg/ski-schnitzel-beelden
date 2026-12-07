@@ -1,7 +1,7 @@
 """Dagelijks weerbericht-filmpje met Onkel Wiener (story 1080x1920).
 
-Haalt het bergweer op bij Open-Meteo, schrijft enthousiaste zinnen, laat de gratis
-Microsoft-stem (edge-tts, Florian) ze inspreken en rendert het filmpje met weerbericht.py.
+Haalt het bergweer op bij Open-Meteo, schrijft enthousiaste zinnen in Oostenrijks Duits (met Nederlandse
+ondertiteling), laat de gratis Microsoft-stem (edge-tts, Jonas) ze inspreken en rendert het filmpje met weerbericht.py.
 
 Gebruik (op de pc):
   python onkel_wiener_weer.py --uit C:\\pad\\story-onkel-wiener.mp4 ^
@@ -14,8 +14,8 @@ Elk filmpje eindigt op "Tschüss!" (vaste regel van Robbert).
 import argparse, datetime, json, os, random, subprocess, sys, tempfile, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEM = 'de-DE-FlorianMultilingualNeural'
-STEM_OPTS = ['--rate=+6%', '--pitch=+8Hz', '--volume=+10%']
+STEM = 'de-AT-JonasNeural'          # Oostenrijks Duits, met Nederlandse ondertiteling
+STEM_OPTS = ['--rate=+4%', '--volume=+10%']
 
 GEBIEDEN = [  # naam, lat, lon, hoogte berg, hoogte dal, uitspraak
     ('St. Anton', 47.13, 10.27, 2650, 1304, 'Sankt Anton'),
@@ -69,26 +69,28 @@ def haal_weer():
     return uit
 
 def zinnen(a):
-    """Geeft (tekst voor de ballon, tekst voor de stem)."""
+    """Geeft (Duits voor de ballon, Duits voor de stem, Nederlandse ondertitel)."""
     ic = a['icoon']; n, u = a['naam'], a.get('uitspraak', a['naam'])
-    B, Bw = f"{a['berg']}°", getal(a['berg'])
-    cm = a.get('sneeuw_cm', 0)
+    B = f"{a['berg']}°"; cm = a.get('sneeuw_cm', 0)
     keuzes = {
-        'zon': [(f"{n}: stralende zon! {B} boven. Herrlich!", f"{u}: stralende zon! {Bw} graden boven. Herrlich!"),
-                (f"{n}: volop zon, {B} op de berg. Wunderbar!", f"{u}: volop zon, {Bw} graden op de berg. Wunderbar!")],
-        'zonwolk': [(f"{n}: zon en een paar wolkjes, {B} op de berg. Prima!", f"{u}: zon en een paar wolkjes, {Bw} op de berg. Prima!"),
-                    (f"{n}: af en toe zon, {B} boven. Ook top!", f"{u}: af en toe zon, {Bw} graden boven. Ook top!")],
-        'wolk': [(f"{n}: wat grijs, maar droog! {B}.", f"{u}: wat grijs, maar droog! {Bw} graden."),
-                 (f"{n}: bewolkt, {B} op de berg. Gewoon skiën!", f"{u}: bewolkt, {Bw} graden op de berg. Gewoon skiën!")],
-        'regen': [(f"{n}: wat neerslag, {B} boven. Kap op!", f"{u}: wat neerslag, {Bw} graden boven. Kap op, hè!")],
-        'sneeuw': [(f"{n}: {cm} cm verse sneeuw! Poedertijd, jawohl!", f"{u}: {getal(cm)} centimeter verse sneeuw! Poedertijd, jawohl!")
-                   if cm >= 1 else (f"{n}: het sneeuwt! {B} boven. Jawohl!", f"{u}: het sneeuwt! {Bw} graden boven. Jawohl!")],
+        'zon': [("{n}: strahlender Sonnenschein! {B} am Berg. Herrlich!", "{n}: stralende zon! {B} op de berg. Heerlijk!"),
+                ("{n}: Sonne pur, {B} am Berg. Wunderbar!", "{n}: volop zon, {B} op de berg. Prachtig!")],
+        'zonwolk': [("{n}: Sonne und ein paar Wolken, {B} am Berg. Passt!", "{n}: zon en een paar wolkjes, {B} op de berg. Prima!"),
+                    ("{n}: ab und zu Sonne, {B} am Berg. Auch super!", "{n}: af en toe zon, {B} op de berg. Ook top!")],
+        'wolk': [("{n}: ein bisserl grau, aber trocken! {B}.", "{n}: wat grijs, maar droog! {B}."),
+                 ("{n}: bewölkt, {B} am Berg. Einfach Ski fahren!", "{n}: bewolkt, {B} op de berg. Gewoon skiën!")],
+        'regen': [("{n}: etwas Niederschlag, {B} am Berg. Kapuze auf!", "{n}: wat neerslag, {B} op de berg. Capuchon op!")],
+        'sneeuw': [("{n}: {cm} cm Neuschnee! Pulverschnee, jawohl!", "{n}: {cm} cm verse sneeuw! Poedersneeuw, jawohl!")
+                   if cm >= 1 else ("{n}: es schneit! {B} am Berg. Jawohl!", "{n}: het sneeuwt! {B} op de berg. Jawohl!")],
     }
-    return random.choice(keuzes[ic])
+    d, nl = random.choice(keuzes[ic])
+    stem = d.format(n=u, B=f"{a['berg']} Grad".replace('-', 'minus '), cm=cm).replace(' cm', ' Zentimeter')
+    return d.format(n=n, B=B, cm=cm), stem, nl.format(n=n, B=B, cm=cm)
 
 def spreek(tts_python, tekst, uit_mp3):
+    proxy = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
     subprocess.run([tts_python, '-m', 'edge_tts', '--voice', STEM, *STEM_OPTS, '--text', tekst,
-                    '--write-media', uit_mp3], check=True)
+                    '--write-media', uit_mp3] + (['--proxy', proxy] if proxy else []), check=True)
 
 def trim(mp3, wav):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', mp3, '-af',
@@ -122,19 +124,20 @@ def main():
     if os.path.isdir(muziek):
         muziek = os.path.join(muziek, random.choice([f for f in os.listdir(muziek) if f.lower().endswith('.mp3')]))
     intro = random.choice([
-        ("Grüß Gott, liebe Skifreunde! Hier is Onkel Wiener met het bergweer!",) * 2,
-        ("Servus, Skifreunde! Onkel Wiener hier, met het bergweer van vandaag!",) * 2,
-        ("Guten Morgen! Tijd voor het bergweer met Onkel Wiener!",) * 2])
-    outro = ("Tot morgen op de piste! Tschüss!", "Servus, en tot morgen op de piste! Tschüss!")
-    regels = [intro] + [zinnen(g) for g in gebieden] + [outro]
+        ("Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter!", "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer!"),
+        ("Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter von heute!", "Servus, skivrienden! Onkel Wiener met het bergweer van vandaag!"),
+        ("Guten Morgen! Zeit für das Bergwetter mit dem Onkel Wiener!", "Goedemorgen! Tijd voor het bergweer met Onkel Wiener!")])
+    outro = ("Bis morgen auf der Piste! Tschüss!", "Tot morgen op de piste! Tschüss!")
+    regels = [(intro[0], intro[0], intro[1])] + [zinnen(g) for g in gebieden] + [(outro[0], outro[0], outro[1])]
     cfg = dict(datum=datum, muziek=muziek, bron='Open-Meteo', intro=regels[0][0], outro=regels[-1][0],
+               ondertitels=[r[2] for r in regels],
                gebieden=[dict(naam=g['naam'], lat=g['lat'], lon=g['lon'], berg=g['berg'], dal=g['dal'],
                               icoon=g.get('icoon_kaart', g['icoon']), extra=g.get('extra', ''), tekst=r[0])
                          for g, r in zip(gebieden, regels[1:-1])])
     tmp = tempfile.mkdtemp(prefix='onkelwiener_')
     if not a.geen_stem:
         stem = []
-        for i, (_, spraak) in enumerate(regels):
+        for i, (_, spraak, _nl) in enumerate(regels):
             mp3 = os.path.join(tmp, f'{i:02d}.mp3'); wav = os.path.join(tmp, f'{i:02d}.wav')
             spreek(a.tts_python, spraak, mp3); trim(mp3, wav); stem.append(wav)
         cfg['stem'] = stem

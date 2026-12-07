@@ -11,22 +11,26 @@
  },
  "scenes": [
   {
-   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
   },
   {
-   "tekst": "Het woord van vandaag is: Mahlzeit!",
-   "spraak": "Het woord van vandaag is: Mahlzeit!"
+   "tekst": "Das Wort von heute: Mahlzeit!",
+   "spraak": "Das Wort von heute: Mahlzeit!",
+   "nl": "Het woord van vandaag: Mahlzeit!"
   },
   {
-   "tekst": "Dat roep je rond etenstijd tegen iedereen in de hut. Eet smakelijk!",
+   "tekst": "Das sagt man zur Essenszeit zu allen in der Hütte. Guten Appetit!",
+   "nl": "Dat zeg je rond etenstijd tegen iedereen in de hut. Eet smakelijk!",
    "kaart": {
     "kop": "Mahlzeit!",
     "groot": "= eet smakelijk!"
    }
   },
   {
-   "tekst": "Zeg maar na: „Mahlzeit, alle zusammen!”",
-   "spraak": "Zeg maar na: Mahlzeit, alle zusammen!",
+   "tekst": "Sprich mir nach: „Mahlzeit, alle zusammen!“",
+   "spraak": "Sprich mir nach: Mahlzeit, alle zusammen!",
+   "nl": "Zeg me na: „Eet smakelijk allemaal!”",
    "kaart": {
     "kop": "Zeg maar na",
     "groot": "Mahlzeit, alle zusammen!",
@@ -34,7 +38,8 @@
    }
   },
   {
-   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
   }
  ],
  "muziek": "../muziek/apres-ski-jawoi.mp3"

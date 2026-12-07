@@ -3,6 +3,7 @@ Gebruik: python weerbericht.py config.json uit.mp4
 config: {"datum": "MAANDAG 7 DECEMBER", "muziek": "pad.mp3", "bron": "Open-Meteo",
          "intro": "...", "outro": "...",
          "gebieden": [{"naam","lat","lon","icoon": zon|wolk|sneeuw|zonwolk,"berg","dal","tekst"}],
+         "ondertitels": optioneel [NL-ondertitel intro, gebied1..N, outro],
          "stem": optioneel [pad intro, pad gebied1..N, pad outro]  -> duur per segment volgt de stem}
 """
 import sys, json, math, subprocess, random, os
@@ -244,6 +245,18 @@ def bubble(txt):
     yy = 25
     for l in lines: g.text((35, yy), l, font=f, fill=BROWN); yy += 56
     return im
+
+# ---------- Nederlandse ondertiteling (donkere balk onderin, links van de kaart, onderkant op SUB_Y)
+def ondertitel(txt):
+    f = F('Alegreya.ttf', 37); g0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    lines = wrap(g0, txt, f, 500)
+    bw = int(max(g0.textlength(l, font=f) for l in lines)) + 44; bh = len(lines) * 44 + 24
+    im = Image.new('RGBA', (bw, bh), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
+    g.rounded_rectangle([0, 0, bw - 1, bh - 1], 16, fill=(40, 28, 18, 228))
+    for j, l in enumerate(lines): g.text((bw / 2, 12 + j * 44), l, font=f, fill=(255, 248, 230, 255), anchor='mt')
+    return im
+subs = [ondertitel(t) for t in cfg['ondertitels']] if cfg.get('ondertitels') else None
+SUB_Y = 1666
 bubbles = [bubble(t) for t in texts]
 BX = 300
 
@@ -340,6 +353,8 @@ for i in range(N):
     fig = face_img(mouth, bk).rotate(sway, resample=Image.BICUBIC, center=NECK)
     fr.alpha_composite(fig, (int(WX + drift), int(WY + breath + rise)))
     fr.alpha_composite(TABLE)
+    if subs and ts > 0.08:
+        sb = subs[seg]; fr.alpha_composite(sb, (int(50 + (556 - sb.width) / 2), SUB_Y - sb.height))
     # bubble: oude ballon vervaagt, nieuwe glijdt zacht omhoog en verschijnt
     def put_bubble(bimg, alpha, dy):
         if alpha <= 0.01: return
