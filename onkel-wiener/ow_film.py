@@ -17,8 +17,9 @@ def argumenten(beschrijving):
     return ap
 
 def spreek(tts_python, tekst, uit_mp3):
+    proxy = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
     subprocess.run([tts_python, '-m', 'edge_tts', '--voice', STEM, *STEM_OPTS, '--text', tekst,
-                    '--write-media', uit_mp3], check=True)
+                    '--write-media', uit_mp3] + (['--proxy', proxy] if proxy else []), check=True)
 
 def trim(mp3, wav):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', mp3, '-af',

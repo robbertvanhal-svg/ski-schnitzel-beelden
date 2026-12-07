@@ -6,7 +6,8 @@
   "type": "foto",
   "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/schnitzel-terras.png",
   "woord": "Mahlzeit!",
-  "woord_vanaf": 1
+  "woord_vanaf": 1,
+  "onderkant": 0.985
  },
  "scenes": [
   {
