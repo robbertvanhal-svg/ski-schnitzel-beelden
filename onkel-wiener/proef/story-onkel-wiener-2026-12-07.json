@@ -1,0 +1,79 @@
+{
+ "datum": "MAANDAG 7 DECEMBER",
+ "muziek": "C:\\Users\\Robbert\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\die-berge-leuchten.mp3",
+ "bron": "Open-Meteo",
+ "intro": "Grüß Gott, liebe Skifreunde! Hier is Onkel Wiener met het bergweer!",
+ "outro": "Tot morgen op de piste! Tschüss!",
+ "gebieden": [
+  {
+   "naam": "St. Anton",
+   "lat": 47.13,
+   "lon": 10.27,
+   "berg": -3,
+   "dal": 4,
+   "icoon": "zonwolk",
+   "extra": "8 u zon",
+   "tekst": "St. Anton: af en toe zon, -3° boven. Ook top!"
+  },
+  {
+   "naam": "Ischgl",
+   "lat": 47.01,
+   "lon": 10.29,
+   "berg": -4,
+   "dal": 4,
+   "icoon": "wolk",
+   "extra": "8 u zon",
+   "tekst": "Ischgl: wat grijs, maar droog! -4°."
+  },
+  {
+   "naam": "Sölden",
+   "lat": 46.97,
+   "lon": 11.01,
+   "berg": -7,
+   "dal": 4,
+   "icoon": "zon",
+   "extra": "8 u zon",
+   "tekst": "Sölden: volop zon, -7° op de berg. Wunderbar!"
+  },
+  {
+   "naam": "Kitzbühel",
+   "lat": 47.45,
+   "lon": 12.39,
+   "berg": -2,
+   "dal": 2,
+   "icoon": "zonwolk",
+   "extra": "8 u zon",
+   "tekst": "Kitzbühel: af en toe zon, -2° boven. Ook top!"
+  },
+  {
+   "naam": "Obertauern",
+   "lat": 47.25,
+   "lon": 13.56,
+   "berg": -4,
+   "dal": 0,
+   "icoon": "wolk",
+   "extra": "8 u zon",
+   "tekst": "Obertauern: bewolkt, -4° op de berg. Gewoon skiën!"
+  },
+  {
+   "naam": "Nassfeld",
+   "lat": 46.56,
+   "lon": 13.28,
+   "berg": -3,
+   "dal": 6,
+   "icoon": "wolk",
+   "extra": "8 u zon",
+   "tekst": "Nassfeld: bewolkt, -3° op de berg. Gewoon skiën!"
+  }
+ ],
+ "stem": [
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\00.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\01.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\02.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\03.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\04.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\05.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\06.wav",
+  "C:\\Users\\Robbert\\AppData\\Local\\Temp\\onkelwiener_j31y4v9m\\07.wav"
+ ]
+}
