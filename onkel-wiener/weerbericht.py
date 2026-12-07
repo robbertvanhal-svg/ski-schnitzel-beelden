@@ -256,7 +256,7 @@ flakes = [(random.uniform(40, W - 40), random.uniform(0, H), random.uniform(3, 7
 
 # ---------- audio
 music = cfg['muziek']
-cmd = ['ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', music]
+cmd = ['ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-stream_loop', '-1', '-i', music]
 if stem:
     for p in stem: cmd += ['-i', p]
     parts = []; labels = []
