@@ -1,0 +1,40 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/stoeltjeslift.png",
+  "woord": "Sessellift",
+  "woord_vanaf": 1
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Het woord van vandaag is: Sessellift",
+   "spraak": "Het woord van vandaag is: Sessellift!"
+  },
+  {
+   "tekst": "Sessel betekent stoel. Lekker zitten en genieten van het uitzicht!",
+   "kaart": {
+    "kop": "Sessellift",
+    "groot": "= de stoeltjeslift"
+   }
+  },
+  {
+   "tekst": "Zeg maar na: „Wir nehmen den Sessellift.”",
+   "spraak": "Zeg maar na: Wir nehmen den Sessellift.",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Wir nehmen den Sessellift.",
+    "onder": "Wij nemen de stoeltjeslift."
+   }
+  },
+  {
+   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/auf-die-planai.mp3"
+}

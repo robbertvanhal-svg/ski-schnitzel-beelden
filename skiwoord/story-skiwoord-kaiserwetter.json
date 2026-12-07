@@ -1,0 +1,41 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/skier-uitzicht.png",
+  "woord": "Kaiserwetter",
+  "woord_vanaf": 1,
+  "onderkant": 0.8
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Het woord van vandaag is: Kaiserwetter",
+   "spraak": "Het woord van vandaag is: Kaiserwetter!"
+  },
+  {
+   "tekst": "Strakblauwe lucht en volop zon. Weer voor een keizer!",
+   "kaart": {
+    "kop": "Kaiserwetter",
+    "groot": "= stralend blauw skiweer"
+   }
+  },
+  {
+   "tekst": "Zeg maar na: „Heute ist Kaiserwetter!”",
+   "spraak": "Zeg maar na: Heute ist Kaiserwetter!",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Heute ist Kaiserwetter!",
+    "onder": "Vandaag is het stralend weer!"
+   }
+  },
+  {
+   "tekst": "Zo, weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/almhuettn-liacht.mp3"
+}
