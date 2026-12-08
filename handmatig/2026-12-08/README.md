@@ -152,7 +152,24 @@ Geen caption (story).
 
 ---
 
-## 13. 17:30 · reel (muziek zit al in het filmpje)
+## 13. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Fürstenfeld – S.T.S.)
+
+- Filmpje: [apres-2026-12-08-furstenfeld-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1632-reel-apres-2026-12-08-furstenfeld-reel/01-apres-2026-12-08-furstenfeld-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Fürstenfeld van S.T.S. (1984) 🎶 Wist je dat? Stond in 1984 zes weken op rij op nummer 1 in Oostenrijk. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/F%C3%BCrstenfeld_(Lied)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 14. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-25-di-8dec-hotspot-kristallhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1730-reel-reel-25-di-8dec-hotspot-kristallhuette/01-reel-25-di-8dec-hotspot-kristallhuette.mp4)
 - Tags: @kristallhuette @hochzillertal
@@ -173,7 +190,7 @@ Bron: kristallhuette.at en hochzillertal.com, gelezen op 8 dec 2026.
 
 ---
 
-## 14. 17:35 · story (muziek zit al in het filmpje)
+## 15. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-25-di-8dec-hotspot-kristallhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1735-story-story-25-di-8dec-hotspot-kristallhuette/01-story-25-di-8dec-hotspot-kristallhuette.mp4)
 - Tags: @kristallhuette @hochzillertal
@@ -183,7 +200,7 @@ Geen caption (story).
 
 ---
 
-## 15. 19:00 · reel: Keuzehulp-reel
+## 16. 19:00 · reel: Keuzehulp-reel
 
 - **Staat in Buffer, komt automatisch.** Niet zelf plaatsen.
 - Buffer-id: 6b15d38937b636f583fe36b1
