@@ -42,34 +42,69 @@ def getal(n):
         return EENHEDEN[e] + ('ën' if e in (2, 3) else 'en') + TIENTALLEN[t * 10]
     return str(n)
 
-_beurt = {}
-def zinnen(a):
+# Elke zin = een feit + een afsluiter. Feiten en afsluiters worden per filmpje geschud en niet herhaald;
+# ongeveer de helft van de gebieden krijgt een echte Oostenrijkse slagzin (SLAG), de rest een gewone afsluiter (SLOT).
+FEIT = {
+    'zon': [("strahlender Sonnenschein, {B} am Berg.", "stralende zon, {B} op de berg."),
+            ("Sonne pur, {B} am Berg.", "volop zon, {B} op de berg."),
+            ("blauer Himmel und {B} am Berg.", "blauwe lucht en {B} op de berg."),
+            ("die Sonne lacht, {B} am Berg.", "de zon lacht, {B} op de berg.")],
+    'zonwolk': [("Sonne und ein paar Wolken, {B} am Berg.", "zon en een paar wolken, {B} op de berg."),
+                ("ab und zu Sonne, {B} am Berg.", "af en toe zon, {B} op de berg."),
+                ("mal Sonne, mal Wolken, {B} am Berg.", "soms zon, soms wolken, {B} op de berg."),
+                ("die Sonne schaut immer wieder vorbei, {B} am Berg.", "de zon komt steeds even kijken, {B} op de berg.")],
+    'wolk': [("ein bisserl grau, aber trocken. {B} am Berg.", "wat grijs, maar droog. {B} op de berg."),
+             ("bewölkt, {B} am Berg.", "bewolkt, {B} op de berg."),
+             ("die Sonne macht heute Pause, {B} am Berg.", "de zon neemt even pauze, {B} op de berg."),
+             ("Wolken am Himmel, {B} am Berg.", "wolken aan de hemel, {B} op de berg.")],
+    'regen': [("etwas Niederschlag, {B} am Berg.", "wat neerslag, {B} op de berg."),
+              ("es wird nass, {B} am Berg.", "het wordt nat, {B} op de berg.")],
+    'sneeuw': [("rund {cm} cm Neuschnee, {B} am Berg.", "rond de {cm} cm verse sneeuw, {B} op de berg."),
+               ("es schneit! Etwa {cm} cm, {B} am Berg.", "het sneeuwt! Ongeveer {cm} cm, {B} op de berg."),
+               ("Frau Holle schickt rund {cm} cm, {B} am Berg.", "Vrouw Holle stuurt rond de {cm} cm, {B} op de berg."),
+               ("etwa {cm} cm frischer Schnee, {B} am Berg.", "ongeveer {cm} cm verse sneeuw, {B} op de berg."),
+               ("es kommen rund {cm} cm dazu, {B} am Berg.", "er komt rond de {cm} cm bij, {B} op de berg.")],
+    'onzeker': [("wechselhaft, um die {B} am Berg.", "wisselvallig, rond de {B} op de berg."),
+                ("das Wetter ist sich nicht einig, um die {B} am Berg.", "het weer is het niet eens met zichzelf, rond de {B} op de berg.")],
+}
+SLAG = {   # Oostenrijkse slagzinnen (Duits/dialect, Nederlandse ondertitel)
+    'zon': [("Kaiserwetter, wie's im Büchl steht!", "Keizerweer, zoals het in het boekje staat!"), ("Leiwand!", "Geweldig!"),
+            ("A Traum!", "Een droom!"), ("Bärig!", "Machtig mooi!"), ("Da geht einem das Herz auf!", "Daar gaat je hart van open!")],
+    'zonwolk': [("Passt scho!", "Komt goed!"), ("Des geht si aus!", "Dat gaat helemaal lukken!"),
+                ("Gemma, gemma!", "Kom op, gaan we!"), ("Besser als im Büro!", "Beter dan op kantoor!")],
+    'wolk': [("Wurscht, gemma Ski fahren!", "Maakt niet uit, we gaan skiën!"), ("Passt scho!", "Komt goed!"),
+             ("Nur ned hudeln!", "Rustig aan, geen haast!"), ("Dann halt früher auf die Hütte!", "Dan maar eerder de hut in!")],
+    'regen': [("Zach, aber wurscht!", "Vervelend, maar het zij zo!"), ("Dann halt früher auf die Hütte!", "Dan maar eerder de hut in!")],
+    'sneeuw': [("Des is a Wahnsinn!", "Dat is waanzin!"), ("Ur leiwand!", "Echt geweldig!"), ("Pack ma's!", "Kom, we gaan ervoor!"),
+               ("Do legst di nieder!", "Daar val je van achterover!"), ("Juchhe, es schneit!", "Joechei, het sneeuwt!")],
+    'onzeker': [("Schau ma mal, dann seh ma scho!", "Eerst kijken, dan zien we wel!"), ("Nix is fix!", "Niets staat vast!")],
+}
+SLOT = {   # gewone afsluiters
+    'zon': [("Herrlich!", "Heerlijk!"), ("Wunderbar!", "Prachtig!"), ("Sonnencreme nicht vergessen!", "Zonnebrand niet vergeten!")],
+    'zonwolk': [("Auch super!", "Ook top!"), ("Sehr fein!", "Heel fijn!"), ("Da kann man nicht klagen!", "Daar valt niet over te klagen!")],
+    'wolk': [("Einfach Ski fahren!", "Gewoon skiën!"), ("Die Pisten sind trotzdem da!", "De pistes liggen er toch!"), ("Haube auf!", "Muts op!")],
+    'regen': [("Kapuze auf!", "Capuchon op!")],
+    'sneeuw': [("Pulver, jawohl!", "Poeder, jawohl!"), ("Herrlich!", "Heerlijk!"), ("Ski Heil!", "Ski Heil!"), ("So soll es sein!", "Zo hoort het!")],
+    'onzeker': [("Schauen wir mal!", "Even afwachten!")],
+}
+_stapel = {}
+def _pak(naam, lijst):
+    """Trekt een regel uit een geschudde stapel; pas als alles op is komt er iets terug."""
+    if not _stapel.get(naam): _stapel[naam] = random.sample(lijst, len(lijst))
+    return _stapel[naam].pop()
+
+def zinnen(a, slagzin=False):
     """Geeft (Duits voor de ballon, Duits voor de stem, Nederlandse ondertitel)."""
     ic = a['icoon']; n, u = a['naam'], a.get('uitspraak', a['naam'])
     B = f"{a['berg']}°"; cm = a.get('sneeuw_cm', 0)
-    keuzes = {
-        'zon': [("{n}: strahlender Sonnenschein! {B} am Berg. Herrlich!", "{n}: stralende zon! {B} op de berg. Heerlijk!"),
-                ("{n}: Sonne pur, {B} am Berg. Wunderbar!", "{n}: volop zon, {B} op de berg. Prachtig!")],
-        'zonwolk': [("{n}: Sonne und ein paar Wolken, {B} am Berg. Passt!", "{n}: zon en een paar wolken, {B} op de berg. Prima!"),
-                    ("{n}: ab und zu Sonne, {B} am Berg. Auch super!", "{n}: af en toe zon, {B} op de berg. Ook top!")],
-        'wolk': [("{n}: ein bisserl grau, aber trocken! {B} am Berg.", "{n}: wat grijs, maar droog! {B} op de berg."),
-                 ("{n}: bewölkt, {B} am Berg. Einfach Ski fahren!", "{n}: bewolkt, {B} op de berg. Gewoon skiën!")],
-        'regen': [("{n}: etwas Niederschlag, {B} am Berg. Kapuze auf!", "{n}: wat neerslag, {B} op de berg. Capuchon op!")],
-        'sneeuw': [("{n}: rund {cm} cm Neuschnee, {B} am Berg. Pulver, jawohl!", "{n}: rond de {cm} cm verse sneeuw, {B} op de berg. Poeder, jawohl!"),
-                   ("{n}: es schneit! Etwa {cm} cm, {B} am Berg. Herrlich!", "{n}: het sneeuwt! Ongeveer {cm} cm, {B} op de berg. Heerlijk!"),
-                   ("{n}: auch hier Neuschnee, rund {cm} cm. {B} am Berg.", "{n}: ook hier verse sneeuw, rond de {cm} cm. {B} op de berg."),
-                   ("{n}: etwa {cm} cm frischer Schnee, {B} am Berg. Ski Heil!", "{n}: ongeveer {cm} cm verse sneeuw, {B} op de berg. Ski Heil!")],
-    }
-    if a.get('onzeker'):                                # bronnen oneens: voorzichtig formuleren
-        d, nl = ("{n}: wechselhaft, um die {B} am Berg. Schauen wir mal!", "{n}: wisselvallig, rond de {B} op de berg. Even afwachten!")
-    elif a.get('kans_neerslag'):
-        wat = ('Flocken', 'vlokjes') if a['berg'] <= 1 else ('Tropfen', 'druppels')
-        basis = {'zon': ('viel Sonne', 'veel zon'), 'zonwolk': ('Sonne und Wolken', 'zon en wolken'), 'wolk': ('bewölkt', 'bewolkt')}[ic]
-        d = "{n}: %s, {B} am Berg. Ein paar %s sind möglich!" % (basis[0], wat[0])
-        nl = "{n}: %s, {B} op de berg. Een paar %s zijn mogelijk!" % (basis[1], wat[1])
+    if a.get('kans_neerslag') and not a.get('onzeker'):     # minderheid van de bronnen verwacht neerslag: dat is de afsluiter
+        fd, fn = _pak('feit-' + ic, FEIT[ic])
+        sd, sn = ("Ein paar Flocken sind möglich!", "Een paar vlokjes zijn mogelijk!") if a['berg'] <= 1 else ("Ein paar Tropfen sind möglich!", "Een paar druppels zijn mogelijk!")
     else:
-        k = _beurt.get(ic, 0); _beurt[ic] = k + 1      # afwisselen, niet steeds dezelfde zin
-        d, nl = keuzes[ic][k % len(keuzes[ic])]
+        soort = 'onzeker' if a.get('onzeker') else ic
+        fd, fn = _pak('feit-' + soort, FEIT[soort])
+        sd, sn = _pak(('slag-' if slagzin else 'slot-') + soort, (SLAG if slagzin else SLOT)[soort])
+    d = f"{{n}}: {fd} {sd}"; nl = f"{{n}}: {fn} {sn}"
     stem = d.format(n=u, B=f"{a['berg']} Grad".replace('-', 'minus '), cm=cm).replace(' cm', ' Zentimeter')
     return d.format(n=n, B=B, cm=cm), stem, nl.format(n=n, B=B, cm=cm)
 
@@ -96,18 +131,23 @@ def main():
     muziek = a.muziek
     if os.path.isdir(muziek):
         muziek = os.path.join(muziek, random.choice(sorted(f for f in os.listdir(muziek) if f.lower().endswith('.mp3'))))
-    if morgen:
-        intro = random.choice([
-            ("Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter für morgen!", "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer voor morgen!"),
-            ("Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter für morgen!", "Servus, skivrienden! Onkel Wiener met het bergweer voor morgen!")])
-        outro = ("Viel Spaß morgen auf der Piste! Tschüss!", "Veel plezier morgen op de piste! Tschüss!")
-    else:
-        intro = random.choice([
-            ("Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter!", "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer!"),
-            ("Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter von heute!", "Servus, skivrienden! Onkel Wiener met het bergweer van vandaag!"),
-            ("Guten Morgen! Zeit für das Bergwetter mit dem Onkel Wiener!", "Goedemorgen! Tijd voor het bergweer met Onkel Wiener!")])
-        outro = ("Bis morgen auf der Piste! Tschüss!", "Tot morgen op de piste! Tschüss!")
-    regels = [(intro[0], intro[0], intro[1])] + [zinnen(g) for g in gebieden] + [(outro[0], outro[0], outro[1])]
+    wat = 'für morgen' if morgen else 'von heute'; wat_nl = 'voor morgen' if morgen else 'van vandaag'
+    intro = random.choice([
+        (f"Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter {wat}!", f"Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer {wat_nl}!"),
+        (f"Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter {wat}!", f"Servus, skivrienden! Onkel Wiener met het bergweer {wat_nl}!"),
+        (f"Griaß euch, Skifreunde! Zeit für das Bergwetter {wat}!", f"Gegroet, skivrienden! Tijd voor het bergweer {wat_nl}!"),
+        (f"Habe die Ehre! Der Onkel Wiener hat das Bergwetter {wat} für euch!", f"Aangenaam! Onkel Wiener heeft het bergweer {wat_nl} voor jullie!"),
+        (f"Servus beinand! Schauen wir aufs Bergwetter {wat}!", f"Servus allemaal! We kijken naar het bergweer {wat_nl}!")])
+    outro = random.choice(([
+        ("Viel Spaß morgen auf der Piste! Tschüss!", "Veel plezier morgen op de piste! Tschüss!"),
+        ("Ski wachseln nicht vergessen! Pfiat euch und Tschüss!", "Vergeet je ski's niet te waxen! Het ga jullie goed en Tschüss!"),
+        ("Früh aufstehen zahlt sich aus! Baba und Tschüss!", "Vroeg opstaan loont! Dag dag en Tschüss!")] if morgen else [
+        ("Bis morgen auf der Piste! Tschüss!", "Tot morgen op de piste! Tschüss!"),
+        ("Und danach: Einkehrschwung! Pfiat euch und Tschüss!", "En daarna: de hut in! Het ga jullie goed en Tschüss!"),
+        ("Ski Heil, meine Lieben! Baba und Tschüss!", "Ski Heil, lieve mensen! Dag dag en Tschüss!")]))
+    aantal = max(2, round(len(gebieden) * 0.5))             # ongeveer de helft krijgt een Oostenrijkse slagzin
+    met_slag = set(random.sample(range(len(gebieden)), min(aantal, len(gebieden))))
+    regels = [(intro[0], intro[0], intro[1])] + [zinnen(g, i in met_slag) for i, g in enumerate(gebieden)] + [(outro[0], outro[0], outro[1])]
     cfg = dict(kop='BERGWEER MORGEN' if morgen else 'BERGWEER', datum=datum, dag=dag.isoformat(), muziek=muziek,
                bron=' · '.join(bronnen), intro=regels[0][0], outro=regels[-1][0],
                ondertitels=[r[2] for r in regels],
