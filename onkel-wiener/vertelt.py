@@ -2,7 +2,9 @@
 Gebruik: python vertelt.py config.json uit.mp4
 config: {"kicker": "SKIWOORD VAN DE DAG", "titel": "Skiwoord met Onkel Wiener", "muziek": "pad.mp3", "bron": "",
          "paneel": {"type": "foto", "beeld": "pad.png", "woord": "Einkehrschwung", "woord_vanaf": 1}
-                 of {"type": "bergen", "items": [{"naam", "cm"}], "eerste_scene": 1},
+                 of {"type": "bergen", "items": [{"naam", "cm"}], "eerste_scene": 1}
+                 of {"type": "hut", "beeld": "pad.png"}  -> volledig scherm: Onkel Wiener van top tot teen
+                    voor het schilderij, in een sneeuwstorm, met wapperende sjaal (onkel.OnkelLichaam),
          "scenes": [{"tekst": "ballontekst", "nl": "Nederlandse ondertitel (optioneel)", "kaart": {"kop", "groot", "onder"} (optioneel)}],
          "woorden": optioneel per stem [[start, duur, woord]] (mondanimatie op klank),
          "stem": optioneel [pad per scene]  -> duur per scene volgt de stem}
@@ -120,6 +122,8 @@ if pan['type'] == 'foto':
                     g.text((x, by + bh / 2 + dy), ch, font=WF, fill=CREAM + (255,), anchor='lm')
                 x += tl(woord[:i + 1], WF) - tl(woord[:i], WF)
         return im
+elif pan['type'] == 'hut':
+    paneel = None
 else:  # bergen: sneeuwverwachting, een berg per gebied; de sneeuw groeit als het gebied aan de beurt is
     items = pan['items']; NI = len(items); es = pan.get('eerste_scene', 1)
     mx = max(1, max(i['cm'] for i in items)); colw = (PW - 60) / NI
@@ -214,23 +218,25 @@ def table_layer():
 TABLE = table_layer()
 # ---------- tekstballon
 def bubble(txt):
-    f = F('Alegreya.ttf', 46); bw = 640
+    hut = pan['type'] == 'hut'
+    f = F('Alegreya.ttf', 42 if hut else 46); bw = 940 if hut else 640; tx = 150 if hut else 0   # tx: staartje verder naar rechts
     lines = wrap(ImageDraw.Draw(Image.new('L', (1, 1))), txt, f, bw - 70)
-    bh = 50 + len(lines) * 56
+    LH = 51 if hut else 56
+    bh = 50 + len(lines) * LH
     im = Image.new('RGBA', (bw + 10, bh + 70), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
     g.rounded_rectangle([6, 6, bw + 6, bh + 6], 34, fill=(58, 42, 28, 60))
-    g.polygon([(60, bh - 10), (130, bh - 10), (20, bh + 64)], fill=BROWN)
+    g.polygon([(tx + 60, bh - 10), (tx + 130, bh - 10), (tx + 20, bh + 64)], fill=BROWN)
     g.rounded_rectangle([0, 0, bw, bh], 34, fill=(255, 252, 244, 255), outline=BROWN, width=5)
-    g.polygon([(66, bh - 8), (124, bh - 8), (30, bh + 52)], fill=(255, 252, 244, 255))
-    g.line([(66, bh - 2), (30, bh + 52), (124, bh - 2)], fill=BROWN, width=5)
+    g.polygon([(tx + 66, bh - 8), (tx + 124, bh - 8), (tx + 30, bh + 52)], fill=(255, 252, 244, 255))
+    g.line([(tx + 66, bh - 2), (tx + 30, bh + 52), (tx + 124, bh - 2)], fill=BROWN, width=5)
     yy = 25
-    for l in lines: g.text((35, yy), l, font=f, fill=BROWN); yy += 56
+    for l in lines: g.text((35, yy), l, font=f, fill=BROWN); yy += LH
     return im
 
 # ---------- Nederlandse ondertiteling (donkere balk onderin, links van de kaart, onderkant op SUB_Y)
 def ondertitel(txt):
     f = F('Alegreya.ttf', 37); g0 = ImageDraw.Draw(Image.new('L', (1, 1)))
-    lines = wrap(g0, txt, f, 500)
+    lines = wrap(g0, txt, f, 880 if pan['type'] == 'hut' else 500)
     bw = int(max(g0.textlength(l, font=f) for l in lines)) + 44; bh = len(lines) * 44 + 24
     im = Image.new('RGBA', (bw, bh), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
     g.rounded_rectangle([0, 0, bw - 1, bh - 1], 16, fill=(40, 28, 18, 228))
@@ -240,8 +246,93 @@ subs = [ondertitel(s['nl']) if s.get('nl') else None for s in scenes]
 SUB_Y = 1666
 bubbles = [bubble(s['tekst']) for s in scenes]
 BX = 300
-ONKEL = Onkel(PARTS, FPS, starts, talk, [s['tekst'] for s in scenes],
-              env=[[v / peak for v in e] for e in env] if stem else None, woorden=cfg.get('woorden'), sc=SC)
+HUT = pan['type'] == 'hut'
+if HUT:
+    from onkel import OnkelLichaam
+    ONKEL = OnkelLichaam(PARTS, FPS, starts, talk, [s['tekst'] for s in scenes], hoogte=pan.get('hoogte', 1010),
+                         env=[[v / peak for v in e] for e in env] if stem else None, woorden=cfg.get('woorden'))
+else:
+    ONKEL = Onkel(PARTS, FPS, starts, talk, [s['tekst'] for s in scenes],
+                  env=[[v / peak for v in e] for e in env] if stem else None, woorden=cfg.get('woorden'), sc=SC)
+
+# ---------- stand "hut": schilderij over het hele scherm, sneeuwstorm, Onkel Wiener van top tot teen
+if HUT:
+    bg0 = Image.open(pan['beeld']).convert('RGB')
+    z0 = H / bg0.height * 1.1
+    bg0 = bg0.resize((int(bg0.width * z0), int(bg0.height * z0)), Image.LANCZOS)
+    bg0 = Image.blend(bg0, Image.new('RGB', bg0.size, (205, 220, 235)), 0.16)          # kouder, stormachtiger
+    BGX = max(0, bg0.width - W - int(pan.get('rechts', 40))); BGY = int((bg0.height - H) * 0.55)
+    kop_l = Image.new('RGBA', (W, 330), (0, 0, 0, 0)); g = ImageDraw.Draw(kop_l)
+    g.text((W / 2, 70), 'De Ski-Schnitzel', font=F('GrenzeGotisch.ttf', 66), fill=GREEN, anchor='mm', stroke_width=3, stroke_fill=(250, 244, 230))
+    g.text((W / 2, 128), cfg['kicker'], font=fit(cfg['kicker'], 'AlegreyaSC-Bold.ttf', 34, 960), fill=GREEN, anchor='mm', stroke_width=3, stroke_fill=(250, 244, 230))
+    g.text((W / 2, 220), cfg['titel'], font=fit(cfg['titel'], 'AlfaSlabOne-Regular.ttf', 80, 960), fill=RED, anchor='mm', stroke_width=5, stroke_fill=(250, 244, 230))
+    rand_l = Image.new('RGBA', (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(rand_l)
+    g.rectangle([18, 18, W - 19, H - 19], outline=GREEN, width=6); g.rectangle([34, 34, W - 35, H - 35], outline=GREEN, width=2)
+    st_ = '@de.ski.schnitzel' + (' · Bron: ' + cfg['bron'] if cfg.get('bron') else ''); fb = fit(st_, 'AlegreyaSC-Bold.ttf', 30, 640)
+    g.rounded_rectangle([W / 2 - 360, H - 130, W / 2 + 360, H - 62], 16, fill=(47, 82, 51, 240), outline=CREAM + (255,), width=3)
+    g.text((W / 2, H - 96), st_, font=fb, fill=CREAM, anchor='mm')
+    srng = random.Random(3)
+    STORM = [[(srng.uniform(-400, W), srng.uniform(0, H), srng.uniform(1.5, 3), srng.uniform(90, 160)) for _ in range(260)],
+             [(srng.uniform(-400, W), srng.uniform(0, H), srng.uniform(3, 6), srng.uniform(200, 320)) for _ in range(140)],
+             [(srng.uniform(-400, W), srng.uniform(0, H), srng.uniform(9, 16), srng.uniform(500, 750)) for _ in range(16)]]
+    def storm(base_, t, laag, wind, blur=0):
+        L = Image.new('RGBA', (W, H), (255, 255, 255, 0)); g = ImageDraw.Draw(L)       # wit-transparant: geen grijze randen na blur
+        for (fx, fy, r, sp) in STORM[laag]:
+            yy = (fy + t * sp) % (H + 40) - 20
+            xx = (fx + t * sp * 0.9 * wind + math.sin(t * 2.5 + fy) * 14) % (W + 400) - 200
+            if laag == 1 and wind > 1.25: g.line([(xx - r * 4, yy - r * 1.6), (xx, yy)], fill=(255, 255, 255, 140), width=max(1, int(r * 0.7)))
+            g.ellipse([xx - r, yy - r, xx + r, yy + r], fill=(255, 255, 255, 235 if laag < 2 else 200))
+        if blur: L = L.filter(ImageFilter.GaussianBlur(blur))
+        base_.alpha_composite(L)
+    schaduw = Image.new('RGBA', (560, 90), (0, 0, 0, 0)); ImageDraw.Draw(schaduw).ellipse([0, 0, 559, 89], fill=(60, 70, 90, 110))
+    schaduw = schaduw.filter(ImageFilter.GaussianBlur(14))
+    VOET_X, GROND = pan.get('voet_x', 330), H - 285
+    KOP_Y = GROND - ONKEL.body.height * ONKEL.bsc                        # bovenkant hoed
+    HBX = 60
+    # sneeuwbank vooraan: Onkel Wiener staat met zijn schoenen in de sneeuw
+    bank = Image.new('RGBA', (W, H - GROND + 90), (255, 255, 255, 0)); g = ImageDraw.Draw(bank)
+    rr_ = random.Random(9)
+    pts = [(0, 40)] + [(x, 26 + 16 * math.sin(x / 140) + rr_.uniform(-4, 4)) for x in range(0, W + 40, 40)] + [(W, bank.height), (0, bank.height)]
+    g.polygon(pts, fill=(250, 252, 255, 255))
+    bank = bank.filter(ImageFilter.GaussianBlur(6))
+    sh = Image.new('RGBA', bank.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([0, 60, W, bank.height], fill=(200, 215, 232, 120))
+    bank.alpha_composite(sh.filter(ImageFilter.GaussianBlur(30)))
+    kaarten = [k.resize((int(k.width * 0.8), int(k.height * 0.8)), Image.LANCZOS) if k is not None else None for k in kaarten]
+    def hut_frame(t, seg, ts):
+        wind = 1 + 0.35 * math.sin(t * 0.9) + 0.25 * math.sin(t * 2.3 + 0.5)
+        z = 1 + 0.035 * t / DUR; cw, ch = int(W / z), int(H / z)
+        cx = BGX + (W - cw) // 2 + int(3 * math.sin(t * 7) * max(0, wind - 1.2)); cy = BGY + (H - ch) // 2
+        fr = bg0.crop((cx, cy, cx + cw, cy + ch)).resize((W, H), Image.BILINEAR).convert('RGBA')
+        fr.alpha_composite(Image.new('RGBA', (W, H), (235, 242, 250, int(40 + 30 * max(0, wind - 1)))))
+        storm(fr, t, 0, wind, blur=1)
+        fr.alpha_composite(kop_l, (0, 30))
+        cur = max((k for k in range(seg + 1) if kaarten[k] is not None), default=None)
+        if cur is not None:
+            tc = t - starts[cur]; u = ease(tc / 0.45); kc = kaarten[cur]
+            ky = int(GROND - 250 - kc.height)
+            prev = max((k for k in range(cur) if kaarten[k] is not None), default=None)
+            if prev is not None and tc < 0.25:
+                pb = kaarten[prev].copy(); pb.putalpha(pb.getchannel('A').point(lambda v, a=1 - tc / 0.25: int(v * a)))
+                fr.alpha_composite(pb, (W - 50 - pb.width, int(GROND - 250 - pb.height)))
+            fr.alpha_composite(kc, (int(W - 50 - kc.width + (1 - u) * 520), ky))
+        fig, vx, dy = ONKEL.teken(t, seg, ts, lach_in_rust=seg in (0, NS - 1), wind=wind)
+        fr.alpha_composite(schaduw, (VOET_X - 280, GROND - 45))
+        fr.alpha_composite(fig, (int(VOET_X - vx), int(GROND - fig.height + dy)))
+        fr.alpha_composite(bank, (0, GROND - 70))
+        storm(fr, t, 1, wind)
+        def put(b, alpha, dd):
+            if alpha <= 0.01: return
+            L = b
+            if alpha < 0.999: L = b.copy(); L.putalpha(b.getchannel('A').point(lambda v, a=alpha: int(v * a)))
+            fr.alpha_composite(L, (HBX, int(max(300, KOP_Y - 6 - b.height) + dd)))
+        fin = max(0.0, min(1.0, (ts - 0.1) / 0.25)); e3 = 1 - (1 - fin) ** 3
+        if seg > 0 and ts < 0.12: put(bubbles[seg - 1], 1 - ts / 0.12, -6 * (ts / 0.12))
+        put(bubbles[seg], e3, 18 * (1 - e3))
+        if subs[seg] is not None and ts > 0.08:
+            sb = subs[seg]; fr.alpha_composite(sb, (int((W - sb.width) / 2), H - 150 - sb.height))
+        storm(fr, t, 2, wind, blur=3)
+        fr.alpha_composite(rand_l)
+        return fr
 
 # ---------- audio + render
 music = cfg['muziek']
@@ -266,6 +357,11 @@ for i in range(N):
     t = i / FPS
     seg = max(k for k in range(NS) if starts[k] <= t + 1e-6)
     ts = t - starts[seg]
+    if HUT:
+        fr = hut_frame(t, seg, ts)
+        if STILLS and any(abs(t - (starts[k] + segd[k] * 0.8)) < 0.5 / FPS for k in range(NS)):
+            fr.convert('RGB').save(os.path.join(STILLS, f'{os.path.basename(OUT)[:-4]}-s{seg}.jpg'), quality=85)
+        proc.stdin.write(fr.convert('RGB').tobytes()); continue
     fr = base.copy().convert('RGBA')
     p = paneel(t, seg, ts)
     fr.paste(p, (PX, PY), PMASK)

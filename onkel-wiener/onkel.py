@@ -201,3 +201,89 @@ class Onkel:
             tj = ts - self.talk[seg] * 0.55; dy -= 16 * abs(math.sin(tj * 7)) * math.exp(-tj * 1.2)
         dx = 5 * math.sin(t * 0.47 + 0.6)
         return im, dx, dy
+
+
+# ---------- volledig lichaam (stand "hut"): karakterblad vooraanzicht + pratend gezicht + wapperende sjaal
+LICHAAM_UITLIJNING = dict(s=0.725, ox=265.5, oy=46.75)   # plaats van kop_*.png op lichaam_voor.png (template matching)
+SJ = [(47, 82, 51, 255), (47, 82, 51, 255), (244, 231, 203, 255), (179, 38, 43, 255), (244, 231, 203, 255)]
+SJ_DONKER = (34, 60, 38, 255)
+
+def teken_sjaal(L, t, wind, s, ox, oy):
+    """Groene sjaal met rode en crème strepen om de nek; de slip wappert naar rechts in de wind.
+    Coördinaten in kop-pixels (zoals kop_*.png), via schaal s en offset ox/oy naar laag L."""
+    S2 = 2
+    big = Image.new('RGBA', (L.width * S2, L.height * S2), (0, 0, 0, 0)); g = ImageDraw.Draw(big)
+    def P(x, y): return ((ox + x * s) * S2, (oy + y * s) * S2)
+    top = [P(300 + i * 10, 300 + 20 * math.sin(i / 19 * math.pi)) for i in range(20)]
+    bot = [P(300 + i * 10, 350 + 26 * math.sin(i / 19 * math.pi)) for i in range(20)]
+    g.polygon(top + bot[::-1], fill=SJ[0])
+    g.line(bot, fill=SJ_DONKER, width=5 * S2, joint='curve'); g.line(top, fill=(78, 120, 82, 255), width=3 * S2, joint='curve')
+    for k in range(1, 19): g.line([top[k], bot[k]], fill=(40, 70, 44, 255), width=2 * S2)
+    for f in (0.33, 0.66):
+        g.line([(a[0], a[1] + (b[1] - a[1]) * f) for a, b in zip(top, bot)], fill=SJ[3], width=4 * S2, joint='curve')
+    kx, ky = 452, 356
+    sw = 6 * math.sin(t * 3.1)
+    hang = [P(kx - 4, ky + 6), P(kx + 26, ky + 2), P(kx + 40 + sw, ky + 66), P(kx + 14 + sw, ky + 72)]
+    g.polygon(hang, fill=SJ[0]); g.line(hang + [hang[0]], fill=SJ_DONKER, width=3 * S2)
+    g.line([P(kx + 8 + sw * 0.7, ky + 48), P(kx + 34 + sw * 0.7, ky + 44)], fill=SJ[3], width=7 * S2)
+    n = 44; lengte = 330 * (0.85 + 0.15 * wind)
+    mid, wid = [], []
+    for i in range(n + 1):
+        u = i / n
+        mid.append((kx + 8 + u * lengte, ky - 6 - 40 * u + (4 + 30 * u) * math.sin(u * 5.5 - t * 8.5 * wind) + 5 * math.sin(t * 3.7 + u * 2)))
+        wid.append(22 - 4 * u + 3 * math.sin(u * 5.5 - t * 8.5 * wind + 1.2))
+    up, dn = [], []
+    for i in range(n + 1):
+        x0, y0 = mid[max(0, i - 1)]; x1, y1 = mid[min(n, i + 1)]
+        dx, dy = x1 - x0, y1 - y0; l = math.hypot(dx, dy) or 1; nx, ny = -dy / l, dx / l
+        up.append((mid[i][0] + nx * wid[i], mid[i][1] + ny * wid[i])); dn.append((mid[i][0] - nx * wid[i], mid[i][1] - ny * wid[i]))
+    g.polygon([P(*q) for q in up + dn[::-1]], fill=SJ[0])
+    for i in range(1, n):
+        if math.sin(i / n * 5.5 - t * 8.5 * wind) < -0.4: g.line([P(*up[i]), P(*dn[i])], fill=(40, 70, 44, 255), width=4 * S2)
+    for i in (13, 16, 27, 30, 40):
+        g.line([P(*up[i]), P(*dn[i])], fill=SJ[3] if i in (16, 30) else SJ[2], width=9 * S2)
+    g.line([P(*q) for q in up], fill=SJ_DONKER, width=3 * S2, joint='curve'); g.line([P(*q) for q in dn], fill=SJ_DONKER, width=3 * S2, joint='curve')
+    g.ellipse([*P(kx - 30, ky - 26), *P(kx + 28, ky + 28)], fill=(40, 72, 45, 255), outline=SJ_DONKER, width=3 * S2)
+    for f in range(6):
+        x0_ = up[-1][0] + (dn[-1][0] - up[-1][0]) * (f + 0.5) / 6; y0 = up[-1][1] + (dn[-1][1] - up[-1][1]) * (f + 0.5) / 6
+        g.line([P(x0_, y0), P(x0_ + 20 + 5 * math.sin(t * 12 + f), y0 + 7 * math.sin(t * 10 + f * 1.7))], fill=SJ[3], width=3 * S2)
+    L.alpha_composite(big.resize(L.size, Image.LANCZOS))
+
+class OnkelLichaam(Onkel):
+    """Onkel Wiener van top tot teen. Zelfde mond, ogen en timing als Onkel; het gezicht wordt op het lichaam gezet."""
+    def __init__(self, parts, fps, starts, talk, teksten, hoogte=1150, sjaal=True, **kw):
+        super().__init__(parts, fps, starts, talk, teksten, sc=1.0, **kw)
+        body = Image.open(os.path.join(parts, 'lichaam_voor.png')).convert('RGBA')
+        bb = body.getbbox(); pad = 420                                   # ruimte rechts voor de wapperende sjaal
+        self.body = body.crop((bb[0] - 30, 0, bb[2] + pad, bb[3] + 4))
+        al = LICHAAM_UITLIJNING; self.al = dict(s=al['s'], ox=al['ox'] - (bb[0] - 30), oy=al['oy'])
+        self.bsc = hoogte / self.body.height; self.sjaal = sjaal
+        self.voet_x = (30 + (bb[2] - bb[0]) / 2) * self.bsc               # voeten-midden, in schermpixels vanaf links van het beeld
+        fm = Image.new('L', (self.FW, self.FH), 0)
+        ImageDraw.Draw(fm).ellipse([395 - 118, 205 - 112, 395 + 118, 205 + 140], fill=255)
+        self.gezichtmasker = fm.filter(ImageFilter.GaussianBlur(16))
+
+    def teken(self, t, seg, ts, lach_in_rust=False, wind=1.0):
+        """Geeft (RGBA-beeld, voet_x, onderkant) : plak het beeld zo dat (voet_x, beeldhoogte) op de grond staat."""
+        w = self._mond(seg, ts, lach_in_rust)
+        bk = 0.0
+        for b in self.blinks:
+            if 0 <= t - b < 0.15: bk = math.sin((t - b) / 0.15 * math.pi)
+        gz = self._gezicht(w, bk)
+        gz.putalpha(Image.composite(self.gezichtmasker, Image.new('L', gz.size, 0), gz.getchannel('A')))
+        s = self.al['s']
+        body = self.body.copy()
+        body.alpha_composite(gz.resize((int(gz.width * s), int(gz.height * s)), Image.LANCZOS), (int(round(self.al['ox'])), int(round(self.al['oy']))))
+        if self.sjaal: teken_sjaal(body, t, wind, s, self.al['ox'], self.al['oy'])
+        bw, bh = int(body.width * self.bsc), int(body.height * self.bsc * (1 + 0.006 * math.sin(t * 1.2)))
+        im = body.resize((bw, bh), Image.BILINEAR)
+        # leunt tegen de wind in, wiegt mee met de zinnen, sprongetje bij Tschüss
+        laatste = seg == self.ns - 1
+        u = min(1.0, ts / 0.55); u = u * u * (3 - 2 * u)
+        hoek = -1.0 - 0.8 * (wind - 1) + 0.35 * (self.pose[seg] * (1 - u) + self.pose[seg + 1] * u) + 0.5 * math.sin(t * 0.8) + 0.6 * self.amp * math.sin(t * 3.1)
+        im = im.rotate(hoek, resample=Image.BICUBIC, center=(self.voet_x, bh))
+        dy = 0.0
+        if t < 0.9: dy += 160 * (1 - ease_back(t / 0.9))
+        if laatste and ts > self.talk[seg] * 0.55:
+            tj = ts - self.talk[seg] * 0.55; dy -= 22 * abs(math.sin(tj * 7)) * math.exp(-tj * 1.2)
+        return im, self.voet_x, dy
