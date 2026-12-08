@@ -60,7 +60,16 @@ Geen caption (story).
 
 ---
 
-## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 5. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-08-turrach-west.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/0955-story-webcam-2026-12-08-turrach-west/01-webcam-2026-12-08-turrach-west.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 6. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-08-nog-17-kitzbuhel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1000-reel-kerst-2026-12-08-nog-17-kitzbuhel/01-kerst-2026-12-08-nog-17-kitzbuhel.mp4)
 - Tags: @kitzbuehel_tirol
@@ -78,7 +87,7 @@ Bron: kitzbuehel.com/events/eventkalender/event/kitzbueheler-advent-kitzbuehel/ 
 
 ---
 
-## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 7. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-08-nog-17-kitzbuhel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1005-story-kerst-2026-12-08-nog-17-kitzbuhel/01-kerst-2026-12-08-nog-17-kitzbuhel.mp4)
 - Tags: @kitzbuehel_tirol
@@ -89,7 +98,7 @@ Geen caption (story).
 
 ---
 
-## 7. 12:00 · reel (muziek zit al in het filmpje)
+## 8. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-24-di-8dec-rave-on-snow.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1200-reel-reel-24-di-8dec-rave-on-snow/01-reel-24-di-8dec-rave-on-snow.mp4)
 - Tags: @raveonsnow_festival @saalbach_com
@@ -110,7 +119,7 @@ Bron: saalbach.com en raveonsnow.com (line-up en locaties), gelezen op 8 dec 202
 
 ---
 
-## 8. 12:05 · story (muziek zit al in het filmpje)
+## 9. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-24-di-8dec-rave-on-snow.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1205-story-story-24-di-8dec-rave-on-snow/01-story-24-di-8dec-rave-on-snow.mp4)
 - Tags: @raveonsnow_festival @saalbach_com
@@ -120,21 +129,21 @@ Geen caption (story).
 
 ---
 
-## 9. 14:00 · reel: Skihotel van de dag: Falkensteiner Carinzia
+## 10. 14:00 · reel: Skihotel van de dag: Falkensteiner Carinzia
 
 - **Staat in Buffer, komt automatisch.** Niet zelf plaatsen.
 - Buffer-id: 6b16a04e8263a50bd969adb3
 
 ---
 
-## 10. 14:05 · story: Skihotel van de dag: Falkensteiner Carinzia
+## 11. 14:05 · story: Skihotel van de dag: Falkensteiner Carinzia
 
 - **Staat in Buffer, komt automatisch.** Niet zelf plaatsen.
 - Buffer-id: 6b16bc4608343928cfccb91a
 
 ---
 
-## 11. 17:30 · reel (muziek zit al in het filmpje)
+## 12. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-25-di-8dec-hotspot-kristallhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1730-reel-reel-25-di-8dec-hotspot-kristallhuette/01-reel-25-di-8dec-hotspot-kristallhuette.mp4)
 - Tags: @kristallhuette @hochzillertal
@@ -155,7 +164,7 @@ Bron: kristallhuette.at en hochzillertal.com, gelezen op 8 dec 2026.
 
 ---
 
-## 12. 17:35 · story (muziek zit al in het filmpje)
+## 13. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-25-di-8dec-hotspot-kristallhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1735-story-story-25-di-8dec-hotspot-kristallhuette/01-story-25-di-8dec-hotspot-kristallhuette.mp4)
 - Tags: @kristallhuette @hochzillertal
@@ -165,7 +174,7 @@ Geen caption (story).
 
 ---
 
-## 13. 19:00 · reel: Keuzehulp-reel
+## 14. 19:00 · reel: Keuzehulp-reel
 
 - **Staat in Buffer, komt automatisch.** Niet zelf plaatsen.
 - Buffer-id: 6b15d38937b636f583fe36b1
