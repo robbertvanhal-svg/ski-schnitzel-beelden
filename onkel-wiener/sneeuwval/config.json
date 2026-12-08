@@ -1,0 +1,12 @@
+{"datum": "9 T/M 13 DECEMBER", "kop": "SNEEUWALARM", "titel": "Er komt sneeuw!", "muziek": "/tmp/ow/die-berge-leuchten.mp3",
+ "bron": "Alpenverein · wePowder",
+ "intro": "Achtung, Skifreunde! Onkel Wiener hier met groot nieuws: er komt sneeuw. Heel veel sneeuw!",
+ "gebieden": [
+  {"naam": "Vorarlberg", "lat": 47.22, "lon": 9.92, "icoon": "sneeuw", "kaart": "tot 1 m", "groot": "1 m", "sub": "boven 1800 m", "onder": "kan, tot zondag", "tekst": "Vorarlberg: vanaf woensdag sneeuwt het flink. Hoog in de bergen kan er tegen zondag een meter liggen!"},
+  {"naam": "Tirol", "lat": 47.3, "lon": 11.4, "icoon": "sneeuw", "kaart": "20-45 cm", "groot": "45 cm", "sub": "20 tot 45 cm", "onder": "tot donderdagochtend", "tekst": "Tirol: tegen donderdagochtend al 20 tot 45 cm in het noorden. Poedertijd!"},
+  {"naam": "Salzburg", "lat": 47.42, "lon": 13.2, "icoon": "sneeuw", "kaart": "veel!", "groot": "wo-zo", "sub": "+ Dachstein", "onder": "sneeuw tot in het weekend", "tekst": "Salzburg en de Dachstein: ook daar dwarrelt het tot in het weekend. Herrlich!"}],
+ "tips": [
+  {"naam": "Naar buiten!", "tekening": "sneeuwpop", "onder": "sneeuwpop of sneeuw-schnitzel", "tekst": "Dus: warme muts op en naar buiten! Bouw een sneeuwpop. Of een sneeuw-schnitzel!"},
+  {"naam": "Gemütlich", "tekening": "vuur", "onder": "vuurtje + glühwein", "tekst": "En 's avonds: vuurtje aan, glühwein erbij, voeten omhoog. Gemütlich!"},
+  {"naam": "Pas op!", "tekening": "let-op", "onder": "lawinebericht · winterbanden", "tekst": "Maar pas op, hè! Check het lawinebericht, blijf op de piste en rij met winterbanden."}],
+ "outro": "Geniet ervan, maar wees voorzichtig! Tschüss, Skifreunde!"}
