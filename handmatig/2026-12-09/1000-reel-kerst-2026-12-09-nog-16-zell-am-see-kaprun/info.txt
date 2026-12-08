@@ -1,0 +1,5 @@
+Soort: reel (MELDING: zelf muziek toevoegen)
+Plaatsen: Wed 09 Dec 2026 10:00 (Brussel)
+Muziek: Kerstmuziek toevoegen 🎄
+Bestanden (in deze volgorde):
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/c19ce2a1bb4aed47b82f601902e041d48d0c9db5/kerst/kerst-2026-12-09-nog-16-zell-am-see-kaprun.mp4
