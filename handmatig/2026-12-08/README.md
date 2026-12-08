@@ -143,7 +143,16 @@ Geen caption (story).
 
 ---
 
-## 12. 17:30 · reel (muziek zit al in het filmpje)
+## 12. 16:30 · story · **MELDING: zelf muziek toevoegen** (Fürstenfeld – S.T.S.)
+
+- Filmpje: [apres-2026-12-08-furstenfeld.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1630-story-apres-2026-12-08-furstenfeld/01-apres-2026-12-08-furstenfeld.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 13. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-25-di-8dec-hotspot-kristallhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1730-reel-reel-25-di-8dec-hotspot-kristallhuette/01-reel-25-di-8dec-hotspot-kristallhuette.mp4)
 - Tags: @kristallhuette @hochzillertal
@@ -164,7 +173,7 @@ Bron: kristallhuette.at en hochzillertal.com, gelezen op 8 dec 2026.
 
 ---
 
-## 13. 17:35 · story (muziek zit al in het filmpje)
+## 14. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-25-di-8dec-hotspot-kristallhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-08/1735-story-story-25-di-8dec-hotspot-kristallhuette/01-story-25-di-8dec-hotspot-kristallhuette.mp4)
 - Tags: @kristallhuette @hochzillertal
@@ -174,7 +183,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel: Keuzehulp-reel
+## 15. 19:00 · reel: Keuzehulp-reel
 
 - **Staat in Buffer, komt automatisch.** Niet zelf plaatsen.
 - Buffer-id: 6b15d38937b636f583fe36b1
