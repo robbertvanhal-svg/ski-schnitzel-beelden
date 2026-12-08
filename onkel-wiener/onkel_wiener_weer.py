@@ -1,21 +1,21 @@
-"""Dagelijks weerbericht-filmpje met Onkel Wiener (story 1080x1920).
+"""Dagelijks weerbericht-filmpje met Onkel Wiener (story 1080x1920), voor vandaag of morgen.
 
-Haalt het bergweer op bij Open-Meteo, schrijft enthousiaste zinnen in Oostenrijks Duits (met Nederlandse
-ondertiteling), laat de gratis Microsoft-stem (edge-tts, Jonas) ze inspreken en rendert het filmpje met weerbericht.py.
+Haalt het bergweer op bij drie onafhankelijke bronnen (Open-Meteo met vier weermodellen, MET Norway en GeoSphere
+Austria, zie weerbronnen.py), neemt de mediaan en formuleert voorzichtig waar de bronnen het oneens zijn.
+Onkel Wiener spreekt Oostenrijks Duits (edge-tts, Jonas) met Nederlandse ondertiteling; weerbericht.py rendert.
 
 Gebruik (op de pc):
-  python onkel_wiener_weer.py --uit C:\\pad\\story-onkel-wiener.mp4 ^
+  python onkel_wiener_weer.py --dag morgen --uit C:\\pad\\story-onkel-wiener.mp4 ^
       --tts-python C:\\Users\\Robbert\\Tools\\edge-tts-venv\\Scripts\\python.exe ^
-      --muziek C:\\Users\\Robbert\\Documents\\De-Ski-Schnitzel\\kit\\muziek ^
-      --fonts C:\\Users\\Robbert\\Documents\\De-Ski-Schnitzel\\kit\\fonts
-Opties: --data weer.json (eigen weerdata i.p.v. Open-Meteo), --geen-stem (test zonder stem).
+      --muziek C:\\Users\\Robbert\\Documents\\De-Ski-Schnitzel\\kit\\muziek
+Opties: --dag vandaag|morgen|JJJJ-MM-DD, --data weer.json (eigen weerdata), --geen-stem (test zonder stem).
+Naast het filmpje komt een .json met alle losse bronwaarden, om de verwachting na te kijken.
 Elk filmpje eindigt op "Tschüss!" (vaste regel van Robbert).
 """
-import argparse, datetime, json, os, random, subprocess, sys, tempfile, urllib.request
+import datetime, json, os, random, subprocess, sys, tempfile
+import ow_film, weerbronnen
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEM = 'de-AT-JonasNeural'          # Oostenrijks Duits, met Nederlandse ondertiteling
-STEM_OPTS = ['--rate=+4%', '--volume=+10%']
 
 GEBIEDEN = [  # naam, lat, lon, hoogte berg, hoogte dal, uitspraak
     ('St. Anton', 47.13, 10.27, 2650, 1304, 'Sankt Anton'),
@@ -42,32 +42,7 @@ def getal(n):
         return EENHEDEN[e] + ('ën' if e in (2, 3) else 'en') + TIENTALLEN[t * 10]
     return str(n)
 
-def icoon(code, sneeuw_cm):
-    if sneeuw_cm >= 1 or code in (71, 73, 75, 77, 85, 86): return 'sneeuw'
-    if code in (0, 1): return 'zon'
-    if code == 2: return 'zonwolk'
-    if code in (51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82): return 'regen'
-    return 'wolk'
-
-def haal_weer():
-    lats, lons, elev = [], [], []
-    for g in GEBIEDEN:
-        lats += [g[1], g[1]]; lons += [g[2], g[2]]; elev += [g[3], g[4]]
-    url = ('https://api.open-meteo.com/v1/forecast?latitude=' + ','.join(map(str, lats)) +
-           '&longitude=' + ','.join(map(str, lons)) + '&elevation=' + ','.join(map(str, elev)) +
-           '&daily=temperature_2m_max,weather_code,snowfall_sum,sunshine_duration'
-           '&timezone=Europe%2FVienna&forecast_days=1')
-    data = json.load(urllib.request.urlopen(url, timeout=30))
-    uit = []
-    for i, g in enumerate(GEBIEDEN):
-        b, d = data[2 * i]['daily'], data[2 * i + 1]['daily']
-        cm = round((b['snowfall_sum'][0] or 0))
-        zon_u = round((b['sunshine_duration'][0] or 0) / 3600)
-        uit.append(dict(naam=g[0], uitspraak=g[5], lat=g[1], lon=g[2],
-                        berg=round(b['temperature_2m_max'][0]), dal=round(d['temperature_2m_max'][0]),
-                        code=b['weather_code'][0], sneeuw_cm=cm, zon_uur=zon_u))
-    return uit
-
+_beurt = {}
 def zinnen(a):
     """Geeft (Duits voor de ballon, Duits voor de stem, Nederlandse ondertitel)."""
     ic = a['icoon']; n, u = a['naam'], a.get('uitspraak', a['naam'])
@@ -75,78 +50,86 @@ def zinnen(a):
     keuzes = {
         'zon': [("{n}: strahlender Sonnenschein! {B} am Berg. Herrlich!", "{n}: stralende zon! {B} op de berg. Heerlijk!"),
                 ("{n}: Sonne pur, {B} am Berg. Wunderbar!", "{n}: volop zon, {B} op de berg. Prachtig!")],
-        'zonwolk': [("{n}: Sonne und ein paar Wolken, {B} am Berg. Passt!", "{n}: zon en een paar wolkjes, {B} op de berg. Prima!"),
+        'zonwolk': [("{n}: Sonne und ein paar Wolken, {B} am Berg. Passt!", "{n}: zon en een paar wolken, {B} op de berg. Prima!"),
                     ("{n}: ab und zu Sonne, {B} am Berg. Auch super!", "{n}: af en toe zon, {B} op de berg. Ook top!")],
-        'wolk': [("{n}: ein bisserl grau, aber trocken! {B}.", "{n}: wat grijs, maar droog! {B}."),
+        'wolk': [("{n}: ein bisserl grau, aber trocken! {B} am Berg.", "{n}: wat grijs, maar droog! {B} op de berg."),
                  ("{n}: bewölkt, {B} am Berg. Einfach Ski fahren!", "{n}: bewolkt, {B} op de berg. Gewoon skiën!")],
         'regen': [("{n}: etwas Niederschlag, {B} am Berg. Kapuze auf!", "{n}: wat neerslag, {B} op de berg. Capuchon op!")],
-        'sneeuw': [("{n}: {cm} cm Neuschnee! Pulverschnee, jawohl!", "{n}: {cm} cm verse sneeuw! Poedersneeuw, jawohl!")
-                   if cm >= 1 else ("{n}: es schneit! {B} am Berg. Jawohl!", "{n}: het sneeuwt! {B} op de berg. Jawohl!")],
+        'sneeuw': [("{n}: rund {cm} cm Neuschnee, {B} am Berg. Pulver, jawohl!", "{n}: rond de {cm} cm verse sneeuw, {B} op de berg. Poeder, jawohl!"),
+                   ("{n}: es schneit! Etwa {cm} cm, {B} am Berg. Herrlich!", "{n}: het sneeuwt! Ongeveer {cm} cm, {B} op de berg. Heerlijk!"),
+                   ("{n}: auch hier Neuschnee, rund {cm} cm. {B} am Berg.", "{n}: ook hier verse sneeuw, rond de {cm} cm. {B} op de berg."),
+                   ("{n}: etwa {cm} cm frischer Schnee, {B} am Berg. Ski Heil!", "{n}: ongeveer {cm} cm verse sneeuw, {B} op de berg. Ski Heil!")],
     }
-    d, nl = random.choice(keuzes[ic])
+    if a.get('onzeker'):                                # bronnen oneens: voorzichtig formuleren
+        d, nl = ("{n}: wechselhaft, um die {B} am Berg. Schauen wir mal!", "{n}: wisselvallig, rond de {B} op de berg. Even afwachten!")
+    elif a.get('kans_neerslag'):
+        wat = ('Flocken', 'vlokjes') if a['berg'] <= 1 else ('Tropfen', 'druppels')
+        basis = {'zon': ('viel Sonne', 'veel zon'), 'zonwolk': ('Sonne und Wolken', 'zon en wolken'), 'wolk': ('bewölkt', 'bewolkt')}[ic]
+        d = "{n}: %s, {B} am Berg. Ein paar %s sind möglich!" % (basis[0], wat[0])
+        nl = "{n}: %s, {B} op de berg. Een paar %s zijn mogelijk!" % (basis[1], wat[1])
+    else:
+        k = _beurt.get(ic, random.randrange(len(keuzes[ic]))); _beurt[ic] = k + 1      # afwisselen, niet steeds dezelfde zin
+        d, nl = keuzes[ic][k % len(keuzes[ic])]
     stem = d.format(n=u, B=f"{a['berg']} Grad".replace('-', 'minus '), cm=cm).replace(' cm', ' Zentimeter')
     return d.format(n=n, B=B, cm=cm), stem, nl.format(n=n, B=B, cm=cm)
 
-def spreek(tts_python, tekst, uit_mp3):
-    proxy = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
-    subprocess.run([tts_python, '-m', 'edge_tts', '--voice', STEM, *STEM_OPTS, '--text', tekst,
-                    '--write-media', uit_mp3] + (['--proxy', proxy] if proxy else []), check=True)
-
-def trim(mp3, wav):
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', mp3, '-af',
-                    'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
-                    'silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.05',
-                    '-ar', '44100', wav], check=True)
-
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--uit', required=True)
-    ap.add_argument('--data')
-    ap.add_argument('--muziek', required=True, help='mp3-bestand of map met mp3s (willekeurige keuze)')
-    ap.add_argument('--fonts')
-    ap.add_argument('--tts-python', default=sys.executable)
-    ap.add_argument('--geen-stem', action='store_true')
-    ap.add_argument('--seed', type=int)
+    ap = ow_film.argumenten(__doc__)
+    ap.add_argument('--dag', default='vandaag', help='vandaag, morgen of JJJJ-MM-DD')
+    ap.add_argument('--data', help='eigen weerdata: [{naam, lat, lon, berg, dal, icoon, sneeuw_cm, zon_uur}]')
     a = ap.parse_args()
     if a.seed is not None: random.seed(a.seed)
     if a.fonts: os.environ['SKI_FONTS'] = a.fonts.rstrip('\\/') + os.sep
-    gebieden = json.load(open(a.data, encoding='utf-8')) if a.data else haal_weer()
-    for g in gebieden:
-        g.setdefault('icoon', icoon(g.get('code', 3), g.get('sneeuw_cm', 0)))
-        if g['icoon'] == 'regen': g['icoon_kaart'] = 'wolk'
-        extra = []
-        if g.get('sneeuw_cm', 0) >= 1: extra.append(f"{g['sneeuw_cm']} cm")
-        elif g['icoon'] in ('zon', 'zonwolk') and g.get('zon_uur', 0) >= 1: extra.append(f"{g['zon_uur']} u zon")
-        if extra: g['extra'] = extra[0]
     nu = datetime.date.today()
-    datum = f"{DAGEN[nu.weekday()]} {nu.day} {MAANDEN[nu.month - 1]}"
+    dag = {'vandaag': nu, 'morgen': nu + datetime.timedelta(days=1)}.get(a.dag) or datetime.date.fromisoformat(a.dag)
+    morgen = dag > nu
+    if a.data:
+        gebieden = json.load(open(a.data, encoding='utf-8')); bronnen = ['eigen data']
+    else:
+        basis = [dict(naam=g[0], lat=g[1], lon=g[2], berg_m=g[3], dal_m=g[4], uitspraak=g[5]) for g in GEBIEDEN]
+        gebieden, bronnen = weerbronnen.haal(basis, dag)
+    for g in gebieden:
+        if g['icoon'] == 'regen': g['icoon_kaart'] = 'wolk'
+        if g.get('sneeuw_cm', 0) >= 1: g['extra'] = f"ca. {g['sneeuw_cm']} cm"
+        elif g['icoon'] in ('zon', 'zonwolk') and g.get('zon_uur', 0) >= 1: g['extra'] = f"{g['zon_uur']} u zon"
+    datum = f"{DAGEN[dag.weekday()]} {dag.day} {MAANDEN[dag.month - 1]}"
     muziek = a.muziek
     if os.path.isdir(muziek):
-        muziek = os.path.join(muziek, random.choice([f for f in os.listdir(muziek) if f.lower().endswith('.mp3')]))
-    intro = random.choice([
-        ("Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter!", "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer!"),
-        ("Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter von heute!", "Servus, skivrienden! Onkel Wiener met het bergweer van vandaag!"),
-        ("Guten Morgen! Zeit für das Bergwetter mit dem Onkel Wiener!", "Goedemorgen! Tijd voor het bergweer met Onkel Wiener!")])
-    outro = ("Bis morgen auf der Piste! Tschüss!", "Tot morgen op de piste! Tschüss!")
+        muziek = os.path.join(muziek, random.choice(sorted(f for f in os.listdir(muziek) if f.lower().endswith('.mp3'))))
+    if morgen:
+        intro = random.choice([
+            ("Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter für morgen!", "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer voor morgen!"),
+            ("Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter für morgen!", "Servus, skivrienden! Onkel Wiener met het bergweer voor morgen!")])
+        outro = ("Viel Spaß morgen auf der Piste! Tschüss!", "Veel plezier morgen op de piste! Tschüss!")
+    else:
+        intro = random.choice([
+            ("Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter!", "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer!"),
+            ("Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter von heute!", "Servus, skivrienden! Onkel Wiener met het bergweer van vandaag!"),
+            ("Guten Morgen! Zeit für das Bergwetter mit dem Onkel Wiener!", "Goedemorgen! Tijd voor het bergweer met Onkel Wiener!")])
+        outro = ("Bis morgen auf der Piste! Tschüss!", "Tot morgen op de piste! Tschüss!")
     regels = [(intro[0], intro[0], intro[1])] + [zinnen(g) for g in gebieden] + [(outro[0], outro[0], outro[1])]
-    cfg = dict(datum=datum, muziek=muziek, bron='Open-Meteo', intro=regels[0][0], outro=regels[-1][0],
+    cfg = dict(kop='BERGWEER MORGEN' if morgen else 'BERGWEER', datum=datum, dag=dag.isoformat(), muziek=muziek,
+               bron=' · '.join(bronnen), intro=regels[0][0], outro=regels[-1][0],
                ondertitels=[r[2] for r in regels],
                gebieden=[dict(naam=g['naam'], lat=g['lat'], lon=g['lon'], berg=g['berg'], dal=g['dal'],
                               icoon=g.get('icoon_kaart', g['icoon']), extra=g.get('extra', ''), tekst=r[0])
                          for g, r in zip(gebieden, regels[1:-1])])
     tmp = tempfile.mkdtemp(prefix='onkelwiener_')
     if not a.geen_stem:
-        stem = []
+        stem = []; woorden = []
         for i, (_, spraak, _nl) in enumerate(regels):
-            mp3 = os.path.join(tmp, f'{i:02d}.mp3'); wav = os.path.join(tmp, f'{i:02d}.wav')
-            spreek(a.tts_python, spraak, mp3); trim(mp3, wav); stem.append(wav)
-        cfg['stem'] = stem
+            wav = os.path.join(tmp, f'{i:02d}.wav')
+            woorden.append(ow_film.spreek(a.tts_python, spraak, wav)); stem.append(wav)
+        cfg['stem'] = stem; cfg['woorden'] = woorden
     cj = os.path.join(tmp, 'config.json')
     json.dump(cfg, open(cj, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     ruw = os.path.join(tmp, 'ruw.mp4')
     subprocess.run([sys.executable, os.path.join(HERE, 'weerbericht.py'), cj, ruw], check=True)
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', ruw, '-c:v', 'copy', '-af', 'loudnorm=I=-15:TP=-1.5',
                     '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-movflags', '+faststart', a.uit], check=True)
+    cfg.pop('stem', None); cfg.pop('woorden', None)
+    cfg['controle'] = [dict(naam=g['naam'], onzeker=g.get('onzeker', []), kans_neerslag=g.get('kans_neerslag', False),
+                            bronnen=g.get('bronnen', {})) for g in gebieden]
     json.dump(cfg, open(os.path.splitext(a.uit)[0] + '.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('klaar:', a.uit)
 

@@ -4,6 +4,7 @@ config: {"kicker": "SKIWOORD VAN DE DAG", "titel": "Skiwoord met Onkel Wiener", 
          "paneel": {"type": "foto", "beeld": "pad.png", "woord": "Einkehrschwung", "woord_vanaf": 1}
                  of {"type": "bergen", "items": [{"naam", "cm"}], "eerste_scene": 1},
          "scenes": [{"tekst": "ballontekst", "nl": "Nederlandse ondertitel (optioneel)", "kaart": {"kop", "groot", "onder"} (optioneel)}],
+         "woorden": optioneel per stem [[start, duur, woord]] (mondanimatie op klank),
          "stem": optioneel [pad per scene]  -> duur per scene volgt de stem}
 Wordt aangeroepen door onkel_wiener_skiwoord.py en onkel_wiener_sneeuw.py.
 """
@@ -190,62 +191,11 @@ def kaart(c):
     return im
 kaarten = [kaart(s['kaart']) if s.get('kaart') else None for s in scenes]
 
-# ---------- Onkel Wiener (karakterblad van Robbert), vloeiend geanimeerd
-from PIL import ImageFilter
-import numpy as np
+# ---------- Onkel Wiener: zie onkel.py (mond op klank, hoofd, veer, knipperen)
+from onkel import Onkel
 SC = 0.97
-ORDER = ['dicht', 'oo', 'open', 'lach']
-KOP = {n: Image.open(os.path.join(PARTS, f'kop_{n}.png')).convert('RGBA') for n in ORDER}
-_fm = Image.new('L', KOP['dicht'].size, 0)
-ImageDraw.Draw(_fm).ellipse([395 - 130, 205 - 130, 395 + 130, 205 + 150], fill=255)
-_fm = _fm.filter(ImageFilter.GaussianBlur(18))
-FACE_NP = []
-for n in ORDER:
-    im = KOP[n]
-    base_ = KOP['dicht'].copy()
-    base_.paste(im, (0, 0), Image.composite(_fm, Image.new('L', _fm.size, 0), im.getchannel('A')))
-    FACE_NP.append(np.array(base_, dtype=np.float32))
-FH, FW = FACE_NP[0].shape[:2]
-EYE_BOXES = [(322, 148, 382, 186), (416, 148, 482, 188)]
-EYE_MASKS = []
-for (x0, y0, x1, y1) in EYE_BOXES:
-    m = Image.new('L', (x1 - x0, y1 - y0), 0)
-    ImageDraw.Draw(m).ellipse([3, 3, x1 - x0 - 4, y1 - y0 - 4], fill=255)
-    m = m.filter(ImageFilter.GaussianBlur(5))
-    EYE_MASKS.append(np.array(m, dtype=np.float32)[:, :, None] / 255.0)
-_mix_cache = {}
-def mix_face(m):
-    """m in [0,3]: vloeiende overgang tussen dicht-oo-open-lach."""
-    key = round(m * 20)
-    if key in _mix_cache: return _mix_cache[key]
-    mm = max(0.0, min(2.999, key / 20)); i = int(mm); f = mm - i
-    arr = FACE_NP[i] if f < 1e-3 else FACE_NP[i] * (1 - f) + FACE_NP[i + 1] * f
-    if len(_mix_cache) > 120: _mix_cache.clear()
-    _mix_cache[key] = arr
-    return arr
-def blink(arr, k):
-    """k in [0,1]: ooglid zakt, met zachte rand zodat er geen blokje ontstaat."""
-    if k <= 0.02: return arr
-    kk = min(0.8, k)
-    out = arr.copy()
-    for (x0, y0, x1, y1), msk in zip(EYE_BOXES, EYE_MASKS):
-        band = arr[y0:y1, x0:x1]
-        h = band.shape[0]
-        yy = np.arange(h, dtype=np.float32)
-        sy = np.clip(yy * (1 - 0.8 * kk) + 4 * kk, 0, h - 1)
-        lo = np.floor(sy).astype(int); hi = np.clip(lo + 1, 0, h - 1)
-        f = (sy - lo)[:, None, None]
-        warped = band[lo] * (1 - f) + band[hi] * f
-        a_ = msk * kk
-        out[y0:y1, x0:x1] = band * (1 - a_) + warped * a_
-    return out
-def face_img(m, k):
-    arr = blink(mix_face(m), k)
-    im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), 'RGBA')
-    return im.resize((int(FW * SC), int(FH * SC)), Image.LANCZOS)
 TABLE_Y = 1686
 WX, WY = -10, TABLE_Y - int(470 * SC)
-NECK = (395 * SC, 330 * SC)
 def table_layer():
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(L)
     top = TABLE_Y
@@ -290,6 +240,8 @@ subs = [ondertitel(s['nl']) if s.get('nl') else None for s in scenes]
 SUB_Y = 1666
 bubbles = [bubble(s['tekst']) for s in scenes]
 BX = 300
+ONKEL = Onkel(PARTS, FPS, starts, talk, [s['tekst'] for s in scenes],
+              env=[[v / peak for v in e] for e in env] if stem else None, woorden=cfg.get('woorden'), sc=SC)
 
 # ---------- audio + render
 music = cfg['muziek']
@@ -308,7 +260,6 @@ cmd += ['-t', f'{DUR:.2f}', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset',
 proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
 N = int(DUR * FPS)
-mouth = 0.0; sm = 0.0; blink_t = None; next_blink = 1.4
 random.seed(11)
 STILLS = os.environ.get('OW_STILLS')
 for i in range(N):
@@ -332,31 +283,9 @@ for i in range(N):
         kc = kaarten[cur]
         fr.alpha_composite(kc, (int(W - 46 - kc.width + (1 - u) * 560), TABLE_Y - kc.height - 20))
     # Onkel Wiener
-    rise = 0 if t > 0.9 else (1 - t / 0.9) ** 3 * 520
-    talking = ts < talk[seg]
-    if stem:
-        fi = int((ts - 0.12) * FPS)
-        raw = env[seg][fi] / peak if 0 <= fi < len(env[seg]) else 0.0
-    else:
-        raw = (abs(math.sin(ts * 9)) * 0.6 + 0.2) if talking else 0.0
-    sm = raw if raw > sm else sm * 0.62 + raw * 0.38
-    greet = seg in (0, NS - 1)
-    if sm < 0.03 and not talking: target = 2.4 if greet else 0.12
-    else: target = min(2.9, sm * 3.6)
-    mouth += (target - mouth) * (0.55 if target > mouth else 0.28)
-    if t >= next_blink:
-        blink_t = t; next_blink = t + random.uniform(2.6, 5.4)
-    bk = 0.0
-    if blink_t is not None:
-        e = t - blink_t
-        if e < 0.16: bk = math.sin(e / 0.16 * math.pi)
-        else: blink_t = None
-    breath = 3.2 * math.sin(t * 1.15) + 1.4 * math.sin(t * 2.6 + 1.2)
-    sway = 1.15 * math.sin(t * 0.72) + 0.45 * math.sin(t * 1.9 + 2.1) + sm * 0.9
-    if seg > 0 and ts < 0.9: sway -= 2.2 * math.sin(ts / 0.9 * math.pi) * math.exp(-ts * 1.5)
-    drift = 5 * math.sin(t * 0.47 + 0.6)
-    fig = face_img(mouth, bk).rotate(sway, resample=Image.BICUBIC, center=NECK)
-    fr.alpha_composite(fig, (int(WX + drift), int(WY + breath + rise)))
+    kijk = 2.6 * math.sin(tc / 0.8 * math.pi) if (cur is not None and tc < 0.8) else 0.0
+    fig, odx, ody = ONKEL.teken(t, seg, ts, lach_in_rust=seg in (0, NS - 1), kijk=kijk)
+    fr.alpha_composite(fig, (int(WX + odx), int(WY + ody)))
     fr.alpha_composite(TABLE)
     if subs[seg] is not None and ts > 0.08:
         sb = subs[seg]; fr.alpha_composite(sb, (int(50 + (556 - sb.width) / 2), SUB_Y - sb.height))

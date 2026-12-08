@@ -1,0 +1,365 @@
+{
+ "kop": "BERGWEER",
+ "datum": "DINSDAG 8 DECEMBER",
+ "dag": "2026-12-08",
+ "muziek": "../muziek/die-berge-leuchten.mp3",
+ "bron": "Open-Meteo · MET Norway · GeoSphere",
+ "intro": "Grüß Gott, liebe Skifreunde! Hier ist der Onkel Wiener mit dem Bergwetter!",
+ "outro": "Bis morgen auf der Piste! Tschüss!",
+ "ondertitels": [
+  "Dag, beste skivrienden! Hier is Onkel Wiener met het bergweer!",
+  "St. Anton: af en toe zon, -4° op de berg. Ook top!",
+  "Ischgl: af en toe zon, -5° op de berg. Ook top!",
+  "Sölden: zon en wolken, -8° op de berg. Een paar vlokjes zijn mogelijk!",
+  "Kitzbühel: zon en wolken, -3° op de berg. Een paar vlokjes zijn mogelijk!",
+  "Obertauern: zon en een paar wolken, -4° op de berg. Prima!",
+  "Nassfeld: wat grijs, maar droog! 0° op de berg.",
+  "Tot morgen op de piste! Tschüss!"
+ ],
+ "gebieden": [
+  {
+   "naam": "St. Anton",
+   "lat": 47.13,
+   "lon": 10.27,
+   "berg": -4,
+   "dal": 4,
+   "icoon": "zonwolk",
+   "extra": "4 u zon",
+   "tekst": "St. Anton: ab und zu Sonne, -4° am Berg. Auch super!"
+  },
+  {
+   "naam": "Ischgl",
+   "lat": 47.01,
+   "lon": 10.29,
+   "berg": -5,
+   "dal": 4,
+   "icoon": "zonwolk",
+   "extra": "4 u zon",
+   "tekst": "Ischgl: ab und zu Sonne, -5° am Berg. Auch super!"
+  },
+  {
+   "naam": "Sölden",
+   "lat": 46.97,
+   "lon": 11.01,
+   "berg": -8,
+   "dal": 3,
+   "icoon": "zonwolk",
+   "extra": "3 u zon",
+   "tekst": "Sölden: Sonne und Wolken, -8° am Berg. Ein paar Flocken sind möglich!"
+  },
+  {
+   "naam": "Kitzbühel",
+   "lat": 47.45,
+   "lon": 12.39,
+   "berg": -3,
+   "dal": 4,
+   "icoon": "zonwolk",
+   "extra": "3 u zon",
+   "tekst": "Kitzbühel: Sonne und Wolken, -3° am Berg. Ein paar Flocken sind möglich!"
+  },
+  {
+   "naam": "Obertauern",
+   "lat": 47.25,
+   "lon": 13.56,
+   "berg": -4,
+   "dal": -1,
+   "icoon": "zonwolk",
+   "extra": "5 u zon",
+   "tekst": "Obertauern: Sonne und ein paar Wolken, -4° am Berg. Passt!"
+  },
+  {
+   "naam": "Nassfeld",
+   "lat": 46.56,
+   "lon": 13.28,
+   "berg": 0,
+   "dal": 9,
+   "icoon": "wolk",
+   "extra": "",
+   "tekst": "Nassfeld: ein bisserl grau, aber trocken! 0° am Berg."
+  }
+ ],
+ "controle": [
+  {
+   "naam": "St. Anton",
+   "onzeker": [],
+   "kans_neerslag": false,
+   "bronnen": {
+    "ICON": {
+     "berg": -4.5,
+     "dal": 4.1,
+     "sneeuw": 0.0,
+     "zon": 4.229844444444445,
+     "neerslag": 0.0
+    },
+    "ECMWF": {
+     "berg": -4.5,
+     "dal": 3.8,
+     "sneeuw": 0.07,
+     "zon": 4.399705555555555,
+     "neerslag": 0.1
+    },
+    "Météo-France": {
+     "berg": -4.9,
+     "dal": 5.0,
+     "sneeuw": 1.05,
+     "zon": 8.0,
+     "neerslag": 0.7
+    },
+    "GFS": {
+     "berg": -5.2,
+     "dal": 3.5,
+     "sneeuw": 0.7,
+     "zon": null,
+     "neerslag": 1.0
+    },
+    "MET Norway": {
+     "berg": -4.3,
+     "zon": 0.6169999999999991,
+     "neerslag": 0.0,
+     "sneeuw": 0.0,
+     "dal": 3.7
+    },
+    "GeoSphere": {
+     "zon": 1.7268055555555555,
+     "neerslag": 0,
+     "sneeuw": 0.0
+    }
+   }
+  },
+  {
+   "naam": "Ischgl",
+   "onzeker": [],
+   "kans_neerslag": false,
+   "bronnen": {
+    "ICON": {
+     "berg": -4.8,
+     "dal": 3.5,
+     "sneeuw": 0.07,
+     "zon": 5.587158333333334,
+     "neerslag": 0.1
+    },
+    "ECMWF": {
+     "berg": -5.5,
+     "dal": 3.7,
+     "sneeuw": 0.07,
+     "zon": 4.399705555555555,
+     "neerslag": 0.1
+    },
+    "Météo-France": {
+     "berg": -3.1,
+     "dal": 5.5,
+     "sneeuw": 0.7,
+     "zon": 8.0,
+     "neerslag": 0.3
+    },
+    "GFS": {
+     "berg": -5.5,
+     "dal": 3.7,
+     "sneeuw": 0.49,
+     "zon": null,
+     "neerslag": 0.7
+    },
+    "MET Norway": {
+     "berg": -5.0,
+     "zon": 1.0310000000000006,
+     "neerslag": 0.0,
+     "sneeuw": 0.0,
+     "dal": 3.5
+    },
+    "GeoSphere": {
+     "zon": 0.0,
+     "neerslag": 0,
+     "sneeuw": 0.0
+    }
+   }
+  },
+  {
+   "naam": "Sölden",
+   "onzeker": [],
+   "kans_neerslag": true,
+   "bronnen": {
+    "ICON": {
+     "berg": -7.1,
+     "dal": 2.5,
+     "sneeuw": 0.0,
+     "zon": 6.3796638888888895,
+     "neerslag": 0.0
+    },
+    "ECMWF": {
+     "berg": -9.5,
+     "dal": 2.7,
+     "sneeuw": 0.49,
+     "zon": 3.0,
+     "neerslag": 0.7
+    },
+    "Météo-France": {
+     "berg": -5.9,
+     "dal": 6.0,
+     "sneeuw": 0.35,
+     "zon": 7.973941666666667,
+     "neerslag": 0.2
+    },
+    "GFS": {
+     "berg": -7.7,
+     "dal": 4.6,
+     "sneeuw": 0.0,
+     "zon": null,
+     "neerslag": 0.0
+    },
+    "MET Norway": {
+     "berg": -9.2,
+     "zon": 1.774,
+     "neerslag": 1.4,
+     "sneeuw": 0.9799999999999999,
+     "dal": 2.1
+    },
+    "GeoSphere": {
+     "zon": 2.9816666666666665,
+     "neerslag": 1.133,
+     "sneeuw": 0.7930999999999999
+    }
+   }
+  },
+  {
+   "naam": "Kitzbühel",
+   "onzeker": [],
+   "kans_neerslag": true,
+   "bronnen": {
+    "ICON": {
+     "berg": -2.9,
+     "dal": 3.2,
+     "sneeuw": 0.0,
+     "zon": 5.813388888888889,
+     "neerslag": 0.0
+    },
+    "ECMWF": {
+     "berg": -3.3,
+     "dal": 4.7,
+     "sneeuw": 0.14,
+     "zon": 3.0,
+     "neerslag": 0.2
+    },
+    "Météo-France": {
+     "berg": -4.1,
+     "dal": 4.2,
+     "sneeuw": 1.82,
+     "zon": 8.0,
+     "neerslag": 1.5
+    },
+    "GFS": {
+     "berg": -3.0,
+     "dal": 4.1,
+     "sneeuw": 0.0,
+     "zon": null,
+     "neerslag": 0.0
+    },
+    "MET Norway": {
+     "berg": -3.5,
+     "zon": 2.4620000000000006,
+     "neerslag": 0.8,
+     "sneeuw": 0.5599999999999999,
+     "dal": 3.9
+    },
+    "GeoSphere": {
+     "zon": 1.82625,
+     "neerslag": 1.236,
+     "sneeuw": 0.8652
+    }
+   }
+  },
+  {
+   "naam": "Obertauern",
+   "onzeker": [],
+   "kans_neerslag": false,
+   "bronnen": {
+    "ICON": {
+     "berg": -4.5,
+     "dal": -1.0,
+     "sneeuw": 0.0,
+     "zon": 7.3962361111111115,
+     "neerslag": 0.0
+    },
+    "ECMWF": {
+     "berg": -4.1,
+     "dal": -0.4,
+     "sneeuw": 0.0,
+     "zon": 3.0,
+     "neerslag": 0.0
+    },
+    "Météo-France": {
+     "berg": -5.0,
+     "dal": -0.7,
+     "sneeuw": 0.14,
+     "zon": 8.0,
+     "neerslag": 0.1
+    },
+    "GFS": {
+     "berg": -6.4,
+     "dal": -2.7,
+     "sneeuw": 0.0,
+     "zon": null,
+     "neerslag": 0.0
+    },
+    "MET Norway": {
+     "berg": -4.2,
+     "zon": 3.2729999999999997,
+     "neerslag": 0.30000000000000004,
+     "sneeuw": 0.21000000000000002,
+     "dal": -0.3
+    },
+    "GeoSphere": {
+     "zon": 4.8886111111111115,
+     "neerslag": 1.509,
+     "sneeuw": 1.0562999999999998
+    }
+   }
+  },
+  {
+   "naam": "Nassfeld",
+   "onzeker": [],
+   "kans_neerslag": false,
+   "bronnen": {
+    "ICON": {
+     "berg": -0.2,
+     "dal": 6.9,
+     "sneeuw": 0.0,
+     "zon": 2.4779805555555554,
+     "neerslag": 0.0
+    },
+    "ECMWF": {
+     "berg": 0.2,
+     "dal": 9.4,
+     "sneeuw": 0.0,
+     "zon": 3.0,
+     "neerslag": 0.0
+    },
+    "Météo-France": {
+     "berg": 1.6,
+     "dal": 9.9,
+     "sneeuw": 0.0,
+     "zon": 8.0,
+     "neerslag": 0.0
+    },
+    "GFS": {
+     "berg": -2.1,
+     "dal": 7.1,
+     "sneeuw": 0.0,
+     "zon": null,
+     "neerslag": 0.0
+    },
+    "MET Norway": {
+     "berg": 0.4,
+     "zon": 1.8039999999999994,
+     "neerslag": 0.0,
+     "sneeuw": 0.0,
+     "dal": 8.8
+    },
+    "GeoSphere": {
+     "zon": 0.9160277777777779,
+     "neerslag": 0,
+     "sneeuw": 0.0
+    }
+   }
+  }
+ ]
+}
