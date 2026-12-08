@@ -1,0 +1,46 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/schnitzel-terras.png",
+  "woord": "Mahlzeit!",
+  "woord_vanaf": 1,
+  "onderkant": 0.985
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Das Wort von heute: Mahlzeit!",
+   "spraak": "Das Wort von heute: Mahlzeit!",
+   "nl": "Het woord van vandaag: Mahlzeit!"
+  },
+  {
+   "tekst": "Das sagt man zur Essenszeit zu allen in der Hütte. Guten Appetit!",
+   "nl": "Dat zeg je rond etenstijd tegen iedereen in de hut. Eet smakelijk!",
+   "kaart": {
+    "kop": "Mahlzeit!",
+    "groot": "= eet smakelijk!"
+   }
+  },
+  {
+   "tekst": "Sprich mir nach: „Mahlzeit, alle zusammen!“",
+   "spraak": "Sprich mir nach: Mahlzeit, alle zusammen!",
+   "nl": "Zeg me na: „Eet smakelijk allemaal!”",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Mahlzeit, alle zusammen!",
+    "onder": "Eet smakelijk allemaal!"
+   }
+  },
+  {
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/apres-ski-jawoi.mp3"
+}

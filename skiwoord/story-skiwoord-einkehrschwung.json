@@ -1,0 +1,46 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/huette-winter.png",
+  "woord": "Einkehrschwung",
+  "woord_vanaf": 1,
+  "onderkant": 0.985
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Das Wort von heute: Einkehrschwung",
+   "spraak": "Das Wort von heute: Einkehrschwung!",
+   "nl": "Het woord van vandaag: Einkehrschwung"
+  },
+  {
+   "tekst": "Der schönste Schwung des Tages: direkt zur Hütte, auf eine gute Jause!",
+   "nl": "De mooiste bocht van de dag: recht naar de hut, voor iets lekkers!",
+   "kaart": {
+    "kop": "Einkehrschwung",
+    "groot": "= de bocht naar de hut"
+   }
+  },
+  {
+   "tekst": "Sprich mir nach: „Zeit für einen Einkehrschwung!“",
+   "spraak": "Sprich mir nach: Zeit für einen Einkehrschwung!",
+   "nl": "Zeg me na: „Tijd voor een stop bij de hut!”",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Zeit für einen Einkehrschwung!",
+    "onder": "Tijd voor een stop bij de hut!"
+   }
+  },
+  {
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/abendrot-zirland.mp3"
+}

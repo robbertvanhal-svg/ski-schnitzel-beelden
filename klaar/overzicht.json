@@ -1,0 +1,58 @@
+{
+ "gemaakt": "2026-12-08T07:27",
+ "filmpjes": [
+  {
+   "soort": "weer-vandaag",
+   "dag": "2026-12-08",
+   "link": "https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/claude/festive-dirac-556eeg/klaar/weer-vandaag.mp4",
+   "formaat": "1080x1920, reel en story",
+   "gebieden": [
+    "St. Anton",
+    "Ischgl",
+    "Sölden",
+    "Kitzbühel",
+    "Obertauern",
+    "Nassfeld"
+   ],
+   "tekst": [
+    "St. Anton: soms zon, soms wolken, -5° op de berg. Daar valt niet over te klagen!",
+    "Ischgl: de zon komt steeds even kijken, -5° op de berg. Komt goed!",
+    "Sölden: af en toe zon, -8° op de berg. Een paar vlokjes zijn mogelijk!",
+    "Kitzbühel: zon en een paar wolken, -3° op de berg. Een paar vlokjes zijn mogelijk!",
+    "Obertauern: het weer is het niet eens met zichzelf, rond de -5° op de berg. Even afwachten!",
+    "Nassfeld: zon en een paar wolken, 0° op de berg. Kom op, gaan we!"
+   ],
+   "bronnen": "Open-Meteo · MET Norway · GeoSphere",
+   "bijschrift": "Bergweer voor vandaag, dinsdag 8 december met Onkel Wiener ⛷️\n\n• St. Anton: soms zon, soms wolken, -5° op de berg. Daar valt niet over te klagen!\n• Ischgl: de zon komt steeds even kijken, -5° op de berg. Komt goed!\n• Sölden: af en toe zon, -8° op de berg. Een paar vlokjes zijn mogelijk!\n• Kitzbühel: zon en een paar wolken, -3° op de berg. Een paar vlokjes zijn mogelijk!\n• Obertauern: het weer is het niet eens met zichzelf, rond de -5° op de berg. Even afwachten!\n• Nassfeld: zon en een paar wolken, 0° op de berg. Kom op, gaan we!\n\nBron: Open-Meteo · MET Norway · GeoSphere",
+   "onzeker": [
+    "Obertauern"
+   ]
+  },
+  {
+   "soort": "weer-morgen",
+   "dag": "2026-12-09",
+   "link": "https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/claude/festive-dirac-556eeg/klaar/weer-morgen.mp4",
+   "formaat": "1080x1920, reel en story",
+   "gebieden": [
+    "St. Anton",
+    "Ischgl",
+    "Sölden",
+    "Kitzbühel",
+    "Obertauern",
+    "Nassfeld"
+   ],
+   "tekst": [
+    "St. Anton: er komt rond de 11 cm bij, -8° op de berg. Zo hoort het!",
+    "Ischgl: rond de 10 cm verse sneeuw, -8° op de berg. Poeder, jawohl!",
+    "Sölden: ongeveer 8 cm verse sneeuw, -9° op de berg. Joechei, het sneeuwt!",
+    "Kitzbühel: het sneeuwt! Ongeveer 11 cm, -5° op de berg. Dat is waanzin!",
+    "Obertauern: Vrouw Holle stuurt rond de 8 cm, -6° op de berg. Echt geweldig!",
+    "Nassfeld: zon en een paar wolken, -2° op de berg. Ook top!"
+   ],
+   "bronnen": "Open-Meteo · MET Norway · GeoSphere",
+   "bijschrift": "Bergweer voor morgen, woensdag 9 december met Onkel Wiener ⛷️\n\n• St. Anton: er komt rond de 11 cm bij, -8° op de berg. Zo hoort het!\n• Ischgl: rond de 10 cm verse sneeuw, -8° op de berg. Poeder, jawohl!\n• Sölden: ongeveer 8 cm verse sneeuw, -9° op de berg. Joechei, het sneeuwt!\n• Kitzbühel: het sneeuwt! Ongeveer 11 cm, -5° op de berg. Dat is waanzin!\n• Obertauern: Vrouw Holle stuurt rond de 8 cm, -6° op de berg. Echt geweldig!\n• Nassfeld: zon en een paar wolken, -2° op de berg. Ook top!\n\nBron: Open-Meteo · MET Norway · GeoSphere",
+   "onzeker": []
+  }
+ ],
+ "fouten": []
+}

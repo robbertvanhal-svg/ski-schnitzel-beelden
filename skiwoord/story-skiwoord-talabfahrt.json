@@ -1,0 +1,46 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/skiester-avondrood.png",
+  "woord": "Talabfahrt",
+  "woord_vanaf": 1,
+  "onderkant": 0.985
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Das Wort von heute: Talabfahrt",
+   "spraak": "Das Wort von heute: Talabfahrt!",
+   "nl": "Het woord van vandaag: Talabfahrt"
+  },
+  {
+   "tekst": "Die letzte Abfahrt des Tages: ganz hinunter bis ins Dorf!",
+   "nl": "De laatste afdaling van de dag: helemaal naar beneden tot in het dorp!",
+   "kaart": {
+    "kop": "Talabfahrt",
+    "groot": "= de afdaling naar het dal"
+   }
+  },
+  {
+   "tekst": "Sprich mir nach: „Die letzte Talabfahrt des Tages.“",
+   "spraak": "Sprich mir nach: Die letzte Talabfahrt des Tages.",
+   "nl": "Zeg me na: „De laatste afdaling van de dag.”",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Die letzte Talabfahrt des Tages.",
+    "onder": "De laatste afdaling van de dag."
+   }
+  },
+  {
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/oesterreich-ausm-bilderbuch.mp3"
+}

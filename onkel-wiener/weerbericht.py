@@ -3,6 +3,8 @@ Gebruik: python weerbericht.py config.json uit.mp4
 config: {"datum": "MAANDAG 7 DECEMBER", "muziek": "pad.mp3", "bron": "Open-Meteo",
          "intro": "...", "outro": "...",
          "gebieden": [{"naam","lat","lon","icoon": zon|wolk|sneeuw|zonwolk,"berg","dal","tekst"}],
+         "ondertitels": optioneel [NL-ondertitel intro, gebied1..N, outro],
+         "woorden": optioneel per stem [[start, duur, woord]] (mondanimatie op klank),
          "stem": optioneel [pad intro, pad gebied1..N, pad outro]  -> duur per segment volgt de stem}
 """
 import sys, json, math, subprocess, random, os
@@ -60,7 +62,7 @@ base = Image.composite(base, Image.new('RGB', (W, H), (232, 214, 180)), n.point(
 d = ImageDraw.Draw(base)
 d.rectangle([18, 18, W - 19, H - 19], outline=GREEN, width=6); d.rectangle([34, 34, W - 35, H - 35], outline=GREEN, width=2)
 y = ctext(d, 70, 'De Ski-Schnitzel', F('GrenzeGotisch.ttf', 66), GREEN) + 6
-y = ctext(d, y, 'BERGWEER · ' + cfg['datum'], F('AlegreyaSC-Bold.ttf', 34), GREEN) + 8
+y = ctext(d, y, cfg.get('kop', 'BERGWEER') + ' · ' + cfg['datum'], F('AlegreyaSC-Bold.ttf', 34), GREEN) + 8
 d.line([(330, y + 12), (500, y + 12)], fill=RED, width=2); d.line([(580, y + 12), (750, y + 12)], fill=RED, width=2)
 d.text((W / 2, y + 12), '*', font=F('Alegreya.ttf', 30), fill=RED, anchor='mm'); y += 36
 ctext(d, y, 'Het weer met Onkel Wiener', F('AlfaSlabOne-Regular.ttf', 64), RED)
@@ -157,62 +159,11 @@ for k, (ax, ay) in enumerate(ancr):
         if any(overlap(r, (px - 12, py - 12, px + 12, py + 12)) for px, py in ancr): continue
         best = o; break
     placed.append((best[0], best[1], best[0] + w, best[1] + h)); pos.append(best)
-# ---------- Onkel Wiener (karakterblad van Robbert), vloeiend geanimeerd
-from PIL import ImageFilter
-import numpy as np
+# ---------- Onkel Wiener: zie onkel.py (mond op klank, hoofd, veer, knipperen)
+from onkel import Onkel
 SC = 0.97
-ORDER = ['dicht', 'oo', 'open', 'lach']
-KOP = {n: Image.open(os.path.join(PARTS, f'kop_{n}.png')).convert('RGBA') for n in ORDER}
-_fm = Image.new('L', KOP['dicht'].size, 0)
-ImageDraw.Draw(_fm).ellipse([395 - 130, 205 - 130, 395 + 130, 205 + 150], fill=255)
-_fm = _fm.filter(ImageFilter.GaussianBlur(18))
-FACE_NP = []
-for n in ORDER:
-    im = KOP[n]
-    base_ = KOP['dicht'].copy()
-    base_.paste(im, (0, 0), Image.composite(_fm, Image.new('L', _fm.size, 0), im.getchannel('A')))
-    FACE_NP.append(np.array(base_, dtype=np.float32))
-FH, FW = FACE_NP[0].shape[:2]
-EYE_BOXES = [(322, 148, 382, 186), (416, 148, 482, 188)]
-EYE_MASKS = []
-for (x0, y0, x1, y1) in EYE_BOXES:
-    m = Image.new('L', (x1 - x0, y1 - y0), 0)
-    ImageDraw.Draw(m).ellipse([3, 3, x1 - x0 - 4, y1 - y0 - 4], fill=255)
-    m = m.filter(ImageFilter.GaussianBlur(5))
-    EYE_MASKS.append(np.array(m, dtype=np.float32)[:, :, None] / 255.0)
-_mix_cache = {}
-def mix_face(m):
-    """m in [0,3]: vloeiende overgang tussen dicht-oo-open-lach."""
-    key = round(m * 20)
-    if key in _mix_cache: return _mix_cache[key]
-    mm = max(0.0, min(2.999, key / 20)); i = int(mm); f = mm - i
-    arr = FACE_NP[i] if f < 1e-3 else FACE_NP[i] * (1 - f) + FACE_NP[i + 1] * f
-    if len(_mix_cache) > 120: _mix_cache.clear()
-    _mix_cache[key] = arr
-    return arr
-def blink(arr, k):
-    """k in [0,1]: ooglid zakt, met zachte rand zodat er geen blokje ontstaat."""
-    if k <= 0.02: return arr
-    kk = min(0.8, k)
-    out = arr.copy()
-    for (x0, y0, x1, y1), msk in zip(EYE_BOXES, EYE_MASKS):
-        band = arr[y0:y1, x0:x1]
-        h = band.shape[0]
-        yy = np.arange(h, dtype=np.float32)
-        sy = np.clip(yy * (1 - 0.8 * kk) + 4 * kk, 0, h - 1)
-        lo = np.floor(sy).astype(int); hi = np.clip(lo + 1, 0, h - 1)
-        f = (sy - lo)[:, None, None]
-        warped = band[lo] * (1 - f) + band[hi] * f
-        a_ = msk * kk
-        out[y0:y1, x0:x1] = band * (1 - a_) + warped * a_
-    return out
-def face_img(m, k):
-    arr = blink(mix_face(m), k)
-    im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), 'RGBA')
-    return im.resize((int(FW * SC), int(FH * SC)), Image.LANCZOS)
 TABLE_Y = 1686
 WX, WY = -10, TABLE_Y - int(470 * SC)
-NECK = (395 * SC, 330 * SC)
 def table_layer():
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(L)
     top = TABLE_Y
@@ -226,7 +177,10 @@ def table_layer():
     g.rectangle([34, top + 4, W - 35, top + 14], fill=(58, 42, 28, 90))
     # bordje
     g.rounded_rectangle([W / 2 - 300, top + 48, W / 2 + 300, top + 140], 18, fill=(47, 82, 51, 255), outline=(244, 231, 203, 255), width=4)
-    g.text((W / 2, top + 94), '@de.ski.schnitzel · Bron: ' + cfg.get('bron', 'Open-Meteo'), font=F('AlegreyaSC-Bold.ttf', 30), fill=CREAM, anchor='mm')
+    g.text((W / 2, top + 78), '@de.ski.schnitzel', font=F('AlegreyaSC-Bold.ttf', 30), fill=CREAM, anchor='mm')
+    bt = 'Bron: ' + cfg.get('bron', 'Open-Meteo'); bf = 24
+    while g.textlength(bt, font=F('AlegreyaSC-Bold.ttf', bf)) > 560 and bf > 14: bf -= 1
+    g.text((W / 2, top + 114), bt, font=F('AlegreyaSC-Bold.ttf', bf), fill=CREAM, anchor='mm')
     return L
 TABLE = table_layer()
 # ---------- speech bubbles
@@ -244,8 +198,22 @@ def bubble(txt):
     yy = 25
     for l in lines: g.text((35, yy), l, font=f, fill=BROWN); yy += 56
     return im
+
+# ---------- Nederlandse ondertiteling (donkere balk onderin, links van de kaart, onderkant op SUB_Y)
+def ondertitel(txt):
+    f = F('Alegreya.ttf', 37); g0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    lines = wrap(g0, txt, f, 500)
+    bw = int(max(g0.textlength(l, font=f) for l in lines)) + 44; bh = len(lines) * 44 + 24
+    im = Image.new('RGBA', (bw, bh), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
+    g.rounded_rectangle([0, 0, bw - 1, bh - 1], 16, fill=(40, 28, 18, 228))
+    for j, l in enumerate(lines): g.text((bw / 2, 12 + j * 44), l, font=f, fill=(255, 248, 230, 255), anchor='mt')
+    return im
+subs = [ondertitel(t) for t in cfg['ondertitels']] if cfg.get('ondertitels') else None
+SUB_Y = 1666
 bubbles = [bubble(t) for t in texts]
 BX = 300
+ONKEL = Onkel(PARTS, FPS, starts, talk, texts,
+              env=[[v / peak for v in e] for e in env] if stem else None, woorden=cfg.get('woorden'), sc=SC)
 
 def ease_pop(u):
     if u <= 0: return 0
@@ -270,7 +238,6 @@ cmd += ['-t', f'{DUR:.2f}', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset',
 proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
 N = int(DUR * FPS)
-mouth = 0.0; sm = 0.0; blink_t = None; next_blink = 1.4
 random.seed(11)
 snowing = any(a['icoon'] == 'sneeuw' for a in areas)
 for i in range(N):
@@ -309,37 +276,12 @@ for i in range(N):
             fr.alpha_composite(pb, (int(W - 46 - pb.width), TABLE_Y - pb.height - 20))
         fr.alpha_composite(bc, (int(W - 46 - bc.width + (1 - u) * 520), TABLE_Y - bc.height - 20))
     # Onkel Wiener
-    rise = 0 if t > 0.9 else (1 - t / 0.9) ** 3 * 520
-    talking = ts < talk[seg]
-    if stem:
-        fi = int((ts - 0.12) * FPS)
-        raw = env[seg][fi] / peak if 0 <= fi < len(env[seg]) else 0.0
-    else:
-        raw = (abs(math.sin(ts * 9)) * 0.6 + 0.2) if talking else 0.0
-    sm = raw if raw > sm else sm * 0.62 + raw * 0.38          # snel open, traag dicht
-    greet = cur_area is None
-    if sm < 0.03 and not talking:
-        target = 2.4 if greet else 0.12                        # rust: lachen bij groet
-    else:
-        target = min(2.9, sm * 3.6)
-    mouth += (target - mouth) * (0.55 if target > mouth else 0.28)
-    # knipperen
-    if t >= next_blink:
-        blink_t = t; next_blink = t + random.uniform(2.6, 5.4)
-    bk = 0.0
-    if blink_t is not None:
-        e = t - blink_t
-        if e < 0.16: bk = math.sin(e / 0.16 * math.pi)
-        else: blink_t = None
-    # adem + zachte hoofdbeweging
-    breath = 3.2 * math.sin(t * 1.15) + 1.4 * math.sin(t * 2.6 + 1.2)
-    sway = 1.15 * math.sin(t * 0.72) + 0.45 * math.sin(t * 1.9 + 2.1) + sm * 0.9
-    if cur_area is not None and ts < 0.9:                      # knikje bij nieuw gebied
-        sway -= 2.2 * math.sin(ts / 0.9 * math.pi) * math.exp(-ts * 1.5)
-    drift = 5 * math.sin(t * 0.47 + 0.6)
-    fig = face_img(mouth, bk).rotate(sway, resample=Image.BICUBIC, center=NECK)
-    fr.alpha_composite(fig, (int(WX + drift), int(WY + breath + rise)))
+    kijk = 2.6 * math.sin(ts / 0.8 * math.pi) if (cur_area is not None and ts < 0.8) else 0.0
+    fig, odx, ody = ONKEL.teken(t, seg, ts, lach_in_rust=cur_area is None, kijk=kijk)
+    fr.alpha_composite(fig, (int(WX + odx), int(WY + ody)))
     fr.alpha_composite(TABLE)
+    if subs and ts > 0.08:
+        sb = subs[seg]; fr.alpha_composite(sb, (int(50 + (556 - sb.width) / 2), SUB_Y - sb.height))
     # bubble: oude ballon vervaagt, nieuwe glijdt zacht omhoog en verschijnt
     def put_bubble(bimg, alpha, dy):
         if alpha <= 0.01: return

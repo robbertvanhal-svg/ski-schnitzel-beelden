@@ -1,0 +1,46 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/paardenslee.png",
+  "woord": "Pferdeschlitten",
+  "woord_vanaf": 1,
+  "onderkant": 0.985
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Das Wort von heute: Pferdeschlitten",
+   "spraak": "Das Wort von heute: Pferdeschlitten!",
+   "nl": "Het woord van vandaag: Pferdeschlitten"
+  },
+  {
+   "tekst": "Unter einer warmen Decke durch den Schnee. Romantischer geht es nicht!",
+   "nl": "Onder een warme deken door de sneeuw. Romantischer wordt het niet!",
+   "kaart": {
+    "kop": "Pferdeschlitten",
+    "groot": "= de paardenslee"
+   }
+  },
+  {
+   "tekst": "Sprich mir nach: „Eine Fahrt mit dem Pferdeschlitten.“",
+   "spraak": "Sprich mir nach: Eine Fahrt mit dem Pferdeschlitten.",
+   "nl": "Zeg me na: „Een ritje met de paardenslee.”",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Eine Fahrt mit dem Pferdeschlitten.",
+    "onder": "Een ritje met de paardenslee."
+   }
+  },
+  {
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/die-berge-leuchten.mp3"
+}

@@ -1,0 +1,46 @@
+{
+ "kicker": "SKIWOORD VAN DE DAG",
+ "titel": "Skiwoord met Onkel Wiener",
+ "bron": "",
+ "paneel": {
+  "type": "foto",
+  "beeld": "/home/user/ski-schnitzel-beelden/onkel-wiener/../bg/stoeltjeslift.png",
+  "woord": "Sessellift",
+  "woord_vanaf": 1,
+  "onderkant": 0.985
+ },
+ "scenes": [
+  {
+   "tekst": "Servus, Skifreunde! Zeit für das Skiwort des Tages!",
+   "nl": "Servus, skivrienden! Tijd voor het skiwoord van de dag!"
+  },
+  {
+   "tekst": "Das Wort von heute: Sessellift",
+   "spraak": "Das Wort von heute: Sessellift!",
+   "nl": "Het woord van vandaag: Sessellift"
+  },
+  {
+   "tekst": "Ein Sessel ist ein Stuhl. Hinsetzen und die Aussicht genießen!",
+   "nl": "Een Sessel is een stoel. Lekker zitten en genieten van het uitzicht!",
+   "kaart": {
+    "kop": "Sessellift",
+    "groot": "= de stoeltjeslift"
+   }
+  },
+  {
+   "tekst": "Sprich mir nach: „Wir nehmen den Sessellift.“",
+   "spraak": "Sprich mir nach: Wir nehmen den Sessellift.",
+   "nl": "Zeg me na: „Wij nemen de stoeltjeslift.”",
+   "kaart": {
+    "kop": "Zeg maar na",
+    "groot": "Wir nehmen den Sessellift.",
+    "onder": "Wij nemen de stoeltjeslift."
+   }
+  },
+  {
+   "tekst": "Wieder was gelernt! Bis morgen. Tschüss!",
+   "nl": "Weer wat geleerd! Tot morgen. Tschüss!"
+  }
+ ],
+ "muziek": "../muziek/auf-die-planai.mp3"
+}
