@@ -68,7 +68,7 @@ def zinnen(a):
         d = "{n}: %s, {B} am Berg. Ein paar %s sind möglich!" % (basis[0], wat[0])
         nl = "{n}: %s, {B} op de berg. Een paar %s zijn mogelijk!" % (basis[1], wat[1])
     else:
-        k = _beurt.get(ic, random.randrange(len(keuzes[ic]))); _beurt[ic] = k + 1      # afwisselen, niet steeds dezelfde zin
+        k = _beurt.get(ic, 0); _beurt[ic] = k + 1      # afwisselen, niet steeds dezelfde zin
         d, nl = keuzes[ic][k % len(keuzes[ic])]
     stem = d.format(n=u, B=f"{a['berg']} Grad".replace('-', 'minus '), cm=cm).replace(' cm', ' Zentimeter')
     return d.format(n=n, B=B, cm=cm), stem, nl.format(n=n, B=B, cm=cm)
