@@ -9,6 +9,9 @@ def main():
     ap.add_argument('--mp3', required=True); ap.add_argument('--json', required=True)
     ap.add_argument('--rate', default='+0%'); ap.add_argument('--volume', default='+0%'); ap.add_argument('--pitch', default='+0Hz')
     a = ap.parse_args()
+    ca = os.environ.get('SSL_CERT_FILE') or os.environ.get('REQUESTS_CA_BUNDLE')
+    if ca and os.path.exists(ca):                      # achter een proxy met eigen certificaat: dat bestand vertrouwen
+        import certifi; certifi.where = lambda: ca
     import edge_tts
     proxy = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
     async def run():
