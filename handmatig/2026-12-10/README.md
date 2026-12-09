@@ -22,7 +22,17 @@ Bron: nassfeld.at/de/Service/Events/Top-Events/Advento, nassfeld.at/de/Winter-Wo
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-10-nog-15-nassfeld.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1005-story-kerst-2026-12-10-nog-15-nassfeld/01-kerst-2026-12-10-nog-15-nassfeld.mp4)
+- Tags: @nassfeld_presseggersee
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1400-reel-reel-28-do-10dec-skihotel-seekarhaus/01-reel-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
@@ -43,7 +53,7 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
