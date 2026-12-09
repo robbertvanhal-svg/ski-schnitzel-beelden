@@ -24,3 +24,13 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #obertauern
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
+- Tags: @das_seekarhaus @obertauern_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
