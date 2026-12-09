@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-10-nog-15-nassfeld.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1000-reel-kerst-2026-12-10-nog-15-nassfeld/01-kerst-2026-12-10-nog-15-nassfeld.mp4)
+- Tags: @nassfeld_presseggersee
+
+Caption:
+
+```text
+Nog 15 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: Nassfeld in Kärnten (@nassfeld_presseggersee) ✨ Nassfeld-Pressegger See ligt in Karinthië, direct aan de grens met Italië. In de advent heet het er ADVENTO Nassfeld • Pramollo: een adventwandelpad van ongeveer 1,3 kilometer bij de Nassfeldpas, gratis toegankelijk van 5 december tot 10 januari, met op een aantal dagen een adventmarkt van 15 tot 21 uur. Het skigebied telt 110 kilometer piste en 29 liften, en belooft honderd zonuren meer dan in de noordelijke Alpen. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: nassfeld.at/de/Service/Events/Top-Events/Advento, nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld (+ /Pisten) (gelezen 9 dec 2026); Instagram-link in de header.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1400-reel-reel-28-do-10dec-skihotel-seekarhaus/01-reel-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
@@ -26,7 +43,7 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
