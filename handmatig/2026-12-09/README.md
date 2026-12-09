@@ -121,7 +121,16 @@ Geen caption (story).
 
 ---
 
-## 10. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 16:30 · story · **MELDING: zelf muziek toevoegen** (Atemlos durch die Nacht – Helene Fischer)
+
+- Filmpje: [apres-2026-12-09-atemlos-durch-die-nacht.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1630-story-apres-2026-12-09-atemlos-durch-die-nacht/01-apres-2026-12-09-atemlos-durch-die-nacht.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 11. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1800-reel-reel-29-wo-9dec-events-week/01-reel-29-wo-9dec-events-week.mp4)
 - Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
@@ -151,7 +160,7 @@ Bron: officiële eventkalenders van saalbach.com, planai.at, kitzbuehel.com, lec
 
 ---
 
-## 11. 18:05 · story (muziek zit al in het filmpje)
+## 12. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1805-story-story-29-wo-9dec-events-week/01-story-29-wo-9dec-events-week.mp4)
 - Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
