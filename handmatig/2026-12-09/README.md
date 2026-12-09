@@ -71,7 +71,17 @@ Bron: planai.at en schladming-dachstein.at, gelezen op 9 dec 2026.
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-27-wo-9dec-helene-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1205-story-story-27-wo-9dec-helene-fischer/01-story-27-wo-9dec-helene-fischer.mp4)
+- Tags: @schladmingdachstein @planai_schladming
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-26-wo-9dec-skihotel-schwaigerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1400-reel-reel-26-wo-9dec-skihotel-schwaigerhof/01-reel-26-wo-9dec-skihotel-schwaigerhof.mp4)
 - Tags: @hotelschwaigerhof @schladmingdachstein
@@ -92,7 +102,7 @@ Bron: schwaigerhof.at (officiële site van het hotel), gelezen op 8 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-26-wo-9dec-skihotel-schwaigerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1405-story-story-26-wo-9dec-skihotel-schwaigerhof/01-story-26-wo-9dec-skihotel-schwaigerhof.mp4)
 - Tags: @hotelschwaigerhof @schladmingdachstein
