@@ -50,7 +50,16 @@ Geen caption (story).
 
 ---
 
-## 5. 12:00 · reel (muziek zit al in het filmpje)
+## 5. zo snel mogelijk (klaargezet 10:44) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-09-zellamsee.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1044-story-webcam-2026-12-09-zellamsee/01-webcam-2026-12-09-zellamsee.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 6. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-27-wo-9dec-helene-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1200-reel-reel-27-wo-9dec-helene-fischer/01-reel-27-wo-9dec-helene-fischer.mp4)
 - Tags: @schladmingdachstein @planai_schladming
@@ -71,7 +80,7 @@ Bron: planai.at en schladming-dachstein.at, gelezen op 9 dec 2026.
 
 ---
 
-## 6. 12:05 · story (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-27-wo-9dec-helene-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1205-story-story-27-wo-9dec-helene-fischer/01-story-27-wo-9dec-helene-fischer.mp4)
 - Tags: @schladmingdachstein @planai_schladming
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-26-wo-9dec-skihotel-schwaigerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1400-reel-reel-26-wo-9dec-skihotel-schwaigerhof/01-reel-26-wo-9dec-skihotel-schwaigerhof.mp4)
 - Tags: @hotelschwaigerhof @schladmingdachstein
@@ -102,7 +111,7 @@ Bron: schwaigerhof.at (officiële site van het hotel), gelezen op 8 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-26-wo-9dec-skihotel-schwaigerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1405-story-story-26-wo-9dec-skihotel-schwaigerhof/01-story-26-wo-9dec-skihotel-schwaigerhof.mp4)
 - Tags: @hotelschwaigerhof @schladmingdachstein
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 9. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1800-reel-reel-29-wo-9dec-events-week/01-reel-29-wo-9dec-events-week.mp4)
 - Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
@@ -142,7 +151,7 @@ Bron: officiële eventkalenders van saalbach.com, planai.at, kitzbuehel.com, lec
 
 ---
 
-## 10. 18:05 · story (muziek zit al in het filmpje)
+## 11. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1805-story-story-29-wo-9dec-events-week/01-story-29-wo-9dec-events-week.mp4)
 - Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
