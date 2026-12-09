@@ -140,3 +140,13 @@ Bron: officiële eventkalenders van saalbach.com, planai.at, kitzbuehel.com, lec
 #apresski #wintersport #oostenrijk #skivakantie #saalbach
 ```
 
+---
+
+## 10. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1805-story-story-29-wo-9dec-events-week/01-story-29-wo-9dec-events-week.mp4)
+- Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
