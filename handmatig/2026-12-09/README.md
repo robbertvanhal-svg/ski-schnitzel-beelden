@@ -110,3 +110,33 @@ Bron: schwaigerhof.at (officiële site van het hotel), gelezen op 8 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 9. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1800-reel-reel-29-wo-9dec-events-week/01-reel-29-wo-9dec-events-week.mp4)
+- Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: events en après-ski van do 10 t/m wo 16 december 🎶 Dit staat er deze week op de agenda in de skigebieden:
+
+🎧 Do 10 – zo 13 dec: Rave on Snow in Saalbach Hinterglemm, Salzburg (@saalbach_com, @raveonsnow_festival), meer dan 60 artiesten op 13 floors
+🎤 Vr 11 + za 12 dec: Helene Fischer in het Planai-Stadion, Schladming, Steiermark (@schladmingdachstein), terrein open om 17 uur
+🎛️ Vr 11 + za 12 dec: Sound Escape Winter Edition in Kitzbühel, Tirol (@kitzbuehel_tirol), open-air met elektronische muziek op de Hahnenkamm-parkeerplaats, 16–22 uur, met tickets
+🎄 Vr 11 – zo 13 dec: Adventsmarkt op de Kirchplatz in Lech, Vorarlberg (@lechzuers), 15–20 uur
+🎸 Za 12 dec: Bad Medicine, een Bon Jovi-tributeband, op het terras van het Sunny Mountain Restaurant in Kappl, Tirol, 13 uur
+🍻 Za 12 dec: seizoensopening van de Hofalm in Jochberg, Tirol, vanaf 16 uur met livemuziek, gratis toegang
+🪗 Zo 13 dec: Die JUZIS live op de Medrig Alm in skigebied See, Tirol, 14 uur
+🌙 Wo 16 dec: nachtskiën in Galtür, Tirol (@galtuer_com), 18:30–21:30 uur, daarna elke woensdag
+
+Jij: dansen in de sneeuw 🅰 of glühwein op de adventsmarkt 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+events Oostenrijk · après-ski agenda · skivakantie december · Saalbach · Schladming · Kitzbühel
+
+Bron: officiële eventkalenders van saalbach.com, planai.at, kitzbuehel.com, lechzuers.com en ischgl.com (Paznaun), gelezen op 9 dec 2026. Tijden kunnen wijzigen.
+
+#apresski #wintersport #oostenrijk #skivakantie #saalbach
+```
+
