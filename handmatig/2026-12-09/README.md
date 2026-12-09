@@ -130,7 +130,24 @@ Geen caption (story).
 
 ---
 
-## 11. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Atemlos durch die Nacht – Helene Fischer)
+
+- Filmpje: [apres-2026-12-09-atemlos-durch-die-nacht-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1632-reel-apres-2026-12-09-atemlos-durch-die-nacht-reel/01-apres-2026-12-09-atemlos-durch-die-nacht-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Atemlos durch die Nacht van Helene Fischer (2013) 🎶 Wist je dat? Tweede single van het album "Farbenspiel". Tien jaar later werd een remix met Shirin David alsnog nummer 1 in Duitsland. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://en.wikipedia.org/wiki/Atemlos_durch_die_Nacht
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 12. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1800-reel-reel-29-wo-9dec-events-week/01-reel-29-wo-9dec-events-week.mp4)
 - Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
@@ -160,7 +177,7 @@ Bron: officiële eventkalenders van saalbach.com, planai.at, kitzbuehel.com, lec
 
 ---
 
-## 12. 18:05 · story (muziek zit al in het filmpje)
+## 13. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-29-wo-9dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1805-story-story-29-wo-9dec-events-week/01-story-29-wo-9dec-events-week.mp4)
 - Tags: @saalbach_com @raveonsnow_festival @schladmingdachstein @kitzbuehel_tirol @lechzuers @galtuer_com
