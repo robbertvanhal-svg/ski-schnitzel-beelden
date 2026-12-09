@@ -50,7 +50,28 @@ Geen caption (story).
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-27-wo-9dec-helene-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1200-reel-reel-27-wo-9dec-helene-fischer/01-reel-27-wo-9dec-helene-fischer.mp4)
+- Tags: @schladmingdachstein @planai_schladming
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Helene Fischer opent het skiseizoen in Schladming, Steiermark (@schladmingdachstein, @planai_schladming) 🎤 Op vrijdag 11 en zaterdag 12 december staat ze in het Planai-Stadion voor de Ski Opening van Schladming-Dachstein. Het concertterrein gaat om 17:00 uur open, om 18:00 uur begint DJ Rudy MC en daarna is het de beurt aan Helene Fischer. Volgens Schladming-Dachstein zijn de kaarten in de gewone verkoop uitverkocht, maar zijn er nog tickets in de ticketshop van de regio, zolang de voorraad strekt. Er zijn ook pakketten met een concertticket, een tweedaagse skipas voor Ski amadé en twee overnachtingen.
+
+Jij: overdag skiën en 's avonds naar het concert 🅰 of de hele dag vooraan wachten 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Helene Fischer Schladming · Ski Opening Planai · skivakantie Steiermark · après-ski Oostenrijk
+
+Bron: planai.at en schladming-dachstein.at, gelezen op 9 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #schladming
+```
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-26-wo-9dec-skihotel-schwaigerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1400-reel-reel-26-wo-9dec-skihotel-schwaigerhof/01-reel-26-wo-9dec-skihotel-schwaigerhof.mp4)
 - Tags: @hotelschwaigerhof @schladmingdachstein
@@ -71,7 +92,7 @@ Bron: schwaigerhof.at (officiële site van het hotel), gelezen op 8 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-26-wo-9dec-skihotel-schwaigerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-09/1405-story-story-26-wo-9dec-skihotel-schwaigerhof/01-story-26-wo-9dec-skihotel-schwaigerhof.mp4)
 - Tags: @hotelschwaigerhof @schladmingdachstein
