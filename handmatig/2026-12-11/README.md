@@ -20,3 +20,13 @@ Bron: ischgl.com/de/winter, ischgl.com/de/winter/silvretta-arena en ischgl.com/d
 #kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
 ```
 
+---
+
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-11-nog-14-ischgl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1005-story-kerst-2026-12-11-nog-14-ischgl/01-kerst-2026-12-11-nog-14-ischgl.mp4)
+- Tags: @ischgl_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
