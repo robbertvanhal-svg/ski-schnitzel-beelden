@@ -41,7 +41,34 @@ Geen caption (story).
 
 ---
 
-## 4. 10:09 · story (muziek zit al in het filmpje)
+## 4. zo snel mogelijk (klaargezet 10:07) · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-10.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1007-reel-weerbericht-2026-12-10/01-weerbericht-2026-12-10.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, donderdag 10 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 21 cm verse sneeuw, -5° op de berg, 3° in het dal
+🌨️ Sölden (@soelden.official): rond de 7 cm verse sneeuw, -8° op de berg, 3° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 7 cm verse sneeuw, -3° op de berg, 4° in het dal
+🌤️ Nassfeld (@nassfeld_presseggersee): de zon komt geregeld kijken, -2° op de berg, 7° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in St. Anton of 🅱 de zon in Nassfeld? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (10 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 5. 10:09 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-10-6.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1009-story-pisteregel-2026-12-10-6/01-pisteregel-2026-12-10-6.mp4)
 - Tags: geen
@@ -50,7 +77,7 @@ Geen caption (story).
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1400-reel-reel-28-do-10dec-skihotel-seekarhaus/01-reel-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
@@ -71,7 +98,7 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
