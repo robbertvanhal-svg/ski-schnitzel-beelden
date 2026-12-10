@@ -68,7 +68,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (10 dec 2026).
 
 ---
 
-## 5. 10:09 · story (muziek zit al in het filmpje)
+## 5. zo snel mogelijk (klaargezet 10:07) · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-10.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1007-story-weerbericht-2026-12-10/01-weerbericht-2026-12-10.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 6. 10:09 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-10-6.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1009-story-pisteregel-2026-12-10-6/01-pisteregel-2026-12-10-6.mp4)
 - Tags: geen
@@ -77,7 +88,7 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1400-reel-reel-28-do-10dec-skihotel-seekarhaus/01-reel-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
@@ -98,7 +109,7 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
