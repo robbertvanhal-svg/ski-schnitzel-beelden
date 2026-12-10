@@ -160,7 +160,16 @@ Geen caption (story).
 
 ---
 
-## 11. 17:30 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · story · **MELDING: zelf muziek toevoegen** (Layla – DJ Robin & Schürze)
+
+- Filmpje: [apres-2026-12-10-layla.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1630-story-apres-2026-12-10-layla/01-apres-2026-12-10-layla.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 12. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-31-do-10dec-hotspot-schneekarhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1730-reel-reel-31-do-10dec-hotspot-schneekarhuette/01-reel-31-do-10dec-hotspot-schneekarhuette.mp4)
 - Tags: @mayrhofenimzillertal
@@ -181,7 +190,7 @@ Bron: schneekarhuette.at (officiële site van de hut), gelezen op 10 dec 2026.
 
 ---
 
-## 12. 17:35 · story (muziek zit al in het filmpje)
+## 13. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-31-do-10dec-hotspot-schneekarhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1735-story-story-31-do-10dec-hotspot-schneekarhuette/01-story-31-do-10dec-hotspot-schneekarhuette.mp4)
 - Tags: @mayrhofenimzillertal
@@ -191,7 +200,7 @@ Geen caption (story).
 
 ---
 
-## 13. 19:00 · reel (muziek zit al in het filmpje)
+## 14. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10dec-hoellkarbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1900-reel-reel-10dec-hoellkarbahn/01-reel-10dec-hoellkarbahn.mp4)
 - Tags: @ischgl_com
