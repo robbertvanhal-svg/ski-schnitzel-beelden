@@ -119,7 +119,17 @@ Bron: de officiële sites van de zeven gebieden (hintertuxergletscher.at, stubai
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-30-do-10dec-gletsjers.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1205-story-story-30-do-10dec-gletsjers/01-story-30-do-10dec-gletsjers.mp4)
+- Tags: @hintertuxergletscher @stubai_glacier @soelden.official @pitztaler_gletscher @kaunertalergletscher @kitzsteinhorn_official
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1400-reel-reel-28-do-10dec-skihotel-seekarhaus/01-reel-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
@@ -140,7 +150,7 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
