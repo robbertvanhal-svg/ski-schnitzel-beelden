@@ -81,7 +81,38 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-36-vr-11dec-kappl-see.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1200-reel-reel-36-vr-11dec-kappl-see/01-reel-36-vr-11dec-kappl-see.mp4)
+- Tags: @kappl_see_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Kappl en See in het Paznaun, Tirol, openen vandaag het skiseizoen (@kappl_see_com) 🎿 De bergbanen van de twee buurdorpen van Ischgl starten op vrijdag 11 december samen en draaien tot en met 4 april 2027. Samen hebben ze 88 km piste en 20 liften: Kappl, volgens de eigen site de zonnekant van het Paznaun, gaat tot 2.700 meter, het familiegebied See tot 2.500 meter. Het zijn twee aparte skigebieden op één skipas, met een gratis skibus ertussen. En de timing is goed: op de Alblittkopf in Kappl ligt volgens het sneeuwbericht 80 cm, waarvan 35 cm vers. Het openingsweekend heeft ook muziek: vanavond een winteropening met DJ bij de adventmarkt op het dorpsplein van Kappl, zaterdag de Bon Jovi-tributeband Bad Medicine in Kappl en zondag JUZI in See.
+
+Jij: klein en gezellig skigebied 🅰 of groot en druk 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skigebied Kappl · See Paznaun · seizoensstart Oostenrijk · skivakantie Tirol · skiën bij Ischgl
+
+Bron: kappl-see.com (officiële site van de bergbanen Kappl en See), gelezen op 11 dec 2026. Openingen kunnen door weer en sneeuw verschuiven.
+
+#wintersport #skivakantie #oostenrijk #skiopening #paznaun
+```
+
+---
+
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-36-vr-11dec-kappl-see.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1205-story-story-36-vr-11dec-kappl-see/01-story-36-vr-11dec-kappl-see.mp4)
+- Tags: @kappl_see_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1400-reel-reel-32-vr-11dec-skihotel-hochfirst/01-reel-32-vr-11dec-skihotel-hochfirst.mp4)
 - Tags: @hochfirst
@@ -102,7 +133,7 @@ Bron: hochfirst.com (officiële site van het hotel), gelezen op 10 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1405-story-story-32-vr-11dec-skihotel-hochfirst/01-story-32-vr-11dec-skihotel-hochfirst.mp4)
 - Tags: @hochfirst
@@ -112,7 +143,67 @@ Geen caption (story).
 
 ---
 
-## 8. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+## 10. 16:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-33-vr-11dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1630-reel-reel-33-vr-11dec-sneeuwhoogtes/01-reel-33-vr-11dec-sneeuwhoogtes.mp4)
+- Tags: @stantonamarlberg @soelden.official @ischgl_com @kitzski
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: sneeuwhoogtes in St. Anton am Arlberg, Sölden, Ischgl, Kitzbühel en Obertauern ❄️ Hoeveel sneeuw ligt er aan het begin van het weekend? Berg / dal in cm:
+
+🏔️ St. Anton am Arlberg, Ski Arlberg in Tirol (@stantonamarlberg): 100 / 20
+🏔️ Sölden, Ötztal in Tirol (@soelden.official): 85 / 0
+🏔️ Ischgl, Paznaun in Tirol (@ischgl_com): 60 / 30
+🏔️ Kitzbühel, KitzSki in Tirol (@kitzski): 60 / 5
+🏔️ Obertauern in Salzburgerland: 55 / 45
+
+Op de Arlberg ligt boven al een meter. Ischgl en Kitzbühel kregen er sinds vorige week een laagje bij, en Obertauern heeft ook onderin nog steeds de dikste laag. En er komt meer: voor vandaag rekent Open-Meteo op de berg op 10 tot bijna 30 cm verse sneeuw, het meeste in Ischgl en St. Anton.
+
+Jij: eerst poeder zoeken 🅰 of strakke pistes 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+sneeuwhoogte Oostenrijk · actuele sneeuw · skivakantie Tirol · Arlberg · Sölden · Ischgl
+
+Bron: skiresort.com, sneeuwberichten van 10 dec 2026; verwachte verse sneeuw: Open-Meteo, opgehaald op 11 dec 2026.
+
+#wintersport #sneeuwhoogte #skivakantie #oostenrijk #stanton
+```
+
+---
+
+## 11. 16:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-33-vr-11dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1635-story-story-33-vr-11dec-sneeuwhoogtes/01-story-33-vr-11dec-sneeuwhoogtes.mp4)
+- Tags: @stantonamarlberg @soelden.official @ischgl_com @kitzski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1800-reel-reel-34-vr-11dec-weekendtip-saalbach/01-reel-34-vr-11dec-weekendtip-saalbach.mp4)
+- Tags: @saalbach_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: weekendtip voor 12 en 13 december is Saalbach Hinterglemm in de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn, Salzburgerland (@saalbach_com) ⛷️ In de Skicircus zijn 190 van de 270 km piste en 45 van de 69 liften open, en de dalafdaling is open. Er ligt 60 cm op de berg en 50 cm in het dal: zoveel sneeuw onderin heeft geen ander gebied dat we vergeleken. Alleen Ischgl, onze tip van vorige week, heeft een groter deel van de pistes open. En het wordt winters: voor vandaag rekent Open-Meteo op 1.900 meter op ongeveer 20 cm verse sneeuw. Zaterdag en zondag vallen er sneeuwbuien met telkens zo'n 5 cm erbij; zaterdag is het -9 tot -8 graden met een paar uur zon, zondag -8 tot -1 en grijs. Goede bril mee dus.
+
+Jij: verse sneeuw met buien 🅰 of wachten op een strakblauwe dag 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+weekendtip skiën · Saalbach Hinterglemm · Skicircus · skivakantie Salzburgerland · sneeuw Oostenrijk
+
+Bron: skiresort.com, sneeuwbericht Skicircus van 10 dec 2026; weersverwachting Open-Meteo (1.900 m), opgehaald op 11 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skien #saalbach
+```
+
+---
+
+## 13. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
 
 - Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
 - Tags: geen
