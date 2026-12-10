@@ -189,3 +189,24 @@ Bron: schneekarhuette.at (officiële site van de hut), gelezen op 10 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 13. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-10dec-hoellkarbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1900-reel-reel-10dec-hoellkarbahn/01-reel-10dec-hoellkarbahn.mp4)
+- Tags: @ischgl_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Ischgl in Tirol heeft deze winter een nieuwe Höllkarbahn (@ischgl_com) 🚡 De nieuwe 8-persoons stoeltjeslift van Doppelmayr vervangt de oude Höllkarbahn in de Silvretta Arena. Volgens de Silvrettaseilbahn AG vervoert hij tot 4.200 mensen per uur over 1.650 meter, van 2.141 naar 2.468 meter hoogte, in ongeveer 5,1 minuten. Er hangen 89 stoelen aan, met stoelverwarming. De weerkappen komen later: deze winter rijdt de lift nog zonder, volgens de bergbaan vanaf winter 2027/28 mét. En de oude lift? Die krijgt in Galtür een tweede leven als Kopsseebahn.
+
+Jij: stoeltjeslift met verwarming 🅰 of liever een gondel 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+nieuwe skilift Oostenrijk · Ischgl · Silvretta Arena · skivakantie Tirol
+
+Bron: ischgl.com (Silvrettaseilbahn AG, stand november 2026) en het persbericht van TVB Paznaun – Ischgl (augustus 2026), gelezen op 10 dec 2026.
+
+#wintersport #skilift #oostenrijk #skivakantie #ischgl
+```
+
