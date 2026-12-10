@@ -2,4 +2,4 @@ Soort: reel (MELDING: zelf muziek toevoegen)
 Plaatsen: Sat 12 Dec 2026 10:00 (Brussel)
 Muziek: Kerstmuziek toevoegen 🎄
 Bestanden (in deze volgorde):
-  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/92f526842b69225413200a8c6e1028c4a8ab5f89/kerst/kerst-2026-12-12-nog-13-obertauern.mp4
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/6d38cf00cf7652fef65107d68069f7da35208df9/kerst/kerst-2026-12-12-nog-13-obertauern.mp4
