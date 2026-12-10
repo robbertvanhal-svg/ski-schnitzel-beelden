@@ -179,3 +179,13 @@ Bron: schneekarhuette.at (officiële site van de hut), gelezen op 10 dec 2026.
 #wintersport #skivakantie #oostenrijk #berghut #zillertal
 ```
 
+---
+
+## 12. 17:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-31-do-10dec-hotspot-schneekarhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1735-story-story-31-do-10dec-hotspot-schneekarhuette/01-story-31-do-10dec-hotspot-schneekarhuette.mp4)
+- Tags: @mayrhofenimzillertal
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
