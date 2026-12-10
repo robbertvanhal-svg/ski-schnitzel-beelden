@@ -169,7 +169,24 @@ Geen caption (story).
 
 ---
 
-## 12. 17:30 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Layla – DJ Robin & Schürze)
+
+- Filmpje: [apres-2026-12-10-layla-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1632-reel-apres-2026-12-10-layla-reel/01-apres-2026-12-10-layla-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Layla van DJ Robin & Schürze (2022) 🎶 Wist je dat? De zomerhit van 2022 werd nummer 1 in Duitsland, maar zorgde ook voor veel discussie. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Layla_(DJ-Robin-und-Sch%C3%BCrze-Lied)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-31-do-10dec-hotspot-schneekarhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1730-reel-reel-31-do-10dec-hotspot-schneekarhuette/01-reel-31-do-10dec-hotspot-schneekarhuette.mp4)
 - Tags: @mayrhofenimzillertal
@@ -190,7 +207,7 @@ Bron: schneekarhuette.at (officiële site van de hut), gelezen op 10 dec 2026.
 
 ---
 
-## 13. 17:35 · story (muziek zit al in het filmpje)
+## 14. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-31-do-10dec-hotspot-schneekarhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1735-story-story-31-do-10dec-hotspot-schneekarhuette/01-story-31-do-10dec-hotspot-schneekarhuette.mp4)
 - Tags: @mayrhofenimzillertal
@@ -200,7 +217,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10dec-hoellkarbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1900-reel-reel-10dec-hoellkarbahn/01-reel-10dec-hoellkarbahn.mp4)
 - Tags: @ischgl_com
