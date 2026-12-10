@@ -203,7 +203,17 @@ Bron: skiresort.com, sneeuwbericht Skicircus van 10 dec 2026; weersverwachting O
 
 ---
 
-## 13. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+## 13. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1805-story-story-34-vr-11dec-weekendtip-saalbach/01-story-34-vr-11dec-weekendtip-saalbach.mp4)
+- Tags: @saalbach_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 14. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
 
 - Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
 - Tags: geen
