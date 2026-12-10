@@ -22,7 +22,16 @@ Bron: obertauern.com/winter/events-in-obertauern/tauernadvent.html (+ programma-
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1005-story-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1400-reel-reel-35-za-12dec-skihotel-burgvital/01-reel-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -43,7 +52,7 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1405-story-story-35-za-12dec-skihotel-burgvital/01-story-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
