@@ -88,7 +88,38 @@ Geen caption (story).
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-30-do-10dec-gletsjers.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1200-reel-reel-30-do-10dec-gletsjers/01-reel-30-do-10dec-gletsjers.mp4)
+- Tags: @hintertuxergletscher @stubai_glacier @soelden.official @pitztaler_gletscher @kaunertalergletscher @kitzsteinhorn_official
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de 7 gletsjerskigebieden op een rij, van Tirol tot Karinthië ❄️ Hoe hoog kom je, en hoe lang zijn ze open? Bewaar dit lijstje voor je skivakantie:
+
+🏔️ Hintertuxer Gletscher, Tirol (@hintertuxergletscher): tot 3.250 meter, 365 dagen per jaar open
+🏔️ Stubaier Gletscher, Tirol (@stubai_glacier): tot 3.212 meter, seizoen sinds 9 oktober, verwacht tot 17 mei 2027
+🏔️ Sölden, Tirol (@soelden.official): twee gletsjers, Rettenbach en Tiefenbach, tot 3.250 meter; skipassen van begin oktober tot 2 mei 2027
+🏔️ Pitztaler Gletscher, Tirol (@pitztaler_gletscher): tot 3.440 meter, volgens het gebied het hoogste skigebied van Oostenrijk; 26 september tot 2 mei 2027
+🏔️ Kaunertaler Gletscher, Tirol (@kaunertalergletscher): de Falginjochbahn gaat tot 3.113 meter; 26 september tot 17 mei 2027
+🏔️ Kitzsteinhorn in Kaprun, Salzburgerland (@kitzsteinhorn_official): tot 3.029 meter, volgens het gebied het enige gletsjerskigebied van het Salzburgerland, met sneeuw van oktober tot mei
+🏔️ Mölltaler Gletscher, Karinthië: tot 3.122 meter, het enige gletsjerskigebied van Karinthië; 6 november tot 30 mei 2027
+
+Begin en einde van het seizoen hangen af van de sneeuw, dus check altijd de site van het gebied.
+
+Jij: gletsjer in de herfst 🅰 of gletsjer in het voorjaar 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+gletsjerskiën Oostenrijk · sneeuwzeker skigebied · skivakantie Tirol · Hintertux · Stubai · Sölden · Pitztal
+
+Bron: de officiële sites van de zeven gebieden (hintertuxergletscher.at, stubaier-gletscher.com, soelden.com, pitztaler-gletscher.at, kaunertaler-gletscher.at, kitzsteinhorn.at, moelltaler-gletscher.at), gelezen op 10 dec 2026.
+
+#wintersport #sneeuw #oostenrijk #skien #tirol
+```
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1400-reel-reel-28-do-10dec-skihotel-seekarhaus/01-reel-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
@@ -109,7 +140,7 @@ Bron: seekarhaus.at (officiële site van het hotel), gelezen op 9 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-28-do-10dec-skihotel-seekarhaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-10/1405-story-story-28-do-10dec-skihotel-seekarhaus/01-story-28-do-10dec-skihotel-seekarhaus.mp4)
 - Tags: @das_seekarhaus @obertauern_com
