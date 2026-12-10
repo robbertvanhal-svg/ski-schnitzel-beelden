@@ -61,3 +61,12 @@ Bron: hochfirst.com (officiële site van het hotel), gelezen op 10 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 5. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+
+- Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
+- Tags: geen
+
+Geen caption (story).
+
