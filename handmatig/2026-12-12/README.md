@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1000-reel-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Nog 13 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: Obertauern in Salzburg (@) ✨ Obertauern ligt op 1.740 meter in Salzburgerland en noemt zichzelf de beroemde 'Schneeschüssel', de sneeuwkom van de Alpen, en een van de sneeuwzekerste wintersportplaatsen van de deelstaat. Midden in het dorp staat de Tauernadvent, volgens Obertauern de hoogstgelegen adventmarkt van Salzburgerland: nog dit weekend en van vrijdag 18 tot zondag 20 december, op vrijdag en zaterdag van 16 tot 21 uur en op zondag van 16 tot 20 uur, met livemuziek en op zondag bezoek van het Christkind. Het skigebied heeft meer dan 100 kilometer piste en de Tauernrunde, een rondje om het dorp zonder je ski's af te doen. Leuk weetje: in maart 1965 kwamen The Beatles hier filmen voor Help!. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: obertauern.com/winter/events-in-obertauern/tauernadvent.html (+ programma-pdf), /winter/region-salzburg.html, /winter/winterurlaub-oesterreich/skifahren.html, /winter/skigebiet-oesterreich/tauernrunde.html en /winter/region-salzburg/a-tribute-to-the-beatles.html (gelezen 11 dec 2026); geen Instagram-link op de site, dus geen tag.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1400-reel-reel-35-za-12dec-skihotel-burgvital/01-reel-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -26,7 +43,7 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1405-story-story-35-za-12dec-skihotel-burgvital/01-story-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
