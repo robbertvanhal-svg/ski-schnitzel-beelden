@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 09:15 · story (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-11.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/0830-reel-weerbericht-2026-12-11/01-weerbericht-2026-12-11.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, vrijdag 11 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 27 cm verse sneeuw, -6° op de berg, 2° in het dal
+🌨️ Sölden (@soelden.official): rond de 13 cm verse sneeuw, -9° op de berg, 2° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 15 cm verse sneeuw, -4° op de berg, 3° in het dal
+🌨️ Nassfeld (@nassfeld_presseggersee): rond de 1 cm verse sneeuw, -1° op de berg, 7° in het dal
+🌨️ Obertauern: rond de 17 cm verse sneeuw, -5° op de berg, -1° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 19 cm verse sneeuw, -1° op de berg, 2° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in St. Anton of 🅱 de zon in Nassfeld? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (11 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-11-7.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/0915-story-pisteregel-2026-12-11-7/01-pisteregel-2026-12-11-7.mp4)
 - Tags: geen
@@ -14,7 +43,7 @@ Geen caption (story).
 
 ---
 
-## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-11-nog-14-ischgl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1000-reel-kerst-2026-12-11-nog-14-ischgl/01-kerst-2026-12-11-nog-14-ischgl.mp4)
 - Tags: @ischgl_com
@@ -31,7 +60,7 @@ Bron: ischgl.com/de/winter, ischgl.com/de/winter/silvretta-arena en ischgl.com/d
 
 ---
 
-## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-11-nog-14-ischgl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1005-story-kerst-2026-12-11-nog-14-ischgl/01-kerst-2026-12-11-nog-14-ischgl.mp4)
 - Tags: @ischgl_com
@@ -41,7 +70,7 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1400-reel-reel-32-vr-11dec-skihotel-hochfirst/01-reel-32-vr-11dec-skihotel-hochfirst.mp4)
 - Tags: @hochfirst
@@ -62,7 +91,7 @@ Bron: hochfirst.com (officiële site van het hotel), gelezen op 10 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1405-story-story-32-vr-11dec-skihotel-hochfirst/01-story-32-vr-11dec-skihotel-hochfirst.mp4)
 - Tags: @hochfirst
@@ -72,7 +101,7 @@ Geen caption (story).
 
 ---
 
-## 6. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+## 7. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
 
 - Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
 - Tags: geen
