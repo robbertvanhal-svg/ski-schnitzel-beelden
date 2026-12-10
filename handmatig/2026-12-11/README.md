@@ -51,3 +51,13 @@ Bron: hochfirst.com (officiële site van het hotel), gelezen op 10 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #obergurgl
 ```
 
+---
+
+## 4. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1405-story-story-32-vr-11dec-skihotel-hochfirst/01-story-32-vr-11dec-skihotel-hochfirst.mp4)
+- Tags: @hochfirst
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
