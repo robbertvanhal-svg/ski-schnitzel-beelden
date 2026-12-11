@@ -181,7 +181,16 @@ Bron: skiresort.com, sneeuwberichten van 10 dec 2026; verwachte verse sneeuw: Op
 
 ---
 
-## 12. 16:35 · story (muziek zit al in het filmpje)
+## 12. 16:30 · story · **MELDING: zelf muziek toevoegen** (Cordula Grün – Josh.)
+
+- Filmpje: [apres-2026-12-11-cordula-grun.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1630-story-apres-2026-12-11-cordula-grun/01-apres-2026-12-11-cordula-grun.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 13. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-33-vr-11dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1635-story-story-33-vr-11dec-sneeuwhoogtes/01-story-33-vr-11dec-sneeuwhoogtes.mp4)
 - Tags: @stantonamarlberg @soelden.official @ischgl_com @kitzski
@@ -191,7 +200,7 @@ Geen caption (story).
 
 ---
 
-## 13. 18:00 · reel (muziek zit al in het filmpje)
+## 14. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1800-reel-reel-34-vr-11dec-weekendtip-saalbach/01-reel-34-vr-11dec-weekendtip-saalbach.mp4)
 - Tags: @saalbach_com
@@ -212,7 +221,7 @@ Bron: skiresort.com, sneeuwbericht Skicircus van 10 dec 2026; weersverwachting O
 
 ---
 
-## 14. 18:05 · story (muziek zit al in het filmpje)
+## 15. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1805-story-story-34-vr-11dec-weekendtip-saalbach/01-story-34-vr-11dec-weekendtip-saalbach.mp4)
 - Tags: @saalbach_com
@@ -222,7 +231,7 @@ Geen caption (story).
 
 ---
 
-## 15. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+## 16. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
 
 - Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
 - Tags: geen
