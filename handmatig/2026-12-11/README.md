@@ -190,7 +190,24 @@ Geen caption (story).
 
 ---
 
-## 13. 16:35 · story (muziek zit al in het filmpje)
+## 13. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Cordula Grün – Josh.)
+
+- Filmpje: [apres-2026-12-11-cordula-grun-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1632-reel-apres-2026-12-11-cordula-grun-reel/01-apres-2026-12-11-cordula-grun-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Cordula Grün van Josh. (2018) 🎶 Wist je dat? Een nummer uit 2018 van de Oostenrijkse popzanger Josh. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Cordula_Gr%C3%BCn
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 14. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-33-vr-11dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1635-story-story-33-vr-11dec-sneeuwhoogtes/01-story-33-vr-11dec-sneeuwhoogtes.mp4)
 - Tags: @stantonamarlberg @soelden.official @ischgl_com @kitzski
@@ -200,7 +217,7 @@ Geen caption (story).
 
 ---
 
-## 14. 18:00 · reel (muziek zit al in het filmpje)
+## 15. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1800-reel-reel-34-vr-11dec-weekendtip-saalbach/01-reel-34-vr-11dec-weekendtip-saalbach.mp4)
 - Tags: @saalbach_com
@@ -221,7 +238,7 @@ Bron: skiresort.com, sneeuwbericht Skicircus van 10 dec 2026; weersverwachting O
 
 ---
 
-## 15. 18:05 · story (muziek zit al in het filmpje)
+## 16. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1805-story-story-34-vr-11dec-weekendtip-saalbach/01-story-34-vr-11dec-weekendtip-saalbach.mp4)
 - Tags: @saalbach_com
@@ -231,7 +248,7 @@ Geen caption (story).
 
 ---
 
-## 16. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+## 17. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
 
 - Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
 - Tags: geen
