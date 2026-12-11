@@ -1,0 +1,4 @@
+Soort: story
+Plaatsen: zo snel mogelijk
+Bestanden (in deze volgorde):
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/d90bbbb667178989c7aa275c42f77bb20a343735/webcam/webcam-2026-12-11-hotel-berghaus.mp4

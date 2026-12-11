@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-11-hotel-berghaus.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/0955-story-webcam-2026-12-11-hotel-berghaus/01-webcam-2026-12-11-hotel-berghaus.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-11-nog-14-ischgl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1000-reel-kerst-2026-12-11-nog-14-ischgl/01-kerst-2026-12-11-nog-14-ischgl.mp4)
 - Tags: @ischgl_com
@@ -71,7 +80,7 @@ Bron: ischgl.com/de/winter, ischgl.com/de/winter/silvretta-arena en ischgl.com/d
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-11-nog-14-ischgl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1005-story-kerst-2026-12-11-nog-14-ischgl/01-kerst-2026-12-11-nog-14-ischgl.mp4)
 - Tags: @ischgl_com
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-36-vr-11dec-kappl-see.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1200-reel-reel-36-vr-11dec-kappl-see/01-reel-36-vr-11dec-kappl-see.mp4)
 - Tags: @kappl_see_com
@@ -102,7 +111,7 @@ Bron: kappl-see.com (officiële site van de bergbanen Kappl en See), gelezen op 
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-36-vr-11dec-kappl-see.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1205-story-story-36-vr-11dec-kappl-see/01-story-36-vr-11dec-kappl-see.mp4)
 - Tags: @kappl_see_com
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1400-reel-reel-32-vr-11dec-skihotel-hochfirst/01-reel-32-vr-11dec-skihotel-hochfirst.mp4)
 - Tags: @hochfirst
@@ -133,7 +142,7 @@ Bron: hochfirst.com (officiële site van het hotel), gelezen op 10 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-32-vr-11dec-skihotel-hochfirst.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1405-story-story-32-vr-11dec-skihotel-hochfirst/01-story-32-vr-11dec-skihotel-hochfirst.mp4)
 - Tags: @hochfirst
@@ -143,7 +152,7 @@ Geen caption (story).
 
 ---
 
-## 10. 16:30 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-33-vr-11dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1630-reel-reel-33-vr-11dec-sneeuwhoogtes/01-reel-33-vr-11dec-sneeuwhoogtes.mp4)
 - Tags: @stantonamarlberg @soelden.official @ischgl_com @kitzski
@@ -172,7 +181,7 @@ Bron: skiresort.com, sneeuwberichten van 10 dec 2026; verwachte verse sneeuw: Op
 
 ---
 
-## 11. 16:35 · story (muziek zit al in het filmpje)
+## 12. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-33-vr-11dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1635-story-story-33-vr-11dec-sneeuwhoogtes/01-story-33-vr-11dec-sneeuwhoogtes.mp4)
 - Tags: @stantonamarlberg @soelden.official @ischgl_com @kitzski
@@ -182,7 +191,7 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1800-reel-reel-34-vr-11dec-weekendtip-saalbach/01-reel-34-vr-11dec-weekendtip-saalbach.mp4)
 - Tags: @saalbach_com
@@ -203,7 +212,7 @@ Bron: skiresort.com, sneeuwbericht Skicircus van 10 dec 2026; weersverwachting O
 
 ---
 
-## 13. 18:05 · story (muziek zit al in het filmpje)
+## 14. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-34-vr-11dec-weekendtip-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/1805-story-story-34-vr-11dec-weekendtip-saalbach/01-story-34-vr-11dec-weekendtip-saalbach.mp4)
 - Tags: @saalbach_com
@@ -213,7 +222,7 @@ Geen caption (story).
 
 ---
 
-## 14. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
+## 15. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Vroeg op de piste of lang uitslapen? | Eerste lift! / Lekker uitslapen)
 
 - Filmpje: [poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-11/2000-story-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits/01-poll-2026-12-11-vroeg-op-de-piste-of-lang-uits.mp4)
 - Tags: geen
