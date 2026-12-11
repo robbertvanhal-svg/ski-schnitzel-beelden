@@ -1,61 +1,61 @@
 {
  "kop": "BERGWEER",
- "datum": "DONDERDAG 10 DECEMBER",
- "dag": "2026-12-10",
- "muziek": "/home/user/ski-schnitzel-beelden/onkel-wiener/../muziek/auf-die-planai.mp3",
+ "datum": "VRIJDAG 11 DECEMBER",
+ "dag": "2026-12-11",
+ "muziek": "/home/user/ski-schnitzel-beelden/onkel-wiener/../muziek/abendrot-zirland.mp3",
  "bron": "Open-Meteo · MET Norway · GeoSphere",
  "intro": "Habe die Ehre! Der Onkel Wiener hat das Bergwetter von heute für euch!",
- "outro": "Bis morgen auf der Piste! Tschüss!",
+ "outro": "Und danach: Einkehrschwung! Pfiat euch und Tschüss!",
  "ondertitels": [
   "Aangenaam! Onkel Wiener heeft het bergweer van vandaag voor jullie!",
-  "St. Anton: Vrouw Holle stuurt rond de 22 cm, -5° op de berg. Daar val je van achterover!",
-  "Ischgl: er komt rond de 20 cm bij, -6° op de berg. Ski Heil!",
-  "Sölden: rond de 8 cm verse sneeuw, -8° op de berg. Zo hoort het!",
-  "Kitzbühel: ongeveer 9 cm verse sneeuw, -3° op de berg. Dat is waanzin!",
-  "Obertauern: het sneeuwt! Ongeveer 14 cm, -5° op de berg. Heerlijk!",
-  "Nassfeld: soms zon, soms wolken, -2° op de berg. Komt goed!",
-  "Tot morgen op de piste! Tschüss!"
+  "St. Anton: rond de 21 cm verse sneeuw, -7° op de berg. Poeder, jawohl!",
+  "Ischgl: het sneeuwt! Ongeveer 19 cm, -7° op de berg. Heerlijk!",
+  "Sölden: er komt rond de 9 cm bij, -9° op de berg. Dat is waanzin!",
+  "Kitzbühel: ongeveer 14 cm verse sneeuw, -4° op de berg. Zo hoort het!",
+  "Obertauern: Vrouw Holle stuurt rond de 16 cm, -5° op de berg. Echt geweldig!",
+  "Nassfeld: het sneeuwt! Ongeveer 1 cm, -1° op de berg. Kom, we gaan ervoor!",
+  "En daarna: de hut in! Het ga jullie goed en Tschüss!"
  ],
  "gebieden": [
   {
    "naam": "St. Anton",
    "lat": 47.13,
    "lon": 10.27,
-   "berg": -5,
-   "dal": 3,
+   "berg": -7,
+   "dal": 2,
    "icoon": "sneeuw",
-   "extra": "ca. 22 cm",
-   "tekst": "St. Anton: Frau Holle schickt rund 22 cm, -5° am Berg. Do legst di nieder!"
+   "extra": "ca. 21 cm",
+   "tekst": "St. Anton: rund 21 cm Neuschnee, -7° am Berg. Pulver, jawohl!"
   },
   {
    "naam": "Ischgl",
    "lat": 47.01,
    "lon": 10.29,
-   "berg": -6,
-   "dal": 3,
+   "berg": -7,
+   "dal": 2,
    "icoon": "sneeuw",
-   "extra": "ca. 20 cm",
-   "tekst": "Ischgl: es kommen rund 20 cm dazu, -6° am Berg. Ski Heil!"
+   "extra": "ca. 19 cm",
+   "tekst": "Ischgl: es schneit! Etwa 19 cm, -7° am Berg. Herrlich!"
   },
   {
    "naam": "Sölden",
    "lat": 46.97,
    "lon": 11.01,
-   "berg": -8,
-   "dal": 3,
+   "berg": -9,
+   "dal": 2,
    "icoon": "sneeuw",
-   "extra": "ca. 8 cm",
-   "tekst": "Sölden: rund 8 cm Neuschnee, -8° am Berg. So soll es sein!"
+   "extra": "ca. 9 cm",
+   "tekst": "Sölden: es kommen rund 9 cm dazu, -9° am Berg. Des is a Wahnsinn!"
   },
   {
    "naam": "Kitzbühel",
    "lat": 47.45,
    "lon": 12.39,
-   "berg": -3,
-   "dal": 4,
+   "berg": -4,
+   "dal": 3,
    "icoon": "sneeuw",
-   "extra": "ca. 9 cm",
-   "tekst": "Kitzbühel: etwa 9 cm frischer Schnee, -3° am Berg. Des is a Wahnsinn!"
+   "extra": "ca. 14 cm",
+   "tekst": "Kitzbühel: etwa 14 cm frischer Schnee, -4° am Berg. So soll es sein!"
   },
   {
    "naam": "Obertauern",
@@ -64,18 +64,18 @@
    "berg": -5,
    "dal": -1,
    "icoon": "sneeuw",
-   "extra": "ca. 14 cm",
-   "tekst": "Obertauern: es schneit! Etwa 14 cm, -5° am Berg. Herrlich!"
+   "extra": "ca. 16 cm",
+   "tekst": "Obertauern: Frau Holle schickt rund 16 cm, -5° am Berg. Ur leiwand!"
   },
   {
    "naam": "Nassfeld",
    "lat": 46.56,
    "lon": 13.28,
-   "berg": -2,
+   "berg": -1,
    "dal": 8,
-   "icoon": "zonwolk",
-   "extra": "5 u zon",
-   "tekst": "Nassfeld: mal Sonne, mal Wolken, -2° am Berg. Passt scho!"
+   "icoon": "sneeuw",
+   "extra": "ca. 1 cm",
+   "tekst": "Nassfeld: es schneit! Etwa 1 cm, -1° am Berg. Pack ma's!"
   }
  ],
  "controle": [
@@ -85,44 +85,44 @@
    "kans_neerslag": false,
    "bronnen": {
     "ICON": {
-     "berg": -5.4,
-     "dal": 2.7,
-     "sneeuw": 21.98,
+     "berg": -6.7,
+     "dal": 2.1,
+     "sneeuw": 19.88,
      "zon": 0.0,
-     "neerslag": 31.4
+     "neerslag": 28.4
     },
     "ECMWF": {
      "berg": -6.1,
-     "dal": 3.0,
-     "sneeuw": 21.21,
-     "zon": 1.9994027777777779,
-     "neerslag": 30.8
+     "dal": 2.7,
+     "sneeuw": 22.68,
+     "zon": 1.3969166666666666,
+     "neerslag": 32.7
     },
     "Météo-France": {
-     "berg": -4.5,
-     "dal": 4.3,
-     "sneeuw": 17.54,
-     "zon": 6.304008333333333,
-     "neerslag": 36.53
+     "berg": -5.6,
+     "dal": 2.4,
+     "sneeuw": 21.79,
+     "zon": 5.479572222222222,
+     "neerslag": 39.22
     },
     "GFS": {
-     "berg": -5.4,
-     "dal": 3.3,
-     "sneeuw": 29.4,
+     "berg": -6.7,
+     "dal": 2.1,
+     "sneeuw": 37.52,
      "zon": null,
-     "neerslag": 42.0
+     "neerslag": 53.6
     },
     "MET Norway": {
-     "berg": -5.3,
-     "zon": 0.007999999999999119,
-     "neerslag": 27.500000000000004,
-     "sneeuw": 19.25,
-     "dal": 2.7
+     "berg": -8.2,
+     "zon": 0.0,
+     "neerslag": 20.4,
+     "sneeuw": 14.279999999999998,
+     "dal": -0.2
     },
     "GeoSphere": {
-     "zon": 1.1604166666666667,
-     "neerslag": 34.115,
-     "sneeuw": 23.8805
+     "zon": 0.8656944444444444,
+     "neerslag": 20.937,
+     "sneeuw": 14.655899999999999
     }
    }
   },
@@ -132,44 +132,44 @@
    "kans_neerslag": false,
    "bronnen": {
     "ICON": {
-     "berg": -5.3,
-     "dal": 2.7,
-     "sneeuw": 23.03,
+     "berg": -7.0,
+     "dal": 2.4,
+     "sneeuw": 25.97,
      "zon": 0.0,
-     "neerslag": 33.0
+     "neerslag": 37.5
     },
     "ECMWF": {
      "berg": -7.1,
      "dal": 2.1,
-     "sneeuw": 21.21,
-     "zon": 1.9994027777777779,
-     "neerslag": 30.8
+     "sneeuw": 22.68,
+     "zon": 1.3969166666666666,
+     "neerslag": 32.7
     },
     "Météo-France": {
-     "berg": -5.6,
-     "dal": 3.8,
-     "sneeuw": 15.03,
-     "zon": 6.326875,
-     "neerslag": 23.68
+     "berg": -6.6,
+     "dal": 2.3,
+     "sneeuw": 14.49,
+     "zon": 5.845163888888889,
+     "neerslag": 24.3
     },
     "GFS": {
-     "berg": -5.9,
-     "dal": 3.4,
-     "sneeuw": 19.74,
+     "berg": -7.3,
+     "dal": 1.9,
+     "sneeuw": 27.72,
      "zon": null,
-     "neerslag": 28.2
+     "neerslag": 39.6
     },
     "MET Norway": {
-     "berg": -6.2,
-     "zon": 0.016000000000000014,
-     "neerslag": 20.6,
-     "sneeuw": 14.42,
-     "dal": 2.3
+     "berg": -8.8,
+     "zon": 0.0,
+     "neerslag": 13.199999999999998,
+     "sneeuw": 9.239999999999998,
+     "dal": -0.3
     },
     "GeoSphere": {
-     "zon": 1.0840277777777778,
-     "neerslag": 29.751,
-     "sneeuw": 20.8257
+     "zon": 0.06858333333333333,
+     "neerslag": 14.891,
+     "sneeuw": 10.4237
     }
    }
   },
@@ -179,44 +179,44 @@
    "kans_neerslag": false,
    "bronnen": {
     "ICON": {
-     "berg": -7.8,
-     "dal": 2.7,
-     "sneeuw": 4.69,
+     "berg": -9.0,
+     "dal": 2.5,
+     "sneeuw": 8.54,
      "zon": 0.0,
-     "neerslag": 7.0
+     "neerslag": 12.6
     },
     "ECMWF": {
-     "berg": -10.2,
-     "dal": 2.0,
-     "sneeuw": 12.32,
-     "zon": 2.2959138888888893,
-     "neerslag": 18.2
+     "berg": -9.8,
+     "dal": 2.5,
+     "sneeuw": 21.63,
+     "zon": 1.4761472222222223,
+     "neerslag": 31.2
     },
     "Météo-France": {
-     "berg": -6.7,
-     "dal": 5.8,
-     "sneeuw": 8.4,
-     "zon": 7.825725,
-     "neerslag": 16.4
+     "berg": -9.1,
+     "dal": 2.3,
+     "sneeuw": 8.37,
+     "zon": 6.3992861111111115,
+     "neerslag": 18.07
     },
     "GFS": {
-     "berg": -8.0,
-     "dal": 4.3,
-     "sneeuw": 5.46,
+     "berg": -8.8,
+     "dal": 3.4,
+     "sneeuw": 13.86,
      "zon": null,
-     "neerslag": 8.4
+     "neerslag": 20.0
     },
     "MET Norway": {
-     "berg": -9.8,
-     "zon": 0.0,
-     "neerslag": 12.799999999999999,
-     "sneeuw": 8.959999999999999,
-     "dal": 1.5
+     "berg": -12.5,
+     "zon": 0.007999999999999119,
+     "neerslag": 14.399999999999999,
+     "sneeuw": 10.079999999999998,
+     "dal": -1.2
     },
     "GeoSphere": {
-     "zon": 0.3976388888888889,
-     "neerslag": 9.512,
-     "sneeuw": 6.6584
+     "zon": 0.0038333333333333336,
+     "neerslag": 12.077,
+     "sneeuw": 8.453899999999999
     }
    }
   },
@@ -226,44 +226,44 @@
    "kans_neerslag": false,
    "bronnen": {
     "ICON": {
-     "berg": -2.3,
-     "dal": 2.7,
-     "sneeuw": 7.14,
+     "berg": -3.2,
+     "dal": 3.2,
+     "sneeuw": 13.37,
      "zon": 0.0,
-     "neerslag": 13.3
+     "neerslag": 19.4
     },
     "ECMWF": {
-     "berg": -3.6,
-     "dal": 4.5,
-     "sneeuw": 16.17,
-     "zon": 1.212513888888889,
-     "neerslag": 25.1
+     "berg": -4.8,
+     "dal": 3.2,
+     "sneeuw": 20.3,
+     "zon": 0.9220916666666668,
+     "neerslag": 33.0
     },
     "Météo-France": {
-     "berg": -1.5,
-     "dal": 7.3,
-     "sneeuw": 0.11,
-     "zon": 2.117813888888889,
-     "neerslag": 14.53
+     "berg": -3.2,
+     "dal": 5.0,
+     "sneeuw": 5.0,
+     "zon": 0.5850027777777779,
+     "neerslag": 15.25
     },
     "GFS": {
-     "berg": -3.2,
-     "dal": 3.3,
-     "sneeuw": 17.15,
+     "berg": -4.1,
+     "dal": 2.7,
+     "sneeuw": 20.93,
      "zon": null,
-     "neerslag": 27.4
+     "neerslag": 30.4
     },
     "MET Norway": {
-     "berg": -3.1,
-     "zon": 0.0,
-     "neerslag": 15.7,
-     "sneeuw": 10.989999999999998,
-     "dal": 4.3
+     "berg": -4.7,
+     "zon": 0.25,
+     "neerslag": 21.6,
+     "sneeuw": 15.12,
+     "dal": 2.7
     },
     "GeoSphere": {
-     "zon": 0.0,
-     "neerslag": 8.767,
-     "sneeuw": 6.136899999999999
+     "zon": 0.5195833333333333,
+     "neerslag": 9.384,
+     "sneeuw": 6.5687999999999995
     }
    }
   },
@@ -273,44 +273,44 @@
    "kans_neerslag": false,
    "bronnen": {
     "ICON": {
-     "berg": -3.7,
-     "dal": -0.3,
-     "sneeuw": 13.09,
+     "berg": -4.6,
+     "dal": -1.1,
+     "sneeuw": 10.71,
      "zon": 0.0,
-     "neerslag": 19.5
+     "neerslag": 15.5
     },
     "ECMWF": {
-     "berg": -4.6,
-     "dal": -0.9,
-     "sneeuw": 14.35,
-     "zon": 0.4475166666666667,
-     "neerslag": 21.2
-    },
-    "Météo-France": {
-     "berg": -3.8,
-     "dal": -0.4,
-     "sneeuw": 15.37,
-     "zon": 6.2992944444444445,
-     "neerslag": 27.03
-    },
-    "GFS": {
-     "berg": -4.9,
-     "dal": -1.2,
-     "sneeuw": 15.89,
-     "zon": null,
+     "berg": -4.8,
+     "dal": -1.1,
+     "sneeuw": 15.75,
+     "zon": 1.1630444444444445,
      "neerslag": 22.7
     },
+    "Météo-France": {
+     "berg": -4.0,
+     "dal": -0.3,
+     "sneeuw": 16.54,
+     "zon": 3.262886111111111,
+     "neerslag": 27.7
+    },
+    "GFS": {
+     "berg": -5.1,
+     "dal": -1.4,
+     "sneeuw": 17.29,
+     "zon": null,
+     "neerslag": 24.7
+    },
     "MET Norway": {
-     "berg": -4.7,
-     "zon": 0.0,
-     "neerslag": 11.0,
-     "sneeuw": 7.699999999999999,
-     "dal": -0.8
+     "berg": -6.3,
+     "zon": 0.05399999999999938,
+     "neerslag": 22.400000000000002,
+     "sneeuw": 15.68,
+     "dal": -2.4
     },
     "GeoSphere": {
      "zon": 0.0,
-     "neerslag": 12.918,
-     "sneeuw": 9.042599999999998
+     "neerslag": 27.813,
+     "sneeuw": 19.469099999999997
     }
    }
   },
@@ -320,44 +320,44 @@
    "kans_neerslag": false,
    "bronnen": {
     "ICON": {
-     "berg": -2.1,
-     "dal": 6.2,
+     "berg": -1.6,
+     "dal": 7.0,
      "sneeuw": 0.0,
-     "zon": 5.842152777777778,
+     "zon": 7.974908333333333,
      "neerslag": 0.0
     },
     "ECMWF": {
-     "berg": -1.5,
-     "dal": 7.6,
-     "sneeuw": 0.42,
-     "zon": 4.230622222222222,
-     "neerslag": 0.7
+     "berg": -1.1,
+     "dal": 8.0,
+     "sneeuw": 1.19,
+     "zon": 3.0,
+     "neerslag": 1.8
     },
     "Météo-France": {
-     "berg": 0.3,
-     "dal": 9.0,
-     "sneeuw": 0.14,
-     "zon": 7.2574861111111115,
-     "neerslag": 0.1
+     "berg": -1.8,
+     "dal": 7.2,
+     "sneeuw": 1.26,
+     "zon": 8.0,
+     "neerslag": 2.1
     },
     "GFS": {
-     "berg": -2.1,
-     "dal": 7.1,
-     "sneeuw": 0.42,
+     "berg": -1.3,
+     "dal": 7.8,
+     "sneeuw": 0.14,
      "zon": null,
-     "neerslag": 0.9
+     "neerslag": 0.6
     },
     "MET Norway": {
-     "berg": -0.6,
-     "zon": 1.9450000000000003,
-     "neerslag": 0.7,
-     "sneeuw": 0.48999999999999994,
-     "dal": 7.8
+     "berg": -0.7,
+     "zon": 2.7039999999999997,
+     "neerslag": 1.7000000000000002,
+     "sneeuw": 1.19,
+     "dal": 7.7
     },
     "GeoSphere": {
-     "zon": 5.319444444444445,
-     "neerslag": 0.021,
-     "sneeuw": 0.0147
+     "zon": 4.661666666666667,
+     "neerslag": 0.094,
+     "sneeuw": 0.0658
     }
    }
   }

@@ -1,9 +1,9 @@
 {
- "gemaakt": "2026-12-10T05:13",
+ "gemaakt": "2026-12-11T05:13",
  "filmpjes": [
   {
    "soort": "weer-vandaag",
-   "dag": "2026-12-10",
+   "dag": "2026-12-11",
    "link": "https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/claude/festive-dirac-556eeg/klaar/weer-vandaag.mp4",
    "formaat": "1080x1920, reel en story",
    "gebieden": [
@@ -15,42 +15,25 @@
     "Nassfeld"
    ],
    "tekst": [
-    "St. Anton: Vrouw Holle stuurt rond de 22 cm, -5° op de berg. Daar val je van achterover!",
-    "Ischgl: er komt rond de 20 cm bij, -6° op de berg. Ski Heil!",
-    "Sölden: rond de 8 cm verse sneeuw, -8° op de berg. Zo hoort het!",
-    "Kitzbühel: ongeveer 9 cm verse sneeuw, -3° op de berg. Dat is waanzin!",
-    "Obertauern: het sneeuwt! Ongeveer 14 cm, -5° op de berg. Heerlijk!",
-    "Nassfeld: soms zon, soms wolken, -2° op de berg. Komt goed!"
+    "St. Anton: rond de 21 cm verse sneeuw, -7° op de berg. Poeder, jawohl!",
+    "Ischgl: het sneeuwt! Ongeveer 19 cm, -7° op de berg. Heerlijk!",
+    "Sölden: er komt rond de 9 cm bij, -9° op de berg. Dat is waanzin!",
+    "Kitzbühel: ongeveer 14 cm verse sneeuw, -4° op de berg. Zo hoort het!",
+    "Obertauern: Vrouw Holle stuurt rond de 16 cm, -5° op de berg. Echt geweldig!",
+    "Nassfeld: het sneeuwt! Ongeveer 1 cm, -1° op de berg. Kom, we gaan ervoor!"
    ],
    "bronnen": "Open-Meteo · MET Norway · GeoSphere",
-   "bijschrift": "Bergweer voor vandaag, donderdag 10 december met Onkel Wiener ⛷️\n\n• St. Anton: Vrouw Holle stuurt rond de 22 cm, -5° op de berg. Daar val je van achterover!\n• Ischgl: er komt rond de 20 cm bij, -6° op de berg. Ski Heil!\n• Sölden: rond de 8 cm verse sneeuw, -8° op de berg. Zo hoort het!\n• Kitzbühel: ongeveer 9 cm verse sneeuw, -3° op de berg. Dat is waanzin!\n• Obertauern: het sneeuwt! Ongeveer 14 cm, -5° op de berg. Heerlijk!\n• Nassfeld: soms zon, soms wolken, -2° op de berg. Komt goed!\n\nBron: Open-Meteo · MET Norway · GeoSphere",
-   "onzeker": []
-  },
-  {
-   "soort": "weer-morgen",
-   "dag": "2026-12-11",
-   "link": "https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/claude/festive-dirac-556eeg/klaar/weer-morgen.mp4",
-   "formaat": "1080x1920, reel en story",
-   "gebieden": [
-    "St. Anton",
-    "Ischgl",
-    "Sölden",
-    "Kitzbühel",
-    "Obertauern",
-    "Nassfeld"
-   ],
-   "tekst": [
-    "St. Anton: rond de 25 cm verse sneeuw, -6° op de berg. Zo hoort het!",
-    "Ischgl: Vrouw Holle stuurt rond de 21 cm, -7° op de berg. Heerlijk!",
-    "Sölden: ongeveer 10 cm verse sneeuw, -10° op de berg. Ski Heil!",
-    "Kitzbühel: het sneeuwt! Ongeveer 13 cm, -4° op de berg. Dat is waanzin!",
-    "Obertauern: er komt rond de 14 cm bij, -5° op de berg. Joechei, het sneeuwt!",
-    "Nassfeld: ongeveer 1 cm verse sneeuw, -2° op de berg. Echt geweldig!"
-   ],
-   "bronnen": "Open-Meteo · MET Norway · GeoSphere",
-   "bijschrift": "Bergweer voor morgen, vrijdag 11 december met Onkel Wiener ⛷️\n\n• St. Anton: rond de 25 cm verse sneeuw, -6° op de berg. Zo hoort het!\n• Ischgl: Vrouw Holle stuurt rond de 21 cm, -7° op de berg. Heerlijk!\n• Sölden: ongeveer 10 cm verse sneeuw, -10° op de berg. Ski Heil!\n• Kitzbühel: het sneeuwt! Ongeveer 13 cm, -4° op de berg. Dat is waanzin!\n• Obertauern: er komt rond de 14 cm bij, -5° op de berg. Joechei, het sneeuwt!\n• Nassfeld: ongeveer 1 cm verse sneeuw, -2° op de berg. Echt geweldig!\n\nBron: Open-Meteo · MET Norway · GeoSphere",
+   "bijschrift": "Bergweer voor vandaag, vrijdag 11 december met Onkel Wiener ⛷️\n\n• St. Anton: rond de 21 cm verse sneeuw, -7° op de berg. Poeder, jawohl!\n• Ischgl: het sneeuwt! Ongeveer 19 cm, -7° op de berg. Heerlijk!\n• Sölden: er komt rond de 9 cm bij, -9° op de berg. Dat is waanzin!\n• Kitzbühel: ongeveer 14 cm verse sneeuw, -4° op de berg. Zo hoort het!\n• Obertauern: Vrouw Holle stuurt rond de 16 cm, -5° op de berg. Echt geweldig!\n• Nassfeld: het sneeuwt! Ongeveer 1 cm, -1° op de berg. Kom, we gaan ervoor!\n\nBron: Open-Meteo · MET Norway · GeoSphere",
    "onzeker": []
   }
  ],
- "fouten": []
+ "fouten": [
+  {
+   "soort": "weer-morgen",
+   "dag": "2026-12-12",
+   "fout": [
+    "Te weinig bronnen voor St. Anton (1); geen betrouwbaar weerbericht."
+   ]
+  }
+ ]
 }
