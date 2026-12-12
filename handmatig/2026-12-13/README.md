@@ -22,7 +22,17 @@ Bron: turracherhoehe.at/de/ (Adventzuckerl, Pistenbutler), /de/winter/bahnen-und
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-13-nog-12-turracher-hohe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1005-story-kerst-2026-12-13-nog-12-turracher-hohe/01-kerst-2026-12-13-nog-12-turracher-hohe.mp4)
+- Tags: @turracherhoehe
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1400-reel-reel-39-zo-13dec-skihotel-gartnerkofel/01-reel-39-zo-13dec-skihotel-gartnerkofel.mp4)
 - Tags: @hotelgartnerkofel @nassfeld_presseggersee
@@ -43,7 +53,7 @@ Bron: gartnerkofel.at (officiële site van het hotel), gelezen op 12 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1405-story-story-39-zo-13dec-skihotel-gartnerkofel/01-story-39-zo-13dec-skihotel-gartnerkofel.mp4)
 - Tags: @hotelgartnerkofel @nassfeld_presseggersee
@@ -53,7 +63,7 @@ Geen caption (story).
 
 ---
 
-## 4. 17:00 · reel (muziek zit al in het filmpje)
+## 5. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1700-reel-reel-40-zo-13dec-afdaling-streif/01-reel-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
@@ -74,7 +84,7 @@ Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.co
 
 ---
 
-## 5. 17:05 · story (muziek zit al in het filmpje)
+## 6. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1705-story-story-40-zo-13dec-afdaling-streif/01-story-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
