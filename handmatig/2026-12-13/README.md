@@ -34,3 +34,24 @@ Bron: gartnerkofel.at (officiële site van het hotel), gelezen op 12 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 17:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1700-reel-reel-40-zo-13dec-afdaling-streif/01-reel-40-zo-13dec-afdaling-streif.mp4)
+- Tags: @kitzbuehel_tirol @kitzski
+
+Caption:
+
+```text
+Moeilijkste afdaling Oostenrijk: de Streif in Kitzbühel, Tirol (@kitzbuehel_tirol, @kitzski) ⛷️ Dit is de racepiste van de Hahnenkamm-afdaling. De cijfers van de organisatie: start op 1.665 meter, finish op 805 meter, 3.315 meter lang en 860 meter hoogteverschil. Gemiddeld is de helling 27 procent, op het steilste stuk 85 procent. De racers zijn al na 8,5 seconden bij de Mausefalle, waar ze tot 80 meter ver springen. Daarna volgen onder meer de Steilhang, de Seidlalmsprung en de Hausbergkante. Het baanrecord staat sinds 1997 op naam van de Oostenrijker Fritz Strobl: 1:51,58. Het starthuis staat naast het bergstation van de Hahnenkammbahn, en de volgende Hahnenkamm-Rennen zijn van 18 tot 24 januari 2027. Alleen voor ervaren skiërs! Liever rustig kijken? De Streif-Familienabfahrt (piste 21) loopt volgens Kitzbühel op meerdere plekken langs de racepiste.
+
+Jij: de Streif van dichtbij zien 🅰 of liever een brede blauwe piste 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Streif Kitzbühel · Hahnenkamm · zwarte piste Oostenrijk · steilste afdaling · skiën in Tirol
+
+Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.com, gelezen op 12 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #zwartepiste #kitzbuehel
+```
+
