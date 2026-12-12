@@ -161,3 +161,12 @@ Bron: de.wikipedia.org (Germknödel), austria.info (Skihütten) en bergwelten.co
 #apresski #berghut #wintersport #oostenrijk #germknoedel
 ```
 
+---
+
+## 11. 15:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-38-za-12dec-huettenmenu-germknoedel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1505-story-story-38-za-12dec-huettenmenu-germknoedel/01-story-38-za-12dec-huettenmenu-germknoedel.mp4)
+- Tags: geen
+
+Geen caption (story).
+
