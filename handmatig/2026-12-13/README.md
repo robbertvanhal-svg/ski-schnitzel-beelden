@@ -24,3 +24,13 @@ Bron: gartnerkofel.at (officiële site van het hotel), gelezen op 12 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #nassfeld
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1405-story-story-39-zo-13dec-skihotel-gartnerkofel/01-story-39-zo-13dec-skihotel-gartnerkofel.mp4)
+- Tags: @hotelgartnerkofel @nassfeld_presseggersee
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
