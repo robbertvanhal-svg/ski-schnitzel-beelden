@@ -188,3 +188,20 @@ Geen caption (story).
 
 Geen caption (story).
 
+---
+
+## 14. 16:32 · reel · **MELDING: zelf muziek toevoegen** (10 nackte Friseusen – Mickie Krause)
+
+- Filmpje: [apres-2026-12-12-10-nackte-friseusen-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1632-reel-apres-2026-12-12-10-nackte-friseusen-reel/01-apres-2026-12-12-10-nackte-friseusen-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: 10 nackte Friseusen van Mickie Krause (1999) 🎶 Wist je dat? Geschreven door comedian Lou Richter en componist Clemens Winterhalter; de eerste en grootste hit van Mickie Krause. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/10_nackte_Friseusen
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
