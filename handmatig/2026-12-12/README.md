@@ -140,3 +140,24 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 Geen caption (story).
 
+---
+
+## 10. 15:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-38-za-12dec-huettenmenu-germknoedel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1500-reel-reel-38-za-12dec-huettenmenu-germknoedel/01-reel-38-za-12dec-huettenmenu-germknoedel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: het Hüttenmenü van de week is de Germknödel 🍽️ Dat is een grote, halfronde knoedel van gistdeeg, gevuld met Powidl: pruimenmoes. Hij wordt overgoten met gesmolten, gebruinde boter en bestrooid met maanzaad en poedersuiker. Een bekende variant krijgt vanillesaus. Het gerecht kwam via Bohemen naar Wenen en de rest van Oostenrijk, en staat nu in de hele Alpenregio op de kaart van skihutten. Het Oostenrijkse toerismebureau rekent hem tot de typische hutgerechten. Tip: volgens Bergwelten gebruiken bijna alle hutten diepvriesknoedels, dus vraag gerust of hij in huis gemaakt is. Een vaste hut noemen we deze week niet: we vonden geen betrouwbare bron die er één om zijn Germknödel aanwijst.
+
+Jij: Germknödel met boter en maanzaad 🅰 of met vanillesaus 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Germknödel · Oostenrijkse keuken · eten op de skihut · berghut Oostenrijk · wintersport
+
+Bron: de.wikipedia.org (Germknödel), austria.info (Skihütten) en bergwelten.com (klassische Hüttenrezepte), gelezen op 12 dec 2026.
+
+#apresski #berghut #wintersport #oostenrijk #germknoedel
+```
+
