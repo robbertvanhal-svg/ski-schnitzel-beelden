@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (12 dec 2026).
 
 ---
 
-## 2. 09:15 · story (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-12.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/0831-story-weerbericht-2026-12-12/01-weerbericht-2026-12-12.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-12-8.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/0915-story-pisteregel-2026-12-12-8/01-pisteregel-2026-12-12-8.mp4)
 - Tags: geen
@@ -43,7 +54,7 @@ Geen caption (story).
 
 ---
 
-## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1000-reel-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
 - Tags: geen
@@ -60,7 +71,7 @@ Bron: obertauern.com/winter/events-in-obertauern/tauernadvent.html (+ programma-
 
 ---
 
-## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1005-story-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
 - Tags: geen
@@ -69,7 +80,7 @@ Geen caption (story).
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1400-reel-reel-35-za-12dec-skihotel-burgvital/01-reel-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -90,7 +101,7 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1405-story-story-35-za-12dec-skihotel-burgvital/01-story-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
