@@ -55,3 +55,13 @@ Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.co
 #wintersport #skivakantie #oostenrijk #zwartepiste #kitzbuehel
 ```
 
+---
+
+## 4. 17:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1705-story-story-40-zo-13dec-afdaling-streif/01-story-40-zo-13dec-afdaling-streif.mp4)
+- Tags: @kitzbuehel_tirol @kitzski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
