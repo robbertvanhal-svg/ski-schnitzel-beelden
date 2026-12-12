@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:56) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-12-hochkar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/0956-story-webcam-2026-12-12-hochkar/01-webcam-2026-12-12-hochkar.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1000-reel-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
 - Tags: geen
@@ -71,7 +80,7 @@ Bron: obertauern.com/winter/events-in-obertauern/tauernadvent.html (+ programma-
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1005-story-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
 - Tags: geen
@@ -80,7 +89,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-37-za-12dec-lombardi-fiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1200-reel-reel-37-za-12dec-lombardi-fiss/01-reel-37-za-12dec-lombardi-fiss.mp4)
 - Tags: @serfausfissladis @zellamseekaprun @kappl_see_com
@@ -101,7 +110,7 @@ Bron: serfaus-fiss-ladis.at en zellamsee-kaprun.com (eventkalenders), gelezen op
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-37-za-12dec-lombardi-fiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1205-story-story-37-za-12dec-lombardi-fiss/01-story-37-za-12dec-lombardi-fiss.mp4)
 - Tags: @serfausfissladis @zellamseekaprun @kappl_see_com
@@ -111,7 +120,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1400-reel-reel-35-za-12dec-skihotel-burgvital/01-reel-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -132,7 +141,7 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1405-story-story-35-za-12dec-skihotel-burgvital/01-story-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -142,7 +151,7 @@ Geen caption (story).
 
 ---
 
-## 10. 15:00 · reel (muziek zit al in het filmpje)
+## 11. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-38-za-12dec-huettenmenu-germknoedel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1500-reel-reel-38-za-12dec-huettenmenu-germknoedel/01-reel-38-za-12dec-huettenmenu-germknoedel.mp4)
 - Tags: geen
@@ -163,7 +172,7 @@ Bron: de.wikipedia.org (Germknödel), austria.info (Skihütten) en bergwelten.co
 
 ---
 
-## 11. 15:05 · story (muziek zit al in het filmpje)
+## 12. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-38-za-12dec-huettenmenu-germknoedel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1505-story-story-38-za-12dec-huettenmenu-germknoedel/01-story-38-za-12dec-huettenmenu-germknoedel.mp4)
 - Tags: geen
