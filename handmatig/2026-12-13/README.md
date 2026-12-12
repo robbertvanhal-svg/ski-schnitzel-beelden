@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-13-nog-12-turracher-hohe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1000-reel-kerst-2026-12-13-nog-12-turracher-hohe/01-kerst-2026-12-13-nog-12-turracher-hohe.mp4)
+- Tags: @turracherhoehe
+
+Caption:
+
+```text
+Nog 12 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: Turracher Höhe in Steiermark/Kärnten (@turracherhoehe) ✨ De Turracher Höhe ligt op bijna 1.800 meter, precies tussen Karinthië en Stiermarken, met pistes tot 2.205 meter. Het skigebied telt 43 kilometer piste en 15 liften, en het seizoen loopt tot 18 april 2027. Al meer dan twintig jaar rijden hier de Pistenbutlers rond: zij hebben altijd een zakdoekje en zonnecrème bij de hand. In de advent is er een extraatje voor jonge skiërs: op zondag 13 en zondag 20 december skiën kinderen tot 14 jaar gratis. En op 20 december opent om 15 uur het WinterWonderLand op het schiereiland in de Turracher See, met iglo's, sneeuwglijbanen, glühwein en kinderpunch; de toegang is gratis en om 16.45 uur gaan de lichtjes aan. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: turracherhoehe.at/de/ (Adventzuckerl, Pistenbutler), /de/winter/bahnen-und-pisten en /de/aktuelles/veranstaltungen (gelezen 12 dec 2026); Instagram-link in de footer.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1400-reel-reel-39-zo-13dec-skihotel-gartnerkofel/01-reel-39-zo-13dec-skihotel-gartnerkofel.mp4)
 - Tags: @hotelgartnerkofel @nassfeld_presseggersee
@@ -26,7 +43,7 @@ Bron: gartnerkofel.at (officiële site van het hotel), gelezen op 12 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1405-story-story-39-zo-13dec-skihotel-gartnerkofel/01-story-39-zo-13dec-skihotel-gartnerkofel.mp4)
 - Tags: @hotelgartnerkofel @nassfeld_presseggersee
@@ -36,7 +53,7 @@ Geen caption (story).
 
 ---
 
-## 3. 17:00 · reel (muziek zit al in het filmpje)
+## 4. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1700-reel-reel-40-zo-13dec-afdaling-streif/01-reel-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
@@ -57,7 +74,7 @@ Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.co
 
 ---
 
-## 4. 17:05 · story (muziek zit al in het filmpje)
+## 5. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1705-story-story-40-zo-13dec-afdaling-streif/01-story-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
