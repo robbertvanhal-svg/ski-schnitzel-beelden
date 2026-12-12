@@ -179,3 +179,12 @@ Bron: de.wikipedia.org (Germknödel), austria.info (Skihütten) en bergwelten.co
 
 Geen caption (story).
 
+---
+
+## 13. 16:30 · story · **MELDING: zelf muziek toevoegen** (10 nackte Friseusen – Mickie Krause)
+
+- Filmpje: [apres-2026-12-12-10-nackte-friseusen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1630-story-apres-2026-12-12-10-nackte-friseusen/01-apres-2026-12-12-10-nackte-friseusen.mp4)
+- Tags: geen
+
+Geen caption (story).
+
