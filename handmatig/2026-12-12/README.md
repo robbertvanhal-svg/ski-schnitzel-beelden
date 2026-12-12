@@ -80,7 +80,28 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-37-za-12dec-lombardi-fiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1200-reel-reel-37-za-12dec-lombardi-fiss/01-reel-37-za-12dec-lombardi-fiss.mp4)
+- Tags: @serfausfissladis @zellamseekaprun @kappl_see_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Serfaus-Fiss-Ladis in Tirol viert vandaag het tweede openingsweekend met een gratis optreden van Pietro Lombardi (@serfausfissladis) 🎤 Hij staat op zaterdag 12 december van 17 tot 18 uur live bij de après-ski op Restaurant Hexenalm in Fiss. De toegang is gratis en aanmelden hoeft niet. Nog niet uitgefeest? Om 21 uur begint in Hackl's Kaller in Fiss de DJ-afterparty met DJ Marius. Ook elders wordt vandaag gefeest: in Zell am See draait Ö3-DJ NOCAP vanaf 12 uur op de Ö3-Disco (@zellamseekaprun), en in Kappl in het Paznaun speelt om 13 uur de Bon Jovi-tributeband Bad Medicine op het terras van het Sunny Mountain Restaurant (@kappl_see_com).
+
+Jij: après-ski met een liveoptreden 🅰 of met een DJ 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+après-ski Oostenrijk · Serfaus-Fiss-Ladis · Fiss · skivakantie Tirol · events wintersport
+
+Bron: serfaus-fiss-ladis.at en zellamsee-kaprun.com (eventkalenders), gelezen op 12 dec 2026; ischgl.com (9 dec 2026). Programma's kunnen wijzigen.
+
+#apresski #wintersport #oostenrijk #skivakantie #serfausfissladis
+```
+
+---
+
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1400-reel-reel-35-za-12dec-skihotel-burgvital/01-reel-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -101,7 +122,7 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1405-story-story-35-za-12dec-skihotel-burgvital/01-story-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
