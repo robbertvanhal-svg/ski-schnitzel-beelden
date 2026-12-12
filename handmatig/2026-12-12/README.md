@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 09:15 · story (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-12.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/0830-reel-weerbericht-2026-12-12/01-weerbericht-2026-12-12.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, zaterdag 12 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 1 cm verse sneeuw, -11° op de berg, -2° in het dal
+🌤️ Sölden (@soelden.official): de zon komt geregeld kijken, -14° op de berg, -2° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 2 cm verse sneeuw, -7° op de berg, 1° in het dal
+☀️ Nassfeld (@nassfeld_presseggersee): de zon komt geregeld kijken, -4° op de berg, 5° in het dal
+🌨️ Obertauern: rond de 6 cm verse sneeuw, -10° op de berg, -6° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 7 cm verse sneeuw, -5° op de berg, -1° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in Ramsau (7 cm) of 🅱 de zon in Nassfeld (7 uur)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (12 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-12-8.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/0915-story-pisteregel-2026-12-12-8/01-pisteregel-2026-12-12-8.mp4)
 - Tags: geen
@@ -14,7 +43,7 @@ Geen caption (story).
 
 ---
 
-## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1000-reel-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
 - Tags: geen
@@ -31,7 +60,7 @@ Bron: obertauern.com/winter/events-in-obertauern/tauernadvent.html (+ programma-
 
 ---
 
-## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-12-nog-13-obertauern.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1005-story-kerst-2026-12-12-nog-13-obertauern/01-kerst-2026-12-12-nog-13-obertauern.mp4)
 - Tags: geen
@@ -40,7 +69,7 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1400-reel-reel-35-za-12dec-skihotel-burgvital/01-reel-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
@@ -61,7 +90,7 @@ Bron: burgvitalresort.com (officiële site van het hotel), gelezen op 11 dec 202
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-35-za-12dec-skihotel-burgvital.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-12/1405-story-story-35-za-12dec-skihotel-burgvital/01-story-35-za-12dec-skihotel-burgvital.mp4)
 - Tags: @burgvitalresort @lechzuers
