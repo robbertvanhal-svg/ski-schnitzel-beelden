@@ -1,0 +1,4 @@
+Soort: story
+Plaatsen: zo snel mogelijk
+Bestanden (in deze volgorde):
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/10fa19daccd82f3744ab2f5ab40ec4c9e82c6eef/webcam/webcam-2026-12-13-gletscher-sued.mp4
