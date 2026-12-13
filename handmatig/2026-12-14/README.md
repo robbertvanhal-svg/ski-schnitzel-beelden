@@ -1,0 +1,57 @@
+# Zelf posten: maandag 14 december 2026
+
+Buffer is geblokkeerd (API-quotum op tot ca. 31 dec 2026). Alles hieronder staat klaar om zelf in Instagram te plaatsen, op tijd gesorteerd.
+Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik op het kopieer-icoon rechts boven een caption om die te kopiëren.
+
+---
+
+## 1. 14:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1400-reel-reel-42-ma-14dec-skihotel-planaihof/01-reel-42-ma-14dec-skihotel-planaihof.mp4)
+- Tags: @planaihof @planai_schladming @schladmingdachstein
+
+Caption:
+
+```text
+Skihotel Oostenrijk: Hotel Planaihof, Planai in Schladming, Stiermarken (@planaihof, @planai_schladming, @schladmingdachstein) 🏨 Dit viersterrenhotel ligt volgens de eigen site direct aan de piste, op 1.820 meter in het topgebied van de Planai, tussen het bergstation van de Planaibahn en de achtpersoonsstoeltjeslift Märchenwiese. Het bergstation ligt op 200 meter van het hotel. Vanaf de deur ski je meer dan 1.000 hoogtemeters tot in het dal, en wie hier slaapt kan volgens het hotel al om 8 uur de eerste afdaling maken. Het huis heeft 34 kamers, een saunalandschap met stoombad en een kantoor van skischool Hopl in huis. Drie generaties van de familie Weichsler zijn de gastgevers. Een vanaf-prijs per nacht noemen we niet: die staat niet letterlijk op de site.
+
+Jij: slapen boven op de berg 🅰 of beneden in het dorp 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skihotel Oostenrijk · hotel aan de piste · Planai Schladming · skivakantie Stiermarken · Ski amadé
+
+Bron: planaihof.at (officiële site van het hotel), gelezen op 13 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skihotel #schladming
+```
+
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1405-story-story-42-ma-14dec-skihotel-planaihof/01-story-42-ma-14dec-skihotel-planaihof.mp4)
+- Tags: @planaihof @planai_schladming @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 3. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
+- Tags: @fischerski
+
+Caption:
+
+```text
+Skimerk uit Oostenrijk: Fischer, Ried im Innkreis (@fischerski) ⛷️ Fischer Sports werd in 1924 opgericht in Ried im Innkreis in Opper-Oostenrijk, en daar staat het hoofdkantoor nog altijd. Volgens Wikipedia was de oprichter Josef Fischer, die eerst ladderwagens en sleeën maakte; vanaf de winter van 1924/25 kwamen daar ski's bij en in 1936 begon de serieproductie. Het bedrijf noemt zichzelf een Oostenrijks familiebedrijf en heeft rond de 1.000 medewerkers. Naast alpineski's maakt Fischer ook langlaufski's, schansspringski's, schoenen, bindingen en stokken, en de nieuwste tak is ijshockey. Sportkledingmerk Löffler, ook uit Ried, hoort sinds 1973 bij de groep, en stokkenmerk ONE WAY sinds 2018. Het driehoekige logo is volgens Wikipedia in 1958 ontworpen door Rudolf Ferch.
+
+Jij: alpineski's 🅰 of langlaufski's 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skimerk Oostenrijk · Fischer ski · Ried im Innkreis · skigeschiedenis · wintersport
+
+Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wikipedia.org (Fischer Sports), gelezen op 13 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skigeschiedenis #fischerski
+```
+
