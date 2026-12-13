@@ -81,7 +81,28 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-41-zo-13dec-brandnertal-open.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1200-reel-reel-41-zo-13dec-brandnertal-open/01-reel-41-zo-13dec-brandnertal-open.mp4)
+- Tags: @brandnertal
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: het Brandnertal in Vorarlberg is sinds zaterdag 12 december elke dag open (@brandnertal) ⛷️ Na een eerste lang weekend begin december draaien de liften in Brand en Bürserberg nu dagelijks van 8.30 tot 16 uur, tot en met 29 maart 2027. Het skigebied telt 64,4 kilometer piste. Vanochtend stonden op de site 11 van de 13 liften open: alleen de Niggenkopfbahn II in Brand en de Faregglift en Einhornbahn I in Bürserberg waren nog dicht. En er ligt vers spul: het winterbericht meldt 60 centimeter nieuwe sneeuw op de berg, met de laatste sneeuwval op 11 december. Let op: hetzelfde bericht geeft lawinegevaar 4 (groot). Blijf dus op de geopende pistes en lees het lawinebericht van de Landeswarnzentrale Vorarlberg.
+
+Jij: eerste spoor in de verse sneeuw 🅰 of wachten op een strakke, geprepareerde piste 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Brandnertal · skigebied Vorarlberg · Brand Bürserberg · verse sneeuw Oostenrijk · skivakantie Vorarlberg
+
+Bron: vorarlberg-alpenregion.at/brandnertal (officiële site van het Brandnertal en de bergbanen), gelezen op 13 dec 2026. Openingen kunnen door weer en sneeuw wijzigen.
+
+#wintersport #skivakantie #oostenrijk #skiopening #brandnertal
+```
+
+---
+
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1400-reel-reel-39-zo-13dec-skihotel-gartnerkofel/01-reel-39-zo-13dec-skihotel-gartnerkofel.mp4)
 - Tags: @hotelgartnerkofel @nassfeld_presseggersee
@@ -102,7 +123,7 @@ Bron: gartnerkofel.at (officiële site van het hotel), gelezen op 12 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-39-zo-13dec-skihotel-gartnerkofel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1405-story-story-39-zo-13dec-skihotel-gartnerkofel/01-story-39-zo-13dec-skihotel-gartnerkofel.mp4)
 - Tags: @hotelgartnerkofel @nassfeld_presseggersee
@@ -112,7 +133,7 @@ Geen caption (story).
 
 ---
 
-## 8. 17:00 · reel (muziek zit al in het filmpje)
+## 9. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1700-reel-reel-40-zo-13dec-afdaling-streif/01-reel-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
@@ -133,7 +154,7 @@ Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.co
 
 ---
 
-## 9. 17:05 · story (muziek zit al in het filmpje)
+## 10. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1705-story-story-40-zo-13dec-afdaling-streif/01-story-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
