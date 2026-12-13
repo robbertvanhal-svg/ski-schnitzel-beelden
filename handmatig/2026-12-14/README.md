@@ -55,3 +55,13 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 #wintersport #skivakantie #oostenrijk #skigeschiedenis #fischerski
 ```
 
+---
+
+## 4. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
+- Tags: @fischerski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
