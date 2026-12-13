@@ -161,7 +161,24 @@ Geen caption (story).
 
 ---
 
-## 12. 17:00 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Viva Colonia – Höhner)
+
+- Filmpje: [apres-2026-12-13-viva-colonia-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1632-reel-apres-2026-12-13-viva-colonia-reel/01-apres-2026-12-13-viva-colonia-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Viva Colonia van Höhner (2003) 🎶 Wist je dat? Een carnavalslied van de Keulse band Höhner dat in heel Europa bekend werd. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Viva_Colonia
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1700-reel-reel-40-zo-13dec-afdaling-streif/01-reel-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
@@ -182,7 +199,7 @@ Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.co
 
 ---
 
-## 13. 17:05 · story (muziek zit al in het filmpje)
+## 14. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-40-zo-13dec-afdaling-streif.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1705-story-story-40-zo-13dec-afdaling-streif/01-story-40-zo-13dec-afdaling-streif.mp4)
 - Tags: @kitzbuehel_tirol @kitzski
@@ -192,7 +209,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13dec-derde-advent.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1900-reel-reel-13dec-derde-advent/01-reel-13dec-derde-advent.mp4)
 - Tags: @soelden.official @ischgl_com @stantonamarlberg
