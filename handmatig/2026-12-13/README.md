@@ -172,3 +172,24 @@ Bron: hahnenkamm.com (officiële site van de Hahnenkamm-Rennen) en kitzbuehel.co
 
 Geen caption (story).
 
+---
+
+## 12. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-13dec-derde-advent.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-13/1900-reel-reel-13dec-derde-advent/01-reel-13dec-derde-advent.mp4)
+- Tags: @soelden.official @ischgl_com @stantonamarlberg
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: op de derde adventszondag is er vanavond adventmarkt in Sölden, Ischgl en St. Anton am Arlberg in Tirol 🎄 In Sölden staat de Adventzauber bij het Musikpavillon aan de Waldelestraße, vandaag van 15 tot 20 uur (@soelden.official). In Ischgl begint om 17 uur Advent im Dorf bij het Kulturzentrum St. Nikolaus, met adventmuziek, Glühwein, punch en warme maroni; de toegang is gratis en volgende week zondag is de laatste keer (@ischgl_com). En in St. Anton am Arlberg is de Adventzauber bij het museum open van 17 tot 20 uur: eerst zingen de kinderen van de basisschool advent- en kerstliedjes, vanaf 18.15 uur speelt Mitanond, en er zijn Kiachln, een Wichtelwerkstatt en een kinderboerderij (@stantonamarlberg).
+
+Jij na het skiën: adventmarkt met Glühwein 🅰 of meteen door naar de après-ski 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+adventmarkt Oostenrijk · kerstmarkt Tirol · Sölden · Ischgl · St. Anton am Arlberg · skivakantie december
+
+Bron: soelden.com, ischgl.com en stantonamarlberg.com (eventkalenders), gelezen op 13 dec 2026. Programma's kunnen wijzigen.
+
+#apresski #wintersport #oostenrijk #skivakantie #tirol
+```
+
