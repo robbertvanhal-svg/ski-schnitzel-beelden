@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1000-reel-kerst-2026-12-14-nog-11-st-anton-am-arlberg/01-kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4)
+- Tags: @stantonamarlberg
+
+Caption:
+
+```text
+Nog 11 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: St. Anton am Arlberg in Tirol (@stantonamarlberg) ✨ St. Anton am Arlberg in Tirol geldt als de wieg van het alpine skiën en schrijft volgens het dorp tot vandaag wintersportgeschiedenis. Het hoort bij Ski Arlberg, het grootste aaneengesloten skigebied van Oostenrijk: rond 300 kilometer afdalingen en 85 liften, die St. Anton verbinden met St. Christoph, Stuben, Lech, Zürs, Warth en Schröcken. Het seizoen loopt er van 2 december 2026 tot 18 april 2027. In de advent is er de Adventzauber, een kerstmarkt bij het museum met streekproducten, traditioneel handwerk en zelfgemaakte lekkernijen zoals de beroemde Kiachln. Voor kinderen zijn er een Wichtelwerkstatt, een vertelhut en een kinderboerderij. Nog te bezoeken op zaterdag 19 december van 16 tot 20 uur en op zondag 20 december van 17 tot 20 uur, beide avonden met koormuziek. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: stantonamarlberg.com/de/events/winter/adventzauber-im-park, /de/winter/skigebiet, /de/winter/skigebiet/aktuelles-zum-arlberg-skigebiet en /de/die-region-st-anton-am-arlberg/geschichte/die-wiege-des-alpinen-skilaufs (gelezen 13 dec 2026); Instagram-link op de site.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1400-reel-reel-42-ma-14dec-skihotel-planaihof/01-reel-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -26,7 +43,7 @@ Bron: planaihof.at (officiële site van het hotel), gelezen op 13 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1405-story-story-42-ma-14dec-skihotel-planaihof/01-story-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -36,7 +53,7 @@ Geen caption (story).
 
 ---
 
-## 3. 18:00 · reel (muziek zit al in het filmpje)
+## 4. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -57,7 +74,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 4. 18:05 · story (muziek zit al in het filmpje)
+## 5. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
