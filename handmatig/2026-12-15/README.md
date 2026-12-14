@@ -30,3 +30,24 @@ Bron: saalbach.com/de/events/schraege-weihnacht-white-pearl-christmas-christmas-
 
 Geen caption (story).
 
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1400-reel-reel-01-di-15dec-skihotel-tuxerhof/01-reel-01-di-15dec-skihotel-tuxerhof.mp4)
+- Tags: @alpinspahoteltuxerhof @hintertuxergletscher
+
+Caption:
+
+```text
+Skihotel Oostenrijk: Alpin Spa Hotel Tuxerhof, Tux in het Zillertal, Tirol (@alpinspahoteltuxerhof) 🏨 Dit vijfsterrenhotel ligt in Vorderlanersbach, een deel van de gemeente Tux, op ongeveer 1.300 meter. Volgens de eigen site is het ski-in/ski-out: het dalstation van de Rastkogelbahn ligt op 150 meter, en na de laatste afdaling kom je via een verbindingspad bijna tot in de skikelder. Zo stap je in de Ski- & Gletscherwelt Zillertal 3000, met 206 kilometer piste. De Hintertuxer Gletscher (@hintertuxergletscher) ligt 9 kilometer verder; de skibus rijdt er volgens het hotel om de tien minuten heen. Na het skiën wacht een wellness van 2.200 vierkante meter op drie verdiepingen, met 5 zwembaden en 7 sauna's. Het begon in 1930 als gasthof met acht kamers en is nog altijd van de familie Schneeberger. Een vanaf-prijs per nacht noemen we niet: die staat niet letterlijk op de site.
+
+Jij na het skiën: meteen de sauna in 🅰 of eerst baantjes trekken 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skihotel Oostenrijk · hotel aan de piste · Tux Zillertal · wellnesshotel Tirol · Hintertuxer Gletscher
+
+Bron: tuxerhof.at (officiële site van het hotel), gelezen op 14 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skihotel #zillertal
+```
+
