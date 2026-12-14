@@ -81,7 +81,28 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-44-ma-14dec-monte-popolo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1200-reel-reel-44-ma-14dec-monte-popolo/01-reel-44-ma-14dec-monte-popolo.mp4)
+- Tags: @montepopolo.eben @snowspacesalzburg
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: skigebied monte popolo in Eben im Pongau, Salzburgerland, opent zaterdag 19 december een nieuwe achtpersoonsgondel (@montepopolo.eben, @snowspacesalzburg) 🚡 De 8er-gondel popolo I vervangt vanaf deze winter de oude tweepersoonsstoeltjeslift en moet gezinnen, beginners en genieters comfortabeler de berg op brengen. Zaterdag is er de hele dag feest onder de naam Achterbahn Eröffnungsparty: vanaf 8.30 uur is het 'dag van de open gondeldeur', met voor voetgangers één gratis rit naar boven en terug. Daarnaast staan een parallelslalom van de skiclub, livemuziek op de hutten, een skitest en een tombola op het programma. Om 15.30 uur speelt Bääm&Brass bij het dalstation en vanaf 18.30 uur is er een aftershowparty. Monte popolo is een klein gezinsgebied met 6 kilometer piste, 4 liften en 3 hutten, en hoort bij Snow Space Salzburg.
+
+Jij: liever een warme gondel 🅰 of een stoeltjeslift in de frisse lucht 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+nieuwe skilift Oostenrijk · monte popolo · Eben im Pongau · Snow Space Salzburg · gezinsskigebied Salzburgerland
+
+Bron: montepopolo.at (officiële site van het skigebied), gelezen op 14 dec 2026. Programma en opening kunnen wijzigen.
+
+#wintersport #skilift #oostenrijk #skivakantie #salzburgerland
+```
+
+---
+
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1400-reel-reel-42-ma-14dec-skihotel-planaihof/01-reel-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -102,7 +123,7 @@ Bron: planaihof.at (officiële site van het hotel), gelezen op 13 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1405-story-story-42-ma-14dec-skihotel-planaihof/01-story-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -112,7 +133,7 @@ Geen caption (story).
 
 ---
 
-## 8. 18:00 · reel (muziek zit al in het filmpje)
+## 9. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -133,7 +154,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 9. 18:05 · story (muziek zit al in het filmpje)
+## 10. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
