@@ -51,3 +51,13 @@ Bron: tuxerhof.at (officiële site van het hotel), gelezen op 14 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #zillertal
 ```
 
+---
+
+## 4. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1405-story-story-01-di-15dec-skihotel-tuxerhof/01-story-01-di-15dec-skihotel-tuxerhof.mp4)
+- Tags: @alpinspahoteltuxerhof @hintertuxergletscher
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
