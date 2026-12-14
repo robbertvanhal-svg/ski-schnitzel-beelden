@@ -152,7 +152,16 @@ Geen caption (story).
 
 ---
 
-## 11. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · story · **MELDING: zelf muziek toevoegen** (Hulapalu – Andreas Gabalier)
+
+- Filmpje: [apres-2026-12-14-hulapalu.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1630-story-apres-2026-12-14-hulapalu/01-apres-2026-12-14-hulapalu.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 12. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -173,7 +182,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 12. 18:05 · story (muziek zit al in het filmpje)
+## 13. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
