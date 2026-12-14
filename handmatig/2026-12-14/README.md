@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-14-fanningberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/0955-story-webcam-2026-12-14-fanningberg/01-webcam-2026-12-14-fanningberg.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1000-reel-kerst-2026-12-14-nog-11-st-anton-am-arlberg/01-kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4)
 - Tags: @stantonamarlberg
@@ -71,7 +80,7 @@ Bron: stantonamarlberg.com/de/events/winter/adventzauber-im-park, /de/winter/ski
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1005-story-kerst-2026-12-14-nog-11-st-anton-am-arlberg/01-kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4)
 - Tags: @stantonamarlberg
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-44-ma-14dec-monte-popolo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1200-reel-reel-44-ma-14dec-monte-popolo/01-reel-44-ma-14dec-monte-popolo.mp4)
 - Tags: @montepopolo.eben @snowspacesalzburg
@@ -102,7 +111,7 @@ Bron: montepopolo.at (officiële site van het skigebied), gelezen op 14 dec 2026
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-44-ma-14dec-monte-popolo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1205-story-story-44-ma-14dec-monte-popolo/01-story-44-ma-14dec-monte-popolo.mp4)
 - Tags: @montepopolo.eben @snowspacesalzburg
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1400-reel-reel-42-ma-14dec-skihotel-planaihof/01-reel-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -133,7 +142,7 @@ Bron: planaihof.at (officiële site van het hotel), gelezen op 13 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1405-story-story-42-ma-14dec-skihotel-planaihof/01-story-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -143,7 +152,7 @@ Geen caption (story).
 
 ---
 
-## 10. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -164,7 +173,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 11. 18:05 · story (muziek zit al in het filmpje)
+## 12. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
