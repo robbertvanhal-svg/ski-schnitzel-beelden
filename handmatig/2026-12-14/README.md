@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (14 dec 2026).
 
 ---
 
-## 2. 09:15 · story (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-14.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/0831-story-weerbericht-2026-12-14/01-weerbericht-2026-12-14.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-14-10.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/0915-story-pisteregel-2026-12-14-10/01-pisteregel-2026-12-14-10.mp4)
 - Tags: geen
@@ -43,7 +54,7 @@ Geen caption (story).
 
 ---
 
-## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1000-reel-kerst-2026-12-14-nog-11-st-anton-am-arlberg/01-kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4)
 - Tags: @stantonamarlberg
@@ -60,7 +71,7 @@ Bron: stantonamarlberg.com/de/events/winter/adventzauber-im-park, /de/winter/ski
 
 ---
 
-## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1005-story-kerst-2026-12-14-nog-11-st-anton-am-arlberg/01-kerst-2026-12-14-nog-11-st-anton-am-arlberg.mp4)
 - Tags: @stantonamarlberg
@@ -70,7 +81,7 @@ Geen caption (story).
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1400-reel-reel-42-ma-14dec-skihotel-planaihof/01-reel-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -91,7 +102,7 @@ Bron: planaihof.at (officiële site van het hotel), gelezen op 13 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1405-story-story-42-ma-14dec-skihotel-planaihof/01-story-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -101,7 +112,7 @@ Geen caption (story).
 
 ---
 
-## 7. 18:00 · reel (muziek zit al in het filmpje)
+## 8. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -122,7 +133,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 8. 18:05 · story (muziek zit al in het filmpje)
+## 9. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
