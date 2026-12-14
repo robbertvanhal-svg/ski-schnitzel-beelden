@@ -102,7 +102,17 @@ Bron: montepopolo.at (officiële site van het skigebied), gelezen op 14 dec 2026
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-44-ma-14dec-monte-popolo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1205-story-story-44-ma-14dec-monte-popolo/01-story-44-ma-14dec-monte-popolo.mp4)
+- Tags: @montepopolo.eben @snowspacesalzburg
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1400-reel-reel-42-ma-14dec-skihotel-planaihof/01-reel-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -123,7 +133,7 @@ Bron: planaihof.at (officiële site van het hotel), gelezen op 13 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-42-ma-14dec-skihotel-planaihof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1405-story-story-42-ma-14dec-skihotel-planaihof/01-story-42-ma-14dec-skihotel-planaihof.mp4)
 - Tags: @planaihof @planai_schladming @schladmingdachstein
@@ -133,7 +143,7 @@ Geen caption (story).
 
 ---
 
-## 9. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -154,7 +164,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 10. 18:05 · story (muziek zit al in het filmpje)
+## 11. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
