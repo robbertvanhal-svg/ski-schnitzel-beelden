@@ -20,3 +20,13 @@ Bron: saalbach.com/de/events/schraege-weihnacht-white-pearl-christmas-christmas-
 #kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
 ```
 
+---
+
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1005-story-kerst-2026-12-15-nog-10-saalbach-hinterglemm/01-kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4)
+- Tags: @saalbach_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
