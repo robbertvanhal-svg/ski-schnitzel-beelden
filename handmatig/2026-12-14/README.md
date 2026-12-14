@@ -207,3 +207,12 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 Geen caption (story).
 
+---
+
+## 15. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Tirol of Salzburgerland? | Tirol / Salzburgerland)
+
+- Filmpje: [poll-2026-12-14-tirol-of-salzburgerland.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/2000-story-poll-2026-12-14-tirol-of-salzburgerland/01-poll-2026-12-14-tirol-of-salzburgerland.mp4)
+- Tags: geen
+
+Geen caption (story).
+
