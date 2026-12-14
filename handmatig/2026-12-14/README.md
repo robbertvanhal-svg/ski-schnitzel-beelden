@@ -161,7 +161,24 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Hulapalu – Andreas Gabalier)
+
+- Filmpje: [apres-2026-12-14-hulapalu-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1632-reel-apres-2026-12-14-hulapalu-reel/01-apres-2026-12-14-hulapalu-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Hulapalu van Andreas Gabalier (2015) 🎶 Wist je dat? Verscheen op het album "Mountain Man"; in 2016 volgde een MTV-Unplugged-versie samen met de 257ers. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Hulapalu
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1800-reel-reel-43-ma-14dec-merk-fischer/01-reel-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
@@ -182,7 +199,7 @@ Bron: fischersports.com (Über Fischer Sports en factsheet), aangevuld met de.wi
 
 ---
 
-## 13. 18:05 · story (muziek zit al in het filmpje)
+## 14. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-43-ma-14dec-merk-fischer.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-14/1805-story-story-43-ma-14dec-merk-fischer/01-story-43-ma-14dec-merk-fischer.mp4)
 - Tags: @fischerski
