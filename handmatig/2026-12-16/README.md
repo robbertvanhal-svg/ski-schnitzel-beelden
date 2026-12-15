@@ -81,3 +81,13 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 #wintersport #skivakantie #oostenrijk #skireis #wintersportreis
 ```
 
+---
+
+## 6. 19:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
+- Tags: @dejongintravakanties
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
