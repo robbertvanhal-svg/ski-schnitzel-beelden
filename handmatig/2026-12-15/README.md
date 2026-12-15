@@ -81,7 +81,38 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-02-di-15dec-almklausi-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1200-reel-reel-02-di-15dec-almklausi-hintertux/01-reel-02-di-15dec-almklausi-hintertux.mp4)
+- Tags: @hotenne.htux @hintertuxergletscher
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Almklausi live in Hintertux in het Zillertal, Tirol 🎤 Donderdag 17 december om 17 uur staat Almklausi op het podium van de Hohenhaus Tenne Hintertux (@hotenne.htux). Die après-skihut ligt helemaal achteraan in het dal, pal aan het dalstation van de Hintertuxer Gletscherbahn (@hintertuxergletscher) en aan het einde van de dalafdaling Schwarze Pfanne. Je skiet er dus zo naartoe. De Tenne heeft een schirmbar, een zonneterras en een rustieke zaal met galerij; volgens de eigen site is er van oktober tot mei elke dag après-ski vanaf 15 uur, met dj's en bekende namen uit de partyscene. Over toegang of tickets staat niets op de eventpagina, dus check de site voor je gaat. Later deze maand: Matty Valentino, dinsdag 29 december om 17 uur.
+
+Jij bij de après-ski: vooraan bij het podium 🅰 of met een drankje aan de schirmbar 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+après-ski Hintertux · Almklausi live · Hohenhaus Tenne · Hintertuxer Gletscher · Zillertal
+
+Bron: tenne.com (eventkalender en pagina Hohenhaus Tenne Hintertux), gelezen op 15 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #hintertux
+```
+
+---
+
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-02-di-15dec-almklausi-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1205-story-story-02-di-15dec-almklausi-hintertux/01-story-02-di-15dec-almklausi-hintertux.mp4)
+- Tags: @hotenne.htux @hintertuxergletscher
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1400-reel-reel-01-di-15dec-skihotel-tuxerhof/01-reel-01-di-15dec-skihotel-tuxerhof.mp4)
 - Tags: @alpinspahoteltuxerhof @hintertuxergletscher
@@ -102,11 +133,63 @@ Bron: tuxerhof.at (officiële site van het hotel), gelezen op 14 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1405-story-story-01-di-15dec-skihotel-tuxerhof/01-story-01-di-15dec-skihotel-tuxerhof.mp4)
 - Tags: @alpinspahoteltuxerhof @hintertuxergletscher
   (in de story: vermeldingssticker met deze @)
 
 Geen caption (story).
+
+---
+
+## 10. 17:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1730-reel-reel-03-di-15dec-hotspot-wedelhuette/01-reel-03-di-15dec-hotspot-wedelhuette.mp4)
+- Tags: @wedelhuette.zillertal @hochzillertal
+
+Caption:
+
+```text
+Culinaire hotspot Oostenrijk: de Wedelhütte in Hochzillertal boven Kaltenbach, Zillertal, Tirol (@wedelhuette.zillertal, @hochzillertal) 🍷 De hut ligt volgens de eigen site op 2.350 meter, midden in het skigebied aan piste 13, en is ski-in/ski-out. In de keuken draait het om Tiroler gerechten met een eigen draai; op de kaart staan onder meer de Wedelburger en een vegan goulash. Wie het chiquer wil, schuift aan in de Gourmet Lounge: maar 12 plaatsen, met dry aged steak van de houtskoolgrill. En dan de kelder: in het wijngewelf liggen meer dan 24.000 flessen, volgens de hut het hoogstgelegen wijngewelf van Europa. Je komt er op ski's via de Wedelexpress, die tot 16 uur omhoog gaat. In de winter is de hut dagelijks open, van begin december tot half april, en je kunt er ook slapen in een van de drie suites.
+
+Jij op 2.350 meter: burger op het terras 🅰 of steak in de Gourmet Lounge 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+berghut Zillertal · eten op de piste · Hochzillertal Kaltenbach · gourmet in de sneeuw · skivakantie Tirol
+
+Bron: wedelhuette.at (officiële site van de hut), gelezen op 15 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #gourmet #hochzillertal
+```
+
+---
+
+## 11. 17:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1735-story-story-03-di-15dec-hotspot-wedelhuette/01-story-03-di-15dec-hotspot-wedelhuette.mp4)
+- Tags: @wedelhuette.zillertal @hochzillertal
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-15dec-venetbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1900-reel-reel-15dec-venetbahn/01-reel-15dec-venetbahn.mp4)
+- Tags: @venet.official
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de Venetbahn in Zams bij Landeck, Tirol, gaat zaterdag weer open (@venet.official) 🚡 Na een ombouw wordt de pendelbaan van de Venet Bergbahnen op zaterdag 19 december feestelijk geopend, en op zondag 20 december is er een open dag. Het programma volgt nog, schrijft de bergbaan zelf. Meteen begint ook het winterseizoen op de Venet: dat loopt van 19 december tot 14 maart 2027. De baan brengt je vanuit Zams naar 2.212 meter. Boven wacht een klein en overzichtelijk skigebied: 11 kilometer piste en 5 liften, naast de pendelbaan twee stoeltjesliften en twee sleepliften. Data kunnen nog verschuiven, dus check de site voor je vertrekt.
+
+Jij: als eerste mee omhoog op de openingsdag 🅰 of liever rustig op de open dag 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Venetbahn Zams · Venet Landeck · nieuwe lift Tirol · skigebied Venet · skivakantie Oostenrijk
+
+Bron: venet.at (officiële site van de Venet Bergbahnen), gelezen op 15 dec 2026.
+
+#wintersport #skilift #oostenrijk #skivakantie #tirol
+```
 
