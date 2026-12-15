@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-15-seefeld.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/0955-story-webcam-2026-12-15-seefeld/01-webcam-2026-12-15-seefeld.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1000-reel-kerst-2026-12-15-nog-10-saalbach-hinterglemm/01-kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4)
 - Tags: @saalbach_com
@@ -71,7 +80,7 @@ Bron: saalbach.com/de/events/schraege-weihnacht-white-pearl-christmas-christmas-
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1005-story-kerst-2026-12-15-nog-10-saalbach-hinterglemm/01-kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4)
 - Tags: @saalbach_com
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-02-di-15dec-almklausi-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1200-reel-reel-02-di-15dec-almklausi-hintertux/01-reel-02-di-15dec-almklausi-hintertux.mp4)
 - Tags: @hotenne.htux @hintertuxergletscher
@@ -102,7 +111,7 @@ Bron: tenne.com (eventkalender en pagina Hohenhaus Tenne Hintertux), gelezen op 
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-02-di-15dec-almklausi-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1205-story-story-02-di-15dec-almklausi-hintertux/01-story-02-di-15dec-almklausi-hintertux.mp4)
 - Tags: @hotenne.htux @hintertuxergletscher
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1400-reel-reel-01-di-15dec-skihotel-tuxerhof/01-reel-01-di-15dec-skihotel-tuxerhof.mp4)
 - Tags: @alpinspahoteltuxerhof @hintertuxergletscher
@@ -133,7 +142,7 @@ Bron: tuxerhof.at (officiële site van het hotel), gelezen op 14 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1405-story-story-01-di-15dec-skihotel-tuxerhof/01-story-01-di-15dec-skihotel-tuxerhof.mp4)
 - Tags: @alpinspahoteltuxerhof @hintertuxergletscher
@@ -143,7 +152,7 @@ Geen caption (story).
 
 ---
 
-## 10. 17:30 · reel (muziek zit al in het filmpje)
+## 11. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1730-reel-reel-03-di-15dec-hotspot-wedelhuette/01-reel-03-di-15dec-hotspot-wedelhuette.mp4)
 - Tags: @wedelhuette.zillertal @hochzillertal
@@ -164,7 +173,7 @@ Bron: wedelhuette.at (officiële site van de hut), gelezen op 15 dec 2026.
 
 ---
 
-## 11. 17:35 · story (muziek zit al in het filmpje)
+## 12. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1735-story-story-03-di-15dec-hotspot-wedelhuette/01-story-03-di-15dec-hotspot-wedelhuette.mp4)
 - Tags: @wedelhuette.zillertal @hochzillertal
@@ -174,7 +183,7 @@ Geen caption (story).
 
 ---
 
-## 12. 19:00 · reel (muziek zit al in het filmpje)
+## 13. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-15dec-venetbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1900-reel-reel-15dec-venetbahn/01-reel-15dec-venetbahn.mp4)
 - Tags: @venet.official
