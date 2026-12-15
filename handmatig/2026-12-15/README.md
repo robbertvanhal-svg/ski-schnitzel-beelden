@@ -152,7 +152,16 @@ Geen caption (story).
 
 ---
 
-## 11. 17:30 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · story · **MELDING: zelf muziek toevoegen** (I sing a Liad für di – Andreas Gabalier)
+
+- Filmpje: [apres-2026-12-15-i-sing-a-liad-fur-di.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1630-story-apres-2026-12-15-i-sing-a-liad-fur-di/01-apres-2026-12-15-i-sing-a-liad-fur-di.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 12. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1730-reel-reel-03-di-15dec-hotspot-wedelhuette/01-reel-03-di-15dec-hotspot-wedelhuette.mp4)
 - Tags: @wedelhuette.zillertal @hochzillertal
@@ -173,7 +182,7 @@ Bron: wedelhuette.at (officiële site van de hut), gelezen op 15 dec 2026.
 
 ---
 
-## 12. 17:35 · story (muziek zit al in het filmpje)
+## 13. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1735-story-story-03-di-15dec-hotspot-wedelhuette/01-story-03-di-15dec-hotspot-wedelhuette.mp4)
 - Tags: @wedelhuette.zillertal @hochzillertal
@@ -183,7 +192,7 @@ Geen caption (story).
 
 ---
 
-## 13. 19:00 · reel (muziek zit al in het filmpje)
+## 14. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-15dec-venetbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1900-reel-reel-15dec-venetbahn/01-reel-15dec-venetbahn.mp4)
 - Tags: @venet.official
