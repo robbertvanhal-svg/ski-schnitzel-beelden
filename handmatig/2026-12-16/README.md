@@ -30,3 +30,54 @@ Bron: badkleinkirchheim.com/de/ (Thermal Römerbad, 70-Jahr-Jubiläum), /skigebi
 
 Geen caption (story).
 
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1400-reel-reel-04-wo-16dec-verblijf-steinadler/01-reel-04-wo-16dec-verblijf-steinadler.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Verblijf van de dag Oostenrijk: Appartements Steinadler in Obertauern, Salzburgerland 🏡 Geen hotel deze keer, maar een appartementenhuis direct aan de piste. "Ski-in/ski-out, vom Bett auf die Piste", schrijft de eigen site: van je bed zo de piste op. Er zijn vijf types appartementen, van 55 vierkante meter voor twee tot drie personen tot 93 vierkante meter met drie slaapkamers voor zes tot acht personen, elk met balkon of terras. Handig voor een groep of gezin: een gratis ondergrondse garage (let op, maximaal 2 meter hoog), een sauna, een skiruimte met schoenendroger en op verzoek verse broodjes van de bakker uit het dorp. Een prijs per nacht noemen we niet: op de site staan alleen vanaf-bedragen per seizoen, zonder dat erbij staat dat ze per nacht gelden.
+
+Jij op wintersport: appartement en zelf koken 🅰 of hotel met halfpension 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+appartement aan de piste · Obertauern ski-in ski-out · skivakantie Salzburgerland · wintersport met groep
+
+Bron: fewo-obertauern.at (officiële site van het verblijf), gelezen op 15 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skihotel #obertauern
+```
+
+---
+
+## 4. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1405-story-story-04-wo-16dec-verblijf-steinadler/01-story-04-wo-16dec-verblijf-steinadler.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
+- Tags: @dejongintravakanties
+
+Caption:
+
+```text
+Skireizen naar Oostenrijk: De Jong Intra Vakanties (@dejongintravakanties) 🚌 Elke week stellen we een reisorganisatie uit Nederland of België voor. Deze begon in 1972 als organisator van busvakanties, onder de naam De Jong Intra Tours, en werd opgericht door vijf busbedrijven. De bus is gebleven: in de winter rijden volgens de eigen site elke week eigen pendelbussen naar de wintersportbestemmingen in de Oostenrijkse Alpen, van de kerstweek tot half maart. Je kunt ook met de eigen auto of het vliegtuig. Op de wintersportpagina staan onder meer het Zillertal, Zell am See-Kaprun, de SkiWelt Wilder Kaiser-Brixental, de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn, de Achensee en Serfaus-Fiss-Ladis, met reizen voor gezinnen, voor après-skiërs en voor winterwandelaars en langlaufers. Het servicecenter zit in Ridderkerk; als reisorganisator noemt de site een GmbH in het Zwitserse Kloten.
+
+Jij naar de sneeuw: met de bus en onderweg slapen 🅰 of zelf rijden 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skireis Oostenrijk · busreis wintersport · wintersport vanuit Nederland · skivakantie met de bus
+
+Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 15 dec 2026. Geen samenwerking of advertentie.
+
+#wintersport #skivakantie #oostenrijk #skireis #wintersportreis
+```
+
