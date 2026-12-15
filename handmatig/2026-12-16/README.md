@@ -20,3 +20,13 @@ Bron: badkleinkirchheim.com/de/ (Thermal Römerbad, 70-Jahr-Jubiläum), /skigebi
 #kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
 ```
 
+---
+
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1005-story-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
+- Tags: @badkleinkirchheimerbergbahnen
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
