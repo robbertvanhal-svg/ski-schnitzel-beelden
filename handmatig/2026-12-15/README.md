@@ -5,7 +5,16 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 1. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-15-13.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/0915-story-pisteregel-2026-12-15-13/01-pisteregel-2026-12-15-13.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1000-reel-kerst-2026-12-15-nog-10-saalbach-hinterglemm/01-kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4)
 - Tags: @saalbach_com
@@ -22,7 +31,7 @@ Bron: saalbach.com/de/events/schraege-weihnacht-white-pearl-christmas-christmas-
 
 ---
 
-## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1005-story-kerst-2026-12-15-nog-10-saalbach-hinterglemm/01-kerst-2026-12-15-nog-10-saalbach-hinterglemm.mp4)
 - Tags: @saalbach_com
@@ -32,7 +41,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1400-reel-reel-01-di-15dec-skihotel-tuxerhof/01-reel-01-di-15dec-skihotel-tuxerhof.mp4)
 - Tags: @alpinspahoteltuxerhof @hintertuxergletscher
@@ -53,7 +62,7 @@ Bron: tuxerhof.at (officiële site van het hotel), gelezen op 14 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-15dec-skihotel-tuxerhof.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1405-story-story-01-di-15dec-skihotel-tuxerhof/01-story-01-di-15dec-skihotel-tuxerhof.mp4)
 - Tags: @alpinspahoteltuxerhof @hintertuxergletscher
