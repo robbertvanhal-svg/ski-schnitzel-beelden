@@ -161,7 +161,24 @@ Geen caption (story).
 
 ---
 
-## 12. 17:30 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (I sing a Liad für di – Andreas Gabalier)
+
+- Filmpje: [apres-2026-12-15-i-sing-a-liad-fur-di-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1632-reel-apres-2026-12-15-i-sing-a-liad-fur-di-reel/01-apres-2026-12-15-i-sing-a-liad-fur-di-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: I sing a Liad für di van Andreas Gabalier (2011) 🎶 Wist je dat? Een van de bekendste nummers van de Oostenrijker uit Friesach (Karinthië). Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Andreas_Gabalier
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1730-reel-reel-03-di-15dec-hotspot-wedelhuette/01-reel-03-di-15dec-hotspot-wedelhuette.mp4)
 - Tags: @wedelhuette.zillertal @hochzillertal
@@ -182,7 +199,7 @@ Bron: wedelhuette.at (officiële site van de hut), gelezen op 15 dec 2026.
 
 ---
 
-## 13. 17:35 · story (muziek zit al in het filmpje)
+## 14. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-di-15dec-hotspot-wedelhuette.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1735-story-story-03-di-15dec-hotspot-wedelhuette/01-story-03-di-15dec-hotspot-wedelhuette.mp4)
 - Tags: @wedelhuette.zillertal @hochzillertal
@@ -192,7 +209,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-15dec-venetbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-15/1900-reel-reel-15dec-venetbahn/01-reel-15dec-venetbahn.mp4)
 - Tags: @venet.official
