@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (16 dec 2026).
 
 ---
 
-## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-16.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/0831-story-weerbericht-2026-12-16/01-weerbericht-2026-12-16.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1000-reel-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
 - Tags: @badkleinkirchheimerbergbahnen
@@ -51,7 +62,7 @@ Bron: badkleinkirchheim.com/de/ (Thermal Römerbad, 70-Jahr-Jubiläum), /skigebi
 
 ---
 
-## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1005-story-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
 - Tags: @badkleinkirchheimerbergbahnen
@@ -61,7 +72,7 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1400-reel-reel-04-wo-16dec-verblijf-steinadler/01-reel-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -82,7 +93,7 @@ Bron: fewo-obertauern.at (officiële site van het verblijf), gelezen op 15 dec 2
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1405-story-story-04-wo-16dec-verblijf-steinadler/01-story-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -91,7 +102,7 @@ Geen caption (story).
 
 ---
 
-## 6. 19:00 · reel (muziek zit al in het filmpje)
+## 7. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
@@ -112,7 +123,7 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 ---
 
-## 7. 19:05 · story (muziek zit al in het filmpje)
+## 8. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
