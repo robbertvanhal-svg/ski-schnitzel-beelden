@@ -22,7 +22,17 @@ Bron: mayrhofen.at (/, /de/events), mayrhofen.at/de/products/14-mayrhofner-adven
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-17-nog-8-mayrhofen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1005-story-kerst-2026-12-17-nog-8-mayrhofen/01-kerst-2026-12-17-nog-8-mayrhofen.mp4)
+- Tags: @mayrhofenimzillertal
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1400-reel-reel-08-do-17dec-skihotel-edelweiss/01-reel-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
@@ -43,7 +53,7 @@ Bron: edelweiss-arlberg.at (officiële site van het hotel), gelezen op 16 dec 20
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1405-story-story-08-do-17dec-skihotel-edelweiss/01-story-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
