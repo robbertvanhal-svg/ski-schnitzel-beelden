@@ -174,7 +174,17 @@ Bron: de officiële eventpagina's van tenne.com, kitzbuehel.com, saalbach.com, m
 
 ---
 
-## 11. 19:00 · reel (muziek zit al in het filmpje)
+## 11. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-07-wo-16dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1805-story-story-07-wo-16dec-events-week/01-story-07-wo-16dec-events-week.mp4)
+- Tags: @hintertuxergletscher @hotenne.htux @kitzbuehel_tirol @saalbach_com @skicircus @montepopolo.eben @snowspacesalzburg @lechzuers @serfausfissladis @kappl_see_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
@@ -195,7 +205,7 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 ---
 
-## 12. 19:05 · story (muziek zit al in het filmpje)
+## 13. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
