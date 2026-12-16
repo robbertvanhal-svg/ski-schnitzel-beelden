@@ -24,3 +24,13 @@ Bron: edelweiss-arlberg.at (officiële site van het hotel), gelezen op 16 dec 20
 #wintersport #skivakantie #oostenrijk #skihotel #zuers
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1405-story-story-08-do-17dec-skihotel-edelweiss/01-story-08-do-17dec-skihotel-edelweiss.mp4)
+- Tags: @edelweiss.zuers @lechzuers
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
