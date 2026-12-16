@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-16.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/0830-reel-weerbericht-2026-12-16/01-weerbericht-2026-12-16.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, woensdag 16 december, uit op de berg:
+
+🌤️ St. Anton am Arlberg (@stantonamarlberg): de zon komt geregeld kijken, 0° op de berg, 9° in het dal
+☀️ Sölden (@soelden.official): de zon komt geregeld kijken, -2° op de berg, 9° in het dal
+☀️ Kitzbühel (@kitzbuehel_tirol): de zon komt geregeld kijken, 3° op de berg, 9° in het dal
+☀️ Nassfeld (@nassfeld_presseggersee): de zon komt geregeld kijken, 2° op de berg, 10° in het dal
+☀️ Obertauern: de zon komt geregeld kijken, 3° op de berg, 7° in het dal
+☀️ Ramsau am Dachstein (@schladmingdachstein): de zon komt geregeld kijken, 7° op de berg, 10° in het dal
+
+Jij vandaag: 🅰 de zon in St. Anton (8 uur) of 🅱 de kou in Sölden (-2° op de berg)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (16 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1000-reel-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
 - Tags: @badkleinkirchheimerbergbahnen
@@ -22,7 +51,7 @@ Bron: badkleinkirchheim.com/de/ (Thermal Römerbad, 70-Jahr-Jubiläum), /skigebi
 
 ---
 
-## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1005-story-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
 - Tags: @badkleinkirchheimerbergbahnen
@@ -32,7 +61,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1400-reel-reel-04-wo-16dec-verblijf-steinadler/01-reel-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -53,7 +82,7 @@ Bron: fewo-obertauern.at (officiële site van het verblijf), gelezen op 15 dec 2
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1405-story-story-04-wo-16dec-verblijf-steinadler/01-story-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -62,7 +91,7 @@ Geen caption (story).
 
 ---
 
-## 5. 19:00 · reel (muziek zit al in het filmpje)
+## 6. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
@@ -83,7 +112,7 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 ---
 
-## 6. 19:05 · story (muziek zit al in het filmpje)
+## 7. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
