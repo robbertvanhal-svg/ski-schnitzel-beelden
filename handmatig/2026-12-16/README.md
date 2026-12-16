@@ -248,3 +248,12 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 Geen caption (story).
 
+---
+
+## 17. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Jagertee of Glühwein? | Jagertee / Glühwein)
+
+- Filmpje: [poll-2026-12-16-jagertee-of-gluhwein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/2000-story-poll-2026-12-16-jagertee-of-gluhwein/01-poll-2026-12-16-jagertee-of-gluhwein.mp4)
+- Tags: geen
+
+Geen caption (story).
+
