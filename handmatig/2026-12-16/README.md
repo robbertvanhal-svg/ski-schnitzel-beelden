@@ -160,7 +160,24 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Fiesta Mexicana – Rex Gildo)
+
+- Filmpje: [apres-2026-12-16-fiesta-mexicana-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1632-reel-apres-2026-12-16-fiesta-mexicana-reel/01-apres-2026-12-16-fiesta-mexicana-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Fiesta Mexicana van Rex Gildo (1972) 🎶 Wist je dat? Bereikte nummer 5 in Duitsland en was de eerste compositie van Ralph Siegel in de top tien. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Fiesta_Mexicana
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-07-wo-16dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1800-reel-reel-07-wo-16dec-events-week/01-reel-07-wo-16dec-events-week.mp4)
 - Tags: @hintertuxergletscher @hotenne.htux @kitzbuehel_tirol @saalbach_com @skicircus @montepopolo.eben @snowspacesalzburg @lechzuers @serfausfissladis @kappl_see_com
@@ -192,7 +209,7 @@ Bron: de officiële eventpagina's van tenne.com, kitzbuehel.com, saalbach.com, m
 
 ---
 
-## 13. 18:05 · story (muziek zit al in het filmpje)
+## 14. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-07-wo-16dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1805-story-story-07-wo-16dec-events-week/01-story-07-wo-16dec-events-week.mp4)
 - Tags: @hintertuxergletscher @hotenne.htux @kitzbuehel_tirol @saalbach_com @skicircus @montepopolo.eben @snowspacesalzburg @lechzuers @serfausfissladis @kappl_see_com
@@ -202,7 +219,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
@@ -223,7 +240,7 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 ---
 
-## 15. 19:05 · story (muziek zit al in het filmpje)
+## 16. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
