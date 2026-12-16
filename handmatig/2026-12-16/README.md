@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-16-diedamskopf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/0955-story-webcam-2026-12-16-diedamskopf/01-webcam-2026-12-16-diedamskopf.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1000-reel-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
 - Tags: @badkleinkirchheimerbergbahnen
@@ -71,7 +80,7 @@ Bron: badkleinkirchheim.com/de/ (Thermal Römerbad, 70-Jahr-Jubiläum), /skigebi
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1005-story-kerst-2026-12-16-nog-9-bad-kleinkirchheim/01-kerst-2026-12-16-nog-9-bad-kleinkirchheim.mp4)
 - Tags: @badkleinkirchheimerbergbahnen
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-wo-16dec-rauris-opent.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1200-reel-reel-06-wo-16dec-rauris-opent/01-reel-06-wo-16dec-rauris-opent.mp4)
 - Tags: @rauriser_hochalmbahnen
@@ -102,7 +111,7 @@ Bron: hochalmbahnen.at en raurisertal.at (officiële sites), austria.info, gelez
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-wo-16dec-rauris-opent.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1205-story-story-06-wo-16dec-rauris-opent/01-story-06-wo-16dec-rauris-opent.mp4)
 - Tags: @rauriser_hochalmbahnen
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1400-reel-reel-04-wo-16dec-verblijf-steinadler/01-reel-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -133,7 +142,7 @@ Bron: fewo-obertauern.at (officiële site van het verblijf), gelezen op 15 dec 2
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1405-story-story-04-wo-16dec-verblijf-steinadler/01-story-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -142,7 +151,7 @@ Geen caption (story).
 
 ---
 
-## 10. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-07-wo-16dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1800-reel-reel-07-wo-16dec-events-week/01-reel-07-wo-16dec-events-week.mp4)
 - Tags: @hintertuxergletscher @hotenne.htux @kitzbuehel_tirol @saalbach_com @skicircus @montepopolo.eben @snowspacesalzburg @lechzuers @serfausfissladis @kappl_see_com
@@ -174,7 +183,7 @@ Bron: de officiële eventpagina's van tenne.com, kitzbuehel.com, saalbach.com, m
 
 ---
 
-## 11. 18:05 · story (muziek zit al in het filmpje)
+## 12. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-07-wo-16dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1805-story-story-07-wo-16dec-events-week/01-story-07-wo-16dec-events-week.mp4)
 - Tags: @hintertuxergletscher @hotenne.htux @kitzbuehel_tirol @saalbach_com @skicircus @montepopolo.eben @snowspacesalzburg @lechzuers @serfausfissladis @kappl_see_com
@@ -184,7 +193,7 @@ Geen caption (story).
 
 ---
 
-## 12. 19:00 · reel (muziek zit al in het filmpje)
+## 13. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
@@ -205,7 +214,7 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 ---
 
-## 13. 19:05 · story (muziek zit al in het filmpje)
+## 14. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
