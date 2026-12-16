@@ -81,7 +81,38 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-06-wo-16dec-rauris-opent.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1200-reel-reel-06-wo-16dec-rauris-opent/01-reel-06-wo-16dec-rauris-opent.mp4)
+- Tags: @rauriser_hochalmbahnen
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de Rauriser Hochalmbahnen in het Raurisertal, Salzburgerland, openen vandaag het skiseizoen (@rauriser_hochalmbahnen) ⛷️ Om 9 uur vanochtend stond de Skiopening op het programma. Het winterseizoen loopt er van 16 december tot 29 maart 2027, elke dag van 9 tot 16 uur. Het is geen reus, en dat is precies de charme: 32,5 kilometer piste en 10 liften, met een gondel die je tot op 2.175 meter brengt. Rauris noemt het zelf "het kleine, maar fijne familieskigebied", midden in het Nationaal Park Hohe Tauern. Check voor je vertrekt op de site welke liften en pistes al open zijn. En het gaat deze week verder: vrijdag 18 december starten volgens austria.info onder meer Sportgastein, de Tiroler Zugspitz Arena en de Fageralm. Data kunnen door de sneeuw verschuiven.
+
+Jij: klein en gezellig familiegebied 🅰 of groot gebied met honderden kilometers piste 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Rauris skigebied · Raurisertal · Rauriser Hochalmbahnen · skiën in Salzburgerland · familieskigebied Oostenrijk
+
+Bron: hochalmbahnen.at en raurisertal.at (officiële sites), austria.info, gelezen op 16 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skiopening #salzburgerland
+```
+
+---
+
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-06-wo-16dec-rauris-opent.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1205-story-story-06-wo-16dec-rauris-opent/01-story-06-wo-16dec-rauris-opent.mp4)
+- Tags: @rauriser_hochalmbahnen
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1400-reel-reel-04-wo-16dec-verblijf-steinadler/01-reel-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -102,7 +133,7 @@ Bron: fewo-obertauern.at (officiële site van het verblijf), gelezen op 15 dec 2
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-16dec-verblijf-steinadler.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1405-story-story-04-wo-16dec-verblijf-steinadler/01-story-04-wo-16dec-verblijf-steinadler.mp4)
 - Tags: geen
@@ -111,7 +142,39 @@ Geen caption (story).
 
 ---
 
-## 8. 19:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-07-wo-16dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1800-reel-reel-07-wo-16dec-events-week/01-reel-07-wo-16dec-events-week.mp4)
+- Tags: @hintertuxergletscher @hotenne.htux @kitzbuehel_tirol @saalbach_com @skicircus @montepopolo.eben @snowspacesalzburg @lechzuers @serfausfissladis @kappl_see_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: events en après-ski van do 17 t/m wo 23 december 🎶 Dit staat er deze week op de agenda in de skigebieden:
+
+🎤 Do 17 dec: Almklausi live in de Hohenhaus Tenne in Hintertux, Zillertal, Tirol (@hintertuxergletscher, @hotenne.htux), vanaf 17 uur
+🎄 Vr 18 dec: Bergadvent op de Hahnenkamm in Kitzbühel, Tirol (@kitzbuehel_tirol), 16–22 uur op het verlichte panoramaplatform, met koor en livemuziek
+✨ Vr 18 + za 19 dec: Schräge Weihnacht, de adventmarkt in Hinterglemm, Salzburgerland (@saalbach_com), 16–20 uur; zaterdag live Molly & The Men, gratis toegang
+🎂 Za 19 dec: 50 jaar Skicircus Saalbach Hinterglemm Leogang Fieberbrunn (@skicircus), met dj's en livemuziek op hutten in het hele gebied en een dagskipas voor volwassenen voor 50 euro
+🚡 Za 19 dec: openingsfeest van de nieuwe 8er-gondel monte popolo in Eben im Pongau, Salzburgerland (@montepopolo.eben, @snowspacesalzburg), vanaf 8.30 uur, om 15.30 uur concert van Bääm&Brass bij het dalstation
+🍷 Zo 20 dec: Glühwein Fest bij de G'spusi Eis Bar in Lech, Vorarlberg (@lechzuers), 13–19 uur, met dj
+🇳🇱 Ma 21 dec: het Feestteam live bij de après-ski in restaurant Hexenalm in Fiss, Tirol (@serfausfissladis), 17 uur
+🌙 Wo 23 dec: Medrig Night Fever in See, Paznaun, Tirol (@kappl_see_com): met de gondel omhoog vanaf 19.15 uur, concert van Marc Pircher & Daniel Düsenflitz om 20.30 uur, volwassenen 23 euro
+
+Programma's kunnen wijzigen, dus check de site van het gebied voor je gaat.
+
+Jij deze week: Glühwein op de adventmarkt 🅰 of dansen bij de après-ski 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+après-ski Oostenrijk · events skigebieden · adventmarkt Tirol · 50 jaar Skicircus · skivakantie kerst
+
+Bron: de officiële eventpagina's van tenne.com, kitzbuehel.com, saalbach.com, montepopolo.at, lechzuers.com, serfaus-fiss-ladis.at en ischgl.com (Paznaun), gelezen op 16 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #saalbach
+```
+
+---
+
+## 11. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1900-reel-reel-05-wo-16dec-reisorganisatie-dejongintra/01-reel-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
@@ -132,7 +195,7 @@ Bron: dejongintra.nl (over ons, Oostenrijk, wintersport Oostenrijk), gelezen op 
 
 ---
 
-## 9. 19:05 · story (muziek zit al in het filmpje)
+## 12. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-16dec-reisorganisatie-dejongintra.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-16/1905-story-story-05-wo-16dec-reisorganisatie-dejongintra/01-story-05-wo-16dec-reisorganisatie-dejongintra.mp4)
 - Tags: @dejongintravakanties
