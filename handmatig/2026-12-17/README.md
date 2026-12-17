@@ -206,7 +206,24 @@ Geen caption (story).
 
 ---
 
-## 14. 17:30 · reel (muziek zit al in het filmpje)
+## 14. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Griechischer Wein – Udo Jürgens)
+
+- Filmpje: [apres-2026-12-17-griechischer-wein-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1632-reel-apres-2026-12-17-griechischer-wein-reel/01-apres-2026-12-17-griechischer-wein-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Griechischer Wein van Udo Jürgens (1974) 🎶 Wist je dat? Muziek en zang van Udo Jürgens, tekst van Michael Kunze, geproduceerd door Ralph Siegel. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Griechischer_Wein
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 15. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-11-do-17dec-hotspot-hospiz-alm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1730-reel-reel-11-do-17dec-hotspot-hospiz-alm/01-reel-11-do-17dec-hotspot-hospiz-alm.mp4)
 - Tags: @hospiz_alm @stantonamarlberg
@@ -227,7 +244,7 @@ Bron: arlberghospiz-alm.at (officiële site van de zaak), gelezen op 17 dec 2026
 
 ---
 
-## 15. 17:35 · story (muziek zit al in het filmpje)
+## 16. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-11-do-17dec-hotspot-hospiz-alm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1735-story-story-11-do-17dec-hotspot-hospiz-alm/01-story-11-do-17dec-hotspot-hospiz-alm.mp4)
 - Tags: @hospiz_alm @stantonamarlberg
@@ -237,7 +254,7 @@ Geen caption (story).
 
 ---
 
-## 16. 19:00 · reel (muziek zit al in het filmpje)
+## 17. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17dec-sportgastein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1900-reel-reel-17dec-sportgastein/01-reel-17dec-sportgastein.mp4)
 - Tags: @ski.gastein
