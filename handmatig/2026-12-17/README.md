@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (17 dec 2026).
 
 ---
 
-## 2. 09:15 · story (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-17.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/0831-story-weerbericht-2026-12-17/01-weerbericht-2026-12-17.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-17-15.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/0915-story-pisteregel-2026-12-17-15/01-pisteregel-2026-12-17-15.mp4)
 - Tags: geen
@@ -43,7 +54,7 @@ Geen caption (story).
 
 ---
 
-## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-17-nog-8-mayrhofen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1000-reel-kerst-2026-12-17-nog-8-mayrhofen/01-kerst-2026-12-17-nog-8-mayrhofen.mp4)
 - Tags: @mayrhofenimzillertal
@@ -60,7 +71,7 @@ Bron: mayrhofen.at (/, /de/events), mayrhofen.at/de/products/14-mayrhofner-adven
 
 ---
 
-## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-17-nog-8-mayrhofen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1005-story-kerst-2026-12-17-nog-8-mayrhofen/01-kerst-2026-12-17-nog-8-mayrhofen.mp4)
 - Tags: @mayrhofenimzillertal
@@ -70,7 +81,7 @@ Geen caption (story).
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1400-reel-reel-08-do-17dec-skihotel-edelweiss/01-reel-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
@@ -91,7 +102,7 @@ Bron: edelweiss-arlberg.at (officiële site van het hotel), gelezen op 16 dec 20
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1405-story-story-08-do-17dec-skihotel-edelweiss/01-story-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
