@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1000-reel-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
+- Tags: @snowspacesalzburg
+
+Caption:
+
+```text
+Nog 7 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: Flachau-Wagrain (Snow Space Salzburg) in Salzburg (@snowspacesalzburg) ✨ Flachau en Wagrain liggen in het Salzburgerland en zijn samen met St. Johann-Alpendorf verbonden in Snow Space Salzburg: 120 kilometer piste en 45 liften. Met de buurgebieden Flachauwinkl-Kleinarl en Zauchensee erbij kom je volgens het skigebied aan bijna 210 kilometer. Flachau noemt zichzelf de thuis van dubbel olympisch kampioen Hermann Maier; de wereldbekerpiste draagt sinds 2003 zijn naam, en op 4 en 5 januari 2027 skiën de dames er twee avonden bij kunstlicht. Wagrain heeft een eigen kerstverhaal: Joseph Mohr, de schrijver van de tekst van Stille Nacht, liet hier zijn sporen na. Vandaag, vrijdag 18 december, is er om 14 uur een rondleiding in het Stille Nacht Museum in het Pflegerschlössl; de rondleiding zelf is gratis, je betaalt de toegang tot het museum. Morgen, zaterdag 19 december, staat de adventmarkt op de Marktplatz van Wagrain, van 16 tot 20 uur, met gratis toegang en alleen contant betalen. En zondag 20 december is er in Kleinarl de Adventzauber aan de Jägersee: een fakkelwandeling rond het meer, van 16.30 tot 18.30 uur. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: snow-space.com (120 km, 45 liften, knapp 210 km met Flachauwinkl-Kleinarl en Zauchensee, laatste dag 4 apr 2027; /hermann-maier-fis-weltcupstrecke: naam sinds 2003; Audi FIS Ski Weltcup Flachau 4 + 5 jan 2027, Nachtslalom + Nachtriesenslalom), flachau.com ("Heimat von Doppel-Olympiasieger Hermann Maier"; alleen door de agent gelezen), wagrain-kleinarl.at/de/veranstaltung/ (Stille Nacht Führung im Pflegerschlössl 18 dec 14–15 uur, "Eintritt laut Tarif - Führung kostenlos"; Adventmarkt am Marktplatz Wagrain 19 dec 16–20 uur, "Eintritt frei! Nur Barzahlung möglich"; Adventzauber am Jägersee 20 dec 16.30–18.30 uur) (gelezen 17 dec 2026, data en tijden zelf nagelezen met curl); Instagram-link in de footer van snow-space.com. Geen adventmarkt in Flachau gevonden: niet genoemd.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1400-reel-reel-09-vr-18dec-skihotel-cristallo/01-reel-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -26,7 +43,7 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
