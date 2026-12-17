@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-17-faschingalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/0955-story-webcam-2026-12-17-faschingalm/01-webcam-2026-12-17-faschingalm.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-17-nog-8-mayrhofen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1000-reel-kerst-2026-12-17-nog-8-mayrhofen/01-kerst-2026-12-17-nog-8-mayrhofen.mp4)
 - Tags: @mayrhofenimzillertal
@@ -71,7 +80,7 @@ Bron: mayrhofen.at (/, /de/events), mayrhofen.at/de/products/14-mayrhofner-adven
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-17-nog-8-mayrhofen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1005-story-kerst-2026-12-17-nog-8-mayrhofen/01-kerst-2026-12-17-nog-8-mayrhofen.mp4)
 - Tags: @mayrhofenimzillertal
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-do-17dec-openingen-weekend.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1200-reel-reel-12-do-17dec-openingen-weekend/01-reel-12-do-17dec-openingen-weekend.mp4)
 - Tags: @ski.gastein @ski.grossglockner.heiligenblut @ankogelmallnitz @bergbahnen_langes @reiteralm @dachsteinkrippenstein @bergbahnenobertilliach
@@ -116,7 +125,7 @@ Bron: de officiële sites skigastein.com, skisport.com/grossglockner, ankogel-ma
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-12-do-17dec-openingen-weekend.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1205-story-story-12-do-17dec-openingen-weekend/01-story-12-do-17dec-openingen-weekend.mp4)
 - Tags: @ski.gastein @ski.grossglockner.heiligenblut @ankogelmallnitz @bergbahnen_langes @reiteralm @dachsteinkrippenstein @bergbahnenobertilliach
@@ -126,7 +135,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1400-reel-reel-08-do-17dec-skihotel-edelweiss/01-reel-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
@@ -147,7 +156,7 @@ Bron: edelweiss-arlberg.at (officiële site van het hotel), gelezen op 16 dec 20
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1405-story-story-08-do-17dec-skihotel-edelweiss/01-story-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
@@ -157,7 +166,7 @@ Geen caption (story).
 
 ---
 
-## 10. 15:00 · reel (muziek zit al in het filmpje)
+## 11. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10-do-17dec-skicircus-50-jaar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1500-reel-reel-10-do-17dec-skicircus-50-jaar/01-reel-10-do-17dec-skicircus-50-jaar.mp4)
 - Tags: @skicircus @saalbach_com
@@ -178,7 +187,7 @@ Bron: saalbach.com en fieberbrunn.com (officiële sites), gelezen op 17 dec 2026
 
 ---
 
-## 11. 15:05 · story (muziek zit al in het filmpje)
+## 12. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-10-do-17dec-skicircus-50-jaar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1505-story-story-10-do-17dec-skicircus-50-jaar/01-story-10-do-17dec-skicircus-50-jaar.mp4)
 - Tags: @skicircus @saalbach_com
@@ -188,7 +197,7 @@ Geen caption (story).
 
 ---
 
-## 12. 17:30 · reel (muziek zit al in het filmpje)
+## 13. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-11-do-17dec-hotspot-hospiz-alm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1730-reel-reel-11-do-17dec-hotspot-hospiz-alm/01-reel-11-do-17dec-hotspot-hospiz-alm.mp4)
 - Tags: @hospiz_alm @stantonamarlberg
@@ -209,7 +218,7 @@ Bron: arlberghospiz-alm.at (officiële site van de zaak), gelezen op 17 dec 2026
 
 ---
 
-## 13. 17:35 · story (muziek zit al in het filmpje)
+## 14. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-11-do-17dec-hotspot-hospiz-alm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1735-story-story-11-do-17dec-hotspot-hospiz-alm/01-story-11-do-17dec-hotspot-hospiz-alm.mp4)
 - Tags: @hospiz_alm @stantonamarlberg
@@ -219,7 +228,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17dec-sportgastein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1900-reel-reel-17dec-sportgastein/01-reel-17dec-sportgastein.mp4)
 - Tags: @ski.gastein
