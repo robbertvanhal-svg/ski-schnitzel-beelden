@@ -81,7 +81,52 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-12-do-17dec-openingen-weekend.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1200-reel-reel-12-do-17dec-openingen-weekend/01-reel-12-do-17dec-openingen-weekend.mp4)
+- Tags: @ski.gastein @ski.grossglockner.heiligenblut @ankogelmallnitz @bergbahnen_langes @reiteralm @dachsteinkrippenstein @bergbahnenobertilliach
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: deze 8 skigebieden gaan dit weekend open, op vrijdag 18 en zaterdag 19 december ⛷️ Bewaar deze voor je skivakantie!
+
+Vrijdag 18 december:
+🏔️ Sportgastein, Gasteinertal, Salzburgerland (@ski.gastein): vanaf nu elke dag open, 24 km piste tussen 1.590 en 2.650 meter
+🏔️ Heiligenblut am Großglockner, Karinthië (@ski.grossglockner.heiligenblut): 55 km piste en 11 liften, tot 2.902 meter
+🏔️ Ankogel-Mallnitz, Karinthië (@ankogelmallnitz): 6 liften en rond 13 km piste
+🏔️ Faschina, Großes Walsertal, Vorarlberg: 12 km piste
+🏔️ Biberwier-Marienberg in de Tiroler Zugspitz Arena, Tirol (@bergbahnen_langes); buurman Lermoos-Grubigstein draait al sinds 11 december
+🏔️ Fageralm, de zusterberg van de Reiteralm (@reiteralm): de start staat als "gepland" voor 18 december
+
+Zaterdag 19 december:
+🏔️ Krippenstein in Obertraun, Opper-Oostenrijk (@dachsteinkrippenstein): met een dalafdaling van 9 km
+🏔️ Obertilliach, Oost-Tirol (@bergbahnenobertilliach): 12,6 km piste; de dorpsliften draaien al sinds woensdag
+
+Data kunnen door de sneeuw verschuiven, dus check de site van het gebied voor je vertrekt.
+
+Jij: klein en rustig gebied 🅰 of groot en bekend 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skigebieden open Oostenrijk · seizoensstart december · Sportgastein · Heiligenblut · skiën Karinthië · skivakantie kerst
+
+Bron: de officiële sites skigastein.com, skisport.com/grossglockner, ankogel-mallnitz.at, seilbahnen-faschina.at, bergbahnen-langes.at, reiteralm.at, dachstein-salzkammergut.com en bergbahnen-obertilliach.com, gelezen op 17 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skiopening #gastein
+```
+
+---
+
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-12-do-17dec-openingen-weekend.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1205-story-story-12-do-17dec-openingen-weekend/01-story-12-do-17dec-openingen-weekend.mp4)
+- Tags: @ski.gastein @ski.grossglockner.heiligenblut @ankogelmallnitz @bergbahnen_langes @reiteralm @dachsteinkrippenstein @bergbahnenobertilliach
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1400-reel-reel-08-do-17dec-skihotel-edelweiss/01-reel-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
@@ -102,11 +147,94 @@ Bron: edelweiss-arlberg.at (officiële site van het hotel), gelezen op 16 dec 20
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-17dec-skihotel-edelweiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1405-story-story-08-do-17dec-skihotel-edelweiss/01-story-08-do-17dec-skihotel-edelweiss.mp4)
 - Tags: @edelweiss.zuers @lechzuers
   (in de story: vermeldingssticker met deze @)
 
 Geen caption (story).
+
+---
+
+## 10. 15:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-10-do-17dec-skicircus-50-jaar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1500-reel-reel-10-do-17dec-skicircus-50-jaar/01-reel-10-do-17dec-skicircus-50-jaar.mp4)
+- Tags: @skicircus @saalbach_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn in Salzburgerland en Tirol viert zaterdag 19 december zijn 50e verjaardag (@skicircus, @saalbach_com) 🎂 Vijftig jaar geleden werden de skigebieden van Saalbach Hinterglemm en Leogang met elkaar verbonden, en dat was het begin van de Skicircus van nu: 270 kilometer piste en 70 liften. Het cadeau is voor de skiërs: op de jubileumdag kost een dagskipas voor volwassenen 50 euro, alleen te koop aan de kassa. Voor kinderen en jongeren van geboortejaar 2008 tot en met 2020 is er de juniorkaart voor 15 euro. Op de hutten is het de hele dag feest. In Hinterglemm draait Son of Kurt van 11 tot 15 uur bij de Has'nstall en speelt Molly & The Men van 16 tot 20 uur bij de Glemmtalerhof. In Saalbach is er bij het Soul House vanaf 14 uur muziek en live graffiti op het terras. In Leogang speelt het Wadltreiber Duo vanaf 12 uur op de Stöcklalm, en in Fieberbrunn staat er een dj in de Robinson aan piste 105. Volgens Saalbach komen er nog programmapunten bij, dus check de site voor je gaat.
+
+Jij: vroeg de piste op voor de eerste afdaling 🅰 of rustig aan en dan naar de après-ski 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Skicircus Saalbach Hinterglemm · 50 jaar Skicircus · skipas Saalbach · après-ski Oostenrijk · Leogang · Fieberbrunn
+
+Bron: saalbach.com en fieberbrunn.com (officiële sites), gelezen op 17 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #saalbach
+```
+
+---
+
+## 11. 15:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-10-do-17dec-skicircus-50-jaar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1505-story-story-10-do-17dec-skicircus-50-jaar/01-story-10-do-17dec-skicircus-50-jaar.mp4)
+- Tags: @skicircus @saalbach_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 17:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-11-do-17dec-hotspot-hospiz-alm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1730-reel-reel-11-do-17dec-hotspot-hospiz-alm/01-reel-11-do-17dec-hotspot-hospiz-alm.mp4)
+- Tags: @hospiz_alm @stantonamarlberg
+
+Caption:
+
+```text
+Culinaire hotspot Oostenrijk: de Hospiz Alm in St. Christoph am Arlberg, Tirol (@hospiz_alm, @stantonamarlberg) 🍷 Deze hut ligt op 1.800 meter, direct aan piste 64 van de Galzig naar St. Christoph. Morgen is het precies 38 jaar geleden dat de familie Werner er de eerste gasten ontving: op 18 december 1988. Overdag is er lunch op het zonneterras, elke dag van 11.30 tot 17 uur, met Oostenrijkse specialiteiten. Vanaf 19 uur wordt het fine dining, met volgens de zaak onder meer Wiener Schnitzel, Tiroler Gröstl, steaks van het open vuur en de Hospiz Kaiserschmarrn. Het restaurant heeft drie Hauben van Gault&Millau (15,5 van de 20 punten). En dan de kelder: onder de hut liggen rond 7.000 grote flessen, van magnum tot 27 liter. De Hospiz Alm noemt het zelf de grootste verzameling grote Bordeauxflessen ter wereld. Het winterseizoen loopt sinds 4 december.
+
+Jij: Wiener Schnitzel op het zonneterras 🅰 of fine dining bij de wijnkelder 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Hospiz Alm · St. Christoph am Arlberg · restaurant aan de piste · Ski Arlberg · eten op de piste Oostenrijk
+
+Bron: arlberghospiz-alm.at (officiële site van de zaak), gelezen op 17 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #gourmet #arlberg
+```
+
+---
+
+## 13. 17:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-11-do-17dec-hotspot-hospiz-alm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1735-story-story-11-do-17dec-hotspot-hospiz-alm/01-story-11-do-17dec-hotspot-hospiz-alm.mp4)
+- Tags: @hospiz_alm @stantonamarlberg
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 14. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-17dec-sportgastein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-17/1900-reel-reel-17dec-sportgastein/01-reel-17dec-sportgastein.mp4)
+- Tags: @ski.gastein
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Sportgastein in het Gasteinertal, Salzburgerland, draait vanaf morgen elke dag (@ski.gastein) 🏔️ Vrijdag 18 december begint hier het dagelijkse bedrijf, en dat loopt volgens de planning tot zondag 11 april 2027. Sportgastein is het hoogst gelegen skigebied van Ski amadé: je skiet er tussen 1.590 en 2.650 meter. Twee liften, de Goldbergbahn en de Kreuzkogellift, brengen je naar 24 kilometer piste. Het gebied noemt zichzelf de thuisbasis van het freeriden, met drie officiële freeride-skiroutes naast de pistes. Off-piste ga je alleen met kennis, de juiste uitrusting en het lawinebericht van de dag. Data kunnen door de sneeuw verschuiven.
+
+Jij: netjes op de geprepareerde piste 🅰 of door de diepe sneeuw 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Sportgastein · skiën Gastein · Ski amadé · freeride Oostenrijk · skivakantie Salzburgerland
+
+Bron: skigastein.com (officiële site), gelezen op 17 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skiopening #gastein
+```
 
