@@ -24,3 +24,13 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 #wintersport #skivakantie #oostenrijk #skihotel #katschberg
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
+- Tags: @falkensteiner_cristallo
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
