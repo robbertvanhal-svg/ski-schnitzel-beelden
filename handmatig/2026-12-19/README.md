@@ -24,3 +24,13 @@ Bron: forsthofalm.com (officiële site van het hotel), gelezen op 18 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #leogang
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1405-story-story-16-za-19dec-skihotel-forsthofalm/01-story-16-za-19dec-skihotel-forsthofalm.mp4)
+- Tags: @forsthofalm @skicircus
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
