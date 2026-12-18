@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-18-innsbruck.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/0955-story-webcam-2026-12-18-innsbruck/01-webcam-2026-12-18-innsbruck.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1000-reel-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -71,7 +80,7 @@ Bron: snow-space.com (120 km, 45 liften, knapp 210 km met Flachauwinkl-Kleinarl 
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1005-story-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-vr-18dec-wereldbeker-ramsau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1200-reel-reel-13-vr-18dec-wereldbeker-ramsau/01-reel-13-vr-18dec-wereldbeker-ramsau.mp4)
 - Tags: @schladmingdachstein
@@ -102,7 +111,7 @@ Bron: schladming-dachstein.at (officiële site van de regio), gelezen op 18 dec 
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-13-vr-18dec-wereldbeker-ramsau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1205-story-story-13-vr-18dec-wereldbeker-ramsau/01-story-13-vr-18dec-wereldbeker-ramsau.mp4)
 - Tags: @schladmingdachstein
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1400-reel-reel-09-vr-18dec-skihotel-cristallo/01-reel-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -133,7 +142,7 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -143,7 +152,7 @@ Geen caption (story).
 
 ---
 
-## 10. 16:30 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-14-vr-18dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1630-reel-reel-14-vr-18dec-sneeuwhoogtes/01-reel-14-vr-18dec-sneeuwhoogtes.mp4)
 - Tags: @serfausfissladis @ischgl_com @soelden.official @kitzski
@@ -172,7 +181,7 @@ Bron: skiresort.com, sneeuwberichten van 17 en 18 dec 2026; verwachte verse snee
 
 ---
 
-## 11. 16:35 · story (muziek zit al in het filmpje)
+## 12. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-14-vr-18dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1635-story-story-14-vr-18dec-sneeuwhoogtes/01-story-14-vr-18dec-sneeuwhoogtes.mp4)
 - Tags: @serfausfissladis @ischgl_com @soelden.official @kitzski
@@ -182,7 +191,7 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-15-vr-18dec-weekendtip-zillertalarena.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1800-reel-reel-15-vr-18dec-weekendtip-zillertalarena/01-reel-15-vr-18dec-weekendtip-zillertalarena.mp4)
 - Tags: @myzillertalarena
@@ -203,7 +212,7 @@ Bron: skiresort.com, sneeuwbericht Zillertal Arena van 18 dec 2026; weersverwach
 
 ---
 
-## 13. 18:05 · story (muziek zit al in het filmpje)
+## 14. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-15-vr-18dec-weekendtip-zillertalarena.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1805-story-story-15-vr-18dec-weekendtip-zillertalarena/01-story-15-vr-18dec-weekendtip-zillertalarena.mp4)
 - Tags: @myzillertalarena
