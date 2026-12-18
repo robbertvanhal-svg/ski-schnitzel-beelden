@@ -34,3 +34,27 @@ Bron: forsthofalm.com (officiële site van het hotel), gelezen op 18 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
+- Tags: @ischgl_com @soelden.official
+
+Caption:
+
+```text
+Onkel Wiener twijfelt… 🤔 Ischgl of Sölden?
+
+🅰 Ischgl in het Paznaun, Tirol (@ischgl_com): 239 kilometer piste en 46 liften, tot op 2.872 meter. Het skigebied loopt over de grens door tot in het belastingvrije Samnaun in Zwitserland, en met de Schmugglerrunde ski je die grens over.
+🅱 Sölden in het Ötztal, Tirol (@soelden.official): 147 kilometer piste en 31 liften, van 1.350 tot 3.340 meter. Met twee gletsjers en de BIG3: drie toppen boven de 3.000 meter, elk met een uitzichtplatform. Op de Gaislachkogl vind je bovendien de James Bond-belevingswereld 007 ELEMENTS.
+
+Help Onkel Wiener! Jij: Ischgl 🅰 of Sölden 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Ischgl of Sölden · skigebieden Tirol vergelijken · skivakantie Oostenrijk · Paznaun · Ötztal
+
+Bron: ischgl.com en soelden.com (officiële sites), gelezen op 18 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #ischgl #soelden
+```
+
