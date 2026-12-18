@@ -246,3 +246,12 @@ Bron: skiresort.com, sneeuwbericht Zillertal Arena van 18 dec 2026; weersverwach
 
 Geen caption (story).
 
+---
+
+## 17. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Ski's of snowboard? | Ski's / Snowboard)
+
+- Filmpje: [poll-2026-12-18-ski-s-of-snowboard.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/2000-story-poll-2026-12-18-ski-s-of-snowboard/01-poll-2026-12-18-ski-s-of-snowboard.mp4)
+- Tags: geen
+
+Geen caption (story).
+
