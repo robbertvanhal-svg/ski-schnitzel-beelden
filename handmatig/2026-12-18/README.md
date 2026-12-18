@@ -190,7 +190,24 @@ Geen caption (story).
 
 ---
 
-## 13. 16:35 · story (muziek zit al in het filmpje)
+## 13. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Aber bitte mit Sahne – Udo Jürgens)
+
+- Filmpje: [apres-2026-12-18-aber-bitte-mit-sahne-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1632-reel-apres-2026-12-18-aber-bitte-mit-sahne-reel/01-apres-2026-12-18-aber-bitte-mit-sahne-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Aber bitte mit Sahne van Udo Jürgens (1976) 🎶 Wist je dat? Udo Jürgens schreef het op een Blüthner-vleugel die hij als gage kreeg voor optredens in de DDR. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Aber_bitte_mit_Sahne
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 14. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-14-vr-18dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1635-story-story-14-vr-18dec-sneeuwhoogtes/01-story-14-vr-18dec-sneeuwhoogtes.mp4)
 - Tags: @serfausfissladis @ischgl_com @soelden.official @kitzski
@@ -200,7 +217,7 @@ Geen caption (story).
 
 ---
 
-## 14. 18:00 · reel (muziek zit al in het filmpje)
+## 15. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-15-vr-18dec-weekendtip-zillertalarena.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1800-reel-reel-15-vr-18dec-weekendtip-zillertalarena/01-reel-15-vr-18dec-weekendtip-zillertalarena.mp4)
 - Tags: @myzillertalarena
@@ -221,7 +238,7 @@ Bron: skiresort.com, sneeuwbericht Zillertal Arena van 18 dec 2026; weersverwach
 
 ---
 
-## 15. 18:05 · story (muziek zit al in het filmpje)
+## 16. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-15-vr-18dec-weekendtip-zillertalarena.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1805-story-story-15-vr-18dec-weekendtip-zillertalarena/01-story-15-vr-18dec-weekendtip-zillertalarena.mp4)
 - Tags: @myzillertalarena
