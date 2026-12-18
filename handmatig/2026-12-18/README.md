@@ -170,3 +170,13 @@ Bron: skiresort.com, sneeuwberichten van 17 en 18 dec 2026; verwachte verse snee
 #wintersport #sneeuwhoogte #skivakantie #oostenrijk #serfausfissladis
 ```
 
+---
+
+## 11. 16:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-14-vr-18dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1635-story-story-14-vr-18dec-sneeuwhoogtes/01-story-14-vr-18dec-sneeuwhoogtes.mp4)
+- Tags: @serfausfissladis @ischgl_com @soelden.official @kitzski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
