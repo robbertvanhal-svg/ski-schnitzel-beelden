@@ -102,7 +102,17 @@ Bron: schladming-dachstein.at (officiële site van de regio), gelezen op 18 dec 
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-13-vr-18dec-wereldbeker-ramsau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1205-story-story-13-vr-18dec-wereldbeker-ramsau/01-story-13-vr-18dec-wereldbeker-ramsau.mp4)
+- Tags: @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1400-reel-reel-09-vr-18dec-skihotel-cristallo/01-reel-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -123,7 +133,7 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
