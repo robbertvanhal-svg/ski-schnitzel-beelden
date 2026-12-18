@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 09:15 · story (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-18.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/0830-reel-weerbericht-2026-12-18/01-weerbericht-2026-12-18.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, vrijdag 18 december, uit op de berg:
+
+🌤️ St. Anton am Arlberg (@stantonamarlberg): de zon komt geregeld kijken, -3° op de berg, 5° in het dal
+🌨️ Sölden (@soelden.official): rond de 1 cm verse sneeuw, -8° op de berg, 4° in het dal
+🌤️ Kitzbühel (@kitzbuehel_tirol): de zon komt geregeld kijken, 2° op de berg, 9° in het dal
+🌨️ Nassfeld (@nassfeld_presseggersee): rond de 8 cm verse sneeuw, -2° op de berg, 7° in het dal
+🌨️ Obertauern: rond de 1 cm verse sneeuw, -2° op de berg, 2° in het dal
+🌤️ Ramsau am Dachstein (@schladmingdachstein): de zon komt geregeld kijken, 3° op de berg, 6° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in Nassfeld (8 cm) of 🅱 de zon in St. Anton (3 uur)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (18 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-18-21.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/0915-story-pisteregel-2026-12-18-21/01-pisteregel-2026-12-18-21.mp4)
 - Tags: geen
@@ -14,7 +43,7 @@ Geen caption (story).
 
 ---
 
-## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1000-reel-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -31,7 +60,7 @@ Bron: snow-space.com (120 km, 45 liften, knapp 210 km met Flachauwinkl-Kleinarl 
 
 ---
 
-## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1005-story-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -41,7 +70,7 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1400-reel-reel-09-vr-18dec-skihotel-cristallo/01-reel-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -62,7 +91,7 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
