@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1000-reel-kerst-2026-12-19-nog-6-ramsau-am-dachstein/01-kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4)
+- Tags: @schladmingdachstein
+
+Caption:
+
+```text
+Nog 6 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: Ramsau am Dachstein in Steiermark (@schladmingdachstein) ✨ Ramsau am Dachstein ligt in Stiermarken op een zonnig plateau op ruim 1.100 meter, aan de voet van de Dachstein. Het dorp is vooral een paradijs voor langlaufers: bij goede sneeuw liggen er meer dan 100 kilometer klassieke loipen en ruim 70 kilometer skatingloipen. Vandaag, zaterdag 19 december, kijkt de hele noordse skiwereld mee: in het langlaufstadion en op de schans is het de slotdag van de wereldbeker noordse combinatie, met gratis toegang. 's Ochtends wordt er vanaf 9 uur gesprongen, om 14.45 uur langlaufen de heren en om 15.30 uur de dames. Ramsau was in 1999 al gastheer van het WK. En vanavond is er Advent am Dachstein, een adventavond met eten en muziek op 2.700 meter hoogte. Vanuit Ramsau vertrekt ook de kabelbaan naar de Dachstein-gletsjer. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: schladming-dachstein.at: /de/schladming-dachstein-entdecken/erlebniszentren/ramsau-am-dachstein (ramsau.com stuurt hierheen door; "Sonnenplateau auf über 1.100 Metern", "mehr als 100 km klassischen Loipen und über 70 km Skatingloipen", "Ausgangspunkt zur Dachstein-Gletscherbahn", Top-Events "19.12.2026 Advent am Dachstein"), /de/events/top-events/nordischer-ski-weltcup (17.–19. Dezember 2026, "freiem Eintritt", "WM-Ort von 1999", programma za 19 dec: springen 09:00 en 10:00 uur, de FAQ noemt 09.10 en 09.55; langlauf 14:45 en 15:30) en /de/schladming-dachstein-entdecken/jahreszeiten/weihnachten ("Advent am Dachstein: Kulinarisch-musikalischer Adventabend auf 2.700 Metern Seehöhe", 19.12.) (zelf gelezen met curl op 18 dec 2026); Instagram-link schladmingdachstein op de Ramsau-pagina. Tijd, plaats en prijs van Advent am Dachstein staan niet in de leesbare tekst (eventpagina laadt met JavaScript): niet genoemd. Geen adventmarkt in Ramsau gevonden; Mühlen-Advent was op 1, 8 en 15 dec. Account was dachstein_gletscher (derdachstein.at heeft geen Instagram-link in header/footer): vervangen door schladmingdachstein.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1400-reel-reel-16-za-19dec-skihotel-forsthofalm/01-reel-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -26,7 +43,7 @@ Bron: forsthofalm.com (officiële site van het hotel), gelezen op 18 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1405-story-story-16-za-19dec-skihotel-forsthofalm/01-story-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -36,7 +53,7 @@ Geen caption (story).
 
 ---
 
-## 3. 18:00 · reel (muziek zit al in het filmpje)
+## 4. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
 - Tags: @ischgl_com @soelden.official
