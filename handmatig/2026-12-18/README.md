@@ -5,7 +5,16 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 1. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-18-21.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/0915-story-pisteregel-2026-12-18-21/01-pisteregel-2026-12-18-21.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1000-reel-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -22,7 +31,7 @@ Bron: snow-space.com (120 km, 45 liften, knapp 210 km met Flachauwinkl-Kleinarl 
 
 ---
 
-## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1005-story-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -32,7 +41,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1400-reel-reel-09-vr-18dec-skihotel-cristallo/01-reel-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -53,7 +62,7 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
