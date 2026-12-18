@@ -141,3 +141,32 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 Geen caption (story).
 
+---
+
+## 10. 16:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-14-vr-18dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1630-reel-reel-14-vr-18dec-sneeuwhoogtes/01-reel-14-vr-18dec-sneeuwhoogtes.mp4)
+- Tags: @serfausfissladis @ischgl_com @soelden.official @kitzski
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: sneeuwhoogtes in Serfaus-Fiss-Ladis, Ischgl, Obertauern, Sölden en Kitzbühel ❄️ Hoeveel sneeuw ligt er aan het begin van het weekend? Berg / dal in cm:
+
+🏔️ Serfaus-Fiss-Ladis in Tirol (@serfausfissladis): 120 / 45
+🏔️ Ischgl, Paznaun in Tirol (@ischgl_com): 110 / 30
+🏔️ Obertauern in Salzburgerland: 105 / 75
+🏔️ Sölden, Ötztal in Tirol (@soelden.official): 85 / 0
+🏔️ Kitzbühel, KitzSki in Tirol (@kitzski): 60 / 30
+
+Wat een verschil met vorige week: in Ischgl ging het op de berg van 60 naar 110 cm en in Obertauern van 55 naar 105 cm. Obertauern heeft ook onderin de dikste laag, met 75 cm. In Kitzbühel kwam er vooral in het dal bij, Sölden bleef gelijk. En zondag komt er volgens Open-Meteo weer wat bij: op de berg zo'n 6 cm in Ischgl en Sölden en ruim 10 cm in Obertauern.
+
+Jij: liever veel sneeuw 🅰 of veel zon 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+sneeuwhoogte Oostenrijk · actuele sneeuw · skivakantie Tirol · Serfaus-Fiss-Ladis · Ischgl · Obertauern
+
+Bron: skiresort.com, sneeuwberichten van 17 en 18 dec 2026; verwachte verse sneeuw: Open-Meteo, opgehaald op 18 dec 2026.
+
+#wintersport #sneeuwhoogte #skivakantie #oostenrijk #serfausfissladis
+```
+
