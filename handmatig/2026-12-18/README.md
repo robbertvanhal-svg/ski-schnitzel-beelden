@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (18 dec 2026).
 
 ---
 
-## 2. 09:15 · story (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-18.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/0831-story-weerbericht-2026-12-18/01-weerbericht-2026-12-18.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-18-21.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/0915-story-pisteregel-2026-12-18-21/01-pisteregel-2026-12-18-21.mp4)
 - Tags: geen
@@ -43,7 +54,7 @@ Geen caption (story).
 
 ---
 
-## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1000-reel-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -60,7 +71,7 @@ Bron: snow-space.com (120 km, 45 liften, knapp 210 km met Flachauwinkl-Kleinarl 
 
 ---
 
-## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1005-story-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-/01-kerst-2026-12-18-nog-7-flachau-wagrain-snow-space-sal.mp4)
 - Tags: @snowspacesalzburg
@@ -70,7 +81,7 @@ Geen caption (story).
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1400-reel-reel-09-vr-18dec-skihotel-cristallo/01-reel-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
@@ -91,7 +102,7 @@ Bron: falkensteiner.com/hotel-cristallo (officiële site van het hotel), gelezen
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-vr-18dec-skihotel-cristallo.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1405-story-story-09-vr-18dec-skihotel-cristallo/01-story-09-vr-18dec-skihotel-cristallo.mp4)
 - Tags: @falkensteiner_cristallo
