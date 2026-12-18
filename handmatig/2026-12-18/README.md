@@ -201,3 +201,13 @@ Bron: skiresort.com, sneeuwbericht Zillertal Arena van 18 dec 2026; weersverwach
 #wintersport #skivakantie #oostenrijk #skien #zillertalarena
 ```
 
+---
+
+## 13. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-15-vr-18dec-weekendtip-zillertalarena.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-18/1805-story-story-15-vr-18dec-weekendtip-zillertalarena/01-story-15-vr-18dec-weekendtip-zillertalarena.mp4)
+- Tags: @myzillertalarena
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
