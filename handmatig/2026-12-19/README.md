@@ -102,7 +102,17 @@ Bron: serfaus-fiss-ladis.at (eventkalender), apresski.at (Hexenalm) en feestteam
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-18-za-19dec-feestteam-fiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1205-story-story-18-za-19dec-feestteam-fiss/01-story-18-za-19dec-feestteam-fiss.mp4)
+- Tags: @serfausfissladis @feestteam @hexenalmfiss
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1400-reel-reel-16-za-19dec-skihotel-forsthofalm/01-reel-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -123,7 +133,7 @@ Bron: forsthofalm.com (officiële site van het hotel), gelezen op 18 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1405-story-story-16-za-19dec-skihotel-forsthofalm/01-story-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -133,7 +143,7 @@ Geen caption (story).
 
 ---
 
-## 9. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
 - Tags: @ischgl_com @soelden.official
