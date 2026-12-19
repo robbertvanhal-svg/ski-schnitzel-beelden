@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-19-gargellen-sued.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/0955-story-webcam-2026-12-19-gargellen-sued/01-webcam-2026-12-19-gargellen-sued.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1000-reel-kerst-2026-12-19-nog-6-ramsau-am-dachstein/01-kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4)
 - Tags: @schladmingdachstein
@@ -71,7 +80,7 @@ Bron: schladming-dachstein.at (officiële site van de regio), gelezen op 18 dec 
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1005-story-kerst-2026-12-19-nog-6-ramsau-am-dachstein/01-kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4)
 - Tags: @schladmingdachstein
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-18-za-19dec-feestteam-fiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1200-reel-reel-18-za-19dec-feestteam-fiss/01-reel-18-za-19dec-feestteam-fiss.mp4)
 - Tags: @serfausfissladis @feestteam @hexenalmfiss
@@ -102,7 +111,7 @@ Bron: serfaus-fiss-ladis.at (eventkalender), apresski.at (Hexenalm) en feestteam
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-18-za-19dec-feestteam-fiss.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1205-story-story-18-za-19dec-feestteam-fiss/01-story-18-za-19dec-feestteam-fiss.mp4)
 - Tags: @serfausfissladis @feestteam @hexenalmfiss
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1400-reel-reel-16-za-19dec-skihotel-forsthofalm/01-reel-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -133,7 +142,7 @@ Bron: forsthofalm.com (officiële site van het hotel), gelezen op 18 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1405-story-story-16-za-19dec-skihotel-forsthofalm/01-story-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -143,7 +152,7 @@ Geen caption (story).
 
 ---
 
-## 10. 15:00 · reel (muziek zit al in het filmpje)
+## 11. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-19-za-19dec-huettenmenu-kasspatzln.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1500-reel-reel-19-za-19dec-huettenmenu-kasspatzln/01-reel-19-za-19dec-huettenmenu-kasspatzln.mp4)
 - Tags: @hochzillertal @panorama_alm_saalbach @saalbach_com
@@ -164,7 +173,7 @@ Bron: tirol.at, salzburgerland.com, murmelland-zillertal.at (Kaltenbacher Skihü
 
 ---
 
-## 11. 15:05 · story (muziek zit al in het filmpje)
+## 12. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-19-za-19dec-huettenmenu-kasspatzln.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1505-story-story-19-za-19dec-huettenmenu-kasspatzln/01-story-19-za-19dec-huettenmenu-kasspatzln.mp4)
 - Tags: @hochzillertal @panorama_alm_saalbach @saalbach_com
@@ -174,7 +183,7 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
 - Tags: @ischgl_com @soelden.official
