@@ -143,7 +143,28 @@ Geen caption (story).
 
 ---
 
-## 10. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 15:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-19-za-19dec-huettenmenu-kasspatzln.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1500-reel-reel-19-za-19dec-huettenmenu-kasspatzln/01-reel-19-za-19dec-huettenmenu-kasspatzln.mp4)
+- Tags: @hochzillertal @panorama_alm_saalbach @saalbach_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: het Hüttenmenü van de week is Kasspatzln 🧀 Dat zijn Spätzle, kleine deegsliertjes van meel en ei, die met gesmolten kaas uit de pan komen, met krokant gebakken uitjes erover. Volgens het toerismebureau van Tirol staan ze bovenaan de lijst van de meest geliefde Tiroler gerechten. Elke streek heeft zijn eigen naam en zijn eigen kaas: in Tirol zijn het Kasspatzln met pittige bergkaas of Graukäse, in Vorarlberg heten ze Käsknöpfle en in het Pinzgau in Salzburgerland Kasnocken, daar met Pinzgauer Bierkäse. Waar proef je ze op de piste? In de Kaltenbacher Skihütte in Hochzillertal, Tirol (@hochzillertal), op 1.800 meter bij de Neuhüttenlift, noemt de hut ze zelf als eerste bij de Zillertaler specialiteiten. En op de Panorama Alm in Saalbach, Salzburgerland (@panorama_alm_saalbach, @saalbach_com), op 1.650 meter in het Kohlmaisgebied, staan Pinzgauer Kasnockn in het pannetje op de kaart, met gebakken uitjes en salade. Tip van SalzburgerLand: laat ze in de pan een korstje krijgen en schraap dat erdoor. Dat is volgens hen het lekkerste.
+
+Jij: Kasspatzln met salade 🅰 of puur uit de pan 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Kasspatzln · Käsespätzle · eten op de skihut · berghut Oostenrijk · Hochzillertal · Saalbach
+
+Bron: tirol.at, salzburgerland.com, murmelland-zillertal.at (Kaltenbacher Skihütte) en panorama-alm.at, gelezen op 19 dec 2026.
+
+#apresski #berghut #wintersport #oostenrijk #kasspatzln
+```
+
+---
+
+## 11. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
 - Tags: @ischgl_com @soelden.official
