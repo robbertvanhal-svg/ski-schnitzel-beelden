@@ -82,3 +82,13 @@ Bron: thenightrace.at en schladming-dachstein.at (officiële sites), gelezen op 
 #wintersport #skivakantie #oostenrijk #zwartepiste #schladming
 ```
 
+---
+
+## 6. 17:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-21-zo-20dec-afdaling-planai.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1705-story-story-21-zo-20dec-afdaling-planai/01-story-21-zo-20dec-afdaling-planai.mp4)
+- Tags: @planai_schladming @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
