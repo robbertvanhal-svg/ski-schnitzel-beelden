@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-20-nog-5-galtur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1000-reel-kerst-2026-12-20-nog-5-galtur/01-kerst-2026-12-20-nog-5-galtur.mp4)
+- Tags: @galtuer_com
+
+Caption:
+
+```text
+Nog 5 nachtjes tot Kerst 🎄 Vandaag in ons kerst-aftellen: Galtür in Tirol (@galtuer_com) ✨ Galtür is een bergdorp achter in het Paznaun in Tirol, omringd door de besneeuwde toppen van de Silvretta en de Verwall. Het skigebied heet Silvapark Galtür: 45 kilometer piste in zes sectoren, tot op 2.295 meter hoogte. Het winterseizoen loopt er van 4 december 2026 tot 11 april 2027. Deze week viert het dorp de Galtürer Bergweihnacht, met gratis toegang. Vanavond, zondag 20 december, is er een adventwandeling naar de Waldkapelle, met muziek en kerstverhalen: vertrek om 19.15 uur in Tschafein (Haus Trisanna) of bij het Wildpark in Mathon. Woensdag 23 december zingt het koor Cantovivo Ischgl om 20.30 uur het kerstconcert in de parochiekerk van Galtür, en op kerstavond is daar om 22 uur de nachtmis. Wie woensdag eerst nog wil skiën: elke woensdag is er nachtskiën van 18.30 tot 21.30 uur, op een verlichte piste van 2,2 kilometer. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: galtuer.com/de ("Umgeben von den verschneiten Gipfeln der Silvretta- und Verwallgruppe bietet das Bergdorf ...", "Silvapark Galtür: 45 Pistenkilometer, sechs Sektoren", "liegt auf bis zu 2.295 Metern Seehöhe"), galtuer.com/de/tickets-preise/betriebszeiten-preise ("Wintersaison 2026/27: 04.12.2026 bis 11.04.2027"), ischgl.com/de/veranstaltungen-erlebnisse/veranstaltungskalender/galtuerer-bergweihnacht_event_136773153 ("Wann: Sonntag, 20. Dezember ab 19:15 Uhr / Mittwoch, 23. Dezember ab 20:30 Uhr / Donnerstag, 24. Dezember um 22:00 Uhr", "Adventwanderung zur Waldkapelle mit musikalischer Umrahmung und besinnlichen Weihnachtsgeschichten", "Treffpunkt in Tschafein (Haus Trisanna) oder Mathon Wildpark", "Kosten: Eintritt frei") en .../nachtskilauf-in-galtuer_event_135768775 ("jeden Mittwoch von 18:30 – 21:30 Uhr", "2,2 Kilometern beleuchteter Nacht-Skilauf-Piste") (zelf gelezen met curl op 19 dec 2026); Instagram-link galtuer_com in de footer van galtuer.com. Hoogte van het dorp en aantal liften niet gevonden: niet genoemd. Geen adventmarkt in Galtür gevonden.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-20dec-verblijf-gruenwald.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1400-reel-reel-20-zo-20dec-verblijf-gruenwald/01-reel-20-zo-20dec-verblijf-gruenwald.mp4)
 - Tags: @gruenwaldresort @soelden.official
@@ -26,7 +43,7 @@ Bron: gruenwald-resort.com (officiële site van het verblijf), gelezen op 19 dec
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-20dec-verblijf-gruenwald.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1405-story-story-20-zo-20dec-verblijf-gruenwald/01-story-20-zo-20dec-verblijf-gruenwald.mp4)
 - Tags: @gruenwaldresort @soelden.official
