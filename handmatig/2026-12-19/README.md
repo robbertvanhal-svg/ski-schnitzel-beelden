@@ -164,7 +164,17 @@ Bron: tirol.at, salzburgerland.com, murmelland-zillertal.at (Kaltenbacher Skihü
 
 ---
 
-## 11. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 15:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-19-za-19dec-huettenmenu-kasspatzln.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1505-story-story-19-za-19dec-huettenmenu-kasspatzln/01-story-19-za-19dec-huettenmenu-kasspatzln.mp4)
+- Tags: @hochzillertal @panorama_alm_saalbach @saalbach_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
 - Tags: @ischgl_com @soelden.official
