@@ -22,7 +22,17 @@ Bron: galtuer.com/de ("Umgeben von den verschneiten Gipfeln der Silvretta- und V
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-20-nog-5-galtur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1005-story-kerst-2026-12-20-nog-5-galtur/01-kerst-2026-12-20-nog-5-galtur.mp4)
+- Tags: @galtuer_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-20dec-verblijf-gruenwald.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1400-reel-reel-20-zo-20dec-verblijf-gruenwald/01-reel-20-zo-20dec-verblijf-gruenwald.mp4)
 - Tags: @gruenwaldresort @soelden.official
@@ -43,7 +53,7 @@ Bron: gruenwald-resort.com (officiële site van het verblijf), gelezen op 19 dec
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-20dec-verblijf-gruenwald.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1405-story-story-20-zo-20dec-verblijf-gruenwald/01-story-20-zo-20dec-verblijf-gruenwald.mp4)
 - Tags: @gruenwaldresort @soelden.official
