@@ -61,3 +61,24 @@ Bron: gruenwald-resort.com (officiële site van het verblijf), gelezen op 19 dec
 
 Geen caption (story).
 
+---
+
+## 5. 17:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-21-zo-20dec-afdaling-planai.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1700-reel-reel-21-zo-20dec-afdaling-planai/01-reel-21-zo-20dec-afdaling-planai.mp4)
+- Tags: @planai_schladming @schladmingdachstein
+
+Caption:
+
+```text
+Moeilijkste afdaling Oostenrijk: de Planai-Zielhang in Schladming, Stiermarken (@planai_schladming, @schladmingdachstein) ⛷️ Dit is de slothelling van de Planai, de legendarische piste waarop elk jaar The Nightrace wordt gereden. De cijfers van de racepiste: 596 meter lang, 214 meter hoogteverschil, van 958 naar 744 meter, en op het steilste stuk 52 procent helling. Op dinsdag 26 en woensdag 27 januari 2027 is het weer zover: dan rijden de beste heren ter wereld er bij kunstlicht een reuzenslalom en een slalom, telkens om 17.45 en 20.45 uur. Volgens de regio is Schladming dan voor de dertigste keer op rij het middelpunt van de skisport. De Zielhang is het slot van de 4,6 kilometer lange FIS-afdaling van de top van de Planai tot in het dal. Alleen voor ervaren skiërs, en kijk in het pisterapport of hij open is.
+
+Jij: zelf de Zielhang af 🅰 of liever kijken bij The Nightrace 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Planai Schladming · Nightrace · steile pistes Oostenrijk · zwarte piste · skivakantie Stiermarken
+
+Bron: thenightrace.at en schladming-dachstein.at (officiële sites), gelezen op 19 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #zwartepiste #schladming
+```
+
