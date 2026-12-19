@@ -24,3 +24,13 @@ Bron: gruenwald-resort.com (officiële site van het verblijf), gelezen op 19 dec
 #wintersport #skivakantie #oostenrijk #skihotel #soelden
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-20-zo-20dec-verblijf-gruenwald.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-20/1405-story-story-20-zo-20dec-verblijf-gruenwald/01-story-20-zo-20dec-verblijf-gruenwald.mp4)
+- Tags: @gruenwaldresort @soelden.official
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
