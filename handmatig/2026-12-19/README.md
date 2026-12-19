@@ -5,7 +5,16 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 1. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-19-22.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/0915-story-pisteregel-2026-12-19-22/01-pisteregel-2026-12-19-22.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1000-reel-kerst-2026-12-19-nog-6-ramsau-am-dachstein/01-kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4)
 - Tags: @schladmingdachstein
@@ -22,7 +31,7 @@ Bron: schladming-dachstein.at: /de/schladming-dachstein-entdecken/erlebniszentre
 
 ---
 
-## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1005-story-kerst-2026-12-19-nog-6-ramsau-am-dachstein/01-kerst-2026-12-19-nog-6-ramsau-am-dachstein.mp4)
 - Tags: @schladmingdachstein
@@ -32,7 +41,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1400-reel-reel-16-za-19dec-skihotel-forsthofalm/01-reel-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -53,7 +62,7 @@ Bron: forsthofalm.com (officiële site van het hotel), gelezen op 18 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-16-za-19dec-skihotel-forsthofalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1405-story-story-16-za-19dec-skihotel-forsthofalm/01-story-16-za-19dec-skihotel-forsthofalm.mp4)
 - Tags: @forsthofalm @skicircus
@@ -63,7 +72,7 @@ Geen caption (story).
 
 ---
 
-## 5. 18:00 · reel (muziek zit al in het filmpje)
+## 6. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-19dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-19/1800-reel-reel-17-za-19dec-onkel-wiener/01-reel-17-za-19dec-onkel-wiener.mp4)
 - Tags: @ischgl_com @soelden.official
