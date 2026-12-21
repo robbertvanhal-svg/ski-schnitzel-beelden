@@ -121,7 +121,28 @@ Geen caption (story).
 
 ---
 
-## 9. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-24-ma-21dec-skihotel-hoeflehner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1400-reel-reel-24-ma-21dec-skihotel-hoeflehner/01-reel-24-ma-21dec-skihotel-hoeflehner.mp4)
+- Tags: @hotelhoeflehner @schladmingdachstein
+
+Caption:
+
+```text
+Skihotel Oostenrijk: Höflehner Naturresort, Haus im Ennstal in Schladming-Dachstein, Stiermarken (@hotelhoeflehner, @schladmingdachstein) 🏔️ Het Natur- und Wellnesshotel Höflehner ligt volgens de eigen site op 1.117 meter direct aan de piste, aan de noordkant van de 4-Berge-Skischaukel Schladming-Dachstein. De vierpersoons-stoeltjeslift staat op 100 meter en brengt je naar het middenstation; daar gaat de Höfi-Express II verder tot op 1.820 meter. Zo ski je vanaf het hotel naar de Hauser Kaibling, de Planai, de Hochwurzen en de Reiteralm, zonder auto of skibus. Het is een viersterren-superiorhotel met 104 kamers, een Alpin Spa van 5.000 vierkante meter en een sportbad van 25 meter. De gastheren doen dit naar eigen zeggen al drie generaties. Een prijs per nacht noemen we niet: de site geeft alleen dagprijzen per persoon en arrangementen.
+
+Jij: na het skiën eerst de spa in 🅰 of nog één afdaling 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skihotel aan de piste · Haus im Ennstal · Schladming-Dachstein · Hauser Kaibling · skivakantie Stiermarken
+
+Bron: hoeflehner.com (officiële site van het hotel), gelezen op 21 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skihotel #schladmingdachstein
+```
+
+---
+
+## 10. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1630-story-apres-2026-12-21-sierra-madre-del-sur/01-apres-2026-12-21-sierra-madre-del-sur.mp4)
 - Tags: geen
@@ -130,7 +151,7 @@ Geen caption (story).
 
 ---
 
-## 10. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 11. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
 - Tags: geen
