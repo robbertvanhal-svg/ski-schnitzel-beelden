@@ -207,3 +207,12 @@ Bron: blizzard-tecnica.com en tecnicagroup.com (officiële sites), aangevuld met
 
 Geen caption (story).
 
+---
+
+## 15. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Rode piste of zwarte piste? | Rood, rustig aan / Zwart, vol gas)
+
+- Filmpje: [poll-2026-12-21-rode-piste-of-zwarte-piste.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/2000-story-poll-2026-12-21-rode-piste-of-zwarte-piste/01-poll-2026-12-21-rode-piste-of-zwarte-piste.mp4)
+- Tags: geen
+
+Geen caption (story).
+
