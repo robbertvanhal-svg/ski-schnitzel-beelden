@@ -20,3 +20,13 @@ Bron: hintertuxergletscher.at (officiële site), gelezen op 21 dec 2026.
 #kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
 ```
 
+---
+
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1005-story-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
+- Tags: @hintertuxergletscher
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
