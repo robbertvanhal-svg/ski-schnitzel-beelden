@@ -111,7 +111,17 @@ Bron: skiaustria.at (programma), dachstein.at en salzkammergut.at (officiële si
 
 ---
 
-## 8. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 8. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-23-ma-21dec-wereldbeker-gosau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1205-story-story-23-ma-21dec-wereldbeker-gosau/01-story-23-ma-21dec-wereldbeker-gosau.mp4)
+- Tags: @dachsteinwest
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 9. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1630-story-apres-2026-12-21-sierra-madre-del-sur/01-apres-2026-12-21-sierra-madre-del-sur.mp4)
 - Tags: geen
@@ -120,7 +130,7 @@ Geen caption (story).
 
 ---
 
-## 9. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 10. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
 - Tags: geen
