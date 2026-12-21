@@ -176,3 +176,24 @@ Bron: https://de.wikipedia.org/wiki/Sierra_Madre_(Lied)
 #apresski #wintersport #oostenrijk #skivakantie #apreskihit
 ```
 
+---
+
+## 13. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-22-ma-21dec-merk-blizzard.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1800-reel-reel-22-ma-21dec-merk-blizzard/01-reel-22-ma-21dec-merk-blizzard.mp4)
+- Tags: @blizzard_tecnica
+
+Caption:
+
+```text
+Skimerk uit Oostenrijk: Blizzard, Mittersill in Salzburgerland (@blizzard_tecnica) ⛷️ Blizzard werd volgens de merksite in 1945 opgericht door Anton "Toni" Arnsteiner in Mittersill, een dorp aan de voet van de hoogste bergen van Oostenrijk. Na zijn terugkeer uit de Tweede Wereldoorlog bouwde hij zijn eerste paar ski's in zijn timmerwerkplaats, schrijft de Tecnica Group. In 1957 was Blizzard er vroeg bij met metaal en glasvezel in de ski. Volgens Wikipedia werd de merknaam in 1953 geregistreerd en kregen de ski's in 1954 als eerste in serie een glijvlak van polyethyleen. De ski's komen nog altijd uit Mittersill. De fabriek is sinds 2006 van de Tecnica Group en is nu de belangrijkste productieplek voor de ski's van Blizzard én van Nordica.
+
+Jij: eigen ski's mee 🅰 of ter plaatse huren 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skimerk Oostenrijk · Blizzard ski · Mittersill · skigeschiedenis · wintersport
+
+Bron: blizzard-tecnica.com en tecnicagroup.com (officiële sites), aangevuld met de.wikipedia.org (Blizzard Ski), gelezen op 21 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skigeschiedenis #mittersill
+```
+
