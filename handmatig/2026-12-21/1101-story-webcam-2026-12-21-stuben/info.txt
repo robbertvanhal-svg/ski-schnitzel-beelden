@@ -1,0 +1,4 @@
+Soort: story
+Plaatsen: zo snel mogelijk
+Bestanden (in deze volgorde):
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/205ebb491f8126c60a11850358446f680c585833/webcam/webcam-2026-12-21-stuben.mp4
