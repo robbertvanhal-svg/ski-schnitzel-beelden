@@ -43,7 +43,18 @@ Bron: Open-Meteo, MET Norway (21 dec 2026).
 
 ---
 
-## 3. 11:05 · story (muziek zit al in het filmpje)
+## 3. zo snel mogelijk (klaargezet 11:04) · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-21.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1104-story-weerbericht-2026-12-21/01-weerbericht-2026-12-21.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 4. 11:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-21-23.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1105-story-pisteregel-2026-12-21-23/01-pisteregel-2026-12-21-23.mp4)
 - Tags: geen
@@ -52,7 +63,7 @@ Geen caption (story).
 
 ---
 
-## 4. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 5. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1630-story-apres-2026-12-21-sierra-madre-del-sur/01-apres-2026-12-21-sierra-madre-del-sur.mp4)
 - Tags: geen
@@ -61,7 +72,7 @@ Geen caption (story).
 
 ---
 
-## 5. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 6. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
 - Tags: geen
