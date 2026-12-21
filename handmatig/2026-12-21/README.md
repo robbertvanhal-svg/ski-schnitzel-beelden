@@ -14,7 +14,36 @@ Geen caption (story).
 
 ---
 
-## 2. 11:05 · story (muziek zit al in het filmpje)
+## 2. zo snel mogelijk (klaargezet 11:03) · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-21.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1103-reel-weerbericht-2026-12-21/01-weerbericht-2026-12-21.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, maandag 21 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 5 cm verse sneeuw, -7° op de berg, 2° in het dal
+🌨️ Sölden (@soelden.official): rond de 3 cm verse sneeuw, -11° op de berg, 1° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 1 cm verse sneeuw, -4° op de berg, 3° in het dal
+🌨️ Nassfeld (@nassfeld_presseggersee): rond de 3 cm verse sneeuw, -2° op de berg, 8° in het dal
+🌨️ Obertauern: rond de 3 cm verse sneeuw, -4° op de berg, -1° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 1 cm verse sneeuw, 0° op de berg, 3° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in St. Anton (5 cm) of 🅱 het mildere Ramsau (0° op de berg)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway (21 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 3. 11:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-21-23.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1105-story-pisteregel-2026-12-21-23/01-pisteregel-2026-12-21-23.mp4)
 - Tags: geen
@@ -23,7 +52,7 @@ Geen caption (story).
 
 ---
 
-## 3. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 4. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1630-story-apres-2026-12-21-sierra-madre-del-sur/01-apres-2026-12-21-sierra-madre-del-sur.mp4)
 - Tags: geen
@@ -32,7 +61,7 @@ Geen caption (story).
 
 ---
 
-## 4. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 5. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
 - Tags: geen
