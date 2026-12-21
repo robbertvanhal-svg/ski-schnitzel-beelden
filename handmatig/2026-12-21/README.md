@@ -197,3 +197,13 @@ Bron: blizzard-tecnica.com en tecnicagroup.com (officiële sites), aangevuld met
 #wintersport #skivakantie #oostenrijk #skigeschiedenis #mittersill
 ```
 
+---
+
+## 14. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-22-ma-21dec-merk-blizzard.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1805-story-story-22-ma-21dec-merk-blizzard/01-story-22-ma-21dec-merk-blizzard.mp4)
+- Tags: @blizzard_tecnica
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
