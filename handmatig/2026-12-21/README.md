@@ -80,7 +80,17 @@ Bron: serfaus-fiss-ladis.at (officiële site), gelezen op 21 dec 2026.
 
 ---
 
-## 6. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 6. 11:16 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-21-nog-4-serfaus-fiss-ladis.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1116-story-kerst-2026-12-21-nog-4-serfaus-fiss-ladis/01-kerst-2026-12-21-nog-4-serfaus-fiss-ladis.mp4)
+- Tags: @serfausfissladis
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 7. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1630-story-apres-2026-12-21-sierra-madre-del-sur/01-apres-2026-12-21-sierra-madre-del-sur.mp4)
 - Tags: geen
@@ -89,7 +99,7 @@ Geen caption (story).
 
 ---
 
-## 7. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 8. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
 - Tags: geen
