@@ -90,7 +90,28 @@ Geen caption (story).
 
 ---
 
-## 7. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-23-ma-21dec-wereldbeker-gosau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1200-reel-reel-23-ma-21dec-wereldbeker-gosau/01-reel-23-ma-21dec-wereldbeker-gosau.mp4)
+- Tags: @dachsteinwest
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Gosau in Dachstein West, Opper-Oostenrijk, krijgt volgende week voor het eerst de wereldbeker skiën (@dachsteinwest) 🎿 Maandag 28 december rijden de dames op de Hornspitz in Gosau de reuzenslalom, dinsdag 29 december de slalom. Op beide dagen begint de eerste run om 10 uur en de tweede om 13 uur, meldt Ski Austria. Het is de eerste keer dat de wereldbeker naar Dachstein West in het Salzkammergut komt. Het gebied neemt de plek over van Lienz, dat de technische damesraces om het jaar afwisselde met de Semmering. Volgens ORF is Dachstein West de 27e Oostenrijkse plek waar een alpine wereldbekerrace wordt gereden en komt de wereldbeker na zes jaar terug in Opper-Oostenrijk. De dames reden er volgens Ski Austria voor het laatst in 1992. Na de sneeuwcontrole is er groen licht voor de races, meldde ORF op 19 december.
+
+Jij: reuzenslalom 🅰 of slalom 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+wereldbeker skiën Gosau · Dachstein West · Salzkammergut · skiën Opper-Oostenrijk · wintersport Oostenrijk
+
+Bron: skiaustria.at (programma), dachstein.at en salzkammergut.at (officiële sites) en sport.orf.at (19 dec 2026), gelezen op 21 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #dachsteinwest
+```
+
+---
+
+## 8. 16:30 · story · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1630-story-apres-2026-12-21-sierra-madre-del-sur/01-apres-2026-12-21-sierra-madre-del-sur.mp4)
 - Tags: geen
@@ -99,7 +120,7 @@ Geen caption (story).
 
 ---
 
-## 8. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+## 9. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
 
 - Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
 - Tags: geen
