@@ -12,3 +12,20 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 Geen caption (story).
 
+---
+
+## 2. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Sierra Madre del Sur – Schürzenjäger)
+
+- Filmpje: [apres-2026-12-21-sierra-madre-del-sur-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-21/1632-reel-apres-2026-12-21-sierra-madre-del-sur-reel/01-apres-2026-12-21-sierra-madre-del-sur-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Sierra Madre del Sur van Schürzenjäger (1987) 🎶 Wist je dat? Origineel van Ronny uit 1970; de versie van de Zillertaler Schürzenjäger werd een grote hit. Live zingen ze het refrein soms minutenlang. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Sierra_Madre_(Lied)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
