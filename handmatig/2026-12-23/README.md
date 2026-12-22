@@ -20,3 +20,13 @@ Bron: soelden.com (officiële site), gelezen op 22 dec 2026.
 #kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
 ```
 
+---
+
+## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+
+- Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1005-story-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
+- Tags: @soelden.official
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
