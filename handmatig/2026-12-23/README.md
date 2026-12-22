@@ -53,7 +53,17 @@ Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
 
 ---
 
-## 4. 19:00 · reel (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1405-story-story-03-wo-23dec-skihotel-gradonna/01-story-03-wo-23dec-skihotel-gradonna.mp4)
+- Tags: @gradonna
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 5. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
