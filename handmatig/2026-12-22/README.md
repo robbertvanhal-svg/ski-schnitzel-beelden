@@ -152,7 +152,16 @@ Geen caption (story).
 
 ---
 
-## 11. 17:30 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · story · **MELDING: zelf muziek toevoegen** (Macarena – Los del Río)
+
+- Filmpje: [apres-2026-12-22-macarena.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1630-story-apres-2026-12-22-macarena/01-apres-2026-12-22-macarena.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 12. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1730-reel-reel-02-di-22dec-hotspot-froeoed/01-reel-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -173,7 +182,7 @@ Bron: frööd.at (officiële site van het restaurant), gelezen op 22 dec 2026.
 
 ---
 
-## 12. 17:35 · story (muziek zit al in het filmpje)
+## 13. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1735-story-story-02-di-22dec-hotspot-froeoed/01-story-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -183,7 +192,7 @@ Geen caption (story).
 
 ---
 
-## 13. 19:00 · reel (muziek zit al in het filmpje)
+## 14. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22dec-kapellenbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1900-reel-reel-22dec-kapellenbahn/01-reel-22dec-kapellenbahn.mp4)
 - Tags: @schmitten.at @zellamseekaprun
