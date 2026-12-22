@@ -74,13 +74,23 @@ def _meng(a, b, u):
     return a + (b - a) * u
 
 
-def op_moment(sleutels, t, overgang=.35):
+AANLOOP = .17         # seconden waarin hij eerst even de andere kant op beweegt
+
+
+def op_moment(sleutels, t, overgang=.35, aanloop=False):
     """sleutels: [[seconde, houding], ...]; elke houding wordt vlak voor haar tijdstip ingezet en veert dan in."""
     p = {**RUST, **houding(sleutels[0][1])}
     for s, h in sleutels[1:]:
+        q = {**RUST, **houding(h)}
+        if aanloop and t >= s - AANLOOP:           # aanloop: klein stukje tegen de beweging in en even inzakken
+            w = zacht((t - s + AANLOOP) / AANLOOP)
+            for k in ('L', 'R', 'romp', 'hoofd', 'draai', 'kantel'):
+                p[k] = _meng(p[k], q[k], -.13 * w)
+            p['rek'] = p['rek'] * (1 - .035 * w)
+            if s - .08 <= t < s + .08:
+                p['knip'] = 1                      # knipperen verbergt en versterkt de wissel
         if t < s:
             break
-        q = {**RUST, **houding(h)}
         u = terug((t - s) / overgang)
         n = {k: v for k, v in q.items() if k not in RUST}
         for k in RUST:
@@ -88,6 +98,12 @@ def op_moment(sleutels, t, overgang=.35):
         for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
             n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))
         p = n
+        if aanloop:                                # hoedveer en hoofd komen later en deinen na
+            d = t - s
+            p['veer'] = p['veer'] + 22 * math.exp(-4 * d) * math.sin(11 * d)
+            p['hoofd'] = _meng(p['hoofd'], (p['hoofd'][0], p['hoofd'][1] + 5, p['hoofd'][2]), math.exp(-5 * d) * math.sin(9 * d))
+            if d < .08:
+                p['knip'] = 1
     return p
 
 

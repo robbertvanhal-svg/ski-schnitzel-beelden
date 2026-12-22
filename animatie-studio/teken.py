@@ -174,6 +174,24 @@ def regels(t, font, sz, breed):
     return uit
 
 
+def ondertitel(fr, tekst, sz, y, breed):
+    """Ondertitel met een zachte donkere band erachter; y = onderkant van de laatste regel."""
+    H, W = fr.shape[:2]
+    R = regels(tekst, TEKST, sz, breed)
+    G = [letters(r, TEKST, sz, KLEUR['creme'], max(3, sz // 9), 3) for r in R]
+    stap = sz * 1.22
+    h, w = int(len(R) * stap + sz * .5), int(max(g.shape[1] for g in G) + sz * 1.1)
+    def band():
+        m = np.zeros((h + 2 * sz, w + 2 * sz), np.uint8)
+        cv2.rectangle(m, (sz, sz), (sz + w, sz + h), 150, -1)
+        m = cv2.GaussianBlur(m, (0, 0), sz * .3)
+        return np.dstack([(m * (c / 255.)).astype(np.uint8) for c in (34, 20, 30)] + [m])
+    b = onthoud(('band', h, w, sz), band)
+    plak(fr, b, W / 2, y - h / 2)
+    for i, g in enumerate(G):
+        plak(fr, g, W / 2, y - h + sz * .25 + (i + .5) * stap)
+
+
 def bord(kop, tekst, breed, stijl='papier'):
     """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. Geeft een laag terug."""
     def maak():
