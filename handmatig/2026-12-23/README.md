@@ -9,7 +9,7 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1000-reel-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
-- Let op: Onkel Wiener-film met kerstmuziek (Kerst in de Alpen) erin
+- Let op: Onkel Wiener-film in oude-tekenfilmstijl, met kerstmuziek (Kerst in de Alpen) erin
 
 Caption:
 
@@ -28,7 +28,7 @@ Bron: soelden.com (officiële site), gelezen op 22 dec 2026.
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1005-story-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
   (in de story: vermeldingssticker met deze @)
-- Let op: Onkel Wiener-film met kerstmuziek (Kerst in de Alpen) erin
+- Let op: Onkel Wiener-film in oude-tekenfilmstijl, met kerstmuziek (Kerst in de Alpen) erin
 
 Geen caption (story).
 
@@ -38,6 +38,7 @@ Geen caption (story).
 
 - Filmpje: [reel-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1400-reel-reel-03-wo-23dec-skihotel-gradonna/01-reel-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
+- Let op: Onkel Wiener-film in oude-tekenfilmstijl
 
 Caption:
 
@@ -60,6 +61,7 @@ Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
 - Filmpje: [story-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1405-story-story-03-wo-23dec-skihotel-gradonna/01-story-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
   (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-film in oude-tekenfilmstijl
 
 Geen caption (story).
 
@@ -69,6 +71,7 @@ Geen caption (story).
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
+- Let op: Onkel Wiener-film in oude-tekenfilmstijl
 
 Caption:
 
@@ -91,6 +94,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
   (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-film in oude-tekenfilmstijl
 
 Geen caption (story).
 
