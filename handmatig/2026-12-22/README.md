@@ -5,7 +5,16 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 1. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-22-25.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/0915-story-pisteregel-2026-12-22-25/01-pisteregel-2026-12-22-25.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1000-reel-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
 - Tags: @hintertuxergletscher
@@ -22,7 +31,7 @@ Bron: hintertuxergletscher.at (officiële site), gelezen op 21 dec 2026.
 
 ---
 
-## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1005-story-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
 - Tags: @hintertuxergletscher
@@ -32,7 +41,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1400-reel-reel-01-di-22dec-skihotel-jaegeralpe/01-reel-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -53,7 +62,7 @@ Bron: jaegeralpe.at (officiële site van het hotel), gelezen op 21 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1405-story-story-01-di-22dec-skihotel-jaegeralpe/01-story-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
