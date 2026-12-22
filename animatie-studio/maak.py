@@ -78,6 +78,7 @@ def onkel_houding(spec, laag, t, film):
         p = {**Hd.RUST, **Hd.houding(h)}
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0))
+    p = Hd.veilige_armen(Hd.wuif(p, t))      # nooit een gestrekte arm omhoog/opzij, ook niet in een overgang
     for z in stemmen(spec, laag):
         M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand']))
         i = int((t - z['van']) * FPS) + 1
