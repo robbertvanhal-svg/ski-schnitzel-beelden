@@ -250,7 +250,10 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     if lichtspec(spec):
         if laag.get('schaduw', True) and y < H * 1.3:
             slagschaduw(fr, l, info['voet'], x, y, z, spec, W, H)
-        l = belicht(l, info['voet'], x, y, spec, t, W, H)
+        sleutel = (o['uit'], spec.get('_shot'), int(t * TEKENINGEN + 1e-6))      # het licht verandert per tekening, niet per beeld
+        if T._cache.get('belicht', (None,))[0] != sleutel:
+            T._cache['belicht'] = (sleutel, belicht(l, info['voet'], x, y, spec, t, W, H))
+        l = T._cache['belicht'][1]
     lucht = min(1, max(0, info['sprong']))
     if laag.get('schaduw', True):
         T.schaduw(fr, x, y + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
