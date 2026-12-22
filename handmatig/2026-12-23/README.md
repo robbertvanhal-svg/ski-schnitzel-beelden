@@ -82,3 +82,13 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 #wintersport #skivakantie #oostenrijk #skireis #wintersportreis
 ```
 
+---
+
+## 6. 19:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
+- Tags: @landalnl
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
