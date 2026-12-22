@@ -91,14 +91,14 @@ def op_moment(sleutels, t, overgang=.35):
     return p
 
 
-def leven(p, t, tempo=1.0):
-    """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde)."""
-    p, b = dict(p), t * tempo
-    p['rek'] *= 1 - .014 * (math.cos(2 * math.pi * b) + .3)
-    p['veer'] += 4 * math.sin(2 * math.pi * b - 1)
+def leven(p, t, tempo=1.0, kracht=1.0):
+    """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde, kracht = hoe sterk hij veert)."""
+    p, b, k = dict(p), t * tempo, kracht
+    p['rek'] *= 1 - .014 * k * (math.cos(2 * math.pi * b) + .3)
+    p['veer'] += 4 * k * math.sin(2 * math.pi * b - 1)
     r, h = p['romp'], p['hoofd']
-    p['romp'] = (r[0], r[1] + 1.4 * math.sin(math.pi * b), r[2])
-    p['hoofd'] = (h[0], h[1] - 2 * math.sin(math.pi * b - .4), h[2])
+    p['romp'] = (r[0], r[1] + 1.4 * k * math.sin(math.pi * b), r[2])
+    p['hoofd'] = (h[0], h[1] - 2 * k * math.sin(math.pi * b - .4), h[2])
     if t % 2.7 > 2.55:
         p['knip'] = 1
     return p

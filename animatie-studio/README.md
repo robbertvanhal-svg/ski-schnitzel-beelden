@@ -57,7 +57,11 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 | `ondertitel` | `tekst`, `y` |
 | `foto` | `bestand` (pad vanaf het json-bestand), `breedte`, `hoogte`, `draai` |
 | `ding` | `naam`, `breedte`, `draai` |
-| `lichtjes` | kerstlichtjes en ster in een driehoek: `x` (midden), `y` (top), `onder`, `breedte`, `aantal`, `ster` |
+| `lichtjes` | kerstlichtjes en ster in een driehoek: `x` (midden), `y` (top), `onder`, `breedte`, `aantal`, `ster`; met `ballen`, `slinger` (aantal bogen) en `fonkel` (sterretjes) een volle kerstboom |
+| `pakjes` | kerstpakjes met lint: `x`, `y` (midden onderkant), `breedte` |
+| `raam` | raam in de muur met nachtlucht en vallende sneeuw: `x`, `y` (midden), `breedte`, `hoogte` |
+| `vuurgloed` | flakkerende oranje gloed, bv. bij de kachel: `x`, `y`, `straal`, `sterkte` |
+| `lantaarn` | warme lantaarngloed (ook in een nachtshot): `x`, `y`, `straal`, `sterkte` |
 | `zon`, `wolk`, `wimpels`, `sneeuw`, `schaduw` | `x`, `y`, `straal`, `grootte`, `aantal`, `breedte` |
 
 Een houding is een naam, of een naam met eigen aanpassingen: `{"basis": "zwaai", "mond": [0, 1, 0], "draai": 20}`.
@@ -70,7 +74,11 @@ Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staa
 - Getallen mogen verlopen: `"x": [[0, 0.5], [2, 0.36]]`.
 - Houdingen ook: `"houding": [[0, "sta"], [1.5, "zwaai"]]`.
 - `"stem": {"bestand": "zin.wav", "van": 1.0}` bij Onkel speelt de zin af en laat zijn mond meebewegen op het volume.
-- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe.
+- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit.
+- `"stijl": "jaren50"` (optioneel): sfeer van een oude kersttekenfilm. Verzadigder, warmer decor met gloed rond lichtbronnen, decor en voorgrond bewegen apart (multiplane) met een trage camerabeweging, sterker meeveren van Onkel, lichte flikkering, donkere hoeken en een fijn raster. Onkel zelf wordt niet anders getekend. Borden, tekst en ondertitels liggen vast op het beeld.
+- `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
+- `"voorshots": [{"achtergrond": {...}, "duur": 3.4, "nacht": {"ramen_vanaf": .5}, "overvloei": .8, "lagen": [...]}]` (optioneel): korte shots vóór de hoofdscène, bv. de hut buiten in de blauwe nacht (`nacht`: alles koud blauw, warme ramen blijven geel en hun licht valt op de sneeuw). Ze vloeien over in de hoofdscène.
+- Met titel of voorshots blijven alle tijden in de hoofdscène gelijk; de stemmen schuiven mee. `geluid` begint bij de titel, dus maak de muziek `duur` + titel + voorshots lang.
 
 Stemmen en muziek zitten niet in deze map. Voor filmpjes gelden de afspraken uit `../CLAUDE.md`: Onkel spreekt
 Oostenrijks Duits met Nederlandse ondertitels, en elk filmpje eindigt op "Tschüss!".

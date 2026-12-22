@@ -77,7 +77,7 @@ def onkel_houding(spec, laag, t, film):
     else:
         p = {**Hd.RUST, **Hd.houding(h)}
     if film and laag.get('leven', True):
-        p = Hd.leven(p, t, laag.get('tempo', 1.0))
+        p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0))
     for z in stemmen(spec, laag):
         M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand']))
         i = int((t - z['van']) * FPS) + 1
@@ -146,8 +146,85 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
 LICHTKLEUR = [(60, 60, 235), (60, 215, 255), (90, 200, 90), (235, 160, 70), (200, 120, 235)]   # BGR
 
 
-def lichtjes(fr, x, top, onder, halve_breedte, aantal, t, ster):
+BALKLEUR = [(40, 40, 205), (40, 175, 235), (190, 90, 40), (60, 150, 60), (150, 60, 170)]   # BGR
+
+
+def boomversiering(fr, x, top, onder, hb, t, ballen, slinger, fonkel):
+    """Gouden slingers, grote glanzende ballen en fonkelende sterretjes in een driehoek."""
+    rng = np.random.default_rng(21)
+    dik = max(3, int(hb * .035))
+    for k in range(slinger):                       # slingers hangen in bogen van links naar rechts
+        v0 = .25 + k * .62 / max(1, slinger)
+        pts = []
+        for i in range(25):
+            u = i / 24
+            v = v0 + .07 * u + .05 * math.sin(u * math.pi)
+            yy = top + v * (onder - top)
+            pts.append((x + (u * 2 - 1) * hb * v * .9, yy))
+        pts = np.array(pts, np.int32)
+        cv2.polylines(fr, [pts], False, T.INKT, dik + 4, cv2.LINE_AA)
+        cv2.polylines(fr, [pts], False, (70, 200, 245), dik, cv2.LINE_AA)
+    r = max(6, int(hb * .085))
+    for i in range(ballen):
+        v = .2 + .72 * (i + .5) / ballen
+        xx = x + (rng.random() * 1.6 - .8) * hb * v * .8
+        yy = top + v * (onder - top) + rng.normal() * r * .4
+        kl = BALKLEUR[i % len(BALKLEUR)]
+        cv2.line(fr, (int(xx), int(yy - r * 1.6)), (int(xx), int(yy - r)), T.INKT, max(1, r // 6), cv2.LINE_AA)
+        cv2.circle(fr, (int(xx), int(yy)), r, kl, -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(xx - r * .35), int(yy - r * .35)), max(2, r // 3), (235, 245, 255), -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(xx), int(yy)), r, T.INKT, max(2, r // 5), cv2.LINE_AA)
+    for i in range(fonkel):                        # sterretjes die aan en uit fonkelen
+        v = .1 + .85 * rng.random()
+        xx = x + (rng.random() * 2 - 1) * hb * v * .85
+        yy = top + v * (onder - top)
+        a = max(0., math.sin(t * 2.4 + i * 2.1)) ** 3
+        if a < .05:
+            continue
+        L = r * (.6 + 1.4 * a)
+        for dx_, dy_ in ((1, 0), (0, 1), (.6, .6), (.6, -.6)):
+            f = .55 if dx_ and dy_ else 1
+            cv2.line(fr, (int(xx - dx_ * L * f), int(yy - dy_ * L * f)), (int(xx + dx_ * L * f), int(yy + dy_ * L * f)),
+                     (200, 250, 255), max(1, r // 5), cv2.LINE_AA)
+        cv2.circle(fr, (int(xx), int(yy)), max(2, r // 3), (240, 255, 255), -1, cv2.LINE_AA)
+
+
+def pakjes(fr, x, y, breedte):
+    """Kerstpakjes met lint onder de boom; x, y = midden onderkant."""
+    rng = np.random.default_rng(5)
+    kleur = [(40, 50, 200), (60, 140, 60), (170, 90, 40), (60, 180, 230)]
+    lint = [(70, 200, 245), (230, 240, 250), (40, 40, 190), (60, 120, 60)]
+    plek = x - breedte / 2
+    for i in range(4):
+        w = breedte * (.2 + .1 * rng.random())
+        h = w * (.6 + .5 * rng.random())
+        x0, y0 = int(plek), int(y - h)
+        cv2.rectangle(fr, (x0, y0), (int(x0 + w), int(y)), kleur[i], -1, cv2.LINE_AA)
+        cv2.rectangle(fr, (int(x0 + w * .42), y0), (int(x0 + w * .58), int(y)), lint[i], -1, cv2.LINE_AA)
+        cv2.rectangle(fr, (x0, int(y0 + h * .4)), (int(x0 + w), int(y0 + h * .52)), lint[i], -1, cv2.LINE_AA)
+        for k in (-1, 1):
+            cv2.ellipse(fr, (int(x0 + w / 2 + k * w * .13), y0 - int(w * .06)), (int(w * .14), int(w * .08)), k * 20, 0, 360, lint[i], -1, cv2.LINE_AA)
+            cv2.ellipse(fr, (int(x0 + w / 2 + k * w * .13), y0 - int(w * .06)), (int(w * .14), int(w * .08)), k * 20, 0, 360, T.INKT, 3, cv2.LINE_AA)
+        cv2.rectangle(fr, (x0, y0), (int(x0 + w), int(y)), T.INKT, max(3, int(w * .03)), cv2.LINE_AA)
+        plek += w * (.85 + .2 * rng.random())
+
+
+def gloedvlek(fr, x, y, straal, kleur, sterkte):
+    """Zachte gloed die je bij het beeld optelt (vuur, lantaarn)."""
+    H, W = fr.shape[:2]
+    r = int(straal)
+    x0, y0, x1, y1 = max(0, int(x - 3 * r)), max(0, int(y - 3 * r)), min(W, int(x + 3 * r)), min(H, int(y + 3 * r))
+    if x1 <= x0 or y1 <= y0:
+        return
+    yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32)
+    g = np.exp(-((xx - x) ** 2 + (yy - y) ** 2) / (2 * r * r))[..., None] * np.array(kleur, np.float32) * sterkte
+    fr[y0:y1, x0:x1] = np.clip(fr[y0:y1, x0:x1].astype(np.float32) + g, 0, 255).astype(np.uint8)
+
+
+def lichtjes(fr, x, top, onder, halve_breedte, aantal, t, ster, ballen=0, slinger=0, fonkel=0):
     """Twinkelende lampjes binnen een driehoek (top -> onderrand), vaste plekken, en een gele ster op de top."""
+    if ballen or slinger or fonkel:
+        boomversiering(fr, x, top, onder, halve_breedte, t, ballen, slinger, 0)
     rng = np.random.default_rng(7)
     glow = np.zeros_like(fr)
     r = max(4, int(halve_breedte * .07))
@@ -169,6 +246,8 @@ def lichtjes(fr, x, top, onder, halve_breedte, aantal, t, ster):
         p = np.array(p, np.int32)
         cv2.fillPoly(fr, [p], (60, 210, 255), cv2.LINE_AA)
         cv2.polylines(fr, [p], True, T.INKT, max(2, int(R * .08)), cv2.LINE_AA)
+    if fonkel:
+        boomversiering(fr, x, top, onder, halve_breedte, t, 0, 0, fonkel)
 
 
 def teken_laag(fr, spec, l, t, film, kwaliteit):
@@ -225,10 +304,208 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         T.sneeuw(fr, t, l.get('aantal', 200))
     elif s == 'schaduw':
         T.schaduw(fr, x, y, l.get('breedte', .3) * W / 2)
+    elif s == 'raam':             # raam met nachtlucht en vallende sneeuw: x, y (midden), breedte, hoogte
+        raam(fr, x, y, l.get('breedte', .18) * W, l.get('hoogte', .16) * H, t)
     elif s == 'lichtjes':          # kerstlichtjes + ster in een driehoek (bv. over een denneboom): x = midden, y = top
-        lichtjes(fr, x, y, l.get('onder', .9) * H, l.get('breedte', .3) * W / 2, l.get('aantal', 24), t, l.get('ster', True))
+        lichtjes(fr, x, y, l.get('onder', .9) * H, l.get('breedte', .3) * W / 2, l.get('aantal', 24), t, l.get('ster', True),
+                 l.get('ballen', 0), l.get('slinger', 0), l.get('fonkel', 0))
+    elif s == 'pakjes':           # kerstpakjes: x, y = midden onderkant, breedte
+        pakjes(fr, x, y, l.get('breedte', .25) * W)
+    elif s == 'vuurgloed':        # flakkerende oranje gloed (bv. bij de kachel): x, y, straal
+        f = .75 + .15 * math.sin(t * 9.3) + .1 * math.sin(t * 23.7 + 1)
+        gloedvlek(fr, x, y, l.get('straal', .08) * W, (40, 120, 255), l.get('sterkte', .55) * f)
+    elif s == 'lantaarn':         # warme lantaarngloed: x, y, straal
+        gloedvlek(fr, x, y, l.get('straal', .05) * W, (80, 190, 255), l.get('sterkte', .8) * (.95 + .05 * math.sin(t * 5)))
+        cv2.circle(fr, (int(x), int(y)), max(3, int(l.get('straal', .05) * W * .18)), (200, 245, 255), -1, cv2.LINE_AA)
     else:
         raise SystemExit(f"Onbekende soort laag '{s}'")
+
+
+# ---------- stijl "jaren50": oude kersttekenfilm. Onkel zelf wordt niet anders getekend.
+SCHERM = ('ondertitel', 'bord', 'tekst')          # liggen op het filmbeeld, bewegen niet mee met de camera
+
+
+def raam(fr, x, y, w, h, t):
+    """Raam in de muur: nachtlucht, vallende sneeuw, houten kozijn met kruis en sneeuw op de vensterbank."""
+    x0, y0, w, h = int(x - w / 2), int(y - h / 2), int(w), int(h)
+    rng = np.random.default_rng(11)
+    lucht = np.zeros((h, w, 3), np.float32)
+    v = np.linspace(0, 1, h, dtype=np.float32)[:, None, None]
+    lucht[:] = np.array((70, 38, 22), np.float32) * (1 - v) + np.array((150, 110, 78), np.float32) * v
+    lucht = lucht.astype(np.uint8)
+    cv2.circle(lucht, (int(w * .72), int(h * .24)), max(3, w // 11), (205, 240, 250), -1, cv2.LINE_AA)
+    for i in range(90):                            # sneeuw achter het glas, drie dieptes
+        z = rng.random()
+        X = (rng.random() + .04 * math.sin(t * 1.3 + i) + t * .02 * z) % 1 * w
+        Y = (rng.random() + t * (.10 + .22 * z)) % 1 * h
+        cv2.circle(lucht, (int(X), int(Y)), max(1, int((1 + 3 * z ** 2) * w / 220)), (240, 248, 252), -1, cv2.LINE_AA)
+    sub = fr[y0:y0 + h, x0:x0 + w]
+    sub[:] = lucht[:sub.shape[0], :sub.shape[1]]
+    b = max(6, w // 14)
+    hout, donker = (40, 90, 150), (26, 58, 104)
+    cv2.rectangle(fr, (x0, y0), (x0 + w, y0 + h), hout, b, cv2.LINE_AA)
+    cv2.line(fr, (x0 + w // 2, y0), (x0 + w // 2, y0 + h), hout, b // 2 + 2, cv2.LINE_AA)
+    cv2.line(fr, (x0, y0 + h // 2), (x0 + w, y0 + h // 2), hout, b // 2 + 2, cv2.LINE_AA)
+    for r in ((x0 - b // 2, y0 - b // 2, x0 + w + b // 2, y0 + h + b // 2), (x0 + b // 2, y0 + b // 2, x0 + w - b // 2, y0 + h - b // 2)):
+        cv2.rectangle(fr, r[:2], r[2:], T.INKT, max(2, b // 4), cv2.LINE_AA)
+    bank = (x0 - b, y0 + h + b // 2 - 2, x0 + w + b, y0 + h + b * 2)
+    cv2.rectangle(fr, bank[:2], bank[2:], donker, -1, cv2.LINE_AA)
+    cv2.ellipse(fr, (x0 + w // 2, bank[1]), (w // 2 + b // 2, b), 0, 180, 360, (245, 250, 252), -1, cv2.LINE_AA)
+    cv2.rectangle(fr, bank[:2], bank[2:], T.INKT, max(2, b // 4), cv2.LINE_AA)
+
+
+def kamera(t, duur):
+    """Trage camerabeweging: (dx, dy) in beeldpunten en zoom."""
+    return (16 * math.sin(2 * math.pi * t / 11), 7 * math.sin(2 * math.pi * t / 15 + 1), 1.04 + .035 * Hd.zacht(t / max(duur, 1)))
+
+
+def technicolor(fr):
+    """Verzadigder, warmer decor en de gloed van lichtbronnen (vuur, lampjes, lamp)."""
+    hsv = cv2.cvtColor(fr, cv2.COLOR_BGR2HSV)
+    hsv[..., 1] = np.clip(hsv[..., 1].astype(np.uint16) * 125 // 100, 0, 255).astype(np.uint8)
+    fr = cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR)
+    H, W = fr.shape[:2]
+    k = cv2.resize(fr, (W // 4, H // 4), interpolation=cv2.INTER_AREA).astype(np.float32)
+    helder = np.clip((k.max(axis=2, keepdims=True) - 200) / 55, 0, 1) * k
+    gloed = cv2.resize(cv2.GaussianBlur(helder, (0, 0), 9), (W, H)) * np.array((.55, .8, 1.05), np.float32) * .7
+    return fr, gloed
+
+
+def nacht(fr, ramen_vanaf=.45):
+    """Blauwe nacht: alles koud blauw-paars, behalve warme heldere ramen (onder ramen_vanaf); hun licht valt op de sneeuw."""
+    f = fr.astype(np.float32) / 255
+    B, G, R = f[..., 0], f[..., 1], f[..., 2]
+    lum = .3 * R + .59 * G + .11 * B
+    raam = np.clip((lum - .62) / .15, 0, 1) * np.clip((R - B - .12) / .12, 0, 1)
+    raam[:int(ramen_vanaf * fr.shape[0])] = 0           # geen gele avondlucht
+    blauw = (lum[..., None] ** 1.15) * np.array((1.0, .62, .5), np.float32) * 1.05 + np.array((.06, .02, .03), np.float32)
+    uit = blauw * (1 - raam[..., None]) + f * np.array((.75, 1.0, 1.1), np.float32) * raam[..., None]
+    H, W = fr.shape[:2]
+    k = cv2.resize(raam, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    spil = cv2.resize(cv2.GaussianBlur(k, (0, 0), 7), (W, H))[..., None] * np.array((.25, .62, .95), np.float32) * .55
+    return np.clip((uit + spil) * 255, 0, 255).astype(np.uint8)
+
+
+def hoeken_en_raster(fr):
+    """Donkere hoeken en een heel fijn raster, zoals een oude afdruk."""
+    H, W = fr.shape[:2]
+    def maak():
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        v = np.clip(np.hypot((xx / W - .5) * 1.1, (yy / H - .5) * .9) - .28, 0, 1)
+        m = 1 - .9 * v ** 1.4
+        m *= 1 - .035 * (((xx.astype(np.int32) + yy.astype(np.int32)) % 3) == 0)
+        return m[..., None].astype(np.float32)
+    return (fr * T.onthoud(('j50hoeken', W, H), maak)).astype(np.uint8)
+
+
+def schuif(fr, dx, dy, z=1.):
+    H, W = fr.shape[:2]
+    M = np.array([[z, 0, W / 2 * (1 - z) + dx], [0, z, H / 2 * (1 - z) + dy]])
+    return cv2.warpAffine(fr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+
+
+def beeld_jaren50(fr, spec, t, film, kwaliteit):
+    lagen = spec.get('lagen', [])
+    ACHTER, LICHT = ('raam', 'vuurgloed'), ('lantaarn', 'sneeuw')
+    for l in lagen:                                # achterste vlak: decor + ramen + vuurgloed
+        if l['soort'] in ACHTER:
+            teken_laag(fr, spec, l, t, film, kwaliteit)
+    dx, dy, z = kamera(t, spec.get('duur', 10))
+    fr = schuif(fr, -.55 * dx, -.55 * dy, 1.0)    # het decor beweegt minder dan de voorgrond (multiplane)
+    gloed = None
+    for l in lagen:
+        if l['soort'] in SCHERM or l['soort'] in ACHTER or (spec.get('nacht') and l['soort'] in LICHT):
+            continue
+        if l['soort'] == 'onkel' and gloed is None:
+            fr, gloed = technicolor(fr)            # kleuren van het decor, Onkel zelf blijft zoals hij is
+        teken_laag(fr, spec, l, t, film, kwaliteit)
+    if spec.get('nacht'):                          # buitenshot in de blauwe nacht; lantaarn en sneeuw daarna
+        n_ = spec['nacht']
+        fr = nacht(fr, n_.get('ramen_vanaf', .45) if isinstance(n_, dict) else .45)
+        for l in lagen:
+            if l['soort'] in LICHT:
+                teken_laag(fr, spec, l, t, film, kwaliteit)
+    if gloed is None:
+        fr, gloed = technicolor(fr)
+    g = np.random.default_rng(int(t * FPS + 1e-6) + 313)
+    flikker = 1 + (.022 * g.normal() if film else 0)
+    fr = np.clip((fr.astype(np.float32) + gloed) * flikker, 0, 255).astype(np.uint8)
+    fr = hoeken_en_raster(schuif(fr, dx, dy, z))
+    for l in lagen:
+        if l['soort'] in SCHERM:
+            teken_laag(fr, spec, l, t, film, kwaliteit)
+    return fr
+
+
+def titelkaart(spec, t):
+    """Openingstitel in oude letters op een donkerrood doek met gouden rand en vallende sneeuw."""
+    W, H = spec['_maat']
+    c = spec['titel']
+    def doek():
+        y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.hypot((x - W / 2) / W, (y - H * .45) / H)
+        b = np.clip(1.15 - 1.3 * r, .25, 1)[..., None]
+        f = (np.array((30, 24, 120), np.float32) * b).astype(np.uint8)
+        for i, d in enumerate((.05, .065)):
+            cv2.rectangle(f, (int(W * d), int(H * d * .75)), (int(W * (1 - d)), int(H * (1 - d * .75))), (60, 170, 225), 9 - 4 * i, cv2.LINE_AA)
+        return f
+    fr = T.onthoud(('titeldoek', W, H), doek).copy()
+    T.sneeuw(fr, t, 90)
+    regels = c.get('regels', [['De Ski-Schnitzel', .13, 'gotisch'], ['presenteert', .06, 'gewoon']])
+    tot = sum(r[1] for r in regels) * W * 1.5
+    y = H * .44 - tot / 2
+    for tekst, grootte, letter in regels:
+        sz = int(grootte * W)
+        f = dict(slab=T.SLAB, gotisch=T.GOTISCH, gewoon=T.TEKST)[letter]
+        u = Hd.terug(t / .5)
+        g = T.letters(tekst, f, sz, T.KLEUR['creme'] if letter != 'gotisch' else (250, 214, 120), max(3, sz // 10), max(3, sz // 8))
+        y += sz * .75
+        T.plak(fr, g, W / 2, y, min(1., .9 * W / g.shape[1]) * max(.02, u))
+        y += sz * .75
+    return fr
+
+
+def voorduur(spec):
+    """Seconden vóór de hoofdscène: openingstitel + voorshots."""
+    return (spec['titel'].get('duur', 2.4) if spec.get('titel') else 0) + sum(v['duur'] for v in spec.get('voorshots', []))
+
+
+def voorshot_spec(spec, v):
+    return {**{k: w for k, w in spec.items() if k not in ('titel', 'voorshots', 'geluid')}, **v}
+
+
+def eerste_beeld(spec, t, film, kwaliteit):
+    """Na de titel: eerst de voorshots (met overvloei naar het volgende), dan de hoofdscène."""
+    for i, v in enumerate(spec.get('voorshots', [])):
+        if t < v['duur']:
+            fr = beeld(voorshot_spec(spec, v), t, film, kwaliteit)
+            ov = v.get('overvloei', .7)
+            if t > v['duur'] - ov:
+                volgende = spec['voorshots'][i + 1:]
+                nb = beeld(voorshot_spec(spec, volgende[0]), 0, film, kwaliteit) if volgende else beeld(spec, 0, film, kwaliteit)
+                u = Hd.zacht((t - (v['duur'] - ov)) / ov)
+                fr = cv2.addWeighted(fr, 1 - u, nb, u, 0)
+            return fr
+        t -= v['duur']
+    return beeld(spec, t, film, kwaliteit)
+
+
+def met_titel(spec, t, film, kwaliteit):
+    """Beeld op tijd t van de hele film, inclusief openingstitel en iris naar de eerste scène."""
+    td = spec['titel'].get('duur', 2.4) if spec.get('titel') else 0
+    if t >= td:
+        return eerste_beeld(spec, t - td, film, kwaliteit)
+    fr = titelkaart(spec, t)
+    iris = .6
+    if t > td - iris:                              # iris gaat open naar de eerste scène
+        W, H = spec['_maat']
+        u = Hd.zacht((t - (td - iris)) / iris)
+        m = np.zeros((H, W), np.uint8)
+        cv2.circle(m, (W // 2, int(H * .45)), int(u * math.hypot(W, H) * .62), 255, -1, cv2.LINE_AA)
+        a = (m.astype(np.float32) / 255)[..., None]
+        fr = (eerste_beeld(spec, 0, film, kwaliteit) * a + fr * (1 - a)).astype(np.uint8)
+        return fr
+    return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film)
 
 
 def beeld(spec, t, film, kwaliteit):
@@ -240,8 +517,11 @@ def beeld(spec, t, film, kwaliteit):
     else:
         naam = a['naam'] if os.path.exists(os.path.join(T.BEELDEN, 'achtergronden', a['naam'] + '.jpg')) else pad_van(spec, a['naam'])
         fr = T.achtergrond(W, H, naam, nu(a.get('zoom', 1.), t), nu(a.get('x', .5), t), nu(a.get('y', .5), t), a.get('wazig', 0))
-    for l in spec.get('lagen', []):
-        teken_laag(fr, spec, l, t, film, kwaliteit)
+    if spec.get('stijl') == 'jaren50':
+        fr = beeld_jaren50(fr, spec, t, film, kwaliteit)
+    else:
+        for l in spec.get('lagen', []):
+            teken_laag(fr, spec, l, t, film, kwaliteit)
     if spec.get('oude_film', True):
         fr = T.oude_film(fr, int(t * FPS + 1e-6), krassen=film)
     return fr
@@ -270,12 +550,13 @@ def maak_beeld(spec, uit, moment, kwaliteit, werkers):
 def maak_film(spec, uit, kwaliteit, werkers):
     if 'duur' not in spec:
         raise SystemExit("Voor een filmpje moet 'duur' (seconden) in het json-bestand staan.")
-    n, (W, H) = int(round(spec['duur'] * FPS)), spec['_maat']
+    td = voorduur(spec)                     # openingstitel en voorshots schuiven alles op
+    n, (W, H) = int(round((spec['duur'] + td) * FPS)), spec['_maat']
     zin = lambda l, t: l.get('van', 0) <= t and (l.get('tot') is None or t < l['tot'])
     onkels = [l for l in spec.get('lagen', []) if l['soort'] == 'onkel']
-    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n) if zin(l, i / FPS)], werkers)
-    geluid = [z for l in onkels for z in stemmen(spec, l)]
-    geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]
+    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS)], werkers)
+    geluid = [{**z, 'van': z['van'] + td} for l in onkels for z in stemmen(spec, l)]   # stemmen na de titel
+    geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]   # alleen stemmen schuiven; muziek ('geluid') loopt vanaf de titel
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
     if geluid:
         # Eerst het geluid apart mengen tot één wav van precies de filmduur. Alle stemmen als losse ingangen naast de
@@ -284,7 +565,8 @@ def maak_film(spec, uit, kwaliteit, werkers):
         A = ['ffmpeg', '-v', 'error', '-y']
         for g in geluid:
             A += ['-i', g['bestand']]
-        F = [f"[{i}:a]aresample=48000,adelay={int(g['van'] * 1000)}:all=1,volume={g.get('volume', 1)}[a{i}]" for i, g in enumerate(geluid)]
+        uit_ = lambda g: f",afade=t=out:st={n / FPS - g['uitvloeien']:.2f}:d={g['uitvloeien']}" if g.get('uitvloeien') else ''   # muziek vloeit uit
+        F = [f"[{i}:a]aresample=48000,adelay={int(g['van'] * 1000)}:all=1,volume={g.get('volume', 1)}{uit_(g)}[a{i}]" for i, g in enumerate(geluid)]
         F.append(''.join(f'[a{i}]' for i in range(len(geluid))) + f'amix={len(geluid)}:normalize=0,alimiter=limit=0.89,apad[a]')
         subprocess.run(A + ['-filter_complex', ';'.join(F), '-map', '[a]', '-t', f'{n / FPS:.3f}', '-ac', '2', mix], check=True)
         cmd += ['-i', mix, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '192k']
@@ -293,7 +575,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
-        p.stdin.write(beeld(spec, i / FPS, True, kwaliteit).tobytes())
+        p.stdin.write(met_titel(spec, i / FPS, True, kwaliteit).tobytes())
         if i % 48 == 0:
             print(f'montage {i}/{n}', flush=True)
     p.stdin.close()
