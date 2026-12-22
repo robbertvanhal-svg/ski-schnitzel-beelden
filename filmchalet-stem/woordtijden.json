@@ -1,0 +1,448 @@
+{
+ "01.mp3": {
+  "tekst": "Servus! Kommt's rein, ich zeig euch unser Filmchalet!",
+  "duur": 3.891,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.529,
+    "woord": "Servus"
+   },
+   {
+    "start": 1.356,
+    "duur": 0.288,
+    "woord": "Kommt's"
+   },
+   {
+    "start": 1.669,
+    "duur": 0.337,
+    "woord": "rein"
+   },
+   {
+    "start": 2.149,
+    "duur": 0.12,
+    "woord": "ich"
+   },
+   {
+    "start": 2.318,
+    "duur": 0.24,
+    "woord": "zeig"
+   },
+   {
+    "start": 2.582,
+    "duur": 0.264,
+    "woord": "euch"
+   },
+   {
+    "start": 2.858,
+    "duur": 0.24,
+    "woord": "unser"
+   },
+   {
+    "start": 3.135,
+    "duur": 0.601,
+    "woord": "Filmchalet"
+   }
+  ]
+ },
+ "02.mp3": {
+  "tekst": "Ganz oben sucht die Resi die besten Neuigkeiten.",
+  "duur": 2.54,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.216,
+    "woord": "Ganz"
+   },
+   {
+    "start": 0.244,
+    "duur": 0.24,
+    "woord": "oben"
+   },
+   {
+    "start": 0.508,
+    "duur": 0.264,
+    "woord": "sucht"
+   },
+   {
+    "start": 0.773,
+    "duur": 0.084,
+    "woord": "die"
+   },
+   {
+    "start": 0.881,
+    "duur": 0.325,
+    "woord": "Resi"
+   },
+   {
+    "start": 1.253,
+    "duur": 0.12,
+    "woord": "die"
+   },
+   {
+    "start": 1.386,
+    "duur": 0.3,
+    "woord": "besten"
+   },
+   {
+    "start": 1.734,
+    "duur": 0.697,
+    "woord": "Neuigkeiten"
+   }
+  ]
+ },
+ "03.mp3": {
+  "tekst": "Der Poldi schreibt auf, was ich sagen soll.",
+  "duur": 2.207,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.12,
+    "woord": "Der"
+   },
+   {
+    "start": 0.128,
+    "duur": 0.264,
+    "woord": "Poldi"
+   },
+   {
+    "start": 0.428,
+    "duur": 0.349,
+    "woord": "schreibt"
+   },
+   {
+    "start": 0.813,
+    "duur": 0.3,
+    "woord": "auf"
+   },
+   {
+    "start": 1.209,
+    "duur": 0.18,
+    "woord": "was"
+   },
+   {
+    "start": 1.39,
+    "duur": 0.096,
+    "woord": "ich"
+   },
+   {
+    "start": 1.498,
+    "duur": 0.252,
+    "woord": "sagen"
+   },
+   {
+    "start": 1.81,
+    "duur": 0.24,
+    "woord": "soll"
+   }
+  ]
+ },
+ "04.mp3": {
+  "tekst": "Die Fanny misst Schnee, Sonne und Kälte.",
+  "duur": 2.13,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.108,
+    "woord": "Die"
+   },
+   {
+    "start": 0.043,
+    "duur": 0.264,
+    "woord": "Fanny"
+   },
+   {
+    "start": 0.343,
+    "duur": 0.204,
+    "woord": "misst"
+   },
+   {
+    "start": 0.56,
+    "duur": 0.349,
+    "woord": "Schnee"
+   },
+   {
+    "start": 1.077,
+    "duur": 0.3,
+    "woord": "Sonne"
+   },
+   {
+    "start": 1.389,
+    "duur": 0.144,
+    "woord": "und"
+   },
+   {
+    "start": 1.593,
+    "duur": 0.397,
+    "woord": "Kälte"
+   }
+  ]
+ },
+ "05.mp3": {
+  "tekst": "Und da steh ich, direkt vorm Mikrofon!",
+  "duur": 2.242,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.168,
+    "woord": "Und"
+   },
+   {
+    "start": 0.093,
+    "duur": 0.156,
+    "woord": "da"
+   },
+   {
+    "start": 0.262,
+    "duur": 0.204,
+    "woord": "steh"
+   },
+   {
+    "start": 0.502,
+    "duur": 0.228,
+    "woord": "ich"
+   },
+   {
+    "start": 0.887,
+    "duur": 0.361,
+    "woord": "direkt"
+   },
+   {
+    "start": 1.271,
+    "duur": 0.204,
+    "woord": "vorm"
+   },
+   {
+    "start": 1.5,
+    "duur": 0.625,
+    "woord": "Mikrofon"
+   }
+  ]
+ },
+ "06.mp3": {
+  "tekst": "Die Vroni malt die Berge.",
+  "duur": 1.266,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.096,
+    "woord": "Die"
+   },
+   {
+    "start": 0.041,
+    "duur": 0.337,
+    "woord": "Vroni"
+   },
+   {
+    "start": 0.414,
+    "duur": 0.228,
+    "woord": "malt"
+   },
+   {
+    "start": 0.654,
+    "duur": 0.084,
+    "woord": "die"
+   },
+   {
+    "start": 0.762,
+    "duur": 0.373,
+    "woord": "Berge"
+   }
+  ]
+ },
+ "07.mp3": {
+  "tekst": "Beim Toni lernen die Bilder laufen.",
+  "duur": 1.67,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.18,
+    "woord": "Beim"
+   },
+   {
+    "start": 0.135,
+    "duur": 0.264,
+    "woord": "Toni"
+   },
+   {
+    "start": 0.459,
+    "duur": 0.288,
+    "woord": "lernen"
+   },
+   {
+    "start": 0.772,
+    "duur": 0.084,
+    "woord": "die"
+   },
+   {
+    "start": 0.88,
+    "duur": 0.264,
+    "woord": "Bilder"
+   },
+   {
+    "start": 1.168,
+    "duur": 0.373,
+    "woord": "laufen"
+   }
+  ]
+ },
+ "08.mp3": {
+  "tekst": "Der Sepp spielt die Musi dazu.",
+  "duur": 1.611,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.156,
+    "woord": "Der"
+   },
+   {
+    "start": 0.133,
+    "duur": 0.204,
+    "woord": "Sepp"
+   },
+   {
+    "start": 0.349,
+    "duur": 0.3,
+    "woord": "spielt"
+   },
+   {
+    "start": 0.662,
+    "duur": 0.084,
+    "woord": "die"
+   },
+   {
+    "start": 0.758,
+    "duur": 0.288,
+    "woord": "Musi"
+   },
+   {
+    "start": 1.083,
+    "duur": 0.337,
+    "woord": "dazu"
+   }
+  ]
+ },
+ "09.mp3": {
+  "tekst": "Die Gretl schaut ganz genau hin.",
+  "duur": 1.611,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.096,
+    "woord": "Die"
+   },
+   {
+    "start": 0.072,
+    "duur": 0.276,
+    "woord": "Gretl"
+   },
+   {
+    "start": 0.373,
+    "duur": 0.252,
+    "woord": "schaut"
+   },
+   {
+    "start": 0.685,
+    "duur": 0.18,
+    "woord": "ganz"
+   },
+   {
+    "start": 0.926,
+    "duur": 0.24,
+    "woord": "genau"
+   },
+   {
+    "start": 1.214,
+    "duur": 0.264,
+    "woord": "hin"
+   }
+  ]
+ },
+ "10.mp3": {
+  "tekst": "Und der Korbinian bringt den Film zu euch!",
+  "duur": 2.094,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.156,
+    "woord": "Und"
+   },
+   {
+    "start": 0.08,
+    "duur": 0.072,
+    "woord": "der"
+   },
+   {
+    "start": 0.225,
+    "duur": 0.601,
+    "woord": "Korbinian"
+   },
+   {
+    "start": 0.838,
+    "duur": 0.24,
+    "woord": "bringt"
+   },
+   {
+    "start": 1.09,
+    "duur": 0.12,
+    "woord": "den"
+   },
+   {
+    "start": 1.222,
+    "duur": 0.228,
+    "woord": "Film"
+   },
+   {
+    "start": 1.511,
+    "duur": 0.108,
+    "woord": "zu"
+   },
+   {
+    "start": 1.679,
+    "duur": 0.288,
+    "woord": "euch"
+   }
+  ]
+ },
+ "11.mp3": {
+  "tekst": "So entsteht jeder Film. Bis bald! Tschüss!",
+  "duur": 3.872,
+  "woorden": [
+   {
+    "start": 0.0,
+    "duur": 0.204,
+    "woord": "So"
+   },
+   {
+    "start": 0.172,
+    "duur": 0.361,
+    "woord": "entsteht"
+   },
+   {
+    "start": 0.533,
+    "duur": 0.252,
+    "woord": "jeder"
+   },
+   {
+    "start": 0.81,
+    "duur": 0.349,
+    "woord": "Film"
+   },
+   {
+    "start": 2.022,
+    "duur": 0.156,
+    "woord": "Bis"
+   },
+   {
+    "start": 2.214,
+    "duur": 0.252,
+    "woord": "bald"
+   },
+   {
+    "start": 3.392,
+    "duur": 0.325,
+    "woord": "Tschüss"
+   }
+  ]
+ }
+}
