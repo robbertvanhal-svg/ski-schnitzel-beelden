@@ -164,7 +164,17 @@ Bron: frööd.at (officiële site van het restaurant), gelezen op 22 dec 2026.
 
 ---
 
-## 11. 19:00 · reel (muziek zit al in het filmpje)
+## 11. 17:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1735-story-story-02-di-22dec-hotspot-froeoed/01-story-02-di-22dec-hotspot-froeoed.mp4)
+- Tags: @restaurant_frood @brandnertal
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22dec-kapellenbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1900-reel-reel-22dec-kapellenbahn/01-reel-22dec-kapellenbahn.mp4)
 - Tags: @schmitten.at @zellamseekaprun
