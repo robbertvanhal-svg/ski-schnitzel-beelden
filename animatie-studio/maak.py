@@ -143,6 +143,34 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
 
 
 # ---------- andere lagen
+LICHTKLEUR = [(60, 60, 235), (60, 215, 255), (90, 200, 90), (235, 160, 70), (200, 120, 235)]   # BGR
+
+
+def lichtjes(fr, x, top, onder, halve_breedte, aantal, t, ster):
+    """Twinkelende lampjes binnen een driehoek (top -> onderrand), vaste plekken, en een gele ster op de top."""
+    rng = np.random.default_rng(7)
+    glow = np.zeros_like(fr)
+    r = max(4, int(halve_breedte * .07))
+    for i in range(aantal):
+        v = (i + .5) / aantal * .92 + .06                     # verdeeld van boven naar onder
+        yy = top + v * (onder - top)
+        xx = x + (rng.random() * 2 - 1) * halve_breedte * v * .85
+        aan = .55 + .45 * math.sin(t * 3.1 + i * 1.7)
+        kl = tuple(int(c * aan) for c in LICHTKLEUR[i % len(LICHTKLEUR)])
+        cv2.circle(glow, (int(xx), int(yy)), r * 3, kl, -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(xx), int(yy)), r, (230, 245, 255) if aan > .85 else kl, -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(xx), int(yy)), r, T.INKT, max(1, r // 4), cv2.LINE_AA)
+    glow = cv2.GaussianBlur(glow, (0, 0), r * 2)
+    np.copyto(fr, np.clip(fr.astype(np.int16) + (glow.astype(np.int16) * .8).astype(np.int16), 0, 255).astype(np.uint8))
+    if ster:
+        R = halve_breedte * .3
+        p = [(x + (R if k % 2 == 0 else R * .45) * math.sin(k * math.pi / 5),
+              top - (R if k % 2 == 0 else R * .45) * math.cos(k * math.pi / 5)) for k in range(10)]
+        p = np.array(p, np.int32)
+        cv2.fillPoly(fr, [p], (60, 210, 255), cv2.LINE_AA)
+        cv2.polylines(fr, [p], True, T.INKT, max(2, int(R * .08)), cv2.LINE_AA)
+
+
 def teken_laag(fr, spec, l, t, film, kwaliteit):
     W, H = spec['_maat']
     van, tot, pop = l.get('van', 0), l.get('tot'), 1.
@@ -197,6 +225,8 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         T.sneeuw(fr, t, l.get('aantal', 200))
     elif s == 'schaduw':
         T.schaduw(fr, x, y, l.get('breedte', .3) * W / 2)
+    elif s == 'lichtjes':          # kerstlichtjes + ster in een driehoek (bv. over een denneboom): x = midden, y = top
+        lichtjes(fr, x, y, l.get('onder', .9) * H, l.get('breedte', .3) * W / 2, l.get('aantal', 24), t, l.get('ster', True))
     else:
         raise SystemExit(f"Onbekende soort laag '{s}'")
 
@@ -247,12 +277,19 @@ def maak_film(spec, uit, kwaliteit, werkers):
     geluid = [z for l in onkels for z in stemmen(spec, l)]
     geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
-    for g in geluid:
-        cmd += ['-i', g['bestand']]
     if geluid:
-        F = [f"[{i + 1}:a]aresample=48000,adelay={int(g['van'] * 1000)}:all=1,volume={g.get('volume', 1)}[a{i}]" for i, g in enumerate(geluid)]
+        # Eerst het geluid apart mengen tot één wav van precies de filmduur. Alle stemmen als losse ingangen naast de
+        # beeldpijp liet ffmpeg op Windows soms vastlopen (22 dec 2026).
+        mix = os.path.splitext(uit)[0] + '.mix.wav'
+        A = ['ffmpeg', '-v', 'error', '-y']
+        for g in geluid:
+            A += ['-i', g['bestand']]
+        F = [f"[{i}:a]aresample=48000,adelay={int(g['van'] * 1000)}:all=1,volume={g.get('volume', 1)}[a{i}]" for i, g in enumerate(geluid)]
         F.append(''.join(f'[a{i}]' for i in range(len(geluid))) + f'amix={len(geluid)}:normalize=0,alimiter=limit=0.89,apad[a]')
-        cmd += ['-filter_complex', ';'.join(F), '-map', '0:v', '-map', '[a]', '-c:a', 'aac', '-b:a', '192k']
+        subprocess.run(A + ['-filter_complex', ';'.join(F), '-map', '[a]', '-t', f'{n / FPS:.3f}', '-ac', '2', mix], check=True)
+        cmd += ['-i', mix, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '192k']
+    else:
+        mix = None
     cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
@@ -262,6 +299,8 @@ def maak_film(spec, uit, kwaliteit, werkers):
     p.stdin.close()
     if p.wait():
         raise SystemExit('ffmpeg gaf een fout')
+    if mix and os.path.exists(mix):
+        os.remove(mix)
 
 
 def lijst():

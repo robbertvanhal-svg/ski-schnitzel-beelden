@@ -57,6 +57,7 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 | `ondertitel` | `tekst`, `y` |
 | `foto` | `bestand` (pad vanaf het json-bestand), `breedte`, `hoogte`, `draai` |
 | `ding` | `naam`, `breedte`, `draai` |
+| `lichtjes` | kerstlichtjes en ster in een driehoek: `x` (midden), `y` (top), `onder`, `breedte`, `aantal`, `ster` |
 | `zon`, `wolk`, `wimpels`, `sneeuw`, `schaduw` | `x`, `y`, `straal`, `grootte`, `aantal`, `breedte` |
 
 Een houding is een naam, of een naam met eigen aanpassingen: `{"basis": "zwaai", "mond": [0, 1, 0], "draai": 20}`.
