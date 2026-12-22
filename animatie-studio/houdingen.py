@@ -6,6 +6,7 @@ x (+ = rechts in beeld), y (- = naar de kijker toe), z (omhoog). L is de hand re
   pL, pR      pols draaien (graden)       draai    hele figuur draaien     kantel  hele figuur schuin
   rek         uitrekken (1 = gewoon)      pos      verschuiven, z = sprong veer    zwiep van de hoedveer
   romp, hoofd (voorover, opzij, draaien) in graden; hoofd (-10,0,0) = omhoog kijken
+  golf        1 = wuiven met hand L, dicht bij het hoofd
   mond        (oo, open, lach) elk 0..1   verr     wenkbrauwen omhoog 0..1 knip    ogen dicht 0..1, of (L, R)
   schn        'L' of 'R' = schnitzel in die hand; soort 'heel' of 'half'
   ski         1 = ski's aan               sL, sR   stokken: stand in graden, bv. (25,0,0)
@@ -15,6 +16,8 @@ Alleen bij uitrusting 'ski' en 'pak': helm, bril (0 = voor de ogen, 1 = op de he
 import math
 from onkel3d_model.figuur_rust import RUST as _R
 
+# Nooit één gestrekte arm schuin omhoog: dat kan op een Hitlergroet lijken (Robbert, 22 dec 2026). `veilige_armen` bewaakt
+# dit bij elke tekening, ook tijdens overgangen en bij eigen houdingen in een json-bestand.
 RUST = {**_R, 'buik': 0, 'ijs': 0, 'srot': (0, 0, 0)}
 LACH, OPEN, OO = (0, 0, 1), (0, 1, 0), (.9, 0, 0)
 HEUP = dict(L=(.34, -.06, .97), R=(-.34, -.06, .97))
@@ -22,11 +25,11 @@ _SKI = dict(ski=1, sL=(25, 0, 0), sR=(25, 0, 0), vL=(.20, 0, .2), vR=(-.20, 0, .
 
 HOUDINGEN = {
     'sta': dict(mond=LACH, **HEUP),
-    'zwaai': dict(L=(.52, -.14, 1.66), R=(-.34, -.06, .97), mond=LACH, romp=(0, -4, 0), hoofd=(0, 5, 0)),
-    'wijs_rechts': dict(L=(.68, -.16, 1.50), R=(-.34, -.06, .97), mond=LACH, hoofd=(0, 0, 14)),
-    'wijs_links': dict(L=(.34, -.06, .97), R=(-.68, -.16, 1.50), mond=LACH, hoofd=(0, 0, -14)),
-    'wijs_omhoog': dict(L=(.44, -.16, 1.86), R=(-.34, -.06, .97), mond=OPEN, verr=1, hoofd=(-8, 0, 8)),
-    'armen_wijd': dict(L=(.66, -.24, 1.46), R=(-.66, -.24, 1.46), mond=LACH, rek=1.03),
+    'zwaai': dict(L=(.45, -.26, 1.42), golf=1, R=(-.34, -.06, .97), mond=LACH, romp=(0, -4, 0), hoofd=(0, 5, 0)),
+    'wijs_rechts': dict(L=(.60, -.26, 1.06), R=(-.34, -.06, .97), mond=LACH, hoofd=(0, 0, 14)),
+    'wijs_links': dict(L=(.34, -.06, .97), R=(-.60, -.26, 1.06), mond=LACH, hoofd=(0, 0, -14)),
+    'wijs_omhoog': dict(L=(.42, -.28, 1.44), R=(-.42, -.28, 1.44), mond=OPEN, verr=1, hoofd=(-8, 0, 8)),
+    'armen_wijd': dict(L=(.62, -.26, 1.16), R=(-.62, -.26, 1.16), mond=LACH, rek=1.03),
     'juich': dict(L=(.56, -.14, 1.64), R=(-.56, -.14, 1.64), mond=OPEN, verr=1, rek=1.04),
     'sprong': dict(pos=(0, 0, .30), L=(.60, -.14, 1.66), R=(-.60, -.14, 1.66), vL=(.26, -.10, .30), vR=(-.26, .06, .34),
                    rL=(20, 0, 0), rR=(-30, 0, 0), mond=OPEN, verr=1, rek=1.05, hoedop=.05),
@@ -117,4 +120,35 @@ def leven(p, t, tempo=1.0, kracht=1.0):
     p['hoofd'] = (h[0], h[1] - 2 * k * math.sin(math.pi * b - .4), h[2])
     if t % 2.7 > 2.55:
         p['knip'] = 1
+    return p
+
+
+SCHOUDER, ARMLENGTE, GEBOGEN, JUICHEN = (.24, 0., 1.24), .515, .36, .43
+
+
+def wuif(p, t):
+    """Wuiven: de hand gaat naast het hoofd heen en weer, met gebogen elleboog."""
+    p = dict(p)
+    g = p.pop('golf', 0)
+    if g:
+        u = math.sin(2 * math.pi * 1.9 * t)
+        x, y, z = p['L']
+        p['L'], p['pL'] = (x + .055 * g * u, y, z - .015 * g * abs(u)), p['pL'] + 16 * g * u
+    return p
+
+
+def veilige_armen(p):
+    """Gaat één hand omhoog, dan blijft die elleboog gebogen. Bij juichen met
+    twee armen mag het iets ruimer, maar ook daar nooit gestrekt: in een dichtbij-shot kan één arm buiten beeld vallen."""
+    p = dict(p)
+    op = {k: zacht((p[k][2] - 1.04) / .14) for k in 'LR'}              # 0 = onder de schouder, 1 = geheven
+    nieuw = {}
+    for k, ander, kant in (('L', 'R', 1), ('R', 'L', -1)):
+        samen = op[ander] * zacht(1 - (abs(p['L'][2] - p['R'][2]) - .10) / .15)
+        grens = ARMLENGTE - (ARMLENGTE - GEBOGEN - (JUICHEN - GEBOGEN) * samen) * op[k]
+        s = (kant * SCHOUDER[0], SCHOUDER[1], SCHOUDER[2])
+        d = [a - b for a, b in zip(p[k], s)]
+        n = math.sqrt(sum(v * v for v in d))
+        nieuw[k] = tuple(b + v * grens / n for b, v in zip(s, d)) if op[k] > 0 and n > grens else p[k]
+    p.update(nieuw)
     return p

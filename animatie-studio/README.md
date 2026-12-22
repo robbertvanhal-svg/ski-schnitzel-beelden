@@ -67,6 +67,9 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 Een houding is een naam, of een naam met eigen aanpassingen: `{"basis": "zwaai", "mond": [0, 1, 0], "draai": 20}`.
 Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staat.
 
+**Nooit één gestrekte arm schuin omhoog**, want dat kan op een Hitlergroet lijken. `veilige_armen` in `houdingen.py` buigt zo'n arm
+automatisch, ook tijdens overgangen. Zwaaien (`zwaai`) is wuiven met de hand naast het hoofd; wijzen gaat laag met gebogen arm.
+
 ## Filmpjes
 
 - Zet `duur` (seconden) in het bestand en laat de uitvoer op `.mp4` eindigen.
