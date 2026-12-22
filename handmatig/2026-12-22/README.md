@@ -161,7 +161,24 @@ Geen caption (story).
 
 ---
 
-## 12. 17:30 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Macarena – Los del Río)
+
+- Filmpje: [apres-2026-12-22-macarena-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1632-reel-apres-2026-12-22-macarena-reel/01-apres-2026-12-22-macarena-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Macarena van Los del Río (1993) 🎶 Wist je dat? Het origineel kwam in 1993 uit; pas de remix van de Bayside Boys uit 1995 werd een wereldhit. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Macarena_(Lied)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1730-reel-reel-02-di-22dec-hotspot-froeoed/01-reel-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -182,7 +199,7 @@ Bron: frööd.at (officiële site van het restaurant), gelezen op 22 dec 2026.
 
 ---
 
-## 13. 17:35 · story (muziek zit al in het filmpje)
+## 14. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1735-story-story-02-di-22dec-hotspot-froeoed/01-story-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -192,7 +209,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22dec-kapellenbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1900-reel-reel-22dec-kapellenbahn/01-reel-22dec-kapellenbahn.mp4)
 - Tags: @schmitten.at @zellamseekaprun
