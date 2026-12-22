@@ -1,0 +1,10 @@
+{
+  "formaat": "post",
+  "achtergrond": {"naam": "berghut_kachel", "wazig": 2, "y": 0.55},
+  "lagen": [
+    {"soort": "wimpels", "y": 0.01},
+    {"soort": "tekst", "tekst": "PROST!", "x": 0.5, "y": 0.13, "grootte": 0.19, "kleur": "rood", "golf": true},
+    {"soort": "onkel", "houding": "proost", "x": 0.36, "y": 0.955, "hoogte": 0.70, "vast": {"naam": "pint", "hand": "L", "breedte": 0.22, "anker": [0.8, 0.55]}},
+    {"soort": "bord", "stijl": "hout", "tekst": "Eigen tekst op een houten bord", "x": 0.755, "y": 0.86, "breedte": 0.46, "draai": 3}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "formaat": "post",
+  "achtergrond": {"naam": "berghut_buiten", "zoom": 1.15, "y": 0.6},
+  "lagen": [
+    {"soort": "sneeuw", "aantal": 140},
+    {"soort": "bord", "kop": "Servus aus den Bergen", "tekst": "Hier komt het nieuws, in twee of drie korte regels.", "x": 0.5, "y": 0.2, "breedte": 0.84, "touw": true, "draai": -1.5},
+    {"soort": "onkel", "houding": "wijs_omhoog", "x": 0.36, "y": 0.95, "hoogte": 0.56},
+    {"soort": "kraai", "pose": "zit2", "x": 0.8, "y": 0.93, "hoogte": 0.17, "spiegel": true}
+  ]
+}

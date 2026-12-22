@@ -1,0 +1,15 @@
+{
+  "formaat": "reel",
+  "duur": 6,
+  "achtergrond": {"naam": "piste", "zoom": [[0, 1.0], [6, 1.12]], "y": 0.55},
+  "lagen": [
+    {"soort": "zon", "x": 0.84, "y": 0.13, "straal": 0.08},
+    {"soort": "onkel", "uitrusting": "ski", "x": [[0, 0.5], [2, 0.36]], "y": [[0, 0.62], [2, 0.86]], "hoogte": [[0, 0.12], [2, 0.44]],
+     "houding": [[0, "ski_daal"], [2.0, "ski_juich"], [3.2, {"basis": "wijs_rechts", "ski": 1}], [5, {"basis": "zwaai", "ski": 1}]]},
+    {"soort": "sneeuw", "aantal": 160},
+    {"soort": "bord", "kop": "Bergnieuws", "tekst": "Hier komt het nieuws in een paar regels.", "x": 0.5, "y": 0.27, "breedte": 0.78, "van": 2.4},
+    {"soort": "kraai", "pose": "vlieg", "x": [[3, 1.15], [4.6, 0.8]], "y": [[3, 0.45], [4.6, 0.62]], "hoogte": 0.09, "van": 3},
+    {"soort": "ondertitel", "tekst": "Servus uit de bergen!", "y": 0.93, "van": 2.2, "tot": 4.6},
+    {"soort": "ondertitel", "tekst": "Tschüss!", "y": 0.93, "van": 4.8}
+  ]
+}

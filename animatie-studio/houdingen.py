@@ -1,0 +1,104 @@
+"""Kant-en-klare houdingen van Onkel Wiener, en het vloeiend overgaan van de ene naar de andere.
+
+Een houding is een woordenboek; wat ontbreekt staat in rust. Maten in meters t.o.v. de voeten:
+x (+ = rechts in beeld), y (- = naar de kijker toe), z (omhoog). L is de hand rechts in beeld, R links.
+  L, R        plek van de handen          vL, vR   plek van de voeten      rL, rR  stand van de voeten (graden)
+  pL, pR      pols draaien (graden)       draai    hele figuur draaien     kantel  hele figuur schuin
+  rek         uitrekken (1 = gewoon)      pos      verschuiven, z = sprong veer    zwiep van de hoedveer
+  romp, hoofd (voorover, opzij, draaien) in graden; hoofd (-10,0,0) = omhoog kijken
+  mond        (oo, open, lach) elk 0..1   verr     wenkbrauwen omhoog 0..1 knip    ogen dicht 0..1, of (L, R)
+  schn        'L' of 'R' = schnitzel in die hand; soort 'heel' of 'half'
+  ski         1 = ski's aan               sL, sR   stokken: stand in graden, bv. (25,0,0)
+  ijs         bevroren snor 0..1          buik     bolle buik 0..1         hoedaan 0 = zonder hoed
+Alleen bij uitrusting 'ski' en 'pak': helm, bril (0 = voor de ogen, 1 = op de helm), want, dik (0..1.8), mist (0..1)
+"""
+import math
+from onkel3d_model.figuur_rust import RUST as _R
+
+RUST = {**_R, 'buik': 0, 'ijs': 0, 'srot': (0, 0, 0)}
+LACH, OPEN, OO = (0, 0, 1), (0, 1, 0), (.9, 0, 0)
+HEUP = dict(L=(.34, -.06, .97), R=(-.34, -.06, .97))
+_SKI = dict(ski=1, sL=(25, 0, 0), sR=(25, 0, 0), vL=(.20, 0, .2), vR=(-.20, 0, .2))
+
+HOUDINGEN = {
+    'sta': dict(mond=LACH, **HEUP),
+    'zwaai': dict(L=(.52, -.14, 1.66), R=(-.34, -.06, .97), mond=LACH, romp=(0, -4, 0), hoofd=(0, 5, 0)),
+    'wijs_rechts': dict(L=(.68, -.16, 1.50), R=(-.34, -.06, .97), mond=LACH, hoofd=(0, 0, 14)),
+    'wijs_links': dict(L=(.34, -.06, .97), R=(-.68, -.16, 1.50), mond=LACH, hoofd=(0, 0, -14)),
+    'wijs_omhoog': dict(L=(.44, -.16, 1.86), R=(-.34, -.06, .97), mond=OPEN, verr=1, hoofd=(-8, 0, 8)),
+    'armen_wijd': dict(L=(.66, -.24, 1.46), R=(-.66, -.24, 1.46), mond=LACH, rek=1.03),
+    'juich': dict(L=(.56, -.14, 1.64), R=(-.56, -.14, 1.64), mond=OPEN, verr=1, rek=1.04),
+    'sprong': dict(pos=(0, 0, .30), L=(.60, -.14, 1.66), R=(-.60, -.14, 1.66), vL=(.26, -.10, .30), vR=(-.26, .06, .34),
+                   rL=(20, 0, 0), rR=(-30, 0, 0), mond=OPEN, verr=1, rek=1.05, hoedop=.05),
+    'dans': dict(pos=(0, 0, .10), draai=12, kantel=5, L=(.60, -.16, 1.60), R=(-.36, -.10, 1.0), vL=(.27, -.24, .44),
+                 rL=(25, 0, 0), mond=LACH),
+    'schrik': dict(L=(.60, -.20, 1.45), R=(-.60, -.20, 1.45), mond=OO, verr=1, rek=1.05, hoofd=(-6, 0, 0), hoedop=.10),
+    'kou': dict(L=(.16, -.34, 1.20), R=(-.16, -.34, 1.20), mond=(.1, 0, .55), ijs=1, hoofd=(4, 0, 0)),
+    'vertel': dict(L=(.44, -.30, 1.16), R=(-.44, -.30, 1.16), mond=(0, .6, .3)),
+    'knipoog': dict(mond=LACH, knip=(1, 0), hoofd=(0, 6, 0), **HEUP),
+    'schnitzel': dict(L=(.42, -.30, 1.30), R=(-.34, -.06, .97), schn='L', mond=OPEN, verr=1, hoofd=(0, 0, 10)),
+    'proost': dict(L=(.50, -.24, 1.52), R=(-.34, -.06, .97), mond=OPEN, verr=1, hoofd=(-4, 0, 8)),
+    'ski_sta': dict(L=(.50, -.24, 1.02), R=(-.50, -.24, 1.02), mond=LACH, **_SKI),
+    'ski_daal': dict(draai=38, kantel=-8, rek=.95, L=(.46, -.30, 1.02), R=(-.46, -.30, 1.02), romp=(12, 0, 0), mond=LACH, verr=1,
+                     veer=12, **{**_SKI, 'sL': (55, 0, 0), 'sR': (55, 0, 0)}),
+    'ski_juich': dict(L=(.58, -.16, 1.62), R=(-.58, -.16, 1.62), mond=OPEN, verr=1, **{**_SKI, 'sL': (0, -25, 0), 'sR': (0, 25, 0)}),
+}
+
+
+def houding(h):
+    """Naam, of woordenboek met eigen waarden en eventueel 'basis': naam."""
+    if isinstance(h, str):
+        if h not in HOUDINGEN:
+            raise SystemExit(f"Onbekende houding '{h}'. Keuze: {', '.join(HOUDINGEN)}")
+        return dict(HOUDINGEN[h])
+    h = {k: tuple(v) if isinstance(v, list) else v for k, v in h.items()}
+    basis = h.pop('basis', None)
+    return {**(houding(basis) if basis else {}), **h}
+
+
+def zacht(u):
+    u = max(0, min(1, u))
+    return u * u * (3 - 2 * u)
+
+
+def terug(u):
+    """Schiet even door en veert terug, zoals in oude tekenfilms."""
+    u = max(0, min(1, u)) - 1
+    return 1 + 2.7 * u ** 3 + 1.7 * u * u
+
+
+def _meng(a, b, u):
+    if isinstance(a, tuple) or isinstance(b, tuple):
+        a, b = (x if isinstance(x, tuple) else (x, x) for x in (a, b))
+        return tuple(_meng(x, y, u) for x, y in zip(a, b))
+    return a + (b - a) * u
+
+
+def op_moment(sleutels, t, overgang=.35):
+    """sleutels: [[seconde, houding], ...]; elke houding wordt vlak voor haar tijdstip ingezet en veert dan in."""
+    p = {**RUST, **houding(sleutels[0][1])}
+    for s, h in sleutels[1:]:
+        if t < s:
+            break
+        q = {**RUST, **houding(h)}
+        u = terug((t - s) / overgang)
+        n = {k: v for k, v in q.items() if k not in RUST}
+        for k in RUST:
+            n[k] = _meng(p[k], q[k], u)
+        for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
+            n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))
+        p = n
+    return p
+
+
+def leven(p, t, tempo=1.0):
+    """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde)."""
+    p, b = dict(p), t * tempo
+    p['rek'] *= 1 - .014 * (math.cos(2 * math.pi * b) + .3)
+    p['veer'] += 4 * math.sin(2 * math.pi * b - 1)
+    r, h = p['romp'], p['hoofd']
+    p['romp'] = (r[0], r[1] + 1.4 * math.sin(math.pi * b), r[2])
+    p['hoofd'] = (h[0], h[1] - 2 * math.sin(math.pi * b - .4), h[2])
+    if t % 2.7 > 2.55:
+        p['knip'] = 1
+    return p

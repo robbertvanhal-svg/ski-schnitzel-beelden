@@ -1,0 +1,83 @@
+# Animatie-studio: Onkel Wiener in oude tekenfilmstijl
+
+Maakt stilstaande beelden (Instagramposts, stories) en korte filmpjes in de stijl van de Onkel Wiener-tekenfilms: de
+voorstelfilm, de aankleedfilm, de hongerfilm en de TikTok-intro. Onkel is een 3D-figuur die Blender rendert; daarna
+wordt er inkt, verf en papier van gemaakt en komt hij op de geschilderde decors, waaronder de berghut.
+
+## Starten
+
+Nodig: Python 3.13 en, voor filmpjes, `ffmpeg`. Een losse Blender hoeft niet, die zit in het pakket `bpy`. Een videokaart
+is niet nodig.
+
+```bash
+cd animatie-studio
+python3.13 -m venv .venv && . .venv/bin/activate      # Windows: py -3.13 -m venv .venv en .venv\Scripts\activate
+pip install -r requirements.txt
+
+python maak.py voorbeelden/nieuws-post.json uit.png         # post, 1080 x 1350
+python maak.py voorbeelden/hut-post.json uit.png            # in de berghut, met pint
+python maak.py voorbeelden/nieuws-reel.json uit.mp4         # filmpje van 6 seconden
+python maak.py voorbeelden/nieuws-reel.json uit.png --moment 3
+python maak.py --lijst                                      # alle decors, dingen, houdingen en kraaien
+```
+
+Op 4 processorkernen duurt een post een halve minuut en een filmpje van 6 seconden een paar minuten. Met `--snel` gaat het
+sneller maar grover, handig om de opstelling te proberen. Tekeningen van Onkel worden bewaard in `.cache/`, dus alleen
+tekst of decor wijzigen kost bijna geen tijd. Die map mag altijd weg.
+
+De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze repo, zet dan `STUDIO_FONTS` op een map met
+`AlfaSlabOne-Regular.ttf`, `GrenzeGotisch.ttf` en `Alegreya.ttf` (alle drie van Google Fonts).
+
+## Het json-bestand
+
+```json
+{
+  "formaat": "post",
+  "achtergrond": {"naam": "berghut_buiten", "zoom": 1.15, "x": 0.5, "y": 0.6, "wazig": 0},
+  "lagen": [
+    {"soort": "sneeuw"},
+    {"soort": "bord", "kop": "Kop", "tekst": "Het nieuws", "x": 0.5, "y": 0.2, "breedte": 0.84, "touw": true},
+    {"soort": "onkel", "houding": "wijs_omhoog", "x": 0.36, "y": 0.95, "hoogte": 0.56}
+  ]
+}
+```
+
+- `formaat`: `post` (1080x1350), `vierkant`, `story` of `reel` (1080x1920), of `[breedte, hoogte]`.
+- `x` en `y` lopen van 0 tot 1 over het beeld. Breedtes zijn een deel van de beeldbreedte, hoogtes van de beeldhoogte.
+- `achtergrond`: een naam uit `--lijst`, `stralen`, of het pad van een eigen beeld. `x` en `y` kiezen het midden van de uitsnede.
+- Lagen worden in volgorde getekend; de laatste ligt bovenop. Zet sneeuw dus vóór de tekst, anders vallen er vlokken over de letters.
+- `"oude_film": false` zet de korrel, de warme kleuren en de donkere hoeken uit.
+
+| soort | velden |
+|---|---|
+| `onkel` | `houding`, `uitrusting` (`dracht`, `pak`, `ski`), `x`, `y` (voeten), `hoogte`, `vast` (ding in de hand), `stem`, `leven` |
+| `kraai` | `pose` (of `vlieg`), `x`, `y`, `hoogte`, `spiegel` |
+| `bord` | `kop`, `tekst`, `breedte`, `stijl` (`papier`, `hout`), `touw`, `draai` |
+| `tekst` | `tekst`, `grootte`, `kleur` (rood, geel, creme, groen, blauw, inkt, wit), `letter` (`slab`, `gotisch`, `gewoon`), `golf` |
+| `ondertitel` | `tekst`, `y` |
+| `foto` | `bestand` (pad vanaf het json-bestand), `breedte`, `hoogte`, `draai` |
+| `ding` | `naam`, `breedte`, `draai` |
+| `zon`, `wolk`, `wimpels`, `sneeuw`, `schaduw` | `x`, `y`, `straal`, `grootte`, `aantal`, `breedte` |
+
+Een houding is een naam, of een naam met eigen aanpassingen: `{"basis": "zwaai", "mond": [0, 1, 0], "draai": 20}`.
+Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staat.
+
+## Filmpjes
+
+- Zet `duur` (seconden) in het bestand en laat de uitvoer op `.mp4` eindigen.
+- `van` en `tot` bepalen wanneer een laag te zien is.
+- Getallen mogen verlopen: `"x": [[0, 0.5], [2, 0.36]]`.
+- Houdingen ook: `"houding": [[0, "sta"], [1.5, "zwaai"]]`.
+- `"stem": {"bestand": "zin.wav", "van": 1.0}` bij Onkel speelt de zin af en laat zijn mond meebewegen op het volume.
+- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe.
+
+Stemmen en muziek zitten niet in deze map. Voor filmpjes gelden de afspraken uit `../CLAUDE.md`: Onkel spreekt
+Oostenrijks Duits met Nederlandse ondertitels, en elk filmpje eindigt op "Tschüss!".
+
+## Wat staat waar
+
+- `maak.py`: leest het json-bestand, laat Onkel tekenen en zet alles in elkaar.
+- `onkel_teken.py`: rendert Onkel met Blender. `onkel3d_model/` bouwt de figuur: skelet, kleren, ski's en skipak.
+- `schilder.py`: maakt van een 3D-weergave een tekening met inktlijn en verfvlakken. `teken.py`: borden, letters en filmlook.
+- `houdingen.py`: de houdingen en de overgangen daartussen.
+- `beelden/`: geschilderde decors, losse dingen en de kraai.
