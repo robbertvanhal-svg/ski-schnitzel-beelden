@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-22-mayrhofen.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/0955-story-webcam-2026-12-22-mayrhofen/01-webcam-2026-12-22-mayrhofen.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1000-reel-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
 - Tags: @hintertuxergletscher
@@ -71,7 +80,7 @@ Bron: hintertuxergletscher.at (officiële site), gelezen op 21 dec 2026.
 
 ---
 
-## 5. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 6. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1005-story-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
 - Tags: @hintertuxergletscher
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-di-22dec-walmendingerhornbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1200-reel-reel-04-di-22dec-walmendingerhornbahn/01-reel-04-di-22dec-walmendingerhornbahn.mp4)
 - Tags: @okbergbahnen
@@ -102,7 +111,7 @@ Bron: ok-bergbahnen.com (officiële site van de bergbanen) en de wintertekst 202
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-di-22dec-walmendingerhornbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1205-story-story-04-di-22dec-walmendingerhornbahn/01-story-04-di-22dec-walmendingerhornbahn.mp4)
 - Tags: @okbergbahnen
@@ -112,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1400-reel-reel-01-di-22dec-skihotel-jaegeralpe/01-reel-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -133,7 +142,7 @@ Bron: jaegeralpe.at (officiële site van het hotel), gelezen op 21 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1405-story-story-01-di-22dec-skihotel-jaegeralpe/01-story-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -143,7 +152,7 @@ Geen caption (story).
 
 ---
 
-## 10. 17:30 · reel (muziek zit al in het filmpje)
+## 11. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1730-reel-reel-02-di-22dec-hotspot-froeoed/01-reel-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -164,7 +173,7 @@ Bron: frööd.at (officiële site van het restaurant), gelezen op 22 dec 2026.
 
 ---
 
-## 11. 17:35 · story (muziek zit al in het filmpje)
+## 12. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1735-story-story-02-di-22dec-hotspot-froeoed/01-story-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -174,7 +183,7 @@ Geen caption (story).
 
 ---
 
-## 12. 19:00 · reel (muziek zit al in het filmpje)
+## 13. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22dec-kapellenbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1900-reel-reel-22dec-kapellenbahn/01-reel-22dec-kapellenbahn.mp4)
 - Tags: @schmitten.at @zellamseekaprun
