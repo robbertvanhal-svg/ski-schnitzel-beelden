@@ -75,6 +75,7 @@ Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staa
 - Houdingen ook: `"houding": [[0, "sta"], [1.5, "zwaai"]]`.
 - `"stem": {"bestand": "zin.wav", "van": 1.0}` bij Onkel speelt de zin af en laat zijn mond meebewegen op het volume.
 - `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit.
+- Decors `dalstation_leeg`, `skihut_buiten_leeg` en `skihut_deur_leeg` zijn dezelfde tekeningen zonder het opschrift (Rittisbergbahn/Rittisstadl): die mogen bij elk gebied. De versies met opschrift alleen bij Rittisberg.
 - `"stijl": "jaren50"` (optioneel): sfeer van een oude kersttekenfilm. Verzadigder, warmer decor met gloed rond lichtbronnen, decor en voorgrond bewegen apart (multiplane) met een trage camerabeweging, sterker meeveren van Onkel, lichte flikkering, donkere hoeken en een fijn raster. Onkel zelf wordt niet anders getekend. Borden, tekst en ondertitels liggen vast op het beeld.
 - `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
 - `"voorshots": [{"achtergrond": {...}, "duur": 3.4, "nacht": {"ramen_vanaf": .5}, "overvloei": .8, "lagen": [...]}]` (optioneel): korte shots vóór de hoofdscène, bv. de hut buiten in de blauwe nacht (`nacht`: alles koud blauw, warme ramen blijven geel en hun licht valt op de sneeuw). Ze vloeien over in de hoofdscène.

@@ -418,6 +418,8 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
             continue
         if l['soort'] == 'onkel' and gloed is None:
             fr, gloed = technicolor(fr)            # kleuren van het decor, Onkel zelf blijft zoals hij is
+            fr = np.clip(fr.astype(np.float32) + gloed, 0, 255).astype(np.uint8)   # gloed achter Onkel, niet over hem
+            gloed = 0
         teken_laag(fr, spec, l, t, film, kwaliteit)
     if spec.get('nacht'):                          # buitenshot in de blauwe nacht; lantaarn en sneeuw daarna
         n_ = spec['nacht']

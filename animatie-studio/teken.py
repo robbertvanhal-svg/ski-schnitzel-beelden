@@ -5,6 +5,7 @@ Kleuren zijn BGR (OpenCV), plekken zijn beeldpunten. Alle tekenfuncties werken d
 import json
 import math
 import os
+import re
 
 import cv2
 import numpy as np
@@ -135,19 +136,41 @@ def letters(t, font, sz, kleur, rand=10, diep=12, golf=0):
     return onthoud(('letters', t, font, sz, tuple(kleur), rand, diep, golf), maak)
 
 
+_EENHEID = re.compile(r'(\d[\d.,]*)\s+(m|km|cm|mm|uur|u|min|s|°C|°|%|€|euro|liften|lift|pistes?|km/u|januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december|jan|feb|mrt|apr|aug|sep|okt|nov|dec)(?=\W|$)')
+
+
+def _breek(stukken, f, breed):
+    uit, r = [], ''
+    for w in stukken:
+        if r and f.getlength((r + ' ' + w).replace('\u00a0', ' ')) > breed:
+            uit.append(r)
+            r = w
+        else:
+            r = (r + ' ' + w).strip()
+    uit.append(r)
+    return uit
+
+
 def regels(t, font, sz, breed):
-    """Breekt tekst af op breedte; een \\n in de tekst blijft een nieuwe regel."""
+    """Breekt tekst af op breedte; een \\n in de tekst blijft een nieuwe regel.
+    Een getal blijft bij zijn eenheid ("2.426 m"), "·" blijft achter het woord ervoor, en regels worden zo gelijk
+    mogelijk verdeeld (geen los woord op de laatste regel)."""
     f = ImageFont.truetype(os.path.join(FONTS, font), sz)
     uit = []
     for stuk in t.split('\n'):
-        r = ''
-        for w in stuk.split():
-            if r and f.getlength(r + ' ' + w) > breed:
-                uit.append(r)
-                r = w
-            else:
-                r = (r + ' ' + w).strip()
-        uit.append(r)
+        stuk = _EENHEID.sub(lambda m: m.group(1) + '\u00a0' + m.group(2), stuk)
+        stuk = re.sub(r'\s+·\s*', '\u00a0· ', stuk)
+        w = stuk.split(' ')
+        w = [x for x in w if x]
+        R = _breek(w, f, breed)
+        if len(R) > 1:                       # gelijkmatiger: zo smal mogelijk met hetzelfde aantal regels
+            b = breed
+            while b > breed * .5:
+                P = _breek(w, f, b * .96)
+                if len(P) > len(R):
+                    break
+                R, b = P, b * .96
+        uit += [re.sub(r'\s*·$', '', r.replace('\u00a0', ' ')) for r in R]      # geen losse · aan het eind
     return uit
 
 
