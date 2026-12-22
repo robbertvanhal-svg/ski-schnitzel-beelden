@@ -30,3 +30,45 @@ Bron: soelden.com (officiële site), gelezen op 22 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1400-reel-reel-03-wo-23dec-skihotel-gradonna/01-reel-03-wo-23dec-skihotel-gradonna.mp4)
+- Tags: @gradonna
+
+Caption:
+
+```text
+Skihotel Oostenrijk: Gradonna Mountain Resort, Kals am Großglockner in Oost-Tirol (@gradonna) ⛷️ Het resort ligt op 1.500 meter op een zonnig plateau en volgens de eigen site direct aan de piste van het Großglockner Resort Kals-Matrei: je start op ski's bij het hotel of je chalet, en de dalafdaling naar Kals loopt dwars door het resort. Je slaapt in het viersterren-superiorhotel of in een van de 36 chalets van het eigen bergdorp eromheen, voor maximaal zes personen. Het resort is autovrij; je auto gaat de gratis ondergrondse garage in. Na het skiën wachten een binnenbad van 18 meter en een verwarmd buitenbad van 21 meter. Voor beginners ligt er naast het hotel een gratis oefenweide met lopende band. Het skigebied telt 47,1 kilometer piste en 16 liften, tot op 2.426 meter. Een prijs per nacht noemen we niet: de site rekent per persoon per dag, met halfpension.
+
+Jij: hotelkamer met alles erop en eraan 🅰 of een eigen chalet met de hele bende 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skihotel aan de piste · Kals am Großglockner · Oost-Tirol · Großglockner Resort Kals-Matrei · skivakantie Tirol
+
+Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skihotel #osttirol
+```
+
+---
+
+## 4. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
+- Tags: @landalnl
+
+Caption:
+
+```text
+Skireizen naar Oostenrijk: Landal (@landalnl) 🏡 Elke week stellen we een organisatie uit Nederland of België voor waarmee je naar de Oostenrijkse sneeuw kunt. Deze is een buitenbeentje: Landal verkoopt geen busreis of pakket, maar verhuurt appartementen en chalets in eigen vakantieparken. Het vervoer regel je dus zelf. Het hoofdkantoor zit in Amsterdam. De geschiedenis gaat volgens Landal terug tot 1954, met de aankoop van vakantiepark Rabbit Hill; het merk van nu is ontstaan uit de fusie van Roompot en Landal GreenParks. Op de wintersportpagina voor Oostenrijk staan parken in onder meer het Montafon, het Brandnertal, Maria Alm, de Katschberg, Bad Kleinkirchheim en Nassfeld. Een deel van de accommodaties ligt volgens de site direct aan de piste, ski-in/ski-out, zodat je niet op je skischoenen naar de skibus hoeft.
+
+Jij op wintersport: vakantiepark met eigen keuken 🅰 of hotel met alles erbij 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+wintersport Oostenrijk · vakantiepark aan de piste · skivakantie met het gezin · appartement wintersport · chalet Oostenrijk
+
+Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (geschiedenis), gelezen op 22 dec 2026. Geen samenwerking of advertentie.
+
+#wintersport #skivakantie #oostenrijk #skireis #wintersportreis
+```
+
