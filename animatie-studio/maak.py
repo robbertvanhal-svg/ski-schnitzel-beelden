@@ -253,7 +253,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
         F = [f"[{i + 1}:a]aresample=48000,adelay={int(g['van'] * 1000)}:all=1,volume={g.get('volume', 1)}[a{i}]" for i, g in enumerate(geluid)]
         F.append(''.join(f'[a{i}]' for i in range(len(geluid))) + f'amix={len(geluid)}:normalize=0,alimiter=limit=0.89,apad[a]')
         cmd += ['-filter_complex', ';'.join(F), '-map', '0:v', '-map', '[a]', '-c:a', 'aac', '-b:a', '192k']
-    cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
+    cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n):
         p.stdin.write(beeld(spec, i / FPS, True, kwaliteit).tobytes())
