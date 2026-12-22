@@ -81,7 +81,28 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-04-di-22dec-walmendingerhornbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1200-reel-reel-04-di-22dec-walmendingerhornbahn/01-reel-04-di-22dec-walmendingerhornbahn.mp4)
+- Tags: @okbergbahnen
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: het Walmendingerhorn in het Kleinwalsertal, Vorarlberg, krijgt op kerstavond een nieuwe kabelbaan (@okbergbahnen) 🚡 De opening van de nieuwe Walmendingerhornbahn is gepland voor donderdag 24 december, schrijven de Oberstdorf Kleinwalsertal Bergbahnen. Op 17 december kwam de exploitatievergunning binnen; volgens de bergbaan zit het project "op de laatste rechte lijn" en worden deze dagen nog de laatste voorwaarden afgewerkt. De oude baan ging na meer dan zestig jaar met pensioen na de vorige winter. De nieuwe vervoert volgens Österreich Werbung 80 personen, het dubbele van vroeger. Verder nieuw: glas tot op de vloer voor het uitzicht en een drempelvrije instap voor kinderwagen, rolstoel of ski's. Boven sta je op 1.941 meter, met 15 kilometer piste en een panorama rondom. De datum is een planning, dus check de site van de bergbaan voor je vertrekt.
+
+Jij in een nieuwe cabine: neus tegen het raam 🅰 of veilig in het midden 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Walmendingerhornbahn · Kleinwalsertal · nieuwe lift Vorarlberg · Oberstdorf Kleinwalsertal · skivakantie Oostenrijk
+
+Bron: ok-bergbahnen.com (officiële site van de bergbanen) en de wintertekst 2026/27 van Österreich Werbung, gelezen op 22 dec 2026.
+
+#wintersport #skilift #oostenrijk #skivakantie #kleinwalsertal
+```
+
+---
+
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1400-reel-reel-01-di-22dec-skihotel-jaegeralpe/01-reel-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -102,11 +123,53 @@ Bron: jaegeralpe.at (officiële site van het hotel), gelezen op 21 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1405-story-story-01-di-22dec-skihotel-jaegeralpe/01-story-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
   (in de story: vermeldingssticker met deze @)
 
 Geen caption (story).
+
+---
+
+## 9. 17:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1730-reel-reel-02-di-22dec-hotspot-froeoed/01-reel-02-di-22dec-hotspot-froeoed.mp4)
+- Tags: @restaurant_frood @brandnertal
+
+Caption:
+
+```text
+Culinaire hotspot Oostenrijk: Restaurant Frööd in het Brandnertal, Bürserberg, Vorarlberg (@restaurant_frood, @brandnertal) 🍽️ Het Frööd ligt volgens de eigen site op 1.680 meter, op tien stappen van het bergstation van de Panoramabahn op de Burtschasattel. In de winter kom je er op ski's of met de lift, via de Dorfbahn in Brand en de Panoramabahn. De keuken is vers en huisgemaakt, met producten uit de streek: het vlees komt grotendeels uit Vorarlberg en volledig uit Oostenrijk, de melk en de verse kaas elke dag van boeren uit Brand. Op de wijnkaart staan meer dan 90 wijnen. Binnen zijn er 124 plaatsen, buiten 230, op een panoramaterras met ligstoelen. Het gebouw is volgens de eigenaars energieneutraal. En het komt mooi uit: vanaf vandaag, 22 december, is het Frööd tot 29 maart elke dag open, van 8.45 tot 16.15 uur. Op dinsdag blijft het ook 's avonds open, tot half maart.
+
+Jij op de berg: lunch op het zonneterras 🅰 of op dinsdagavond boven blijven eten 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergrestaurant Brandnertal · eten op de piste · Bürserberg · skiën in Vorarlberg · skivakantie Oostenrijk
+
+Bron: frööd.at (officiële site van het restaurant), gelezen op 22 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #berghut #brandnertal
+```
+
+---
+
+## 10. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-22dec-kapellenbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1900-reel-reel-22dec-kapellenbahn/01-reel-22dec-kapellenbahn.mp4)
+- Tags: @schmitten.at @zellamseekaprun
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de Schmittenhöhe in Zell am See, Salzburgerland, heeft een nieuwe Kapellenbahn (@schmitten.at, @zellamseekaprun) 🚡 Vrijdag 18 december is de lift feestelijk geopend, meldt de Schmittenhöhebahn in een persbericht. Het is een koppelbare stoeltjeslift voor acht personen, gebouwd door Doppelmayr. Hij vervangt een vaste vierpersoonslift uit 2001. Het verschil merk je vooral in de rij: de nieuwe lift kan tot 3.400 mensen per uur naar boven brengen en de rit duurt nog ongeveer drie minuten. De stoelen hebben verwarming en een kap tegen wind en sneeuw. Leuk detail: de oude lift gaat niet naar de schroot, maar wordt in Roemenië opnieuw opgebouwd.
+
+Jij in de stoeltjeslift: kap dicht en lekker warm 🅰 of kap open en wind in je gezicht 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Kapellenbahn Schmittenhöhe · Zell am See-Kaprun · nieuwe lift Salzburgerland · stoeltjeslift met verwarming · skivakantie Oostenrijk
+
+Bron: persbericht Schmittenhöhebahn AG van 18 dec 2026 (via sbt-magazin.com), gelezen op 22 dec 2026.
+
+#wintersport #skilift #oostenrijk #skivakantie #zellamsee
+```
 
