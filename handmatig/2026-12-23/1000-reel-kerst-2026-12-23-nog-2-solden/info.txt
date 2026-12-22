@@ -1,5 +1,4 @@
-Soort: reel (MELDING: zelf muziek toevoegen)
+Soort: reel
 Plaatsen: Wed 23 Dec 2026 10:00 (Brussel)
-Muziek: Kerstmuziek toevoegen 🎄
 Bestanden (in deze volgorde):
-  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/26044e8d37154815e03c3ee94e0315cc93a942b6/kerst/kerst-2026-12-23-nog-2-solden.mp4
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/ca426d4bf4e39dbd0fbc6b421783d585439d2b55/kerst/kerst-2026-12-23-nog-2-solden-onkel.mp4

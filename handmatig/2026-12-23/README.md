@@ -5,10 +5,11 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 1. 10:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1000-reel-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
+- Let op: Onkel Wiener-film met kerstmuziek (Kerst in de Alpen) erin
 
 Caption:
 
@@ -22,11 +23,12 @@ Bron: soelden.com (officiële site), gelezen op 22 dec 2026.
 
 ---
 
-## 2. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 2. 10:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1005-story-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
   (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-film met kerstmuziek (Kerst in de Alpen) erin
 
 Geen caption (story).
 
