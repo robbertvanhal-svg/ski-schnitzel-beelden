@@ -102,7 +102,17 @@ Bron: ok-bergbahnen.com (officiële site van de bergbanen) en de wintertekst 202
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-04-di-22dec-walmendingerhornbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1205-story-story-04-di-22dec-walmendingerhornbahn/01-story-04-di-22dec-walmendingerhornbahn.mp4)
+- Tags: @okbergbahnen
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1400-reel-reel-01-di-22dec-skihotel-jaegeralpe/01-reel-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -123,7 +133,7 @@ Bron: jaegeralpe.at (officiële site van het hotel), gelezen op 21 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1405-story-story-01-di-22dec-skihotel-jaegeralpe/01-story-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -133,7 +143,7 @@ Geen caption (story).
 
 ---
 
-## 9. 17:30 · reel (muziek zit al in het filmpje)
+## 10. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-02-di-22dec-hotspot-froeoed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1730-reel-reel-02-di-22dec-hotspot-froeoed/01-reel-02-di-22dec-hotspot-froeoed.mp4)
 - Tags: @restaurant_frood @brandnertal
@@ -154,7 +164,7 @@ Bron: frööd.at (officiële site van het restaurant), gelezen op 22 dec 2026.
 
 ---
 
-## 10. 19:00 · reel (muziek zit al in het filmpje)
+## 11. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22dec-kapellenbahn.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1900-reel-reel-22dec-kapellenbahn/01-reel-22dec-kapellenbahn.mp4)
 - Tags: @schmitten.at @zellamseekaprun
