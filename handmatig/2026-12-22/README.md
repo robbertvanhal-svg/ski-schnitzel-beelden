@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 09:15 · story (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-22.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/0830-reel-weerbericht-2026-12-22/01-weerbericht-2026-12-22.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, dinsdag 22 december, uit op de berg:
+
+☀️ St. Anton am Arlberg (@stantonamarlberg): de zon komt geregeld kijken, -8° op de berg, 1° in het dal
+🌤️ Sölden (@soelden.official): de zon komt geregeld kijken, -12° op de berg, 1° in het dal
+☀️ Kitzbühel (@kitzbuehel_tirol): de zon komt geregeld kijken, -3° op de berg, 4° in het dal
+🌤️ Nassfeld (@nassfeld_presseggersee): de zon komt geregeld kijken, -2° op de berg, 7° in het dal
+🌤️ Obertauern: de zon komt geregeld kijken, -6° op de berg, -2° in het dal
+🌤️ Ramsau am Dachstein (@schladmingdachstein): de zon komt geregeld kijken, 1° op de berg, 4° in het dal
+
+Jij vandaag: 🅰 de zon in St. Anton (7 uur) of 🅱 de kou in Sölden (-12° op de berg)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (22 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-22-25.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/0915-story-pisteregel-2026-12-22-25/01-pisteregel-2026-12-22-25.mp4)
 - Tags: geen
@@ -14,7 +43,7 @@ Geen caption (story).
 
 ---
 
-## 2. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 3. 10:00 · reel · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1000-reel-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
 - Tags: @hintertuxergletscher
@@ -31,7 +60,7 @@ Bron: hintertuxergletscher.at (officiële site), gelezen op 21 dec 2026.
 
 ---
 
-## 3. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
+## 4. 10:05 · story · **MELDING: zelf muziek toevoegen** (Kerstmuziek toevoegen 🎄)
 
 - Filmpje: [kerst-2026-12-22-nog-3-hintertux.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1005-story-kerst-2026-12-22-nog-3-hintertux/01-kerst-2026-12-22-nog-3-hintertux.mp4)
 - Tags: @hintertuxergletscher
@@ -41,7 +70,7 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1400-reel-reel-01-di-22dec-skihotel-jaegeralpe/01-reel-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
@@ -62,7 +91,7 @@ Bron: jaegeralpe.at (officiële site van het hotel), gelezen op 21 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-22dec-skihotel-jaegeralpe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-22/1405-story-story-01-di-22dec-skihotel-jaegeralpe/01-story-01-di-22dec-skihotel-jaegeralpe.mp4)
 - Tags: @jaegeralpe @skiarlberg
