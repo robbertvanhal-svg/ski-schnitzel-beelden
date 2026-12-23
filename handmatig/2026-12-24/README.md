@@ -32,7 +32,47 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 3. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [brandalm-onkel-wiener-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1200-reel-brandalm-2026-12-24/01-brandalm-onkel-wiener-2026-12-24.mp4)
+- Tags: @brandalm_am_dachstein @schladmingdachstein
+- Let op: Onkel Wiener-film, zware sneeuwval: wandeling naar de Brandalm
+
+Caption:
+
+```text
+Zware sneeuwval in Oostenrijk, wat nu? ❄️ Onkel Wiener weet raad: eerst het lawinebericht en het weer checken, bij storm lekker binnen blijven, en daarna een winterwandeling naar de Brandalm in Ramsau am Dachstein (@brandalm_am_dachstein, @schladmingdachstein).
+
+🥾 Zo'n 3 km over het geprepareerde winterwandelpad vanaf de Brandhof
+🏔️ De hut ligt op bijna 1.600 meter, met de Dachstein in de rug
+🔥 Binnen: een stube van oud hout met een kachelofen
+🥓 Onkel Wiener bestelt een Bratljause en een zirbenschnaps (of twee)
+
+Let op: donderdag is rustdag, dus vandaag is de hut dicht. Vanaf vrijdag 25 december is hij weer open, van 9.30 tot 17 uur. Bel bij veel sneeuw even vooraf of de hut open is en het pad begaanbaar: +43 664 180 64 60. Lawinebericht: lawine-steiermark.at.
+
+Jij na een dik pak sneeuw: 🅰 wandelen naar de hut of 🅱 meteen de piste op? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+winterwandelen Oostenrijk · Ramsau am Dachstein · berghut · Schladming-Dachstein
+
+Bron: brandhof.com/brandalm (officiële site), gelezen op 23 dec 2026.
+
+#winterwandelen #ramsauamdachstein #oostenrijk #berghut #wintersport
+```
+
+---
+
+## 4. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [brandalm-onkel-wiener-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1205-story-brandalm-2026-12-24/01-brandalm-onkel-wiener-2026-12-24.mp4)
+- Tags: @brandalm_am_dachstein @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-film, zware sneeuwval: wandeling naar de Brandalm
+
+Geen caption (story).
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1400-reel-reel-08-do-24dec-skihotel-uebergossenealm/01-reel-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
@@ -54,7 +94,7 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1405-story-story-08-do-24dec-skihotel-uebergossenealm/01-story-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
