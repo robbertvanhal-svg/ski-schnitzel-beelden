@@ -154,7 +154,7 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False, vloeiend=False):
         if vloeiend and t - s > .1:                # knippert elke keer maar half zolang hij praat: loom of trots mag, de rest open
             n['knip'] = q['knip']
         n['kijk'] = tuple(max(-1, min(1, x)) for x in n['kijk'])
-        if vloeiend and t - s > 1.1:               # eerst kijkt hij ernaar, daarna weer naar de kijker
+        if (vloeiend or aanloop) and t - s > 1.1:  # eerst kijkt hij ernaar, daarna weer naar de kijker
             n['kijk'] = _meng(q['kijk'], (0, 0), zacht((t - s - 1.1) / .1))
         for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
             n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))

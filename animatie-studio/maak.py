@@ -121,7 +121,7 @@ def onkel_houding(spec, laag, t, film):
         i = int((t - z['van']) * FPS) + 1
         if 0 < i < len(M):
             lach = p['mond'][2]                                              # het gevoel van de houding blijft in de mond te zien
-            p['mond'] = (M[i][0], M[i][1], min(1., M[i][2] + .28 * lach)) if spec.get('vloeiend') and woordtijden(z) else M[i] if spec.get('vloeiend') or woordtijden(z) else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
+            p['mond'] = (M[i][0], M[i][1], min(1., M[i][2] + .28 * lach)) if woordtijden(z) else M[i] if spec.get('vloeiend') else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
     return p
 
 

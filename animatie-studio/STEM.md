@@ -29,6 +29,8 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 
 `gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 
+Raffelt de computerstem een stuk af, dan neemt `stem.py` dat stuk vanzelf één keer rustiger op.
+
 Lees elk draaiboek na voor het inspreken: `python leesproef.py film.json`, of in een script `leesproef.nalezen(zinnen)`. Die let op
 lange zinnen, reclametaal, te weinig afwisseling in gevoel, te veel uitroepen en de slotgroet. Het zijn tips; een film gaat er niet op stuk.
 
