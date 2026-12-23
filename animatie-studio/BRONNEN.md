@@ -1,0 +1,24 @@
+# Bronnen waar Onkel Wiener van leert
+
+Per bron: wat we eruit halen en waar het in de code zit. We gebruiken alleen kennis, geen beeld, stem of muziek van anderen.
+
+## Beweging en muziek
+- Mark Mayerson, "Bar sheets and metronomes" (mayersononanimation.blogspot.com, 2006). Eerst de maat vastleggen, dan de beweging; studio's werkten met vaste tellen van 8, 10 of 12 beelden. → `maatslag.py`: Onkel veert op de maat van het lied.
+- Daniel Ellis, "Beat Tracking by Dynamic Programming" (2007). De rekenmethode achter `maatslag.py`.
+
+## Acteren
+- Animation Mentor, "Top 10 advanced performance tips". Het gevoel bepaalt de houding, niet elk los woord; weinig hoofdhoudingen met kleine gebaren erin; een korte stilte voor een reactie. → `uit_gevoel` en `nadruk` in `houdingen.py`.
+- CG Channel, "10 subtle tricks to improve your character animation" (2024). Lippen bij m, b en p een paar beelden dicht, oogsprongetjes, niet elk accent even ver. → `klanken.py`, `leven`.
+- Salla Oona, scriptie over getekende effecten (Theseus, 2017). Rook begint snel en remt af, stoom verdwijnt meteen, vuur nooit twee keer gelijk. → `leefdecor.py`.
+
+## Stem en gevoel
+- Trouvain en Möbius, Universiteit van het Saarland (2018), over pauzes bij voorlezen. Mensen rusten aan het eind van een zin ongeveer 0,8 s en binnen een zin 0,3 s; computerstemmen vaak te kort. Kleine proef: zes sprekers, één verhaal. → de rust per gevoel in `stem.py` is langer, maar korter dan bij een voorlezer, omdat een reel vlot moet blijven.
+- Schröder (2001) en Burkhardt over gevoel in Duitse computerstemmen. → `GEVOEL` in `stem.py`, doelen in `melodie.py` en `rapport.py`.
+
+## Steirisch
+- Zie de lijst onder aan `STEM.md` (Haiding, Eiselt, Steiermark TV en andere).
+- Steiermark Tourismus over de Steirische taal: in de Obersteiermark ligt een dialectgrens, dus het Ennstal klinkt anders dan Feldbach.
+- INTERSPORT Rent, dialectwoordenboek voor skiërs: Brettln (ski's), wedln (bochtjes maken), pomale (rustig aan), zach (zwaar). Algemeen Oostenrijks, niet speciaal Steirisch.
+
+## Korte video's
+- SocialPilot over het Reels-algoritme (2026), met Adam Mosseri van Instagram als bron: kijktijd, likes en doorsturen tellen het zwaarst. De rest van die pagina is mening van de schrijver. → eerste zin meteen met nieuws, in `leesproef.py`.

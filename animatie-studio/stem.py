@@ -84,8 +84,8 @@ def steirisch(tekst, sterkte=1, vast=()):
 
 # ---------- gevoel: (tempo %, toonhoogte Hz, sterkte %, rust erna in s)
 GEVOEL = {
-    'groet': (6, 14, 14, .20), 'blij': (8, 11, 14, .20), 'trots': (-1, 5, 12, .24), 'feit': (3, 1, 10, .18), 'vraag': (1, 9, 10, .34),
-    'gezellig': (-5, -4, 8, .24), 'spanning': (-9, -8, 8, .38), 'pasop': (-6, -3, 16, .30), 'terzijde': (-2, -11, 4, .16), 'citaat': (6, 17, 13, .20), 'afscheid': (-2, 10, 14, .20),
+    'groet': (6, 14, 14, .28), 'blij': (8, 11, 14, .28), 'trots': (-1, 5, 12, .34), 'feit': (3, 1, 10, .28), 'vraag': (1, 9, 10, .46),
+    'gezellig': (-5, -4, 8, .34), 'spanning': (-9, -8, 8, .55), 'pasop': (-6, -3, 16, .42), 'terzijde': (-2, -11, 4, .24), 'citaat': (6, 17, 13, .28), 'afscheid': (-2, 10, 14, .28),
 }
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
          'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde

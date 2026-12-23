@@ -15,6 +15,7 @@ x (+ = rechts in beeld), y (- = naar de kijker toe), z (omhoog). L is de hand re
   ijs         bevroren snor 0..1          buik     bolle buik 0..1         hoedaan 0 = zonder hoed
 Alleen bij uitrusting 'ski' en 'pak': helm, bril (0 = voor de ogen, 1 = op de helm), want, dik (0..1.8), mist (0..1)
 """
+import bisect
 import math
 from onkel3d_model.figuur_rust import RUST as _R
 
@@ -178,9 +179,21 @@ def knippert(t):
     return 0
 
 
-def leven(p, t, tempo=1.0, kracht=1.0):
-    """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde, kracht = hoe sterk hij veert)."""
-    p, b, k = dict(p), t * tempo, kracht
+def telling(t, tellen):
+    """Hoeveel tellen er op tijd t voorbij zijn (met breuken ertussen); voor de eerste en na de laatste tel loopt hij even snel door."""
+    n = len(tellen)
+    if t < tellen[0]:
+        return (t - tellen[0]) / (tellen[1] - tellen[0])
+    if t >= tellen[-1]:
+        return n - 1 + (t - tellen[-1]) / ((tellen[-1] - tellen[0]) / (n - 1))
+    i = bisect.bisect_right(tellen, t) - 1
+    return i + (t - tellen[i]) / (tellen[i + 1] - tellen[i])
+
+
+def leven(p, t, tempo=1.0, kracht=1.0, tellen=None):
+    """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde, kracht = hoe sterk hij veert).
+    tellen: tijden van de tellen in de muziek; op elke tel zakt hij door zijn knieën, een beeld eerder dan het geluid."""
+    p, b, k = dict(p), telling(t + .04, tellen) if tellen else t * tempo, kracht
     p['rek'] *= 1 - .014 * k * (math.cos(2 * math.pi * b) + .3)
     p['veer'] += 4 * k * math.sin(2 * math.pi * b - 1)
     r, h = p['romp'], p['hoofd']

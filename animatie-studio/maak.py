@@ -22,6 +22,7 @@ import numpy as np
 
 import houdingen as Hd
 import leefdecor as Ld
+import maatslag
 import stem
 import klanken
 import teken as T
@@ -112,7 +113,8 @@ def onkel_houding(spec, laag, t, film):
     else:
         p = {**Hd.RUST, **Hd.houding(h)}
     if film and laag.get('leven', True):
-        p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0))
+        p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0),
+                     None if 'tempo' in laag else spec.get('_tellen'))
     if film and spec.get('vloeiend'):
         for z in stemmen(spec, laag):
             p = Hd.nadruk(p, t, T.onthoud(('accent', z['bestand'], z['van']), lambda: accenten(woordtijden(z), z['van'])))
@@ -1064,7 +1066,7 @@ def voorduur(spec):
 
 
 def voorshot_spec(spec, v):
-    return {**{k: w for k, w in spec.items() if k not in ('titel', 'voorshots', 'geluid')}, **v}
+    return {**{k: w for k, w in spec.items() if k not in ('titel', 'voorshots', 'geluid', '_tellen')}, **v}
 
 
 def eerste_beeld(spec, t, film, kwaliteit):
@@ -1156,6 +1158,23 @@ def met_houdingen(spec):
     return spec
 
 
+def met_maat(spec):
+    """Bij jaren50 veert Onkel op de maat van de muziek. Het lied komt uit "maat" (een bestand) of anders uit het eerste geluid; "maat": false zet het uit."""
+    m = spec.get('maat', True)
+    g = (spec.get('geluid') or [{}])[0]
+    pad = m if isinstance(m, str) else g.get('bestand')
+    if m is False or not pad or spec.get('stijl') != 'jaren50' or 'duur' not in spec:
+        return spec
+    try:
+        T_ = maatslag.tellen(pad_van(spec, pad), 0., min(60., spec['duur'] + voorduur(spec) + 2))
+    except Exception as e:                                       # nooit een film laten mislukken om de maat
+        print('maat niet gemeten:', e)
+        T_ = None
+    if T_:
+        spec['_tellen'] = [round(t + g.get('van', 0) - voorduur(spec), 3) for t in T_]
+    return spec
+
+
 def lees_spec(pad):
     with open(pad, encoding='utf-8') as f:
         spec = json.load(f)
@@ -1164,7 +1183,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(met_houdingen(spec)))
+    return met_decors(regie(met_maat(met_houdingen(spec))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
