@@ -105,7 +105,18 @@ Bron: silvretta-bielerhoehe.at (officiële site), gelezen op 23 dec 2026.
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-06-wo-23dec-silvretta-bielerhoehe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1205-story-story-06-wo-23dec-silvretta-bielerhoehe/01-story-06-wo-23dec-silvretta-bielerhoehe.mp4)
+- Tags: @silvretta.bielerhoehe
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-film (nieuws). Tag in beeld en caption: @silvretta.bielerhoehe.
+
+Geen caption (story).
+
+---
+
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1400-reel-reel-03-wo-23dec-skihotel-gradonna/01-reel-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -127,7 +138,7 @@ Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1405-story-story-03-wo-23dec-skihotel-gradonna/01-story-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -138,7 +149,7 @@ Geen caption (story).
 
 ---
 
-## 9. 19:00 · reel (muziek zit al in het filmpje)
+## 10. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
@@ -160,7 +171,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 ---
 
-## 10. 19:05 · story (muziek zit al in het filmpje)
+## 11. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
