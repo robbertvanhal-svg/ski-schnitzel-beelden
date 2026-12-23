@@ -94,6 +94,17 @@ def achtergrond(W, H, naam, zoom=1., x=.5, y=.5, wazig=0.):
     return cv2.warpAffine(l, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 
+def decor_plek(W, H, naam, zoom=1., x=.5, y=.5):
+    """Functie die een punt van de decortekening (0-1) omrekent naar het beeld van achtergrond(); .k = breedte van het decor in beeldpunten."""
+    h, w = onthoud(('bg', naam), lambda: None).shape[:2]
+    k = max(W / w, H / h) * max(1., zoom)
+    bx, by = min(max(x * w * k, W / 2), w * k - W / 2), min(max(y * h * k, H / 2), h * k - H / 2)
+    def plek(px, py):
+        return px * w * k + W / 2 - bx, py * h * k + H / 2 - by
+    plek.k = w * k
+    return plek
+
+
 def stralen(W, H, t=0., A=(34, 30, 150), B=(44, 60, 205)):
     """Draaiende stralenkrans als achtergrond."""
     y, x = np.mgrid[0:H, 0:W].astype(np.float32)

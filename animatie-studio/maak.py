@@ -21,6 +21,7 @@ import cv2
 import numpy as np
 
 import houdingen as Hd
+import leefdecor as Ld
 import stem
 import klanken
 import teken as T
@@ -194,6 +195,7 @@ def in_shot(l, spec, t):
 
 # ---------- automatische regie: licht en camerawissels zonder dat het json-bestand ze hoeft te beschrijven
 BINNEN = ('berghut_avond', 'berghut_bar', 'berghut_kachel', 'berghut_open', 'skihut_binnen', 'slaapkamer')
+ADEM = (.035, .185)                               # plek van de mond onder de hoed
 BREED = ('juich', 'sprong', 'armen_wijd', 'wijs_rechts', 'wijs_links', 'dans', 'schrik', 'proost', 'ski_juich', 'ski_daal')
 
 
@@ -211,7 +213,7 @@ def met_decors(spec):
             sub.pop('licht', None)
             if d.get('licht'):
                 sub['licht'] = d['licht']
-        binnen = d.get('binnen', d['naam'] in BINNEN)
+        binnen = d.get('binnen', d['naam'] in BINNEN and d['naam'] not in Ld.BUITEN)      # berghut_avond is buiten bij de hut
         sub['lagen'] = [l for l in spec.get('lagen', []) if d['naam'] in l.get('alleen', [d['naam']])
                         and not (binnen and l['soort'] in ('zon', 'wolk', 'sneeuw', 'voorgrond') and 'alleen' not in l)]
         subs.append((d.get('van', 0), regie(sub)))
@@ -484,6 +486,24 @@ def render_onkel(opdrachten, werkers):
         raise SystemExit('Renderen van Onkel mislukt:\n' + '\n'.join(u[-2500:] for u in uitvoer))
 
 
+def ademwolkjes(fr, spec, laag, t, info, x, y, z, film):
+    """Buiten in de kou komt er na elk stuk zin een wolkje uit zijn mond."""
+    a = spec.get('achtergrond', '')
+    if not film or spec.get('stijl') != 'jaren50' or not spec.get('leefdecor', True) or (a if isinstance(a, str) else a.get('naam')) not in Ld.BUITEN:
+        return
+    t = int(t * tekeningen(spec) + 1e-6) / tekeningen(spec)
+    for s in stemmen(spec, laag):
+        W = woordtijden(s) or []
+        for i, (t0, d, _) in enumerate(W):
+            if i + 1 == len(W) or W[i + 1][0] - t0 - d > .16:                       # hier stopt hij even met praten
+                na = t - s['van'] - t0 - d + .06
+                if 0 < na < .95:
+                    hoed, voet = np.array(info['hoed']), np.array(info['voet'])
+                    hoofd = np.linalg.norm(voet - hoed) * z
+                    mx, my = (hoed - voet) * z + (x, y)
+                    Ld.adem(fr, mx + ADEM[0] * hoofd, my + ADEM[1] * hoofd, na, .115 * hoofd)
+
+
 def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     W, H = spec['_maat']
     o = onkel_opdracht(spec, laag, t, film, kwaliteit)
@@ -505,6 +525,7 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     if laag.get('schaduw', True):
         T.schaduw(fr, x, y + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
     T.leg(fr, l, info['voet'], x, y, z)
+    ademwolkjes(fr, spec, laag, t, info, x, y, z, film)
     if laag.get('vast'):           # ding in de hand, bv. {"naam": "pint", "hand": "L", "breedte": .2}
         v = laag['vast']
         px, py = (np.array(info[v.get('hand', 'L')]) - info['voet']) * z + (x, y)
@@ -1082,7 +1103,10 @@ def beeld(spec, t, film, kwaliteit):
         fr = T.stralen(W, H, t)
     else:
         naam = a['naam'] if os.path.exists(os.path.join(T.BEELDEN, 'achtergronden', a['naam'] + '.jpg')) else pad_van(spec, a['naam'])
-        fr = T.achtergrond(W, H, naam, nu(a.get('zoom', 1.), t), nu(a.get('x', .5), t), nu(a.get('y', .5), t), a.get('wazig', 0))
+        stand = nu(a.get('zoom', 1.), t), nu(a.get('x', .5), t), nu(a.get('y', .5), t)
+        fr = T.achtergrond(W, H, naam, *stand, a.get('wazig', 0))
+        if spec.get('stijl') == 'jaren50' and spec.get('leefdecor', True) and not a.get('wazig'):
+            Ld.decor(fr, naam, int(t * tekeningen(spec) + 1e-6) / tekeningen(spec), T.decor_plek(W, H, naam, *stand))
     if spec.get('stijl') == 'jaren50':
         fr = beeld_jaren50(fr, spec, t, film, kwaliteit)
     else:
