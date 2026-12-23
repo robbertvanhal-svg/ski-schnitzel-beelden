@@ -1,0 +1,12 @@
+{
+ "stem": {"voice": "de-AT-JonasNeural", "rate": "+4%", "volume": "+10%"},
+ "zinnen": {
+  "01": "Servus, Skifreunde! Es schneit, es schneit, und es hört nimmer auf! Was macht man bei so viel Schnee?",
+  "02": "Zuerst: Lawinenbericht lesen! Und bei Sturm bleiben wir schön daheim am Ofen.",
+  "03": "Aber danach: eine Winterwanderung! In Ramsau am Dachstein, drei Kilometer, gemütlich hinauf auf dem präparierten Weg.",
+  "04": "Und da ist sie: die Brandalm! Fast sechzehnhundert Meter hoch, mit dem Dachstein im Rücken.",
+  "05": "Drinnen ist es schön warm. Und jetzt: eine ordentliche Bratljause! Mahlzeit!",
+  "06": "Dazu ein Zirbenschnaps. Oder zwei! Prost!",
+  "07": "Nur aufpassen: Donnerstag ist Ruhetag! Am Freitag geht's wieder los. Pfiat euch, und Tschüss!"
+ }
+}
