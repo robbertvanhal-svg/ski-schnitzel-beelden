@@ -189,6 +189,7 @@ def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
                 L = [len(x) for x in S]
                 straf = max(L) / len(tekst) - .16 * sum(x[-1] in '.!?' for x in S[:-1]) - .10 * sum(x[-1] in ',:;' for x in S[:-1])
                 straf += .12 * sum(x.split()[-1].lower() in KLEEF or x.split()[-1][0].isdigit() for x in S[:-1])
+                straf += .18 * sum(a.split()[-1][:1].isupper() and a[-1].isalnum() and b[:1].isupper() for a, b in zip(S, S[1:]))     # namen heel laten
                 if (beste is None or straf < beste[0]) and all(past(x) for x in S):
                     beste = (straf, S)
             if beste:
@@ -204,7 +205,8 @@ def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
 
 
 # na deze woorden niet afbreken
-KLEEF = {'de', 'het', 'een', 'en', 'of', 'in', 'op', 'van', 'bij', 'naar', 'met', 'te', 'uit', 'aan', 'zonder', 'voor', 'je', 'jouw', 'dus'}
+KLEEF = {'de', 'het', 'een', 'en', 'of', 'in', 'op', 'van', 'bij', 'naar', 'met', 'te', 'uit', 'aan', 'zonder', 'voor', 'je', 'jouw', 'dus',
+         'vanaf', 'tot', 'om', 'tussen', 'door', 'over', 'onder', 'boven', 'per', 'der', 'den', 'am', 'im', 'sankt', 'st.', 'is', 'zijn', 'zo', 'heel', 'half', 'dit', 'dat', 'die', 'deze', 'ook', 'nog', 'maar'}
 
 
 def ondertitel(fr, tekst, sz, y, breed, x=None):
@@ -351,9 +353,9 @@ def wimpels(fr, y, n=9, t=0.):
 _VLOKKEN = np.random.default_rng(8).random((900, 4))
 
 
-def sneeuw(fr, t, n=200):
+def sneeuw(fr, t, n=200, per_seconde=12):
     H, W = fr.shape[:2]
-    t = math.floor(t * 12) / 12
+    t = math.floor(t * per_seconde + 1e-6) / per_seconde
     for x, y, z, p in _VLOKKEN[:n]:
         X = ((x + .03 * math.sin(t * 1.2 + p * 6) + t * .035 * z) % 1.04 - .02) * W
         Y = ((y + t * (.07 + .16 * z)) % 1.04 - .02) * H

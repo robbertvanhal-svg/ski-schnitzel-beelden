@@ -97,6 +97,18 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 
 ### Leesbaarheid en geluid (alle filmpjes)
 
+- `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per
+  seconde, romp, hoofd en handen bewegen na elkaar en in een boog, de camera glijdt langzaam verder, en een bord met `touw`
+  zakt naar beneden, schommelt uit en gaat weer omhoog. Kost ongeveer twee keer zoveel tekentijd.
+- Mond op de echte klanken: geef bij `stem` ook `"woorden"` mee, een lijst of json-bestand met [[begin, duur, "woord"], ...].
+  Zonder `woorden` volgt de mond het volume, zoals eerst. De Steirische stem met gevoel staat in `stem.py`, uitleg in `STEM.md`.
+- Met `vloeiend` en `woorden` samen zet hij vanzelf kracht bij de langste woorden: een knikje, wenkbrauwen, veer en een kleine
+  handbeweging. De armen blijven daarbij altijd laag en gebogen.
+- Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
+  stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
+  verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
+- `melodie.py` maakt de zinsmelodie levendiger bij een blije zin en rustiger bij een gezellige. Zonder het pakket
+  `praat-parselmouth` blijft het geluid zoals het is.
 - `"regie": "auto"` (naast `"stijl": "jaren50"`) vult zelf het licht en de camerawissels in: afwisselend dichtbij en totaal,
   op het moment dat er een nieuw bord of een nieuwe zin komt. Met een kaart in beeld, bij brede gebaren, als Onkel loopt of
   iets vasthoudt blijft de camera staan. Een eigen `licht` of `shots` in het bestand gaat altijd voor.

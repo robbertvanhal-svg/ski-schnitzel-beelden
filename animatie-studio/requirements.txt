@@ -3,3 +3,4 @@ numpy
 opencv-python-headless
 OpenEXR>=3.3
 Pillow
+praat-parselmouth>=0.4.5

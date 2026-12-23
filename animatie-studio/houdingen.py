@@ -77,11 +77,23 @@ def _meng(a, b, u):
     return a + (b - a) * u
 
 
+NAIJL = dict(romp=0., draai=0., kantel=0., rek=0., pos=0., hoofd=.04, L=.05, R=.08, veer=.09, mond=0., knip=0.)   # wie begint wanneer
+
+
+def _veer(u):
+    """Rustig op gang, één keer zacht doorschieten en uitveren."""
+    if u <= 0:
+        return 0.
+    a = zacht(min(1, u / .62))
+    return a + .09 * math.sin(math.pi * (u - .5) / .5) * math.exp(-1.5 * (u - .5)) if u > .5 else a
+
+
 AANLOOP = .17         # seconden waarin hij eerst even de andere kant op beweegt
 
 
-def op_moment(sleutels, t, overgang=.35, aanloop=False):
-    """sleutels: [[seconde, houding], ...]; elke houding wordt vlak voor haar tijdstip ingezet en veert dan in."""
+def op_moment(sleutels, t, overgang=.35, aanloop=False, vloeiend=False):
+    """sleutels: [[seconde, houding], ...]; elke houding wordt vlak voor haar tijdstip ingezet en veert dan in.
+    vloeiend: romp eerst, dan hoofd en handen (elk iets later), en de handen gaan in een boog."""
     p = {**RUST, **houding(sleutels[0][1])}
     for s, h in sleutels[1:]:
         q = {**RUST, **houding(h)}
@@ -97,7 +109,12 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False):
         u = terug((t - s) / overgang)
         n = {k: v for k, v in q.items() if k not in RUST}
         for k in RUST:
-            n[k] = _meng(p[k], q[k], u)
+            n[k] = _meng(p[k], q[k], _veer((t - s - NAIJL.get(k, .02)) / .46) if vloeiend else u)
+        if vloeiend and t - s < .5:                # handen in een boog naar voren in plaats van recht erheen
+            for k in 'LR':
+                w = math.sin(math.pi * max(0, min(1, (t - s - NAIJL[k]) / .3)))
+                weg = min(1, math.dist(p[k], q[k]) / .4)
+                n[k] = (n[k][0], n[k][1] - .10 * w * weg, n[k][2])
         for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
             n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))
         p = n
@@ -141,7 +158,7 @@ def veilige_armen(p):
     """Gaat één hand omhoog, dan blijft die elleboog gebogen. Bij juichen met
     twee armen boven de schouders mag het iets ruimer (niet opzij op schouderhoogte), maar ook daar nooit gestrekt: in een dichtbij-shot kan één arm buiten beeld vallen."""
     p = dict(p)
-    op = {k: zacht((p[k][2] - 1.04) / .14) for k in 'LR'}              # 0 = onder de schouder, 1 = geheven
+    op = {k: zacht((p[k][2] - 1.02) / .12) for k in 'LR'}              # 0 = onder de schouder, 1 = geheven
     nieuw = {}
     for k, ander, kant in (('L', 'R', 1), ('R', 'L', -1)):
         samen = op[ander] * zacht((min(p['L'][2], p['R'][2]) - 1.36) / .12) * zacht(1 - (abs(p['L'][2] - p['R'][2]) - .10) / .15)
@@ -151,4 +168,26 @@ def veilige_armen(p):
         n = math.sqrt(sum(v * v for v in d))
         nieuw[k] = tuple(b + v * grens / n for b, v in zip(s, d)) if op[k] > 0 and n > grens else p[k]
     p.update(nieuw)
+    return p
+
+
+def nadruk(p, t, accenten):
+    """Kleine beweging op de woorden met kracht: eerst iets omhoog, dan een knikje, wenkbrauwen op en de handen slaan de maat."""
+    for t0, k in accenten:
+        d = t - t0
+        if not -.16 < d < .6:
+            continue
+        op = math.exp(-((d + .05) / .06) ** 2)                       # aanloop vlak voor het woord
+        neer = math.exp(-((d - .10) / .09) ** 2)                     # de klap op het woord
+        na = math.exp(-((d - .24) / .16) ** 2)
+        p = dict(p)
+        h = p['hoofd']
+        p['hoofd'] = (h[0] - 4 * k * op + 7 * k * neer, h[1], h[2])
+        p['rek'] *= 1 + .010 * k * op - .016 * k * neer
+        p['verr'] = min(1, p['verr'] + .8 * k * max(op, neer, na))
+        p['veer'] += 7 * k * (neer - .6 * na)
+        for a in 'LR':
+            x, y, z = p[a]
+            if y < -.2:                                              # alleen een hand die al voor hem hangt, niet op de heup
+                p[a] = (x, y - .03 * k * neer, z + .035 * k * op - .05 * k * neer)
     return p
