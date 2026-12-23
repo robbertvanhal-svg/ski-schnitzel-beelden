@@ -3,11 +3,13 @@
 Een houding is een woordenboek; wat ontbreekt staat in rust. Maten in meters t.o.v. de voeten:
 x (+ = rechts in beeld), y (- = naar de kijker toe), z (omhoog). L is de hand rechts in beeld, R links.
   L, R        plek van de handen          vL, vR   plek van de voeten      rL, rR  stand van de voeten (graden)
+  tL, tR      hand om zijn as draaien      wL, wR   1 = wijsvinger vooruit, andere vingers dicht
   pL, pR      pols draaien (graden)       draai    hele figuur draaien     kantel  hele figuur schuin
   rek         uitrekken (1 = gewoon)      pos      verschuiven, z = sprong veer    zwiep van de hoedveer
   romp, hoofd (voorover, opzij, draaien) in graden; hoofd (-10,0,0) = omhoog kijken
   golf        1 = wuiven met hand L, dicht bij het hoofd
-  mond        (oo, open, lach) elk 0..1   verr     wenkbrauwen omhoog 0..1 knip    ogen dicht 0..1, of (L, R)
+  kijk        (x, z) elk -1..1: 1 = naar rechts in beeld, omhoog       frons    1 = streng, -1 = bezorgd
+  mond        (oo, open, lach) elk 0..1   verr     wenkbrauwen omhoog 0..1 knip    ogen: 0 open, .5 half, 1 dicht, of (L, R)
   schn        'L' of 'R' = schnitzel in die hand; soort 'heel' of 'half'
   ski         1 = ski's aan               sL, sR   stokken: stand in graden, bv. (25,0,0)
   ijs         bevroren snor 0..1          buik     bolle buik 0..1         hoedaan 0 = zonder hoed
@@ -16,7 +18,7 @@ Alleen bij uitrusting 'ski' en 'pak': helm, bril (0 = voor de ogen, 1 = op de he
 import math
 from onkel3d_model.figuur_rust import RUST as _R
 
-# Nooit één gestrekte arm schuin omhoog: dat kan op een Hitlergroet lijken (Robbert, 22 dec 2026). `veilige_armen` bewaakt
+# Nooit één gestrekte arm schuin omhoog: dat kan op een Hitlergroet lijken. `veilige_armen` bewaakt
 # dit bij elke tekening, ook tijdens overgangen en bij eigen houdingen in een json-bestand.
 RUST = {**_R, 'buik': 0, 'ijs': 0, 'srot': (0, 0, 0)}
 LACH, OPEN, OO = (0, 0, 1), (0, 1, 0), (.9, 0, 0)
@@ -26,8 +28,8 @@ _SKI = dict(ski=1, sL=(25, 0, 0), sR=(25, 0, 0), vL=(.20, 0, .2), vR=(-.20, 0, .
 HOUDINGEN = {
     'sta': dict(mond=LACH, **HEUP),
     'zwaai': dict(L=(.45, -.26, 1.42), golf=1, R=(-.34, -.06, .97), mond=LACH, romp=(0, -4, 0), hoofd=(0, 5, 0)),
-    'wijs_rechts': dict(L=(.58, -.28, 1.00), R=(-.34, -.06, .97), mond=LACH, hoofd=(0, 0, 14)),
-    'wijs_links': dict(L=(.34, -.06, .97), R=(-.58, -.28, 1.00), mond=LACH, hoofd=(0, 0, -14)),
+    'wijs_rechts': dict(L=(.58, -.28, 1.00), wL=1, tL=-75, R=(-.34, -.06, .97), mond=LACH, kijk=(1, -.3), hoofd=(0, 0, 14)),
+    'wijs_links': dict(L=(.34, -.06, .97), R=(-.58, -.28, 1.00), wR=1, tR=75, mond=LACH, kijk=(-1, -.3), hoofd=(0, 0, -14)),
     'wijs_omhoog': dict(L=(.42, -.28, 1.44), R=(-.42, -.28, 1.44), mond=OPEN, verr=1, hoofd=(-8, 0, 8)),
     'armen_wijd': dict(L=(.50, -.30, 1.02), R=(-.50, -.30, 1.02), mond=LACH, rek=1.03),
     'juich': dict(L=(.56, -.14, 1.64), R=(-.56, -.14, 1.64), mond=OPEN, verr=1, rek=1.04),
@@ -38,6 +40,12 @@ HOUDINGEN = {
     'schrik': dict(L=(.60, -.20, 1.45), R=(-.60, -.20, 1.45), mond=OO, verr=1, rek=1.05, hoofd=(-6, 0, 0), hoedop=.10),
     'kou': dict(L=(.16, -.34, 1.20), R=(-.16, -.34, 1.20), mond=(.1, 0, .55), ijs=1, hoofd=(4, 0, 0)),
     'vertel': dict(L=(.44, -.30, 1.16), R=(-.44, -.30, 1.16), mond=(0, .6, .3)),
+    'pasop': dict(L=(.40, -.30, 1.34), wL=1, tL=-60, R=(-.34, -.06, .97), mond=(0, .7, 0), frons=1, romp=(5, 0, 0), hoofd=(4, 0, 8)),
+    'trots': dict(knip=.5, L=(.20, -.30, 1.14), R=(-.20, -.30, 1.14), mond=LACH, romp=(-5, 0, 0), hoofd=(-7, 0, 0), rek=1.02),
+    'schouders': dict(L=(.46, -.30, 1.10), R=(-.46, -.30, 1.10), mond=(.3, 0, .1), verr=1, frons=-1, hoedop=.04, kijk=(.5, .8), hoofd=(-2, 9, 0)),
+    'geheim': dict(L=(.27, -.33, 1.40), tL=-90, R=(-.34, -.06, .97), mond=(.5, 0, .3), knip=.5, kijk=(1, 0), romp=(6, -5, 0), hoofd=(3, -7, -12)),
+    'denk': dict(L=(.15, -.36, 1.31), wL=1, R=(-.10, -.32, 1.02), mond=(.2, 0, 0), verr=.6, hoedop=.03, kijk=(-.6, 1), hoofd=(-6, 7, 10)),
+    'verliefd': dict(L=(.12, -.36, 1.17), R=(-.08, -.37, 1.12), mond=LACH, knip=1, romp=(0, 4, 0), hoofd=(-3, 9, 0)),
     'knipoog': dict(mond=LACH, knip=(1, 0), hoofd=(0, 6, 0), **HEUP),
     'schnitzel': dict(L=(.42, -.30, 1.30), R=(-.34, -.06, .97), schn='L', mond=OPEN, verr=1, hoofd=(0, 0, 10)),
     'proost': dict(L=(.50, -.24, 1.52), R=(-.34, -.06, .97), mond=OPEN, verr=1, hoofd=(-4, 0, 8)),
@@ -77,7 +85,33 @@ def _meng(a, b, u):
     return a + (b - a) * u
 
 
-NAIJL = dict(romp=0., draai=0., kantel=0., rek=0., pos=0., hoofd=.04, L=.05, R=.08, veer=.09, mond=0., knip=0.)   # wie begint wanneer
+NAIJL = dict(romp=0., draai=0., kantel=0., rek=0., pos=0., hoofd=.04, L=.05, R=.08, veer=.09, mond=0., knip=0., kijk=-.10, frons=-.06, verr=-.05)   # wie begint wanneer
+
+
+BIJ_GEVOEL = {        # welke houdingen passen bij het gevoel van een zin (zie GEVOEL in stem.py)
+    'groet': ['zwaai'], 'afscheid': ['zwaai'], 'blij': ['armen_wijd', 'verliefd', 'vertel'], 'trots': ['trots', 'armen_wijd'],
+    'feit': ['vertel', 'wijs_rechts', 'sta'], 'vraag': ['denk', 'vertel'], 'gezellig': ['verliefd', 'knipoog', 'sta'],
+    'spanning': ['geheim', 'denk'], 'terzijde': ['geheim'], 'citaat': ['schouders', 'armen_wijd'], 'pasop': ['pasop', 'vertel'],
+}
+WISSEL = 2.8          # een houding blijft ongeveer zo lang staan
+
+
+def uit_gevoel(zinnen, wijs='wijs_rechts'):
+    """zinnen: [(begin, einde, gevoel)]. Geeft sleutels [[tijd, houding], ...]: per zin een passende houding, nooit twee keer dezelfde achter elkaar."""
+    uit, teller = [], {}
+    for van, tot, g in sorted(zinnen):
+        keuze = BIJ_GEVOEL.get(g, BIJ_GEVOEL['feit'])
+        n = 1 if len(keuze) == 1 else max(1, round((tot - van) / WISSEL))
+        for i in range(n):
+            j = teller.get(g, 0)
+            h = keuze[j % len(keuze)]
+            if uit and h == uit[-1][1] and len(keuze) > 1:
+                j += 1
+                h = keuze[j % len(keuze)]
+            teller[g] = j + 1
+            if not uit or h != uit[-1][1]:
+                uit.append([round(max(0, van - .1) + i * (tot - van) / n, 2) if uit else 0, h])
+    return [[t, wijs if h == 'wijs_rechts' else h] for t, h in uit] or [[0, 'sta']]
 
 
 def _veer(u):
@@ -99,6 +133,8 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False, vloeiend=False):
         q = {**RUST, **houding(h)}
         if aanloop and t >= s - AANLOOP:           # aanloop: klein stukje tegen de beweging in en even inzakken
             w = zacht((t - s + AANLOOP) / AANLOOP)
+            if vloeiend:                               # de ogen gaan eerst, dan pas het hoofd en het lijf
+                p['kijk'] = _meng(p['kijk'], q['kijk'], zacht((t - s + .12) / .08))
             for k in ('L', 'R', 'romp', 'hoofd', 'draai', 'kantel'):
                 p[k] = _meng(p[k], q[k], -.13 * w)
             p['rek'] = p['rek'] * (1 - .035 * w)
@@ -115,6 +151,11 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False, vloeiend=False):
                 w = math.sin(math.pi * max(0, min(1, (t - s - NAIJL[k]) / .3)))
                 weg = min(1, math.dist(p[k], q[k]) / .4)
                 n[k] = (n[k][0], n[k][1] - .10 * w * weg, n[k][2])
+        if vloeiend and t - s > .1:                # knippert elke keer maar half zolang hij praat: loom of trots mag, de rest open
+            n['knip'] = q['knip']
+        n['kijk'] = tuple(max(-1, min(1, x)) for x in n['kijk'])
+        if vloeiend and t - s > 1.1:               # eerst kijkt hij ernaar, daarna weer naar de kijker
+            n['kijk'] = _meng(q['kijk'], (0, 0), zacht((t - s - 1.1) / .1))
         for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
             n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))
         p = n
@@ -127,6 +168,16 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False, vloeiend=False):
     return p
 
 
+def knippert(t):
+    """0, .5 of 1: ongeveer elke twee seconden, 2 beelden dicht gaan, 1 dicht, 4 open, en soms twee keer kort na elkaar."""
+    n = int(t / 2.1)
+    d = (t - n * 2.1 - .9 - .55 * math.sin(n * 2.4)) * 24
+    for a in ((0, 9) if n % 4 == 2 else (0,)):
+        if a <= d < a + 7:
+            return 1 if a + 1 <= d < a + 3 else .5
+    return 0
+
+
 def leven(p, t, tempo=1.0, kracht=1.0):
     """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde, kracht = hoe sterk hij veert)."""
     p, b, k = dict(p), t * tempo, kracht
@@ -135,8 +186,14 @@ def leven(p, t, tempo=1.0, kracht=1.0):
     r, h = p['romp'], p['hoofd']
     p['romp'] = (r[0], r[1] + 1.4 * k * math.sin(math.pi * b), r[2])
     p['hoofd'] = (h[0], h[1] - 2 * k * math.sin(math.pi * b - .4), h[2])
-    if t % 2.7 > 2.55:
-        p['knip'] = 1
+    k = knippert(t)
+    if k:
+        o = p['knip'] if isinstance(p['knip'], tuple) else (p['knip'],) * 2
+        p['knip'] = tuple(max(k, x) for x in o)
+    x, z = p['kijk']
+    n = int(t / 1.9)                                   # af en toe een klein sprongetje met de ogen, dan leeft hij ook als hij stilstaat
+    if abs(x) + abs(z) < .1 and n % 2 and t % 1.9 < .8:
+        p['kijk'] = ((.32, -.32, .22)[n % 3], (0., .1, .25)[n % 3])
     return p
 
 

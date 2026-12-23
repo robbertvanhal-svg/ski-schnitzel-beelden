@@ -15,11 +15,13 @@ import math
 import os
 import subprocess
 import sys
+import wave
 
 import cv2
 import numpy as np
 
 import houdingen as Hd
+import stem
 import klanken
 import teken as T
 
@@ -118,11 +120,12 @@ def onkel_houding(spec, laag, t, film):
         M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand'], woordtijden(z)))
         i = int((t - z['van']) * FPS) + 1
         if 0 < i < len(M):
-            p['mond'] = M[i] if spec.get('vloeiend') or woordtijden(z) else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
+            lach = p['mond'][2]                                              # het gevoel van de houding blijft in de mond te zien
+            p['mond'] = (M[i][0], M[i][1], min(1., M[i][2] + .28 * lach)) if spec.get('vloeiend') and woordtijden(z) else M[i] if spec.get('vloeiend') or woordtijden(z) else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
     return p
 
 
-def onkel_opdracht(spec, laag, t, film, kwaliteit):
+def onkel_tekening(spec, laag, t, film, kwaliteit):
     H = spec['_maat'][1]
     per_meter = hoogste(laag.get('hoogte', .62)) * H / LENGTE
     p = onkel_houding(spec, laag, int(t * tekeningen(spec) + 1e-6) / tekeningen(spec), film)
@@ -316,7 +319,7 @@ def lichtplas(fr, spec, t):
     return np.clip(fr * m, 0, 255).astype(np.uint8)
 
 
-def belicht(l, voet, x, y, spec, t, W, H):
+def belicht(l, voet, x, y, spec, t, W, H, breder=1.):
     """Onkel in het licht van de scène: warme lichtrand aan de kant van de bron, zachte schaduwkant ertegenover.
     Zijn tekening zelf verandert niet. x, y: plek van zijn voeten in het beeld; l is voorvermenigvuldigd BGRA."""
     c = lichtspec(spec)
@@ -329,8 +332,8 @@ def belicht(l, voet, x, y, spec, t, W, H):
     k = 4
     a = cv2.resize(l[..., 3], (w // k + 1, h // k + 1), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
     def verschoven(f, s):
-        b = cv2.GaussianBlur(a, (0, 0), max(1., s * h / k))
-        return cv2.warpAffine(b, np.array([[1, 0, f * ux * h / k], [0, 1, f * uy * h / k]]), (a.shape[1], a.shape[0]))
+        b = cv2.GaussianBlur(a, (0, 0), max(1., s * breder * h / k))
+        return cv2.warpAffine(b, np.array([[1, 0, f * breder * ux * h / k], [0, 1, f * breder * uy * h / k]]), (a.shape[1], a.shape[0]))
     rand = a * np.clip(1.25 - 1.5 * verschoven(-.026, .006), 0, 1)          # smalle lichtrand
     donker = a * np.clip(1.05 - verschoven(.075, .035), 0, 1)               # brede, zachte schaduwkant
     f = c['sterkte'] * flakker(c, t)
@@ -343,6 +346,21 @@ def belicht(l, voet, x, y, spec, t, W, H):
     uit = l.copy()
     uit[..., :3] = np.minimum(np.clip(v, 0, 255), l[..., 3:]).astype(np.uint8)
     return uit
+
+
+def ding_in_licht(d, x, y, b, spec, t):
+    """Een los ding (pint, boom, bord eten) in hetzelfde licht als Onkel. x, y: midden in het beeld; b: breedte in beeldpunten."""
+    c = lichtspec(spec)
+    if not c or b < 8:
+        return d
+    f = min(1., b / d.shape[1] * 1.15)
+    if f < .95:                                                             # eerst op maat, dan is het goedkoop
+        d = cv2.resize(d, None, fx=f, fy=f, interpolation=cv2.INTER_AREA)
+    W, H = spec['_maat']
+    r = 40                                                                  # rand lucht, zodat het licht om de vorm heen loopt
+    d = cv2.copyMakeBorder(d, r, r, r, r, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0))
+    z, _, cy = spec.get('_shot', (1., .5, .5))
+    return belicht(d, None, x, y + .168 * H * z, spec, t, W, H, breder=max(.7, min(2.2, .36 * H * z / d.shape[0])))   # lichtrand even breed als bij Onkel
 
 
 def slagschaduw(fr, l, voet, x, y, schaal, spec, W, H):
@@ -363,7 +381,91 @@ def slagschaduw(fr, l, voet, x, y, schaal, spec, W, H):
     fr[y0:] = (fr[y0:] * (1 - m[y0:] * np.array((.62, .85, .8), np.float32))).astype(np.uint8)
 
 
+def lijkt(p, q, r=None, u=.5):
+    """Verschillen twee houdingen zo weinig dat er een tussenbeeld van te maken is? Met r erbij: ligt r ook echt op u tussen p en q?"""
+    maat = dict(L=.055, R=.055, vL=.045, vR=.045, pos=.10, hoofd=9., romp=9., draai=5., kantel=5., pL=10., pR=10., tL=10., tR=10., wL=.4, wR=.4,
+                mond=.6, knip=0., verr=.7, frons=.7, kijk=.7, veer=22., rek=.05, hoed=8., hoedop=.05)
+    rij = lambda v: v if isinstance(v, (tuple, list)) else (v,)
+    for k in set(p) | set(q):
+        a, b = p.get(k), q.get(k)
+        c = r.get(k) if r else None
+        if k not in maat:
+            if a != b or r and c != a:
+                return False
+            continue
+        if k == 'knip':
+            a, b, c = (v if isinstance(v, (tuple, list)) else (v, v) for v in (a, b, c))
+        a, b = rij(a), rij(b)
+        if len(a) != len(b) or max(abs(x - y) for x, y in zip(a, b)) > maat[k]:
+            return False
+        if r and max(abs(x + (y - x) * u - z) for x, y, z in zip(a, b, rij(c))) > maat[k] * .35:
+            return False
+    return True
+
+
+def onkel_opdracht(spec, laag, t, film, kwaliteit):
+    """De tekening voor tijdstip t. Bij "vloeiend" is een beeld waarin hij rustig beweegt een tussenbeeld van twee tekeningen (veel sneller)."""
+    f = tekeningen(spec)
+    if not film or f != FPS or spec.get('tussenbeelden') is False:
+        return onkel_tekening(spec, laag, t, film, kwaliteit)
+    i = int(t * f + 1e-6)
+    teken = lambda j: T.onthoud(('opdracht', id(laag), j, tekenmaat(shot_basis(spec, j / f))), lambda: onkel_tekening(spec, laag, j / f, film, kwaliteit))
+    c = teken(i)
+    for stap in (4, 2):
+        a = i // stap * stap
+        if a == i:
+            continue
+        A, B, u = teken(a), teken(a + stap), (i - a) / stap
+        if all(A[k] == B[k] == c[k] for k in ('uitrusting', 'maat', 'lijn')) and all(
+                lijkt(A['houding'], B['houding'], teken(j)['houding'], (j - a) / stap) for j in range(a + 1, a + stap)):
+            return dict(c, tussen=(A, B, u))
+    return c
+
+
+def tussenbeeld(A, B, u):
+    """Beeld tussen twee tekeningen (BGRA, voorvermenigvuldigd): volgt de beweging van elk stukje, dus de lijnen blijven scherp."""
+    (a, ia), (b, ib) = A, B
+    va, vb = np.round(ia['voet']).astype(int), np.round(ib['voet']).astype(int)
+    v = np.maximum(va, vb) + 8                                     # beide op één vel leggen, met de voeten op dezelfde plek
+    w, h = (np.maximum(np.array(a.shape[1::-1]) - va, np.array(b.shape[1::-1]) - vb) + v + 8).tolist()
+    vel = []
+    for l, q in ((a, va), (b, vb)):
+        x, y = v - q
+        e = np.zeros((h, w, 4), np.uint8)
+        e[y:y + l.shape[0], x:x + l.shape[1]] = l
+        vel.append(e)
+    k = .5
+    G = [cv2.resize(cv2.cvtColor(e[..., :3], cv2.COLOR_BGR2GRAY) // 2 + e[..., 3] // 2, None, fx=k, fy=k, interpolation=cv2.INTER_AREA) for e in vel]
+    dis = T.onthoud('dis', lambda: cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST))
+    xx, yy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+    def schuif_(e, g0, g1, d):
+        s = cv2.resize(cv2.GaussianBlur(dis.calc(g0, g1, None), (0, 0), 2), (w, h), interpolation=cv2.INTER_LINEAR) / k
+        return cv2.remap(e, xx - s[..., 0] * d, yy - s[..., 1] * d, cv2.INTER_LINEAR)
+    uit = cv2.addWeighted(schuif_(vel[0], G[0], G[1], u), 1 - u, schuif_(vel[1], G[1], G[0], 1 - u), u, 0)
+    meng = lambda n: (np.array(ia[n]) + (v - va)) * (1 - u) + (np.array(ib[n]) + (v - vb)) * u
+    info = {n: (meng(n).tolist() if isinstance(ia[n], list) else ia[n] * (1 - u) + ib[n] * u) for n in ia}
+    return uit, info
+
+
+def lees_tekening(o):
+    """(beeld, ankerpunten) van een opdracht; de laatste paar blijven in het geheugen."""
+    C = T._cache.setdefault('onkels', {})
+    s = o['uit'] if 'tussen' not in o else (o['tussen'][0]['uit'], o['tussen'][1]['uit'], o['tussen'][2])
+    if s not in C:
+        if 'tussen' in o:
+            A, B, u = o['tussen']
+            r = lees_tekening(A) if A['uit'] == B['uit'] else tussenbeeld(lees_tekening(A), lees_tekening(B), u)
+        else:
+            with open(o['uit'] + '.json') as f:
+                r = T.lees(o['uit'] + '.png'), json.load(f)
+        while len(C) > 4:
+            C.pop(next(iter(C)))
+        C[s] = r
+    return C[s]
+
+
 def render_onkel(opdrachten, werkers):
+    opdrachten = [p for o in opdrachten for p in (o['tussen'][:2] if 'tussen' in o else (o,))]
     todo = list({o['uit']: o for o in opdrachten if not os.path.exists(o['uit'] + '.json')}.values())
     if not todo:
         return
@@ -385,10 +487,7 @@ def render_onkel(opdrachten, werkers):
 def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     W, H = spec['_maat']
     o = onkel_opdracht(spec, laag, t, film, kwaliteit)
-    if T._cache.get('onkel', (None,))[0] != o['uit']:       # alleen de laatste tekening onthouden
-        with open(o['uit'] + '.json') as f:
-            T._cache['onkel'] = (o['uit'], T.lees(o['uit'] + '.png'), json.load(f))
-    _, l, info = T._cache['onkel']
+    l, info = lees_tekening(o)
     hoogte = nu(laag.get('hoogte', .62), t)
     z = hoogte / hoogste(laag.get('hoogte', .62)) / kwaliteit['schaal']
     zs, cx, cy = spec.get('_shot', (1., .5, .5))
@@ -412,6 +511,12 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
         d = T.ding(v['naam'])
         b = v.get('breedte', .2) * hoogte * H
         ax, ay = v.get('anker', (.5, .7))
+        if lichtspec(spec):
+            n = d.shape
+            d = ding_in_licht(d, px, py, b, spec, t)
+            f = min(1., b / n[1] * 1.15) if b / n[1] * 1.15 < .95 else 1.
+            b *= d.shape[1] / (n[1] * f)                       # de lichtrand kreeg wat lucht om het ding heen
+            ax, ay = (40 + ax * n[1] * f) / d.shape[1], (40 + ay * n[0] * f) / d.shape[0]
         T.leg(fr, d, (ax * d.shape[1], ay * d.shape[0]), px, py, b / d.shape[1], v.get('draai', 0), v.get('spiegel', False))
 
 
@@ -559,8 +664,9 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         p = KRAAI_VLUCHT[int(t * 12 + 1e-6) % 6] if p == 'vlieg' else p
         T.kraai(fr, p, x, y, nu(l.get('hoogte', .12), t) * H * pop, l.get('spiegel', False), r)
     elif s == 'ding':
-        d = T.ding(l['naam'])
-        T.plak(fr, d, x, y, nu(l.get('breedte', .3), t) * W * pop / d.shape[1], r)
+        d, b = T.ding(l['naam']), nu(l.get('breedte', .3), t) * W
+        g = ding_in_licht(d, x, y, b, spec, t) if l.get('belicht', True) else d
+        T.plak(fr, g, x, y, b * pop / (d.shape[1] if g is d else g.shape[1] - 80), r)
     elif s == 'voorgrond':
         voorgrond(fr, T.ding(l['naam']), x, y, l.get('breedte', .8) * W, l.get('wazig', 9), l.get('donker', .35))
     elif s == 'tekst':
@@ -987,6 +1093,29 @@ def beeld(spec, t, film, kwaliteit):
     return fr
 
 
+def met_houdingen(spec):
+    """"houding": "auto" bij Onkel: per zin een houding die past bij "gevoel" in zijn stem (of bij de Duitse "tekst")."""
+    for l in spec.get('lagen', []):
+        if l['soort'] != 'onkel' or l.get('houding') != 'auto':
+            continue
+        if l.get('uitrusting') == 'ski':
+            l['houding'] = 'ski_sta'
+            continue
+        Z = []
+        for z in stemmen(spec, l):
+            with wave.open(z['bestand']) as w:
+                tot = z['van'] + w.getnframes() / w.getframerate()
+            S = stem.stukken(z['tekst']) if z.get('tekst') and not z.get('gevoel') else []
+            t, per = z['van'], (tot - z['van']) / max(1, sum(map(len, S)))
+            for s in S:                                # elk stuk zin zijn eigen gevoel; de tijd naar lengte van de tekst
+                Z.append((t, t + per * len(s), stem.raad(s)))
+                t += per * len(s)
+            if not S:
+                Z.append((z['van'], tot, z.get('gevoel') or 'feit'))
+        l['houding'] = Hd.uit_gevoel(Z, 'wijs_links' if nu(l.get('x', .5), 0) > .55 else 'wijs_rechts')
+    return spec
+
+
 def lees_spec(pad):
     with open(pad, encoding='utf-8') as f:
         spec = json.load(f)
@@ -995,7 +1124,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(spec))
+    return met_decors(regie(met_houdingen(spec)))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
@@ -1049,6 +1178,11 @@ def maak_film(spec, uit, kwaliteit, werkers):
     render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS)], werkers)
     geluid = [{**z, 'van': z['van'] + td} for l in onkels for z in stemmen(spec, l)]   # stemmen na de titel
     geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]   # alleen stemmen schuiven; muziek ('geluid') loopt vanaf de titel
+    omgeving = None
+    if spec.get('geluiden'):
+        import geluiden
+        omgeving = geluiden.maak_spoor(spec, os.path.splitext(uit)[0] + '.omgeving.wav', n / FPS, td)
+        geluid.append({'bestand': omgeving, 'van': 0, 'volume': float(spec['geluiden'])})
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
     if geluid:
         # Eerst het geluid apart mengen tot één wav van precies de filmduur. Alle stemmen als losse ingangen naast de
@@ -1064,7 +1198,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
         cmd += ['-i', mix, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '192k']
     else:
         mix = None
-    cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(spec.get('crf', 23)), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
+    cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(spec.get('crf', 21)), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i, beelden in montage(spec, n, kwaliteit):
         p.stdin.write(beelden)
@@ -1073,8 +1207,9 @@ def maak_film(spec, uit, kwaliteit, werkers):
     p.stdin.close()
     if p.wait():
         raise SystemExit('ffmpeg gaf een fout')
-    if mix and os.path.exists(mix):
-        os.remove(mix)
+    for f in (mix, omgeving):
+        if f and os.path.exists(f):
+            os.remove(f)
 
 
 def lijst():
@@ -1100,7 +1235,7 @@ def main():
     if not (a.spec and a.uit):
         raise SystemExit(__doc__)
     spec, film = lees_spec(a.spec), a.uit.lower().endswith('.mp4')
-    kwaliteit = dict(schaal=.4, samples=4) if a.snel else dict(schaal=.8, samples=5) if film else dict(schaal=1.25, samples=32)
+    kwaliteit = dict(schaal=.4, samples=4) if a.snel else dict(schaal=1., samples=3) if film else dict(schaal=1.25, samples=32)
     cv2.setNumThreads(max(1, (os.cpu_count() or 2)))
     if film:
         maak_film(spec, a.uit, kwaliteit, max(1, a.werkers))

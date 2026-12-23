@@ -47,12 +47,15 @@ def monden(woorden, volume, fps):
             t += duur * g / som
     uit, j = [], 0
     for i in range(len(volume)):
-        t = (i + .5) / fps + .03                      # de mond is er net iets eerder dan de klank
+        t = (i + .5) / fps + .05                      # de mond is er twee beelden eerder dan de klank
         while j < len(P) and P[j][1] <= t:
             j += 1
         m = P[j][2] if j < len(P) and P[j][0] <= t else DICHT
         if m is not DICHT:
             m = DICHT if volume[i] < .05 and not P[j][0] <= t < P[j][1] else _meng(DICHT, m, .55 + .45 * min(1., volume[i] * 1.3))
         uit.append(m)
+    for i in range(len(uit) - 1):                     # een gesloten m, b of p staat minstens twee beelden, anders zie je hem niet
+        if uit[i + 1] is DICHT and uit[i] is not DICHT and (i + 2 >= len(uit) or uit[i + 2] is not DICHT) and (i == 0 or uit[i - 1] is not DICHT):
+            uit[i] = DICHT
     # vloeiend: de klank zelf telt het zwaarst; een gesloten m, b of p blijft echt dicht
     return [m if m is DICHT else _meng(m, _meng(uit[max(0, i - 1)], uit[min(len(uit) - 1, i + 1)], .5), .35) for i, m in enumerate(uit)]

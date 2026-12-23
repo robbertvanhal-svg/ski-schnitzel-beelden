@@ -144,7 +144,16 @@ def bouw(coll):
         q=(Vector(Ha)-Vector(Po)).normalized();vo=Vector((0,-1,0));vo=(vo-q*vo.dot(q)).normalized();zij=q.cross(vo);Q=Matrix((vo,zij,q)).transposed();c=Vector(Po)+q*.065
         L=[bol(c,(.068,.043,.078),18,12,Q)]
         for i,o in enumerate((-.043,0,.043)):b=c+vo*o*1.05+q*.05;e=b+q*(.075+.012*(i==1))+vo*o*.35;L.append(buis([b-q*.02,b+q*.01,lp(b,e,.6),e,e+q*.018],[.02,.025,.025,.022,.008],12))
-        b=c+vo*.055-q*.015;L.append(buis([b,b+vo*.035+q*.025,b+vo*.05+q*.06,b+vo*.053+q*.078],[.024,.024,.021,.007],12));obj('hand.'+s,*join(*L),huid,'hand.'+s)
+        b=c+vo*.055-q*.015;L.append(buis([b,b+vo*.035+q*.025,b+vo*.05+q*.06,b+vo*.053+q*.078],[.024,.024,.021,.007],12));o=obj('hand.'+s,*join(*L),huid,'hand.'+s)
+        # vormsleutel Wijs: wijsvinger recht vooruit, de andere twee gekruld naar de handpalm, duim erop
+        pal=zij*sg;W=[L[0]];rr=[.02,.025,.025,.022,.008]
+        for i,o_ in enumerate((-.043,0,.043)):
+            b=c+vo*o_*1.05+q*.05
+            if i==2:e=b+q*.115-vo*.004;W.append(buis([b-q*.02,b+q*.01,lp(b,e,.6),e,e+q*.018],rr,12))
+            else:W.append(buis([b-q*.02,b+q*.022,b+q*.034+pal*.034,b+q*.006+pal*.056,b-q*.012+pal*.052],[.02,.026,.026,.024,.010],12))
+        b=c+vo*.050-q*.015;W.append(buis([b,b+vo*.022+q*.022+pal*.018,b+vo*.004+q*.045+pal*.050,b-vo*.012+q*.050+pal*.058],[.024,.024,.021,.007],12))
+        o.shape_key_add(name='open');k=o.shape_key_add(name='Wijs')
+        for i,v_ in enumerate(join(*W)[0]):k.data[i].co=v_
         H,K,A=[J[k+s] for k in('heup','kn','enk')];g=meng('bovenbeen.'+s,'onderbeen.'+s,.82,1.2,('heup'+s,'kn'+s))
         pts=[lp(H,K,-.05+.98*i/8) for i in range(9)];v,f=buis(pts,[.13,.15,.155,.155,.155,.156,.158,.162,.165],26,up=(0,1,0));obj('broekspijp.'+s,v,f,leer,'bovenbeen.'+s)
         v,f=buis([lp(H,K,u) for u in(.875,.88,.945,.95)],[.164,.171,.172,.165],26,up=(0,1,0));f=f[:-2];obj('zoom.'+s,v,f,geel,'bovenbeen.'+s)
@@ -169,16 +178,28 @@ def bouw(coll):
         # taartpunt-pupil
         pc=p+rz@Vector((-sg*.010,-.0265,-.012));n=26;V=[pc+rz@Vector((0,-.002,0))];w0=(math.radians(20) if sg>0 else math.radians(20))
         for i in range(n+1):a=w0+math.radians(42)+(2*pi-math.radians(42))*i/n;V.append(pc+rz@Vector((.024*math.cos(a),.0045*(math.cos(a)**2+math.sin(a)**2)*.9,.037*math.sin(a))))
-        obj('pupil.'+s,V,[(0,i+2,i+1) for i in range(n)],zwart,'hoofd',smooth=False)
+        o=obj('pupil.'+s,V,[(0,i+2,i+1) for i in range(n)],zwart,'hoofd',smooth=False);o.shape_key_add(name='recht')
+        for naam,dx,dz in(('KijkL',.0125,0),('KijkR',-.0125,0),('KijkO',0,.016),('KijkB',0,-.011)):   # L = rechts in beeld, zoals bij de handen
+            k=o.shape_key_add(name=naam)
+            for i,q in enumerate(V):
+                a=rz.transposed()@(q-p);m=-sg*.010;x_,z_=a.x+max(-.017,min(.017,m+dx))-m,a.z+dz
+                e=min(.96,(x_/.049)**2+(z_/.066)**2);k.data[i].co=p+rz@Vector((x_,-.026*math.sqrt(1-e)-.0045-.002*(i==0),z_))    # op de bolling van het oog
         # ooglid met vormsleutel
         lid=bol(p,(.054,.034,.071),24,16,rz)[0];lf=f;base=[p+Vector((0,.035,.055))+(q-p)*.25 for q in lid];o=obj('ooglid.'+s,base,lf,huid,'hoofd');o.shape_key_add(name='open');k=o.shape_key_add(name='Knipper')
         for i,q in enumerate(lid):k.data[i].co=q
+        k=o.shape_key_add(name='Half')                                                                # bovenste helft dicht: loom, sluw of tevreden
+        for i,q in enumerate(lid):
+            a=rz.transposed()@(q-p);z_=max(a.z,.014-.10*a.x*a.x*4)
+            k.data[i].co=p+rz@Vector((a.x,a.y,z_))
         wp=[]
         for i in range(13):
             u=-1+i/6;x=.047*u;z=.010-.030*u*u;wp.append(p+rz@Vector((x,-.034*math.sqrt(max(.02,1-(x/.054)**2-(z/.071)**2))-.004,z)))
         wv,wf=buis(wp,[.003,.0065]+[.0075]*9+[.0065,.003],10);o=obj('wimper.'+s,[p+Vector((0,.05,0))+(q-p)*.05 for q in wv],wf,haar,'hoofd');o.shape_key_add(name='open');k=o.shape_key_add(name='Knipper')
         for i,q in enumerate(wv):k.data[i].co=q
         pts=[gz(sg*x,z,.016) for x,z in((.022,1.738),(.05,1.758),(.09,1.757),(.128,1.728))];v,f=buis(pts,[.010,.019,.018,.007],12);o=obj('wenkbrauw.'+s,v,f,haar,'hoofd');o.shape_key_add(name='normaal');k=o.shape_key_add(name='Verrast');[setattr(k.data[i],'co',q+Vector((0,.004,.03))) for i,q in enumerate(v)]
+        for naam,bi,bu in(('Frons',-.030,.010),('Zorg',.030,-.012)):                                  # binnenkant omlaag of omhoog
+            k=o.shape_key_add(name=naam)
+            for i,q in enumerate(v):u=max(0,min(1,(abs(q.x)-.022)/.106));k.data[i].co=q+Vector((-sg*.006*(naam=='Frons'),-.003,bi+(bu-bi)*u))
         # krulsnor
         pts=[];rad=[]
         for i in range(17):
@@ -242,12 +263,14 @@ def bouw(coll):
     obj('hulst',*join(*L),groend,'hoed');L=[bol(bp+Vector(q),.021,12,8) for q in((-.015,-.045,.012),(.022,-.045,.0),(.0,-.05,-.026))];obj('besjes',*join(*L),rood,'hoed')
     return ar,OB
 VORM=('oo','open','lach')
-def stel(ar,OB,mond=(0,0,0),knip=0,verr=0):
+def stel(ar,OB,mond=(0,0,0),knip=0,verr=0,frons=0):
     for n in('mond','tong','tanden'):
         for k,w in zip(VORM,mond):OB[n].data.shape_keys.key_blocks[k].value=max(0,min(1,float(w)))
     for s in'LR':
-        for n in('ooglid.','wimper.'):OB[n+s].data.shape_keys.key_blocks['Knipper'].value=knip if not isinstance(knip,tuple) else knip['LR'.index(s)]
-        OB['wenkbrauw.'+s].data.shape_keys.key_blocks['Verrast'].value=verr
+        k=knip if not isinstance(knip,tuple) else knip['LR'.index(s)]                               # open, half of dicht, zoals op een tekenvel
+        for n in('ooglid.','wimper.'):OB[n+s].data.shape_keys.key_blocks['Knipper'].value=float(k>.75)
+        OB['ooglid.'+s].data.shape_keys.key_blocks['Half'].value=float(.25<k<=.75)
+        b=OB['wenkbrauw.'+s].data.shape_keys.key_blocks;b['Verrast'].value=verr;b['Frons'].value=max(0,frons);b['Zorg'].value=max(0,-frons)
 def licht(sc,coll):
     for n,e,r,c in(('hoofdlicht',3.2,(50,0,35),(1,.93,.82)),('vullicht',.9,(65,0,-70),(.8,.85,1))):
         l=bpy.data.lights.new(n,'SUN');l.energy=e;l.color=c;l.angle=.05;o=bpy.data.objects.new(n,l);o.rotation_euler=[math.radians(a) for a in r];coll.objects.link(o)

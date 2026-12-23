@@ -1,1 +1,1 @@
-RUST=dict(pos=(0,0,0),draai=0,kantel=0,rek=1.,heup=(0,0,0),romp=(0,0,0),hoofd=(0,0,0),hoed=0,veer=0,hoedop=0,L=(.52,-.06,.86),R=(-.52,-.06,.86),vL=(.165,0,.2),vR=(-.165,0,.2),rL=(0,0,0),rR=(0,0,0),pL=0,pR=0,mond=(0,0,0),knip=0,verr=0)
+RUST=dict(pos=(0,0,0),draai=0,kantel=0,rek=1.,heup=(0,0,0),romp=(0,0,0),hoofd=(0,0,0),hoed=0,veer=0,hoedop=0,L=(.52,-.06,.86),R=(-.52,-.06,.86),vL=(.165,0,.2),vR=(-.165,0,.2),rL=(0,0,0),rR=(0,0,0),pL=0,pR=0,tL=0,tR=0,wL=0,wR=0,kijk=(0,0),frons=0,mond=(0,0,0),knip=0,verr=0)

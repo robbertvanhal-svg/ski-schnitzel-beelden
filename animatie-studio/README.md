@@ -99,11 +99,21 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per
   seconde, romp, hoofd en handen bewegen na elkaar en in een boog, de camera glijdt langzaam verder, en een bord met `touw`
-  zakt naar beneden, schommelt uit en gaat weer omhoog. Kost ongeveer twee keer zoveel tekentijd.
+  zakt naar beneden, schommelt uit en gaat weer omhoog. Rustige beelden worden tussen twee tekeningen in
+  berekend (bijna de helft minder tekeningen); `"tussenbeelden": false` zet dat uit.
 - Mond op de echte klanken: geef bij `stem` ook `"woorden"` mee, een lijst of json-bestand met [[begin, duur, "woord"], ...].
   Zonder `woorden` volgt de mond het volume, zoals eerst. De Steirische stem met gevoel staat in `stem.py`, uitleg in `STEM.md`.
 - Met `vloeiend` en `woorden` samen zet hij vanzelf kracht bij de langste woorden: een knikje, wenkbrauwen, veer en een kleine
   handbeweging. De armen blijven daarbij altijd laag en gebogen.
+- `"houding": "auto"` bij Onkel: per zin een houding die past bij het gevoel. Zet bij elke `stem` een `"gevoel"` of de Duitse
+  `"tekst"`. De lijst staat in `BIJ_GEVOEL` in `houdingen.py`.
+- Mimiek: `kijk` (waar hij heen kijkt, de ogen gaan voor het hoofd uit), `frons` (1 streng, -1 bezorgd), `knip` .5 = ogen half dicht.
+  Hij knippert vanzelf en kijkt na een seconde weer naar de kijker.
+- Losse dingen (pint, boom, bord eten) krijgen hetzelfde licht als Onkel; `"belicht": false` zet dat uit.
+- `"geluiden": true` legt zelfgemaakte omgevingsgeluiden zacht onder de stem: wind buiten, knapperend vuur binnen, de sneeuwvlaag en
+  het tikken van een bord. Een getal zoals .5 maakt ze zachter. Staat standaard uit.
+- `python rapport.py film.json logboek.jsonl` meet na afloop tempo, melodie, pauzes, houdingen, knipperen en veilige armen en
+  geeft tips voor de volgende film.
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.

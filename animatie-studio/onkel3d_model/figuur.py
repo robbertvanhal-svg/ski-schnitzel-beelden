@@ -25,5 +25,8 @@ def zet(p):
     # romp/hoofd: (voor-achter, zijwaarts, draaien) in graden
     for b,q in(('romp',p['romp']),('hoofd',p['hoofd'])):P[b].rotation_euler=(R_(q[0]),R_(q[2]),R_(q[1]))
     P['heup'].location=(p['heup'][0],p['heup'][2],-p['heup'][1]);P['hoed'].rotation_euler=(0,0,R_(p['hoed']));P['hoed'].location=(0,p['hoedop'],0);P['veer'].rotation_euler=(0,0,R_(p['veer']))
-    for s in'LR':_doel('handdoel.'+s,p[s]);_doel('voetdoel.'+s,p['v'+s],p['r'+s]);P['hand.'+s].rotation_euler=(0,0,R_(p['p'+s]))
-    stel(ar,OB,p['mond'],p['knip'],p['verr'])
+    for s in'LR':_doel('handdoel.'+s,p[s]);_doel('voetdoel.'+s,p['v'+s],p['r'+s]);P['hand.'+s].rotation_euler=(0,R_(p['t'+s]),R_(p['p'+s]));OB['hand.'+s].data.shape_keys.key_blocks['Wijs'].value=p['w'+s]
+    for s in'LR':
+        k=OB['pupil.'+s].data.shape_keys.key_blocks;x,z=p['kijk']
+        for n,w in(('KijkL',x),('KijkR',-x),('KijkO',z),('KijkB',-z)):k[n].value=max(0,min(1,w))
+    stel(ar,OB,p['mond'],p['knip'],p['verr'],p['frons'])
