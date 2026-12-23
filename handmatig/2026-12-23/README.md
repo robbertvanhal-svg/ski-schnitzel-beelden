@@ -83,7 +83,29 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-06-wo-23dec-silvretta-bielerhoehe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1200-reel-reel-06-wo-23dec-silvretta-bielerhoehe/01-reel-06-wo-23dec-silvretta-bielerhoehe.mp4)
+- Tags: @silvretta.bielerhoehe
+- Let op: Onkel Wiener-film (nieuws). Tag in beeld en caption: @silvretta.bielerhoehe.
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de Silvretta-Bielerhöhe in het Montafon, Vorarlberg, start op eerste kerstdag het winterseizoen (@silvretta.bielerhoehe) ❄️ Vanaf vrijdag 25 december rijden de Vermuntbahn en de tunnelbus weer elke dag vanuit Partenen naar de Bielerhöhe op 2.032 meter, tot en met 18 april 2027. Naar boven kan van 8 tot 12 en van 13 tot 16 uur; de laatste rit terug naar Partenen is om 16 uur. Ook de sleeplift bij de Silvrettasee draait dan dagelijks, van 9.30 tot 12 en van 13 tot 16 uur. Verwacht geen groot skigebied: het is één sleeplift, met daarnaast langlaufen, winterwandelen en toerskiën, ver weg van de drukte. Let op: het ijs op de Silvrettasee is afgesloten, daar mag je niet op. De data zijn de planning van de bergbaan en kunnen door het weer verschuiven.
+
+Jij: klein liftje in alle rust 🅰 of groot skigebied met alles erop en eraan 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Silvretta-Bielerhöhe · Montafon · Partenen · wintersport Vorarlberg · langlaufen en toerskiën Oostenrijk
+
+Bron: silvretta-bielerhoehe.at (officiële site), gelezen op 23 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skiopening #montafon
+```
+
+---
+
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1400-reel-reel-03-wo-23dec-skihotel-gradonna/01-reel-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -105,7 +127,7 @@ Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1405-story-story-03-wo-23dec-skihotel-gradonna/01-story-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -116,7 +138,7 @@ Geen caption (story).
 
 ---
 
-## 8. 19:00 · reel (muziek zit al in het filmpje)
+## 9. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
@@ -138,7 +160,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 ---
 
-## 9. 19:05 · story (muziek zit al in het filmpje)
+## 10. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
