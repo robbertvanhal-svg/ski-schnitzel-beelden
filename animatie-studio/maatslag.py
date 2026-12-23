@@ -62,7 +62,8 @@ def tellen(pad, van=0., duur=60.):
         return None
     stap = 1
     if r / P > RUSTIG[1]:
-        stap = 3 if ac[3 * P] > ac[2 * P] + .04 and r / P / 3 > .6 else 2     # driekwartsmaat of twee- en vierkwartsmaat
+        drie = ac[3 * P] > max(ac[2 * P], ac[4 * P]) + .04 and r / P / 3 > .6  # driekwartsmaat of twee- en vierkwartsmaat
+        stap = 3 if drie else 2 if r / P / 2 <= RUSTIG[1] else 4
     if stap > 1:                                                     # snelle muziek: alleen op de zwaarste tel
         rij = rij[int(np.argmax([top[k::stap].mean() for k in range(stap)]))::stap]
     return [round(float(i / r + .045 + van), 3) for i in rij]

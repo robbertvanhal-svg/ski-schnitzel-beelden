@@ -4,6 +4,7 @@ Getekend zoals effectentekenaars het doen: rook gaat snel omhoog, remt dan af en
 spitse vlammen die elkaar voeden en af en toe een stukje loslaten; stoom is meteen weer weg. Niets loopt gelijk op.
 Alles volgt uit de tijd t, dus elk beeld kan los en in elke volgorde worden gemaakt. Uitzetten: "leefdecor": false in het json-bestand."""
 import math
+import os
 
 import cv2
 import numpy as np
@@ -13,6 +14,7 @@ import teken as T
 # plek in het decor (deel van de breedte en hoogte van de tekening)
 ROOK = {'berghut_buiten': [dict(x=.392, y=.484, maat=1.)], 'bergdorp': [dict(x=.105, y=.535, maat=.55, pijp=True), dict(x=.655, y=.532, maat=.62, pijp=True)]}
 VUUR = {'berghut_kachel': dict(x0=.424, x1=.634, boven=.561, onder=.5925)}
+BOMEN = {'bergdorp': [dict(x0=.176, x1=.298, top=.5075, voet=.6305), dict(x0=.798, x1=.935, top=.5025, voet=.6405)]}      # omtrek in achtergronden/<naam>_bomen.png
 BUITEN = ('bergdorp', 'berghut_avond', 'berghut_buiten', 'berghut_deur', 'berghut_deur_open', 'bergtop', 'dalstation', 'dalstation_leeg', 'loipe',
           'piste', 'skihut_buiten', 'skihut_buiten_leeg', 'skihut_deur', 'skihut_deur_leeg')
 
@@ -130,8 +132,51 @@ def schoorsteen(fr, x, y, m):
     cv2.rectangle(fr, p(x - b * .66, y - m * .32), p(x + b * .66, y + m * .06), T.INKT, max(2, int(m * .12)), cv2.LINE_AA)
 
 
+def _boom(naam, i, k):
+    """Boom i los van het decor, op de maat van het beeld: (boom met dekking, decor zonder boom, dekking van het lapje)."""
+    l = T.onthoud(('bg', naam), lambda: None)
+    a = T.onthoud(('bomen', naam), lambda: cv2.imread(os.path.join(T.BEELDEN, 'achtergronden', naam + '_bomen.png'), 0))
+    h, w = l.shape[:2]
+    b = BOMEN[naam][i]
+    x0, x1, y0, y1 = int(b['x0'] * w), int(b['x1'] * w), int(b['top'] * h) - 8, int(b['voet'] * h)
+    p, m = l[y0:y1, x0:x1], a[y0:y1, x0:x1]
+    leeg = cv2.inpaint(p, cv2.dilate(m, np.ones((7, 7), np.uint8)), 5, cv2.INPAINT_TELEA)        # wat er achter de boom zit
+    d = cv2.dilate(m, np.ones((9, 9), np.uint8))
+    maat = (max(2, round((x1 - x0) * k / w)), max(2, round((y1 - y0) * k / w)))
+    g = lambda q: cv2.resize(q, maat, interpolation=cv2.INTER_LINEAR)
+    return g(np.dstack([p, m])), g(leeg), g(d), x0 / w, y0 / h
+
+
+def bomen(fr, naam, t, plek):
+    """De bomen wiegen in de wind: de stam buigt als geheel (de top het meest, de voet niet), met windvlagen die van links naar rechts komen."""
+    H, W = fr.shape[:2]
+    for i, b in enumerate(BOMEN[naam]):
+        laag, leeg, d, x, y = T.onthoud(('boom', naam, i, round(plek.k)), lambda: _boom(naam, i, plek.k))
+        X, Y = plek(x, y)
+        h, w = laag.shape[:2]
+        gx, gy = math.floor(X), math.floor(Y)
+        if gx < 0 or gy < 0 or gx + w > W or gy + h > H:                                         # deels buiten beeld: laat hem stilstaan
+            continue
+        s = t - 1.1 * b['x0']
+        vlaag = .55 + .45 * math.sin(2 * math.pi * .11 * s) * math.sin(2 * math.pi * .067 * s + 1)
+        buig = .020 * h * vlaag * (.45 + .75 * math.sin(2 * math.pi * .375 * s) + .25 * math.sin(2 * math.pi * .793 * s + 2 * i))
+        hoog = np.linspace(1, 0, h, dtype=np.float32)[:, None]
+        tril = .0022 * h * vlaag * np.sin(2 * math.pi * 1.1 * t + 9 * hoog) * hoog              # de takken iets later dan de stam
+        mx = np.repeat(np.arange(w, dtype=np.float32)[None], h, 0) - buig * hoog ** 1.8 - tril - (X - gx)
+        my = np.repeat(np.arange(h, dtype=np.float32)[:, None], w, 1) - (Y - gy)
+        q = cv2.remap(laag, mx.astype(np.float32), my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        vlak = fr[gy:gy + h, gx:gx + w].astype(np.float32)
+        d_ = d[..., None].astype(np.float32) / 255
+        vlak += (leeg - vlak) * d_
+        a = q[..., 3:].astype(np.float32) / 255
+        vlak += (q[..., :3] - vlak) * a
+        fr[gy:gy + h, gx:gx + w] = vlak.astype(np.uint8)
+
+
 def decor(fr, naam, t, plek):
     """Rook en vuur op het decor. plek(x, y) rekent een punt van de tekening om naar het beeld; plek.k = beeldpunten per tekeningbreedte."""
+    if naam in BOMEN:
+        bomen(fr, naam, t, plek)
     if naam in VUUR:
         v = VUUR[naam]
         (x0, y0), (x1, y1) = plek(v['x0'], v['boven']), plek(v['x1'], v['onder'])

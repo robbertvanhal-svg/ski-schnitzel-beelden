@@ -1166,7 +1166,7 @@ def met_maat(spec):
     if m is False or not pad or spec.get('stijl') != 'jaren50' or 'duur' not in spec:
         return spec
     try:
-        T_ = maatslag.tellen(pad_van(spec, pad), 0., min(60., spec['duur'] + voorduur(spec) + 2))
+        T_ = maatslag.tellen(pad_van(spec, pad))        # altijd de hele eerste minuut: een kort stukje geeft bij rustige liedjes soms een andere maat
     except Exception as e:                                       # nooit een film laten mislukken om de maat
         print('maat niet gemeten:', e)
         T_ = None
