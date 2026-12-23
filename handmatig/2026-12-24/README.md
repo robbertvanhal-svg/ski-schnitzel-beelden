@@ -22,7 +22,17 @@ Bron: planai.at (4-Berge-Skischaukel, Nightrace), schladming-dachstein.at (Weihn
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 10:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [kerst-2026-12-24-nog-1-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1005-story-kerst-2026-12-24-nog-1-schladming/01-kerst-2026-12-24-nog-1-schladming.mp4)
+- Tags: @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1400-reel-reel-08-do-24dec-skihotel-uebergossenealm/01-reel-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
@@ -44,7 +54,7 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1405-story-story-08-do-24dec-skihotel-uebergossenealm/01-story-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
