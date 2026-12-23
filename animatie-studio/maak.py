@@ -318,12 +318,138 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     elif s == 'lantaarn':         # warme lantaarngloed: x, y, straal
         gloedvlek(fr, x, y, l.get('straal', .05) * W, (80, 190, 255), l.get('sterkte', .8) * (.95 + .05 * math.sin(t * 5)))
         cv2.circle(fr, (int(x), int(y)), max(3, int(l.get('straal', .05) * W * .18)), (200, 245, 255), -1, cv2.LINE_AA)
+    elif s == 'kaart':            # kaart van Oostenrijk met weer-pins: x, y (midden), breedte, pins, licht
+        kaart(fr, l, t, x, y, nu(l.get('breedte', .86), t) * W * pop)
     else:
         raise SystemExit(f"Onbekende soort laag '{s}'")
 
 
+# ---------- kaart van Oostenrijk (weerbericht, sinds 23 dec 2026)
+KAART_GRENS = (9.45, 17.25, 46.3, 49.1)          # lon0, lon1, lat0, lat1 (zelfde uitsnede als concept-studio/weerbericht)
+
+
+def _kaart_proj(bw):
+    lon0, lon1, lat0, lat1 = KAART_GRENS
+    rand = bw * .045
+    mw = bw - 2 * rand
+    mh = mw * (lat1 - lat0) / ((lon1 - lon0) * math.cos(math.radians(47.6)))
+    return (lambda lon, lat: (rand + (lon - lon0) / (lon1 - lon0) * mw, rand + (lat1 - lat) / (lat1 - lat0) * mh)), int(mh + 2 * rand)
+
+
+def _kaart_basis(bw):
+    """Geschilderde kaart op crème papier: Oostenrijk groen met inktrand, wat bergjes; geen plaatsnamen."""
+    def maak():
+        proj, bh = _kaart_proj(bw)
+        omtrek = json.load(open(os.path.join(HIER, '..', 'onkel-wiener', 'aut_outline.json')))
+        g = np.zeros((bh, bw, 3), np.float32)
+        g[:] = (214, 238, 248)
+        rng = np.random.default_rng(11)
+        vlek = cv2.resize(rng.standard_normal((bh // 50 + 2, bw // 50 + 2)).astype(np.float32), (bw, bh), interpolation=cv2.INTER_CUBIC)
+        g += vlek[..., None] * np.array((4, 3.5, 3))
+        g = np.clip(g, 0, 255).astype(np.uint8)
+        pts = np.array([proj(*q) for q in omtrek], np.int32)
+        land = np.zeros((bh, bw), np.uint8)
+        cv2.fillPoly(land, [pts], 255, cv2.LINE_AA)
+        verloop = np.linspace(1.04, .9, bh)[:, None, None] * np.array((118, 178, 132), np.float32)
+        vul = np.clip(verloop + vlek[..., None] * np.array((5, 6, 5)), 0, 255)
+        a = land[..., None] / 255.
+        g = (g * (1 - a) + vul * a).astype(np.uint8)
+        for lon, lat, r in ((10.3, 47.05, 1.), (11.0, 46.95, 1.1), (12.4, 47.1, 1.2), (13.0, 47.05, 1.0),   # bergjes in de Alpen
+                            (13.7, 47.3, .9), (14.6, 47.45, .8), (11.7, 47.15, .9), (9.9, 47.15, .8)):
+            px, py = proj(lon, lat)
+            k = bw / 1000 * 26 * r
+            T_ = np.array([[px - k, py + k * .55], [px, py - k * .6], [px + k, py + k * .55]], np.int32)
+            cv2.fillPoly(g, [T_], (150, 196, 168), cv2.LINE_AA)
+            cv2.fillPoly(g, [np.array([[px - k * .32, py - k * .25], [px, py - k * .6], [px + k * .32, py - k * .25]], np.int32)],
+                         (250, 252, 252), cv2.LINE_AA)
+            cv2.polylines(g, [T_], True, (60, 80, 70), max(2, int(k / 9)), cv2.LINE_AA)
+        cv2.polylines(g, [pts], True, T.INKT, max(4, bw // 160), cv2.LINE_AA)
+        cv2.rectangle(g, (0, 0), (bw - 1, bh - 1), T.INKT, max(8, bw // 80))
+        return np.dstack([g, np.full((bh, bw), 255, np.uint8)])
+    return T.onthoud(('kaart', bw), maak)
+
+
+def _weer_icoon(fr, soort, x, y, r):
+    if soort in ('zon', 'zonwolk'):
+        cv2.circle(fr, (int(x - r * .25), int(y - r * .2)), int(r * .62), (80, 212, 254), -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(x - r * .25), int(y - r * .2)), int(r * .62), T.INKT, max(2, int(r / 9)), cv2.LINE_AA)
+    if soort != 'zon':
+        T.wolk(fr, x + r * .1, y + r * .1, r / 120, (250, 250, 248) if soort != 'regen' else (215, 215, 220))
+    if soort == 'sneeuw':
+        for k in (-1, 0, 1):
+            cx, cy = x + k * r * .55, y + r * 1.05
+            for a in (0, 60, 120):
+                d = np.array([math.cos(math.radians(a)), math.sin(math.radians(a))]) * r * .2
+                cv2.line(fr, (int(cx - d[0]), int(cy - d[1])), (int(cx + d[0]), int(cy + d[1])), (190, 120, 60), max(2, int(r / 10)), cv2.LINE_AA)
+
+
+def kaart(fr, l, t, x, y, bw):
+    """Kaart met pins. pins: [{naam, lat, lon, icoon, temp}]; licht: [[t, i]] = vanaf t licht pin i op
+    (-1 = overzicht: alle pins met naam). De labels wisselen boven/onder, zodat buren elkaar niet raken."""
+    bw = int(bw)
+    if bw < 40:
+        return
+    basis = _kaart_basis(bw)
+    bh = basis.shape[0]
+    x0, y0 = x - bw / 2, y - bh / 2
+    T.plak(fr, basis, x, y)
+    proj, _ = _kaart_proj(bw)
+    licht = -1
+    for tt, i in l.get('licht', []):
+        if t >= tt:
+            licht = i
+    pins = l.get('pins', [])
+    sz = int(bw * .046)
+    pos = [(x0 + proj(p['lon'], p['lat'])[0], y0 + proj(p['lon'], p['lat'])[1]) for p in pins]
+    bezet = [(px - bw * .02, py - bw * .02, px + bw * .02, py + bw * .02) for px, py in pos]     # de pins zelf
+    plaats = {}
+    for i in sorted(range(len(pins)), key=lambda i: (i != licht, pins[i]['lon'])):   # oplichtende pin kiest eerst
+        p, (px, py) = pins[i], pos[i]
+        aan = i == licht
+        if not aan and licht != -1:          # bij één oplichtende pin: de andere alleen als stip (rustiger op de telefoon)
+            continue
+        tekst = f"{p['naam']} {p['temp']}°"
+        g = T.letters(tekst, T.TEKST, int(sz * (1.3 if aan else 1.0)),
+                      T.KLEUR['geel' if aan else 'creme'], max(3, sz // 9), max(2, sz // 12))
+        ir = bw * .032 if aan and p.get('icoon') else 0
+        w, h = g.shape[1] + ir * 2.6, g.shape[0]
+        r = bw * (.03 if aan else .016)
+        keuzes = [(0, -(r + h / 2)), (0, r + h / 2), (r + w / 2, 0), (-(r + w / 2), 0),
+                  (r + w / 2, -(r + h / 2)), (-(r + w / 2), -(r + h / 2)), (r + w / 2, r + h / 2), (-(r + w / 2), r + h / 2)]
+        beste, straf = None, None
+        for dx, dy in keuzes:
+            cx = min(max(px + dx, x0 + w / 2 + 6), x0 + bw - w / 2 - 6)
+            cy = min(max(py + dy, y0 + h / 2 + 6), y0 + bh - h / 2 - 6)
+            R = (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
+            o = sum(max(0, min(R[2], b[2]) - max(R[0], b[0])) * max(0, min(R[3], b[3]) - max(R[1], b[1])) for b in bezet)
+            if straf is None or o < straf - 1:
+                beste, straf = (cx, cy, R), o
+        cx, cy, R = beste
+        bezet.append(R)
+        plaats[i] = (g, cx - ir * 1.3, cy, ir, cx + w / 2 - ir * 1.3)
+    for fase in (0, 1):                      # eerst de gewone pins, dan de oplichtende erbovenop
+        for i, p in enumerate(pins):
+            aan = i == licht
+            if (fase == 1) != aan:
+                continue
+            px, py = pos[i]
+            r = bw * (.022 if aan else .014)
+            if aan:
+                puls = .5 + .5 * math.sin(t * 6)
+                cv2.circle(fr, (int(px), int(py)), int(r * (2.1 + .5 * puls)), (80, 212, 254), max(3, int(r / 4)), cv2.LINE_AA)
+            cv2.circle(fr, (int(px), int(py)), int(r), (52, 48, 214), -1, cv2.LINE_AA)
+            cv2.circle(fr, (int(px), int(py)), int(r), T.INKT, max(2, int(r / 4)), cv2.LINE_AA)
+        for i, p in enumerate(pins):
+            if (fase == 1) != (i == licht) or i not in plaats:
+                continue
+            g, lx, ly, ir, rx = plaats[i]
+            T.plak(fr, g, lx, ly)
+            if ir:
+                _weer_icoon(fr, p['icoon'], rx, ly - ir * .25, ir)
+
+
 # ---------- stijl "jaren50": oude kersttekenfilm. Onkel zelf wordt niet anders getekend.
-SCHERM = ('ondertitel', 'bord', 'tekst')          # liggen op het filmbeeld, bewegen niet mee met de camera
+SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart')          # liggen op het filmbeeld, bewegen niet mee met de camera
 
 
 def raam(fr, x, y, w, h, t):
