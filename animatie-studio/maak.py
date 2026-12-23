@@ -1105,13 +1105,15 @@ def met_houdingen(spec):
         for z in stemmen(spec, l):
             with wave.open(z['bestand']) as w:
                 tot = z['van'] + w.getnframes() / w.getframerate()
-            S = stem.stukken(z['tekst']) if z.get('tekst') and not z.get('gevoel') else []
+            g = z.get('gevoel')                        # één naam voor de hele zin, of een lijst met een naam per stuk
+            S = stem.stukken(z['tekst']) if z.get('tekst') and (not g or isinstance(g, list)) else []
+            G = (g or []) + [None] * len(S) if S else []
             t, per = z['van'], (tot - z['van']) / max(1, sum(map(len, S)))
-            for s in S:                                # elk stuk zin zijn eigen gevoel; de tijd naar lengte van de tekst
-                Z.append((t, t + per * len(s), stem.raad(s)))
+            for s, eigen in zip(S, G):                 # elk stuk zin zijn eigen gevoel; de tijd naar lengte van de tekst
+                Z.append((t, t + per * len(s), eigen or stem.raad(s)))
                 t += per * len(s)
             if not S:
-                Z.append((z['van'], tot, z.get('gevoel') or 'feit'))
+                Z.append((z['van'], tot, (g[0] if isinstance(g, list) and g else g) or 'feit'))
         l['houding'] = Hd.uit_gevoel(Z, 'wijs_links' if nu(l.get('x', .5), 0) > .55 else 'wijs_rechts')
     return spec
 

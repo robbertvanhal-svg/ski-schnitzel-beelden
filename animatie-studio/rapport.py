@@ -92,7 +92,8 @@ def beoordeel(spec):
     l = next(l for l in spec['lagen'] if l['soort'] == 'onkel')
     Z = []
     for z in maak.stemmen(spec, l):
-        g = z.get('gevoel') or (stem.raad(stem.stukken(z['tekst'])[0]) if z.get('tekst') else 'feit')
+        g = z.get('gevoel')
+        g = (max(g, key=lambda n: DOEL.get(n, DOEL['feit'])[0]) if isinstance(g, list) and g else g) or (stem.raad(stem.stukken(z['tekst'])[0]) if z.get('tekst') else 'feit')
         r = zin(z['bestand'], maak.woordtijden(z), g)
         if r:
             Z.append(r)
