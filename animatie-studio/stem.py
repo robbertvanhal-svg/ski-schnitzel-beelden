@@ -27,7 +27,7 @@ ZINSDEEL = [                                   # eerst hele uitdrukkingen; een h
     (r'baba und tschüss', 'pfiat enk und Tschüss'), (r'grüß euch', 'griaß enk'), (r'grüß gott', 'griaß Gott'),
     (r'schauen wir uns', 'schau ma uns'), (r'schauen wir', 'schau ma'), (r'gehen wir', 'gemma'), (r'haben wir', 'hamma'),
     (r'sind wir', 'samma'), (r'habt ihr', 'habts'), (r'seid ihr', 'seids'), (r'ihr schreibt', 'es schreibts'), (r'ein bisschen', 'a bissl'),
-    (r'ein wenig', 'a weng'), (r'zu Hause', 'dahoam'), (r'gibt es', "gibt's"), (r'mit dem', 'mitm'), (r'ich weiß', 'i woaß'),
+    (r'ein wenig', 'a weng'), (r'zu Hause', 'dahoam'), (r'nach Hause', 'hoam'), (r'(ist|wird) (?:es )?(?:sehr |eis|spiegel)?glatt', lambda m: ('is' if m.group(1).lower() == 'ist' else 'wird') + (' es' if ' es ' in m.group(0) else '') + ' hal'), (r'schreibt es', 'schreibts es'), (r'kommt gut', 'kemmts guat'), (r'gibt es', "gibt's"), (r'mit dem', 'mitm'), (r'ich weiß', 'i woaß'),
     (r'nicht mehr(?! als\b)(?=\W)', 'neama'), (r'reg dich nicht(?: so)? auf', 'budel di net so auf'),
     (r'eine der (?=\w+(st|sch)en\b)', 'oane von de '), (r'(zwei|drei|vier|fünf) der (?=[A-ZÄÖÜ])', r'\1 von de '),
 ]
@@ -47,7 +47,7 @@ NAAMWOORD = {'leute', 'freude', 'freunde', 'skifreunde', 'lieben', 'sonne', 'neu
              'piste', 'jause', 'kinder', 'ruhe', 'zentimeter'}
 
 
-def steirisch(tekst, sterkte=2, vast=()):
+def steirisch(tekst, sterkte=1, vast=()):
     """0 = zoals geschreven, 1 = lichte kleur, 2 = stevig. Namen blijven staan: geef ze mee in vast of schrijf {Alte Post}."""
     if sterkte <= 0:
         return re.sub(r'[{}]', '', tekst)
@@ -61,7 +61,7 @@ def steirisch(tekst, sterkte=2, vast=()):
     tekst = re.sub(VAST, bewaar, tekst)
     for a, b in ZINSDEEL:
         def vervang(m, b=b):
-            n = m.expand(b)
+            n = b(m) if callable(b) else m.expand(b)
             return n[0].upper() + n[1:] if m.group(0)[0].isupper() else n
         tekst = re.sub(r'(?i:\b' + a.replace('[A-ZÄÖÜ]', '\\w') + (r'\b)' if not a.endswith(')') else ')'), vervang, tekst)
     kaart = {**LICHT, **(STEVIG if sterkte > 1 else {})}
@@ -85,12 +85,12 @@ def steirisch(tekst, sterkte=2, vast=()):
 # ---------- gevoel: (tempo %, toonhoogte Hz, sterkte %, rust erna in s)
 GEVOEL = {
     'groet': (6, 14, 14, .20), 'blij': (8, 11, 14, .20), 'trots': (-1, 5, 12, .24), 'feit': (3, 1, 10, .18), 'vraag': (1, 9, 10, .34),
-    'gezellig': (-5, -4, 8, .24), 'spanning': (-9, -8, 8, .38), 'pasop': (-6, -3, 16, .30), 'afscheid': (-2, 10, 14, .20),
+    'gezellig': (-5, -4, 8, .24), 'spanning': (-9, -8, 8, .38), 'pasop': (-6, -3, 16, .30), 'terzijde': (-2, -11, 4, .16), 'citaat': (6, 17, 13, .20), 'afscheid': (-2, 10, 14, .20),
 }
 WOORDEN = [
     ('afscheid', r'\b(tschüss|pfiat|baba|auf wiedersehen)\b'), ('groet', r'^\W*(servus|hallo|griaß|grüß|guten morgen)\b'),
     ('blij', r'\b(endlich|vorbei|aufgehört)\b.*!'),
-    ('pasop', r'\b(vorsicht|achtung|aufpassen|pass(t)? auf|lawinen\w*|gefahr|gefährlich\w*|nie allein|niemals|gesperrt|sturmwarnung)\b'),
+    ('pasop', r'\b(vorsicht|achtung|\w*glatt|hal|aufpassen|pass(t)? auf|lawinen\w*|gefahr|gefährlich\w*|nie allein|niemals|gesperrt|sturmwarnung)\b'),
     ('gezellig', r'\b(gemütlich\w*|stube|kachelofen|\w*schnaps|jause|kaiserschmarrn|saunas?|ruhe|kerzen|daheim|friedenslicht|heiligabend)\b'),
     ('blij', r'\b(herrlich\w*|neuschnee|juhu|jawohl|super|endlich|sonne|weihnachten|spaß|powder|pulverschnee)\b'),
     ('trots', r'\b(größte\w*|höchste\w*|längste\w*|älteste\w*|weltcup)\b'),
@@ -99,6 +99,10 @@ WOORDEN = [
 
 def raad(stuk):
     """Kiest het gevoel van een stuk zin uit de woorden en het leesteken."""
+    if re.match(r'\s*\(', stuk):
+        return 'terzijde'                              # (iets wat hij er zachtjes achteraan zegt)
+    if re.match(r'\s*[„"“]', stuk):
+        return 'citaat'                                # hij speelt even iemand anders na
     for naam, zoek in WOORDEN:
         if re.search(zoek, stuk, re.I):
             return naam
@@ -108,8 +112,8 @@ def raad(stuk):
 def stukken(tekst):
     """Knipt na . ! ? … en :, maar niet na een korte aanloop (Sölden:), in afkortingen (St. Anton), getallen of heel korte stukken."""
     uit = []
-    for s in re.split(r'(?<=[.!?…:])\s+', tekst.strip()):
-        if uit and (uit[-1].endswith(':') and len(uit[-1].split()) < 5 or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
+    for s in re.split(r'(?<=[.!?…:)“])\s+|\s+(?=\()', tekst.strip()):
+        if uit and (uit[-1].endswith(':') and len(uit[-1].split()) < 5 and not s.startswith(('„', '"', '“')) or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
             uit[-1] += ' ' + s
         else:
             uit.append(s)
@@ -135,7 +139,7 @@ def _inspreken(tts_python, tekst, basis, g):
     return melodie.levendig(a[i0:i1], HZ, g), W
 
 
-def spreek(tts_python, tekst, wav, gevoel=None, sterkte=2, vast=()):
+def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     """Spreekt een zin in als wav, zonder stilte voor en na, en geeft de woordtijden terug.
     gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
@@ -144,7 +148,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=2, vast=()):
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
     geluid, woorden = array.array('h'), []
     for i, (s, g) in enumerate(zip(S, G)):
-        a, W = _inspreken(tts_python, steirisch(s, sterkte, vast), f'{wav[:-4]}-deel{i}', g)
+        a, W = _inspreken(tts_python, re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast)), f'{wav[:-4]}-deel{i}', g)
         t0 = len(geluid) / HZ
         woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
         geluid += a

@@ -15,7 +15,7 @@ except ImportError:
 
 # gewenste beweeglijkheid (spreiding in halve tonen) en slotbeweging in halve tonen
 DOEL = {'groet': (5.0, 1.), 'blij': (5.2, 0.), 'trots': (4.6, -.5), 'feit': (4.0, -1.), 'vraag': (4.8, 2.5), 'gezellig': (3.4, -1.),
-        'spanning': (3.8, 0.), 'pasop': (4.4, -1.5), 'afscheid': (5.0, 1.)}
+        'spanning': (3.8, 0.), 'terzijde': (3.2, -1.), 'citaat': (5.4, .5), 'pasop': (4.4, -1.5), 'afscheid': (5.0, 1.)}
 MIN, MAX = .8, 1.35                                    # nooit verder rekken, anders klinkt het gemaakt
 
 

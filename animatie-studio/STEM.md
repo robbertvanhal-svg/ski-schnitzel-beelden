@@ -1,6 +1,6 @@
 # Zo praat Onkel Wiener
 
-Zijn stem blijft `de-AT-JonasNeural`. `stem.py` maakt de Duitse zin Steirisch en geeft elk stuk zin zijn eigen gevoel.
+Zijn stem blijft `de-AT-JonasNeural`. Robbert koos op 23 december 2026 voor licht Steirisch: `sterkte=1`. `stem.py` maakt de Duitse zin Steirisch en geeft elk stuk zin zijn eigen gevoel.
 De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oostenrijks-Duits; `stem.py` doet de klank.
 
 ## Klank (Obersteiermark en Ennstal)
@@ -11,6 +11,7 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Het bekende steirische "bellen" (Poust voor Post) laten we weg: de computerstem leest ou als oe.
 - Uit twee filmpjes met echte Steirers: heit (vandaag), neama (niet meer), woschn (wassen), kannast (zou je kunnen),
   budel di net so auf (maak je niet zo druk). Dat laatste is een mooi grapje bij storm of een drukke lift.
+- hal is spiegelglad: "Aufpassen, heit is hal!" stem.py maakt er vanzelf hal van als er glatt staat. aubandln is flirten.
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
@@ -20,10 +21,16 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - De laatste zin houdt "Tschüss!".
 - Bruikbare uitroepen, hooguit één per twee zinnen: Jo mei!, Na servas!, Herrlich!, Des is wos!, Geh weida!
 - Feiten, getallen en namen van plaatsen en zaken verander je nooit. Schrijf een naam zo nodig als {Alte Post}, dan blijft hij heel.
+- Vertel alsof hij er zelf bij was: "I war gestern oben, und ..." Zo doen Steirische vertellers het ook.
+  Alleen bij grapjes over hemzelf; verzin nooit een bezoek aan of oordeel over een echt gebied of een echte zaak.
+- Laat hem iemand nadoen: Mein Nachbar sagt: „Na servas, wo ist mein Auto?“ Wat tussen „ en “ staat krijgt een hoger stemmetje.
+- Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
+- Een woord dat moet landen krijgt een eigen korte zin. Korte zinnen klinken natuurlijker dan een lange.
 
-`gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid.
+`gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 
 Bronnen: Alois Strimitzer over het Kasermandl in het Ennstal (musis.at, AA23), Franz Eiselt over Steirisch bij Rosegger
 (historischerverein-stmk.at, Bd. 67), Wiener Zeitung "Weltmeister des Diphthong",
-en de woordenlijsten bij "Na Servas! Steirisch in 3 Minuten" (Deutsch Ohne Grenzen) en "Sprechen Sie steirisch?" (Steiermark TV).
+en de woordenlijsten bij "Na Servas! Steirisch in 3 Minuten" (Deutsch Ohne Grenzen) en "Sprechen Sie steirisch?" (Steiermark TV, twee afleveringen), "Der steirische Dialekt" (Bayerischer Rundfunk),
+Karl Haiding over vertellers op het Steirische platteland (historischerverein-stmk.at, Jg. 54).
 Van die filmpjes gebruiken we alleen de kennis, geen geluid, beeld of stem.
