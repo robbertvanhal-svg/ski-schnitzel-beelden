@@ -158,7 +158,16 @@ Geen caption (story).
 
 ---
 
-## 11. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · story · **MELDING: zelf muziek toevoegen** (Y.M.C.A. – Village People)
+
+- Filmpje: [apres-2026-12-23-y-m-c-a.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1630-story-apres-2026-12-23-y-m-c-a/01-apres-2026-12-23-y-m-c-a.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 12. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-07-wo-23dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1800-reel-reel-07-wo-23dec-events-week/01-reel-07-wo-23dec-events-week.mp4)
 - Tags: @soelden.official @schmitten.at @zellamseekaprun @ski.gastein @dachsteinwest @ischgl_com @mayrhofenimzillertal @kappl_see_com
@@ -191,7 +200,7 @@ Bron: de officiële eventpagina's van soelden.com, zellamsee-kaprun.com, gastein
 
 ---
 
-## 12. 18:05 · story (muziek zit al in het filmpje)
+## 13. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-07-wo-23dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1805-story-story-07-wo-23dec-events-week/01-story-07-wo-23dec-events-week.mp4)
 - Tags: @soelden.official @schmitten.at @zellamseekaprun @ski.gastein @dachsteinwest @ischgl_com @mayrhofenimzillertal @kappl_see_com
@@ -202,7 +211,7 @@ Geen caption (story).
 
 ---
 
-## 13. 19:00 · reel (muziek zit al in het filmpje)
+## 14. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
@@ -224,7 +233,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 ---
 
-## 14. 19:05 · story (muziek zit al in het filmpje)
+## 15. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
