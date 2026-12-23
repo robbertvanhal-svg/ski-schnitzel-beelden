@@ -18,7 +18,7 @@ Alleen bij uitrusting 'ski' en 'pak': helm, bril (0 = voor de ogen, 1 = op de he
 import math
 from onkel3d_model.figuur_rust import RUST as _R
 
-# Nooit één gestrekte arm schuin omhoog: dat kan op een Hitlergroet lijken (Robbert, 22 dec 2026). `veilige_armen` bewaakt
+# Nooit één gestrekte arm schuin omhoog: dat kan op een Hitlergroet lijken. `veilige_armen` bewaakt
 # dit bij elke tekening, ook tijdens overgangen en bij eigen houdingen in een json-bestand.
 RUST = {**_R, 'buik': 0, 'ijs': 0, 'srot': (0, 0, 0)}
 LACH, OPEN, OO = (0, 0, 1), (0, 1, 0), (.9, 0, 0)

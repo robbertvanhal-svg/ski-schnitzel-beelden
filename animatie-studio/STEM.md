@@ -1,6 +1,6 @@
 # Zo praat Onkel Wiener
 
-Zijn stem blijft `de-AT-JonasNeural`. Robbert koos op 23 december 2026 voor licht Steirisch: `sterkte=1`. `stem.py` maakt de Duitse zin Steirisch en geeft elk stuk zin zijn eigen gevoel.
+Zijn stem blijft `de-AT-JonasNeural`. Gekozen is licht Steirisch: `sterkte=1`. `stem.py` maakt de Duitse zin Steirisch en geeft elk stuk zin zijn eigen gevoel.
 De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oostenrijks-Duits; `stem.py` doet de klank.
 
 ## Klank (Obersteiermark en Ennstal)
