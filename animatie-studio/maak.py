@@ -318,7 +318,7 @@ def lichtplas(fr, spec, t):
     donker = 1 - c['diepte'] * (1 - np.array(c['schaduw'][::-1], np.float32))
     warm = np.array((.92, 1.04, 1.12), np.float32)
     m = cv2.resize(donker * (1 - g) + warm * g, (W, H), interpolation=cv2.INTER_LINEAR)
-    return np.clip(fr * m, 0, 255).astype(np.uint8)
+    return cv2.multiply(fr, m, dtype=cv2.CV_8U)
 
 
 def belicht(l, voet, x, y, spec, t, W, H, breder=1.):
@@ -339,15 +339,15 @@ def belicht(l, voet, x, y, spec, t, W, H, breder=1.):
     rand = a * np.clip(1.25 - 1.5 * verschoven(-.026, .006), 0, 1)          # smalle lichtrand
     donker = a * np.clip(1.05 - verschoven(.075, .035), 0, 1)               # brede, zachte schaduwkant
     f = c['sterkte'] * flakker(c, t)
-    rand, donker = (cv2.resize(v, (w, h))[..., None] for v in (rand, donker))
     sch = np.array(c['schaduw'][::-1], np.float32)
     kl = np.array(c['kleur'][::-1], np.float32)
     basis = 1 - .12 * (1 - sch)                                             # alles een tikje in de sfeer van de kamer
-    v = l[..., :3].astype(np.float32) * basis * (1 - donker * (1 - sch) * .8)
-    v += rand * f * (kl - v * .35)
-    uit = l.copy()
-    uit[..., :3] = np.minimum(np.clip(v, 0, 255), l[..., 3:]).astype(np.uint8)
-    return uit
+    rand, donker = rand[..., None] * np.float32(f), donker[..., None]
+    maal = np.maximum(0, basis * (1 - donker * (1 - sch) * .8) - .35 * rand * basis * (1 - donker * (1 - sch) * .8)).astype(np.float32)
+    erbij = np.clip(rand * kl, 0, 255).astype(np.uint8)
+    v = cv2.add(cv2.multiply(l[..., :3], cv2.resize(maal, (w, h)), dtype=cv2.CV_8U), cv2.resize(erbij, (w, h)))
+    a = l[..., 3]
+    return cv2.merge([*cv2.split(cv2.min(v, cv2.merge([a] * 3))), a])
 
 
 def ding_in_licht(d, x, y, b, spec, t):
@@ -412,14 +412,17 @@ def onkel_opdracht(spec, laag, t, film, kwaliteit):
         return onkel_tekening(spec, laag, t, film, kwaliteit)
     i = int(t * f + 1e-6)
     teken = lambda j: T.onthoud(('opdracht', id(laag), j, tekenmaat(shot_basis(spec, j / f))), lambda: onkel_tekening(spec, laag, j / f, film, kwaliteit))
+    licht = spec['vloeiend'] == 'licht'            # snelle beweging op tweeën (12 tekeningen), rustige beweging vloeiend: scheelt veel tekenwerk
     c = teken(i)
+    if licht and i % 2 and teken(i - 1)['maat'] == c['maat']:
+        c = teken(i - 1)
     for stap in (4, 2):
         a = i // stap * stap
         if a == i:
             continue
         A, B, u = teken(a), teken(a + stap), (i - a) / stap
-        if all(A[k] == B[k] == c[k] for k in ('uitrusting', 'maat', 'lijn')) and all(
-                lijkt(A['houding'], B['houding'], teken(j)['houding'], (j - a) / stap) for j in range(a + 1, a + stap)):
+        if all(A[k] == B[k] == c[k] for k in ('uitrusting', 'maat', 'lijn')) and (not licht or lijkt(A['houding'], B['houding'])) and all(
+                lijkt(A['houding'], B['houding'], teken(j)['houding'], (j - a) / stap) for j in range(a + 1, a + stap) if not licht or j % 2 == 0):
             return dict(c, tussen=(A, B, u))
     return c
 
@@ -501,7 +504,10 @@ def ademwolkjes(fr, spec, laag, t, info, x, y, z, film):
                     hoed, voet = np.array(info['hoed']), np.array(info['voet'])
                     hoofd = np.linalg.norm(voet - hoed) * z
                     mx, my = (hoed - voet) * z + (x, y)
-                    Ld.adem(fr, mx + ADEM[0] * hoofd, my + ADEM[1] * hoofd, na, .115 * hoofd)
+                    mond = np.array((mx + ADEM[0] * hoofd, my + ADEM[1] * hoofd))
+                    if min(np.linalg.norm((np.array(info[k]) - voet) * z + (x, y) - mond) for k in 'LR') < .30 * hoofd:
+                        continue                                                    # hand bij de mond met een wolkje lijkt op roken
+                    Ld.adem(fr, *mond, na, .115 * hoofd)
 
 
 def teken_onkel(fr, spec, laag, t, film, kwaliteit):
@@ -929,23 +935,31 @@ def technicolor(fr):
     H, W = fr.shape[:2]
     k = cv2.resize(fr, (W // 4, H // 4), interpolation=cv2.INTER_AREA).astype(np.float32)
     helder = np.clip((k.max(axis=2, keepdims=True) - 200) / 55, 0, 1) * k
-    gloed = cv2.resize(cv2.GaussianBlur(helder, (0, 0), 9), (W, H)) * np.array((.55, .8, 1.05), np.float32) * .7
-    return fr, gloed
+    gloed = cv2.GaussianBlur(helder, (0, 0), 9) * np.array((.55, .8, 1.05), np.float32) * .7
+    return fr, cv2.resize(np.clip(gloed, 0, 255), (W, H)).round().astype(np.uint8)
 
 
 def nacht(fr, ramen_vanaf=.45):
     """Blauwe nacht: alles koud blauw-paars, behalve warme heldere ramen (onder ramen_vanaf); hun licht valt op de sneeuw."""
-    f = fr.astype(np.float32) / 255
-    B, G, R = f[..., 0], f[..., 1], f[..., 2]
-    lum = .3 * R + .59 * G + .11 * B
-    raam = np.clip((lum - .62) / .15, 0, 1) * np.clip((R - B - .12) / .12, 0, 1)
-    raam[:int(ramen_vanaf * fr.shape[0])] = 0           # geen gele avondlucht
-    blauw = (lum[..., None] ** 1.15) * np.array((1.0, .62, .5), np.float32) * 1.05 + np.array((.06, .02, .03), np.float32)
-    uit = blauw * (1 - raam[..., None]) + f * np.array((.75, 1.0, 1.1), np.float32) * raam[..., None]
     H, W = fr.shape[:2]
-    k = cv2.resize(raam, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
-    spil = cv2.resize(cv2.GaussianBlur(k, (0, 0), 7), (W, H))[..., None] * np.array((.25, .62, .95), np.float32) * .55
-    return np.clip((uit + spil) * 255, 0, 255).astype(np.uint8)
+    lum = cv2.transform(fr, np.array([[.11, .59, .30]], np.float32))
+    x = np.arange(256, dtype=np.float32) / 255
+    tabel = 255 * (x[:, None] ** 1.15 * np.array((1.0, .62, .5), np.float32) * 1.05 + np.array((.06, .02, .03), np.float32))
+    uit = cv2.LUT(cv2.merge([lum] * 3), np.clip(tabel.round(), 0, 255).astype(np.uint8)[None])
+    y0 = int(ramen_vanaf * H)                            # daarboven geen ramen, dus geen gele avondlucht
+    d = fr[y0:]
+    geel = cv2.LUT(cv2.subtract(d[..., 2], d[..., 0]), np.clip((x - .12) / .12 * 255, 0, 255).round().astype(np.uint8))
+    m = cv2.multiply(cv2.LUT(lum[y0:], np.clip((x - .62) / .15 * 255, 0, 255).round().astype(np.uint8)), geel, scale=1 / 255)
+    raam = np.zeros((H, W), np.uint8)
+    raam[y0:] = m
+    if m.any():
+        warm = cv2.LUT(d, np.clip(255 * x[:, None] * np.array((.75, 1.0, 1.1), np.float32), 0, 255).round().astype(np.uint8)[None])
+        m3 = cv2.merge([m] * 3)
+        uit[y0:] = cv2.add(cv2.multiply(uit[y0:], 255 - m3, scale=1 / 255), cv2.multiply(warm, m3, scale=1 / 255))
+        k = cv2.GaussianBlur(cv2.resize(raam, (W // 4, H // 4), interpolation=cv2.INTER_AREA).astype(np.float32), (0, 0), 7)
+        spil = k[..., None] * np.array((.25, .62, .95), np.float32) * .55
+        uit = cv2.add(uit, cv2.resize(spil, (W, H)).round().astype(np.uint8))
+    return uit
 
 
 def hoeken_en_raster(fr):
@@ -956,8 +970,8 @@ def hoeken_en_raster(fr):
         v = np.clip(np.hypot((xx / W - .5) * 1.1, (yy / H - .5) * .9) - .28, 0, 1)
         m = 1 - .9 * v ** 1.4
         m *= 1 - .035 * (((xx.astype(np.int32) + yy.astype(np.int32)) % 3) == 0)
-        return m[..., None].astype(np.float32)
-    return (fr * T.onthoud(('j50hoeken', W, H), maak)).astype(np.uint8)
+        return cv2.merge([m.astype(np.float32)] * 3)
+    return cv2.multiply(fr, T.onthoud(('j50hoeken', W, H), maak), dtype=cv2.CV_8U)
 
 
 def schuif(fr, dx, dy, z=1.):
@@ -991,8 +1005,8 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
             continue
         if l['soort'] == 'onkel' and gloed is None:
             fr, gloed = technicolor(fr)            # kleuren van het decor, Onkel zelf blijft zoals hij is
-            fr = np.clip(fr.astype(np.float32) + gloed, 0, 255).astype(np.uint8)   # gloed achter Onkel, niet over hem
-            gloed = 0
+            fr = cv2.add(fr, gloed)                # gloed achter Onkel, niet over hem
+            gloed = False
         teken_laag(fr, spec, l, t, film, kwaliteit)
     if spec.get('nacht'):                          # buitenshot in de blauwe nacht; lantaarn en sneeuw daarna
         n_ = spec['nacht']
@@ -1004,7 +1018,7 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
         fr, gloed = technicolor(fr)
     g = np.random.default_rng(int(t * FPS + 1e-6) + 313)
     flikker = 1 + (.022 * g.normal() if film else 0)
-    fr = np.clip((fr.astype(np.float32) + gloed) * flikker, 0, 255).astype(np.uint8)
+    fr = cv2.convertScaleAbs(fr if gloed is False else cv2.add(fr, gloed), alpha=flikker)
     fr = schuif(fr, dx, dy, z)
     for l in lagen:                                # voorste vlak beweegt het meest
         if l['soort'] == 'voorgrond':

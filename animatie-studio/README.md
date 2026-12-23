@@ -105,6 +105,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   Zonder `woorden` volgt de mond het volume, zoals eerst. De Steirische stem met gevoel staat in `stem.py`, uitleg in `STEM.md`.
 - Met `vloeiend` en `woorden` samen zet hij vanzelf kracht bij de langste woorden: een knikje, wenkbrauwen, veer en een kleine
   handbeweging. De armen blijven daarbij altijd laag en gebogen.
+- `"vloeiend": "licht"`: rustige beweging vloeiend, snelle beweging op 12 tekeningen per seconde. Vraagt minder tekeningen dan `false`
+  (245 tegen 286 voor 24 s) en is dus de goede keuze voor de dagelijkse films.
 - Levend decor (alleen bij `jaren50`): rook bij `berghut_buiten` en `bergdorp`, vuur in `berghut_kachel` en buiten een ademwolkje na elk stuk zin.
   Code en plekken staan in `leefdecor.py`; `"leefdecor": false` zet het uit.
 - `"houding": "auto"` bij Onkel: per zin een houding die past bij het gevoel. Zet bij elke `stem` een `"gevoel"` of de Duitse
