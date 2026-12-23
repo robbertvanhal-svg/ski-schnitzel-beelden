@@ -25,3 +25,14 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #hochkoenig
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1405-story-story-08-do-24dec-skihotel-uebergossenealm/01-story-08-do-24dec-skihotel-uebergossenealm.mp4)
+- Tags: @uebergossenealmresort @hochkoenig
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-film (skihotel). Tag in beeld: @uebergossenealmresort; in de caption ook @hochkoenig.
+
+Geen caption (story).
+
