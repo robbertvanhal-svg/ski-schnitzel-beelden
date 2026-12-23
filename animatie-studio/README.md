@@ -68,6 +68,9 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 Een houding is een naam, of een naam met eigen aanpassingen: `{"basis": "zwaai", "mond": [0, 1, 0], "draai": 20}`.
 Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staat.
 
+**Nooit één gestrekte arm schuin omhoog**, want dat kan op een Hitlergroet lijken. `veilige_armen` in `houdingen.py` buigt zo'n arm
+automatisch, ook tijdens overgangen. Zwaaien (`zwaai`) is wuiven met de hand naast het hoofd; wijzen gaat laag met gebogen arm.
+
 ## Filmpjes
 
 - Zet `duur` (seconden) in het bestand en laat de uitvoer op `.mp4` eindigen.
@@ -81,6 +84,26 @@ Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staa
 - `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
 - `"voorshots": [{"achtergrond": {...}, "duur": 3.4, "nacht": {"ramen_vanaf": .5}, "overvloei": .8, "lagen": [...]}]` (optioneel): korte shots vóór de hoofdscène, bv. de hut buiten in de blauwe nacht (`nacht`: alles koud blauw, warme ramen blijven geel en hun licht valt op de sneeuw). Ze vloeien over in de hoofdscène.
 - Met titel of voorshots blijven alle tijden in de hoofdscène gelijk; de stemmen schuiven mee. `geluid` begint bij de titel, dus maak de muziek `duur` + titel + voorshots lang.
+
+### Licht, camerawissels en diepte (bij `"stijl": "jaren50"`)
+
+Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
+
+- `"licht": {"x": 0.545, "y": 0.6, "straal": 0.52}`: de lichtbron van de scène (vuur, lamp, maan), als plek in het beeld. Het decor wordt warm rond de bron en koel en donker naar de randen, Onkel krijgt een lichtrand aan die kant en een zachte schaduwkant ertegenover, en zijn schaduw valt van de bron af. Verder instelbaar: `kleur` (RGB), `schaduw` (RGB, 0 tot 1), `sterkte`, `diepte` (hoe donker de hoeken) en `flakker` (`false` voor lamp of maan). Zijn tekening zelf verandert niet.
+- `"shots": [{"van": 0, "zoom": 1.75, "x": 0.4, "y": 0.53}, {"van": 2.333, "zoom": 1}]`: camerastandpunten met harde wissels. `x` en `y` is het punt dat in het midden komt. Onkel wordt per shot op maat getekend en blijft scherp. Laat de wissel samenvallen met een nieuwe zin en een nieuwe houding, elke 2 tot 5 seconden.
+- `{"soort": "voorgrond", "naam": "denneboom", "x": 1.0, "y": 0.93, "breedte": 0.8, "wazig": 10, "donker": 0.3}`: iets groots en onscherps vlak voor de camera. Het beweegt het meest mee en geeft diepte. Vooral voor buitenshots.
+- Met `nacht` én `licht` samen houdt Onkel 's nachts zijn eigen kleuren, met blauwe schaduw en warm licht.
+- Bij een nieuwe houding neemt hij eerst een kleine aanloop, knippert hij en deinen hoed en veer na.
+
+### Leesbaarheid en geluid (alle filmpjes)
+
+- Een lange ondertitel wordt vanzelf in stukken van hooguit twee regels na elkaar getoond, verdeeld over `van`..`tot`.
+  Er wordt bij voorkeur na een leesteken gesplitst. In staand formaat komt de tekst nooit lager dan `y` .80, ook als er
+  .95 staat (daaronder zitten de knoppen van Instagram). `"vrij": true` zet die grens uit.
+- De beelden worden met meerdere processen tegelijk gemonteerd (aantal kernen min 1, hooguit 6). Het resultaat is gelijk.
+
+- `ondertitel`: laat `y` weg. De tekst staat dan boven de knoppen en het bijschrift van Instagram (onderste 320 van de 1920 beeldpunten). Regels worden gelijk verdeeld. Geef liever twee korte ondertitels na elkaar dan een van drie regels.
+- Het geluid gaat naar -15 LUFS. Anders: `"luidheid": -14`.
 
 Stemmen en muziek zitten niet in deze map. Voor filmpjes gelden de afspraken uit `../CLAUDE.md`: Onkel spreekt
 Oostenrijks Duits met Nederlandse ondertitels, en elk filmpje eindigt op "Tschüss!".

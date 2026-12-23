@@ -101,7 +101,7 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False):
         for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
             n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))
         p = n
-        if aanloop:                                # hoedveer en hoofd komen later en deinen na
+        if aanloop and t - s < 1.2:                # hoedveer en hoofd komen later en deinen na
             d = t - s
             p['veer'] = p['veer'] + 22 * math.exp(-4 * d) * math.sin(11 * d)
             p['hoofd'] = _meng(p['hoofd'], (p['hoofd'][0], p['hoofd'][1] + 5, p['hoofd'][2]), math.exp(-5 * d) * math.sin(9 * d))

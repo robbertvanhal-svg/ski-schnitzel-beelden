@@ -174,6 +174,57 @@ def regels(t, font, sz, breed):
     return uit
 
 
+def ondertitel_deel(tekst, sz, breed, voortgang):
+    """Een lange zin wordt na elkaar getoond, in stukken van hooguit twee regels; voortgang 0..1 kiest het stuk."""
+    def maak():
+        from itertools import combinations
+        w = tekst.split()
+        past = lambda s: len(regels(s, TEKST, sz, breed)) <= 2
+        if past(tekst):
+            return [tekst]
+        for n in range(2, 6):
+            beste = None
+            for c in combinations(range(2, len(w) - 1), n - 1) if len(w) < 40 else ():
+                S = [' '.join(w[a:b]) for a, b in zip((0,) + c, c + (len(w),))]
+                L = [len(x) for x in S]
+                straf = max(L) / len(tekst) - .16 * sum(x[-1] in '.!?' for x in S[:-1]) - .10 * sum(x[-1] in ',:;' for x in S[:-1])
+                straf += .12 * sum(x.split()[-1].lower() in KLEEF or x.split()[-1][0].isdigit() for x in S[:-1])
+                if (beste is None or straf < beste[0]) and all(past(x) for x in S):
+                    beste = (straf, S)
+            if beste:
+                return beste[1]
+        return [tekst]
+    S = onthoud(('ondertiteldelen', tekst, sz, int(breed)), maak)
+    v, tot = max(0., min(.9999, voortgang)) * sum(len(x) for x in S), 0
+    for x in S:
+        tot += len(x)
+        if v < tot:
+            return x
+    return S[-1]
+
+
+# na deze woorden niet afbreken
+KLEEF = {'de', 'het', 'een', 'en', 'of', 'in', 'op', 'van', 'bij', 'naar', 'met', 'te', 'uit', 'aan', 'zonder', 'voor', 'je', 'jouw', 'dus'}
+
+
+def ondertitel(fr, tekst, sz, y, breed):
+    """Ondertitel met een zachte donkere band erachter; y = onderkant van de laatste regel."""
+    H, W = fr.shape[:2]
+    R = regels(tekst, TEKST, sz, breed)
+    G = [letters(r, TEKST, sz, KLEUR['creme'], max(3, sz // 9), 3) for r in R]
+    stap = sz * 1.22
+    h, w = int(len(R) * stap + sz * .5), int(max(g.shape[1] for g in G) + sz * 1.1)
+    def band():
+        m = np.zeros((h + 2 * sz, w + 2 * sz), np.uint8)
+        cv2.rectangle(m, (sz, sz), (sz + w, sz + h), 150, -1)
+        m = cv2.GaussianBlur(m, (0, 0), sz * .3)
+        return np.dstack([(m * (c / 255.)).astype(np.uint8) for c in (34, 20, 30)] + [m])
+    b = onthoud(('band', h, w, sz), band)
+    plak(fr, b, W / 2, y - h / 2)
+    for i, g in enumerate(G):
+        plak(fr, g, W / 2, y - h + sz * .25 + (i + .5) * stap)
+
+
 def bord(kop, tekst, breed, stijl='papier'):
     """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. Geeft een laag terug."""
     def maak():

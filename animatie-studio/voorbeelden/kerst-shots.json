@@ -1,0 +1,334 @@
+{
+ "formaat": "reel",
+ "duur": 19,
+ "stijl": "jaren50",
+ "achtergrond": {
+  "naam": "berghut_kachel",
+  "zoom": 1.0
+ },
+ "licht": {
+  "x": 0.545,
+  "y": 0.6,
+  "straal": 0.52
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.75,
+   "x": 0.4,
+   "y": 0.53
+  },
+  {
+   "van": 2.33333333,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "van": 5.75,
+   "zoom": 1.22,
+   "x": 0.56,
+   "y": 0.55
+  },
+  {
+   "van": 8.25,
+   "zoom": 2.05,
+   "x": 0.37,
+   "y": 0.505
+  },
+  {
+   "van": 10.33333333,
+   "zoom": 1
+  },
+  {
+   "van": 12.58333333,
+   "zoom": 1.55,
+   "x": 0.42,
+   "y": 0.53
+  },
+  {
+   "van": 16.16666667,
+   "zoom": 1.12,
+   "x": 0.5,
+   "y": 0.55
+  }
+ ],
+ "lagen": [
+  {
+   "soort": "raam",
+   "x": 0.105,
+   "y": 0.365,
+   "breedte": 0.19,
+   "hoogte": 0.13
+  },
+  {
+   "soort": "vuurgloed",
+   "x": 0.535,
+   "y": 0.585,
+   "straal": 0.09,
+   "sterkte": 0.6
+  },
+  {
+   "soort": "wimpels",
+   "y": 0.005
+  },
+  {
+   "soort": "ding",
+   "naam": "denneboom",
+   "x": 0.8,
+   "y": 0.655,
+   "breedte": 0.42
+  },
+  {
+   "soort": "pakjes",
+   "x": 0.8,
+   "y": 0.955,
+   "breedte": 0.4
+  },
+  {
+   "soort": "lichtjes",
+   "x": 0.8,
+   "y": 0.385,
+   "onder": 0.88,
+   "breedte": 0.4,
+   "aantal": 26,
+   "ballen": 14,
+   "slinger": 4,
+   "fonkel": 9
+  },
+  {
+   "soort": "onkel",
+   "x": 0.36,
+   "y": 0.885,
+   "hoogte": 0.56,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     2.35,
+     "vertel"
+    ],
+    [
+     5.75,
+     {
+      "basis": "wijs_rechts",
+      "verr": 1
+     }
+    ],
+    [
+     7.3,
+     "vertel"
+    ],
+    [
+     8.3,
+     {
+      "basis": "knipoog",
+      "R": [
+       -0.22,
+       -0.36,
+       1.42
+      ],
+      "romp": [
+       0,
+       3,
+       0
+      ]
+     }
+    ],
+    [
+     10.35,
+     "armen_wijd"
+    ],
+    [
+     12.6,
+     "proost"
+    ],
+    [
+     15.4,
+     {
+      "basis": "proost",
+      "L": [
+       0.42,
+       -0.26,
+       1.56
+      ],
+      "rek": 1.04,
+      "hoofd": [
+       -8,
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     16.2,
+     {
+      "basis": "proost",
+      "L": [
+       0.5,
+       -0.24,
+       1.42
+      ]
+     }
+    ]
+   ],
+   "tot": 12.58333333
+  },
+  {
+   "soort": "onkel",
+   "x": 0.36,
+   "y": 0.885,
+   "hoogte": 0.56,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     2.35,
+     "vertel"
+    ],
+    [
+     5.75,
+     {
+      "basis": "wijs_rechts",
+      "verr": 1
+     }
+    ],
+    [
+     7.3,
+     "vertel"
+    ],
+    [
+     8.3,
+     {
+      "basis": "knipoog",
+      "R": [
+       -0.22,
+       -0.36,
+       1.42
+      ],
+      "romp": [
+       0,
+       3,
+       0
+      ]
+     }
+    ],
+    [
+     10.35,
+     "armen_wijd"
+    ],
+    [
+     12.6,
+     "proost"
+    ],
+    [
+     15.4,
+     {
+      "basis": "proost",
+      "L": [
+       0.42,
+       -0.26,
+       1.56
+      ],
+      "rek": 1.04,
+      "hoofd": [
+       -8,
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     16.2,
+     {
+      "basis": "proost",
+      "L": [
+       0.5,
+       -0.24,
+       1.42
+      ]
+     }
+    ]
+   ],
+   "van": 12.58333333,
+   "vast": {
+    "naam": "pint",
+    "hand": "L",
+    "breedte": 0.2
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Vrolijk Kerstfeest",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.16,
+   "breedte": 0.74,
+   "touw": true,
+   "van": 2.45,
+   "tot": 5.75
+  },
+  {
+   "soort": "bord",
+   "kop": "Vrolijk Kerstfeest",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.16,
+   "breedte": 0.74,
+   "touw": true,
+   "van": 16.25
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo lieverds!",
+   "van": 0.2,
+   "tot": 2.2
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik zit net gezellig in mijn hut, bij de warme kachel.",
+   "van": 2.4,
+   "tot": 5.7
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De kerstboom staat, het vuur knettert,",
+   "van": 5.8,
+   "tot": 8.2
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en mijn snor is vers gekamd!",
+   "van": 8.25,
+   "tot": 10.2
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik wens jullie allemaal een vrolijk kerstfeest!",
+   "van": 10.4,
+   "tot": 12.5
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En een goede jaarwisseling!",
+   "van": 12.65,
+   "tot": 15.2
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Proost!",
+   "van": 15.3,
+   "tot": 16.1
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vrolijk kerstfeest, en tschüss!",
+   "van": 16.25,
+   "tot": 19
+  }
+ ]
+}
