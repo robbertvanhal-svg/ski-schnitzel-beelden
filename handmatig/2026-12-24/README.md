@@ -5,7 +5,24 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 10:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [kerst-2026-12-24-nog-1-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1000-reel-kerst-2026-12-24-nog-1-schladming/01-kerst-2026-12-24-nog-1-schladming.mp4)
+- Tags: @schladmingdachstein
+
+Caption:
+
+```text
+Nog 1 nachtje tot Kerst 🎄 Vandaag in ons kerst-aftellen: Schladming in Steiermark (@schladmingdachstein) ✨ Schladming ligt op 745 meter in Steiermark. Het is een oud mijnstadje: in 1322 wordt het voor het eerst als stad genoemd en in het wapen staat nog altijd een knielende mijnwerker. De Planai en de Hochwurzen vormen samen met de Hauser Kaibling en de Reiteralm de 4-Berge-Skischaukel, met 123 kilometer piste en 50 liften. Vandaag, op kerstavond, kun je volgens het toerismebureau in de katholieke kerk van Schladming vanaf 16.30 uur het Vredeslicht ophalen. De Schladminger Bergweihnacht, de kerstmarkt, liep tot en met 20 december. En na de feestdagen wacht het volgende hoogtepunt: op 26 en 27 januari 2027 is op de Planai The Nightrace. Welk gebied mag in ons aftellen niet ontbreken? 👇
+
+Bron: planai.at (4-Berge-Skischaukel, Nightrace), schladming-dachstein.at (Weihnachten: Friedenslicht; Bergweihnacht 27 nov – 20 dec) en schladming.at (Fakten, Historisches), gelezen op 23 dec 2026; Instagram-link in de footer van schladming-dachstein.at.
+
+#kerst #aftellennaarkerst #wintersport #oostenrijk #skivakantie
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1400-reel-reel-08-do-24dec-skihotel-uebergossenealm/01-reel-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
@@ -27,7 +44,7 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1405-story-story-08-do-24dec-skihotel-uebergossenealm/01-story-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
