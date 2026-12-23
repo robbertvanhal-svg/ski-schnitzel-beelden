@@ -149,7 +149,40 @@ Geen caption (story).
 
 ---
 
-## 10. 19:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-07-wo-23dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1800-reel-reel-07-wo-23dec-events-week/01-reel-07-wo-23dec-events-week.mp4)
+- Tags: @soelden.official @schmitten.at @zellamseekaprun @ski.gastein @dachsteinwest @ischgl_com @mayrhofenimzillertal @kappl_see_com
+- Let op: Events van de week (slideshow-reel, 8 events). Accounts staan in de caption.
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: events en après-ski van do 24 t/m wo 30 december 🎶 Dit staat er tussen Kerst en Oud en Nieuw op de agenda in de skigebieden:
+
+🎉 Vr 25 dec: Sölden Party met RUDY MC op de Giggijoch in Sölden, Tirol (@soelden.official), 13.45–16.30 uur
+🎵 Vanaf vr 25 dec: Schmitten Sound op de Schmittenhöhe in Zell am See, Salzburgerland (@schmitten.at, @zellamseekaprun), met livebands en dj's op de berg en in het dal; gratis, voor de locaties op de berg heb je een liftkaart of skipas nodig
+🎤 Zo 27 dec: Die Draufgänger en DJ InStyle bij het Berghotel Schmittenhöhe in Zell am See, vanaf 14 uur
+🍻 Zo 27 dec: après-skiparty met de Frechen Engeln bij Berglift Salettl in Bad Hofgastein, Salzburgerland (@ski.gastein), 15 uur
+⛷️ Ma 28 + di 29 dec: wereldbeker dames in Gosau, Dachstein West, Opper-Oostenrijk (@dachsteinwest): maandag reuzenslalom, dinsdag slalom, runs om 10 en 13 uur
+✨ Di 29 dec: Nightshow Ischgl op de Prennerhang in Ischgl, Tirol (@ischgl_com), 21 uur, gratis
+🎆 Wo 30 dec: klankvuurwerk met liveconcert bij de Ahornbahn in Mayrhofen, Zillertal, Tirol (@mayrhofenimzillertal): vanaf 15.30 uur muziek, om 18.15 uur het vuurwerk, gratis
+🌙 Wo 30 dec: Medrig Night Fever in See, Paznaun, Tirol (@kappl_see_com): met de gondel omhoog vanaf 19.15 uur, concert van Marc Amacher im Duo om 20.30 uur
+
+Programma's kunnen wijzigen, dus check de site van het gebied voor je gaat.
+
+Jij tussen Kerst en Oud en Nieuw: feest op de berg 🅰 of show in het donker 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+après-ski Oostenrijk · events skigebieden · kerstvakantie wintersport · Zell am See · Ischgl · Mayrhofen
+
+Bron: de officiële eventpagina's van soelden.com, zellamsee-kaprun.com, gastein.com, skiaustria.at, ischgl.com en mayrhofen.at, gelezen op 23 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #zellamsee
+```
+
+---
+
+## 11. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
@@ -171,7 +204,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 ---
 
-## 11. 19:05 · story (muziek zit al in het filmpje)
+## 12. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
