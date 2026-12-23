@@ -259,3 +259,12 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 Geen caption (story).
 
+---
+
+## 17. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Après-ski of vroeg naar bed? | Après-ski! / Vroeg naar bed)
+
+- Filmpje: [poll-2026-12-23-apr-s-ski-of-vroeg-naar-bed.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/2000-story-poll-2026-12-23-apr-s-ski-of-vroeg-naar-bed/01-poll-2026-12-23-apr-s-ski-of-vroeg-naar-bed.mp4)
+- Tags: geen
+
+Geen caption (story).
+
