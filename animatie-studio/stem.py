@@ -16,6 +16,8 @@ import subprocess
 import sys
 import wave
 
+import melodie
+
 HIER = os.path.dirname(os.path.abspath(__file__))
 STEM = 'de-AT-JonasNeural'
 HZ = 44100
@@ -26,6 +28,7 @@ ZINSDEEL = [                                   # eerst hele uitdrukkingen; een h
     (r'schauen wir uns', 'schau ma uns'), (r'schauen wir', 'schau ma'), (r'gehen wir', 'gemma'), (r'haben wir', 'hamma'),
     (r'sind wir', 'samma'), (r'habt ihr', 'habts'), (r'seid ihr', 'seids'), (r'ihr schreibt', 'es schreibts'), (r'ein bisschen', 'a bissl'),
     (r'ein wenig', 'a weng'), (r'zu Hause', 'dahoam'), (r'gibt es', "gibt's"), (r'mit dem', 'mitm'), (r'ich weiß', 'i woaß'),
+    (r'nicht mehr(?! als\b)(?=\W)', 'neama'), (r'reg dich nicht(?: so)? auf', 'budel di net so auf'),
     (r'eine der (?=\w+(st|sch)en\b)', 'oane von de '), (r'(zwei|drei|vier|fünf) der (?=[A-ZÄÖÜ])', r'\1 von de '),
 ]
 VAST = r'\{[^}]*\}|Tag der offenen Tür|(?:Hotel|Gasthof|Gasthaus|Pension|Familie|Restaurant|Haus|[Zz]ur|[Zz]um)(?: (?:zur|zum|am|der|[A-ZÄÖÜ][\w-]+))+'
@@ -38,8 +41,9 @@ STEVIG = dict(der='da', was='wos', etwas='wos', jetzt='hiatz', kein='koa', keine
               kalt='kolt', kalte='kolte', alt='olt', alte='olte', alles='olles', macht='mocht', machen='mochn', sonne='sunn', neuschnee='neischnee',
               neu='nei', neue='neiche', wetter='wetta', bergwetter='bergwetta', winter='winta', wasser='wossa', tag='tog', nacht='nocht', abend='obnd',
               hütte='hüttn', piste='pistn', jause='jausn', kinder='kinda', mein='mei', dein='dei', genug='gnua', ruhe='ruah', gemütlich='gmiatlich',
+              sagen='sogn', sagt='sogt', haben='hobn', hat='hot', leute='leit', freude='freid', euer='enka', plötzlich='gach', hinüber='umi', waschen='woschn', könntest='kannast',
               geworden='wordn', gefallen='gfolln', gesehen='gsehn', zentimeter='zentimeta')
-NAAMWOORD = {'freunde', 'skifreunde', 'lieben', 'sonne', 'neuschnee', 'wetter', 'bergwetter', 'winter', 'wasser', 'tag', 'nacht', 'abend', 'hütte',
+NAAMWOORD = {'leute', 'freude', 'freunde', 'skifreunde', 'lieben', 'sonne', 'neuschnee', 'wetter', 'bergwetter', 'winter', 'wasser', 'tag', 'nacht', 'abend', 'hütte',
              'piste', 'jause', 'kinder', 'ruhe', 'zentimeter'}
 
 
@@ -128,7 +132,7 @@ def _inspreken(tts_python, tekst, basis, g):
         W = [[max(0., t - i0 / HZ), d, w] for t, d, w in json.load(f)]
     for eind in ('.mp3', '.json'):
         os.remove(basis + eind)
-    return a[i0:i1], W
+    return melodie.levendig(a[i0:i1], HZ, g), W
 
 
 def spreek(tts_python, tekst, wav, gevoel=None, sterkte=2, vast=()):

@@ -169,3 +169,25 @@ def veilige_armen(p):
         nieuw[k] = tuple(b + v * grens / n for b, v in zip(s, d)) if op[k] > 0 and n > grens else p[k]
     p.update(nieuw)
     return p
+
+
+def nadruk(p, t, accenten):
+    """Kleine beweging op de woorden met kracht: eerst iets omhoog, dan een knikje, wenkbrauwen op en de handen slaan de maat."""
+    for t0, k in accenten:
+        d = t - t0
+        if not -.16 < d < .6:
+            continue
+        op = math.exp(-((d + .05) / .06) ** 2)                       # aanloop vlak voor het woord
+        neer = math.exp(-((d - .10) / .09) ** 2)                     # de klap op het woord
+        na = math.exp(-((d - .24) / .16) ** 2)
+        p = dict(p)
+        h = p['hoofd']
+        p['hoofd'] = (h[0] - 4 * k * op + 7 * k * neer, h[1], h[2])
+        p['rek'] *= 1 + .010 * k * op - .016 * k * neer
+        p['verr'] = min(1, p['verr'] + .8 * k * max(op, neer, na))
+        p['veer'] += 7 * k * (neer - .6 * na)
+        for a in 'LR':
+            x, y, z = p[a]
+            if y < -.2:                                              # alleen een hand die al voor hem hangt, niet op de heup
+                p[a] = (x, y - .03 * k * neer, z + .035 * k * op - .05 * k * neer)
+    return p

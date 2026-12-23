@@ -85,6 +85,16 @@ def mond_uit_stem(pad, woorden=None):
 MONDEN = [(0., 0., .25), (0., .3, .12), (.12, .55, .05), (0., .85, 0.), (.3, .35, 0.), (.5, .55, 0.)]
 
 
+def accenten(woorden, van):
+    """Momenten waarop hij kracht zet: de langste woorden, met minstens 0,8 s ertussen. [(tijd, kracht 0..1)]"""
+    uit = []
+    for t, d, w in sorted(woorden or [], key=lambda x: -x[1]):
+        t += van
+        if d >= .3 and len(w) > 3 and all(abs(t - u) > .8 for u, _ in uit):
+            uit.append((t, min(1., .45 + d * .7)))
+    return sorted(uit)
+
+
 def stemmen(spec, laag):
     s = laag.get('stem') or []
     return [{'van': 0, **z, 'bestand': pad_van(spec, z['bestand']), **({'woorden': pad_van(spec, z['woorden'])} if isinstance(z.get('woorden'), str) else {})}
@@ -100,6 +110,9 @@ def onkel_houding(spec, laag, t, film):
         p = {**Hd.RUST, **Hd.houding(h)}
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0))
+    if film and spec.get('vloeiend'):
+        for z in stemmen(spec, laag):
+            p = Hd.nadruk(p, t, T.onthoud(('accent', z['bestand'], z['van']), lambda: accenten(woordtijden(z), z['van'])))
     p = Hd.veilige_armen(Hd.wuif(p, t))      # nooit een gestrekte arm omhoog/opzij, ook niet in een overgang
     for z in stemmen(spec, laag):
         M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand'], woordtijden(z)))
@@ -179,6 +192,48 @@ def in_shot(l, spec, t):
 # ---------- automatische regie: licht en camerawissels zonder dat het json-bestand ze hoeft te beschrijven
 BINNEN = ('berghut_avond', 'berghut_bar', 'berghut_kachel', 'berghut_open', 'skihut_binnen', 'slaapkamer')
 BREED = ('juich', 'sprong', 'armen_wijd', 'wijs_rechts', 'wijs_links', 'dans', 'schrik', 'proost', 'ski_juich', 'ski_daal')
+
+
+def met_decors(spec):
+    """"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}] geeft een film meerdere plekken.
+    Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond verdwijnen binnen. "alleen": [naam, ...] bij een laag beperkt hem tot die decors."""
+    D = sorted(spec.get('decors') or [], key=lambda d: d.get('van', 0))
+    if not D:
+        return spec
+    subs = []
+    for d in D:
+        a = {k: v for k, v in d.items() if k in ('naam', 'zoom', 'x', 'y', 'wazig')}
+        sub = {**spec, 'achtergrond': a, 'decors': None, 'nacht': d.get('nacht', spec.get('nacht'))}
+        if 'licht' in d or len(D) > 1:
+            sub.pop('licht', None)
+            if d.get('licht'):
+                sub['licht'] = d['licht']
+        binnen = d.get('binnen', d['naam'] in BINNEN)
+        sub['lagen'] = [l for l in spec.get('lagen', []) if d['naam'] in l.get('alleen', [d['naam']])
+                        and not (binnen and l['soort'] in ('zon', 'wolk', 'sneeuw', 'voorgrond') and 'alleen' not in l)]
+        subs.append((d.get('van', 0), regie(sub)))
+    spec['_decors'] = subs
+    spec['achtergrond'] = subs[0][1]['achtergrond']
+    return spec
+
+
+VEEG = .55         # seconden voor de sneeuwveeg tussen twee decors
+
+
+def sneeuwveeg(a, b, u):
+    """Een vlaag stuifsneeuw waait schuin door het beeld en neemt het oude decor mee."""
+    H, W = a.shape[:2]
+    def maak():
+        g = np.random.default_rng(21)
+        n = cv2.resize(g.random((14, 8)).astype(np.float32), (W // 4, H // 4), interpolation=cv2.INTER_CUBIC)
+        n += .45 * cv2.resize(g.random((56, 32)).astype(np.float32), (W // 4, H // 4), interpolation=cv2.INTER_CUBIC)
+        yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32) * 4
+        return (xx / W + .35 * yy / H) / 1.35 + .16 * (n / 1.45 - .5)
+    d = (Hd.zacht(u) * 1.7 - .35) - T.onthoud(('veeg', W, H), maak)            # > 0: het nieuwe decor is er al
+    groot = lambda m: cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
+    nieuw, wit = groot(np.clip(d / .05 + .5, 0, 1)), groot(np.exp(-(d / .13) ** 2) * .96)
+    fr = a * (1 - nieuw) + b * nieuw
+    return (fr * (1 - wit) + np.array((250, 246, 240), np.float32) * wit).astype(np.uint8)
 
 
 def regie(spec):
@@ -907,6 +962,14 @@ def met_titel(spec, t, film, kwaliteit):
 
 def beeld(spec, t, film, kwaliteit):
     W, H = spec['_maat']
+    if spec.get('_decors'):
+        D = spec['_decors']
+        i = max(k for k in range(len(D)) if k == 0 or t + 1e-6 >= D[k][0] - VEEG / 2)
+        fr = beeld(D[i][1], t, film, kwaliteit)
+        u = (t - D[i][0]) / VEEG + .5
+        if i and u < 1 and film:
+            fr = sneeuwveeg(beeld(D[i - 1][1], t, film, kwaliteit), fr, u)
+        return fr
     a = spec.get('achtergrond', 'berghut_buiten')
     a = {'naam': a} if isinstance(a, str) else a
     if a['naam'] == 'stralen':
@@ -932,7 +995,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return regie(spec)
+    return met_decors(regie(spec))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
