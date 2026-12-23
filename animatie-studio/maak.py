@@ -147,6 +147,62 @@ def in_shot(l, spec, t):
     return l
 
 
+# ---------- automatische regie: licht en camerawissels zonder dat het json-bestand ze hoeft te beschrijven
+BINNEN = ('berghut_avond', 'berghut_bar', 'berghut_kachel', 'berghut_open', 'skihut_binnen', 'slaapkamer')
+BREED = ('juich', 'sprong', 'armen_wijd', 'wijs_rechts', 'wijs_links', 'dans', 'schrik', 'proost', 'ski_juich', 'ski_daal')
+
+
+def regie(spec):
+    """Vult bij "regie": "auto" het licht en de shots in. Wat er al in het bestand staat, blijft staan."""
+    if spec.get('regie') != 'auto' or spec.get('stijl') != 'jaren50':
+        return spec
+    lagen, a = spec.get('lagen', []), spec.get('achtergrond', '')
+    decor = a if isinstance(a, str) else a.get('naam', '')
+    eerste = lambda *s: next((l for l in lagen if l['soort'] in s and not isinstance(l.get('x', .5), list)
+                              and not isinstance(l.get('y', .5), list)), None)
+    if 'licht' not in spec and decor != 'stralen':
+        b = eerste('vuurgloed', 'lantaarn')
+        if b:                                          # vuur of lamp in beeld is de lichtbron
+            spec['licht'] = dict(x=b.get('x', .5), y=b.get('y', .5), straal=.75, diepte=.5)
+        elif decor in BINNEN:
+            spec['licht'] = dict(x=.62, y=.30, straal=.85, diepte=.45, sterkte=.45)
+        elif not spec.get('nacht'):
+            z = eerste('zon') or {}
+            spec['licht'] = dict(x=z.get('x', .86), y=z.get('y', .33), straal=.75, kleur=[255, 226, 160],
+                                 schaduw=[.55, .62, .92], diepte=.45, flakker=False, sterkte=.5)
+    onkels = [l for l in lagen if l['soort'] == 'onkel']
+    if 'shots' in spec or len(onkels) != 1 or 'duur' not in spec:
+        return spec
+    o = onkels[0]
+    x, y, h = o.get('x', .5), o.get('y', .95), o.get('hoogte', .62)
+    if isinstance(x, list) or isinstance(y, list) or isinstance(h, list) or o.get('van') or o.get('vast'):
+        return spec                                    # Onkel loopt of houdt iets vast: één vast standpunt
+    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart')]
+    hd = o.get('houding', 'sta')
+    H_ = [[0, hd]] if not isinstance(hd, list) else hd
+    naam = lambda p: p if isinstance(p, str) else p.get('basis', 'eigen')
+    grenzen = [0.]                                     # wisselen op het moment dat er een nieuw bord of nieuwe zin komt
+    for t in sorted({round(l.get('van', 0) * TEKENINGEN) / TEKENINGEN for l in lagen if l['soort'] in ('bord', 'ondertitel')}):
+        if t - grenzen[-1] >= 2.4 and spec['duur'] - t >= 1.5:
+            grenzen.append(t)
+    shots, dicht = [], True
+    for i, (t0, t1) in enumerate(zip(grenzen, grenzen[1:] + [spec['duur']])):
+        P = {naam(p) for j, (t, p) in enumerate(H_) if t < t1 - .05 and (H_[j + 1][0] if j + 1 < len(H_) else 1e9) > t0 + .05}
+        bord = any(l.get('van', 0) < t1 - .05 and (l.get('tot') or 1e9) > t0 + .05 for l in borden)
+        kaart_ = any(l['soort'] == 'kaart' and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
+        z = min(1.36 if bord else 1.5, .80 / h)
+        kan = z >= 1.12 and not kaart_ and not P & set(BREED) and 'eigen' not in P
+        if dicht and kan:                              # hoed net onder het bord, Onkel blijft op zijn plek in beeld
+            top = .30 if bord else .17
+            shots.append(dict(van=t0, zoom=round(z, 3), x=round(x + (.5 - x) / z, 4), y=round(y - h - (top - .5) / z, 4)))
+        else:
+            shots.append(dict(van=t0, zoom=1.))
+        dicht = not (dicht and kan)
+    if any(s['zoom'] > 1 for s in shots):
+        spec['shots'] = shots
+    return spec
+
+
 # ---------- licht op de figuur en in het decor
 def lichtspec(spec):
     """Lichtbron van de scène, bv. {"x": .53, "y": .62, "straal": .5}: vuur, lamp of maan."""
@@ -432,10 +488,10 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         sz, breed, yb = int(l.get('grootte', .062) * W), l.get('breedte', .76) * W, l.get('y', .79)
         tekst = l['tekst']
         if film or spec.get('_moment') is not None:
-            tekst = T.ondertitel_deel(tekst, sz, breed, (t - van) / max(.1, (tot or spec.get('duur', t + 1)) - van))
+            tekst = T.ondertitel_deel(tekst, sz, breed, max_regels=l.get('regels', 2), voortgang=(t - van) / max(.1, (tot or spec.get('duur', t + 1)) - van))
             if H / W > 1.6 and not l.get('vrij'):
                 yb = min(yb, .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
-        T.ondertitel(fr, tekst, sz, yb * H, breed)
+        T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
         g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'))
         if l.get('touw'):          # hangt aan twee touwen vanaf de bovenrand
@@ -831,7 +887,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return spec
+    return regie(spec)
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
@@ -900,7 +956,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
         cmd += ['-i', mix, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '192k']
     else:
         mix = None
-    cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
+    cmd += ['-t', f'{n / FPS:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(spec.get('crf', 23)), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', uit]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i, beelden in montage(spec, n, kwaliteit):
         p.stdin.write(beelden)

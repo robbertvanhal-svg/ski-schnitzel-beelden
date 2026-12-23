@@ -26,10 +26,10 @@ _SKI = dict(ski=1, sL=(25, 0, 0), sR=(25, 0, 0), vL=(.20, 0, .2), vR=(-.20, 0, .
 HOUDINGEN = {
     'sta': dict(mond=LACH, **HEUP),
     'zwaai': dict(L=(.45, -.26, 1.42), golf=1, R=(-.34, -.06, .97), mond=LACH, romp=(0, -4, 0), hoofd=(0, 5, 0)),
-    'wijs_rechts': dict(L=(.60, -.26, 1.06), R=(-.34, -.06, .97), mond=LACH, hoofd=(0, 0, 14)),
-    'wijs_links': dict(L=(.34, -.06, .97), R=(-.60, -.26, 1.06), mond=LACH, hoofd=(0, 0, -14)),
+    'wijs_rechts': dict(L=(.58, -.28, 1.00), R=(-.34, -.06, .97), mond=LACH, hoofd=(0, 0, 14)),
+    'wijs_links': dict(L=(.34, -.06, .97), R=(-.58, -.28, 1.00), mond=LACH, hoofd=(0, 0, -14)),
     'wijs_omhoog': dict(L=(.42, -.28, 1.44), R=(-.42, -.28, 1.44), mond=OPEN, verr=1, hoofd=(-8, 0, 8)),
-    'armen_wijd': dict(L=(.62, -.26, 1.16), R=(-.62, -.26, 1.16), mond=LACH, rek=1.03),
+    'armen_wijd': dict(L=(.50, -.30, 1.02), R=(-.50, -.30, 1.02), mond=LACH, rek=1.03),
     'juich': dict(L=(.56, -.14, 1.64), R=(-.56, -.14, 1.64), mond=OPEN, verr=1, rek=1.04),
     'sprong': dict(pos=(0, 0, .30), L=(.60, -.14, 1.66), R=(-.60, -.14, 1.66), vL=(.26, -.10, .30), vR=(-.26, .06, .34),
                    rL=(20, 0, 0), rR=(-30, 0, 0), mond=OPEN, verr=1, rek=1.05, hoedop=.05),
@@ -139,12 +139,12 @@ def wuif(p, t):
 
 def veilige_armen(p):
     """Gaat één hand omhoog, dan blijft die elleboog gebogen. Bij juichen met
-    twee armen mag het iets ruimer, maar ook daar nooit gestrekt: in een dichtbij-shot kan één arm buiten beeld vallen."""
+    twee armen boven de schouders mag het iets ruimer (niet opzij op schouderhoogte), maar ook daar nooit gestrekt: in een dichtbij-shot kan één arm buiten beeld vallen."""
     p = dict(p)
     op = {k: zacht((p[k][2] - 1.04) / .14) for k in 'LR'}              # 0 = onder de schouder, 1 = geheven
     nieuw = {}
     for k, ander, kant in (('L', 'R', 1), ('R', 'L', -1)):
-        samen = op[ander] * zacht(1 - (abs(p['L'][2] - p['R'][2]) - .10) / .15)
+        samen = op[ander] * zacht((min(p['L'][2], p['R'][2]) - 1.36) / .12) * zacht(1 - (abs(p['L'][2] - p['R'][2]) - .10) / .15)
         grens = ARMLENGTE - (ARMLENGTE - GEBOGEN - (JUICHEN - GEBOGEN) * samen) * op[k]
         s = (kant * SCHOUDER[0], SCHOUDER[1], SCHOUDER[2])
         d = [a - b for a, b in zip(p[k], s)]
