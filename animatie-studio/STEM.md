@@ -15,6 +15,8 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
+- De eerste zin: een korte groet en dan meteen het leukste feit of een vraag. Niet: "Skinachrichten aus Österreich".
+  Wel: "Servus! Wisst ihr, wo am ersten Weihnachtstag die Lifte starten?"
 - Eén gedachte per zin, met een korte reactie ervoor of erna: "Neischnee! Do lacht des Herz."
 - Wissel af: verbazing, trots, gezelligheid, een geheimpje, een knipoog. Niet elke zin een uitroep.
 - Een vraag of drie puntjes geven vanzelf een spanningspauze.
