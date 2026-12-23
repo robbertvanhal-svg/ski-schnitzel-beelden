@@ -1,0 +1,107 @@
+{
+ "formaat": "reel",
+ "duur": 8.33,
+ "stijl": "jaren50",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "dorp_storm.jpg",
+  "zoom": 1.1
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "houding": [
+    [
+     0,
+     "kou"
+    ],
+    [
+     0.35,
+     "zwaai"
+    ],
+    [
+     2.79,
+     {
+      "basis": "schrik",
+      "ijs": 0.6
+     }
+    ],
+    [
+     4.2,
+     {
+      "basis": "kou"
+     }
+    ],
+    [
+     4.45,
+     "schrik"
+    ],
+    [
+     6.0,
+     {
+      "basis": "vertel",
+      "verr": 1,
+      "hoofd": [
+       0,
+       8,
+       0
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "stem/01.wav",
+    "van": 0.45
+   },
+   "x": 0.44,
+   "y": 0.8,
+   "hoogte": 0.5
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 600
+  },
+  {
+   "soort": "voorgrond",
+   "naam": "denneboom",
+   "x": 1.02,
+   "y": 0.86,
+   "breedte": 0.85,
+   "wazig": 9,
+   "donker": 0.2
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Servus, skivrienden!",
+   "van": 0.45,
+   "tot": 2.69
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het sneeuwt, het sneeuwt, en het houdt niet meer op!",
+   "van": 2.74,
+   "tot": 5.7
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wat doe je met zoveel sneeuw?",
+   "van": 5.9,
+   "tot": 8.33
+  }
+ ],
+ "titel": {
+  "duur": 2.0,
+  "regels": [
+   [
+    "Onkel Wiener",
+    0.135,
+    "gotisch"
+   ],
+   [
+    "en de zware sneeuwval",
+    0.072,
+    "gewoon"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "formaat": "reel",
+ "duur": 6.77,
+ "stijl": "jaren50",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "brandalm_buiten",
+  "zoom": [
+   [
+    0,
+    1.28
+   ],
+   [
+    2.2,
+    1.0
+   ]
+  ],
+  "x": 0.45,
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "hoofd": [
+       0,
+       0,
+       -14
+      ]
+     }
+    ],
+    [
+     0.63,
+     "wijs_links"
+    ],
+    [
+     1.61,
+     "juich"
+    ],
+    [
+     2.97,
+     "vertel"
+    ],
+    [
+     4.92,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "stem/04.wav",
+    "van": 0.45
+   },
+   "x": 0.77,
+   "y": 0.845,
+   "hoogte": 0.38
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 110
+  },
+  {
+   "soort": "bord",
+   "kop": "Brandalm",
+   "tekst": "bijna 1.600 m · Ramsau am Dachstein @brandalm_am_dachstein",
+   "x": 0.5,
+   "y": 0.17,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.87
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En daar is ze: de Brandalm!",
+   "van": 0.45,
+   "tot": 2.6700000000000004
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Bijna 1600 meter hoog, met de Dachstein in de rug.",
+   "van": 2.87,
+   "tot": 6.77
+  }
+ ]
+}

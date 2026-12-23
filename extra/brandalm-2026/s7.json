@@ -1,0 +1,94 @@
+{
+ "formaat": "reel",
+ "duur": 9.31,
+ "stijl": "jaren50",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "brandalm_buiten",
+  "zoom": 1.12,
+  "x": 0.45,
+  "y": 0.56
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "houding": [
+    [
+     0,
+     "vertel"
+    ],
+    [
+     1.45,
+     "wijs_omhoog"
+    ],
+    [
+     3.68,
+     "armen_wijd"
+    ],
+    [
+     6.09,
+     "zwaai"
+    ]
+   ],
+   "stem": {
+    "bestand": "stem/07.wav",
+    "van": 0.45
+   },
+   "x": 0.755,
+   "y": 0.845,
+   "hoogte": 0.39
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 170
+  },
+  {
+   "soort": "bord",
+   "kop": "Donderdag rustdag",
+   "tekst": "Vanaf vrijdag 25 december weer open, van 9.30 tot 17 uur",
+   "x": 0.5,
+   "y": 0.175,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.45,
+   "tot": 5.99
+  },
+  {
+   "soort": "bord",
+   "kop": "Tschüss!",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.175,
+   "breedte": 0.74,
+   "touw": true,
+   "van": 5.99
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar let op: donderdag is rustdag!",
+   "van": 0.45,
+   "tot": 3.3800000000000003
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vrijdag gaan ze weer open.",
+   "van": 3.58,
+   "tot": 5.79
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 5.99,
+   "tot": 9.31
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.45
+ },
+ "licht": {
+  "x": 0.4,
+  "y": 0.6,
+  "straal": 0.6,
+  "flakker": false
+ }
+}

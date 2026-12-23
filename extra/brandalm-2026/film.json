@@ -1,0 +1,52 @@
+{
+ "scenes": [
+  {
+   "bestand": "s1.json",
+   "stem": "stem/01.wav",
+   "stem_van": 2.45
+  },
+  {
+   "bestand": "s2.json",
+   "stem": "stem/02.wav",
+   "stem_van": 0.45
+  },
+  {
+   "bestand": "s3.json",
+   "stem": "stem/03.wav",
+   "stem_van": 0.45
+  },
+  {
+   "bestand": "s4.json",
+   "stem": "stem/04.wav",
+   "stem_van": 0.45
+  },
+  {
+   "bestand": "s5.json",
+   "stem": "stem/05.wav",
+   "stem_van": 0.45
+  },
+  {
+   "bestand": "s6.json",
+   "stem": "stem/06.wav",
+   "stem_van": 0.45
+  },
+  {
+   "bestand": "s7.json",
+   "stem": "stem/07.wav",
+   "stem_van": 0.45
+  }
+ ],
+ "overgang": 0.35,
+ "muziek": {
+  "bestand": "../../muziek/almhuettn-liacht.mp3",
+  "volume": 0.17,
+  "uitvloeien": 2.2
+ },
+ "wind": [
+  [
+   1.6,
+   10.2,
+   0.5
+  ]
+ ]
+}

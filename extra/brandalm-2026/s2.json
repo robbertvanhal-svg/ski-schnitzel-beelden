@@ -1,0 +1,89 @@
+{
+ "formaat": "reel",
+ "duur": 6.35,
+ "stijl": "jaren50",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "berghut_kachel"
+ },
+ "lagen": [
+  {
+   "soort": "raam",
+   "x": 0.105,
+   "y": 0.365,
+   "breedte": 0.19,
+   "hoogte": 0.13
+  },
+  {
+   "soort": "vuurgloed",
+   "x": 0.535,
+   "y": 0.585,
+   "straal": 0.09,
+   "sterkte": 0.6
+  },
+  {
+   "soort": "onkel",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "vertel",
+      "verr": 1
+     }
+    ],
+    [
+     1.32,
+     {
+      "basis": "wijs_omhoog"
+     }
+    ],
+    [
+     3.27,
+     "vertel"
+    ],
+    [
+     4.510000000000001,
+     "armen_wijd"
+    ],
+    [
+     5.2,
+     "knipoog"
+    ]
+   ],
+   "stem": {
+    "bestand": "stem/02.wav",
+    "van": 0.45
+   },
+   "x": 0.4,
+   "y": 0.8,
+   "hoogte": 0.5
+  },
+  {
+   "soort": "bord",
+   "kop": "Eerst checken",
+   "tekst": "Lawinebericht, weer en of het pad open is",
+   "x": 0.5,
+   "y": 0.185,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.22
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eerst: het lawinebericht lezen!",
+   "van": 0.45,
+   "tot": 2.97
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En bij storm blijven we lekker thuis bij de kachel.",
+   "van": 3.17,
+   "tot": 6.35
+  }
+ ],
+ "licht": {
+  "x": 0.545,
+  "y": 0.6,
+  "straal": 0.55
+ }
+}

@@ -348,7 +348,7 @@ def wimpels(fr, y, n=9, t=0.):
         cv2.polylines(fr, [T], True, INKT, max(2, int(6 * s)), cv2.LINE_AA)
 
 
-_VLOKKEN = np.random.default_rng(8).random((400, 4))
+_VLOKKEN = np.random.default_rng(8).random((900, 4))
 
 
 def sneeuw(fr, t, n=200):

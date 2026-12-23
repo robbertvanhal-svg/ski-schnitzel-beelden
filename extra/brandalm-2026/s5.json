@@ -1,0 +1,95 @@
+{
+ "formaat": "reel",
+ "duur": 6.97,
+ "stijl": "jaren50",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "brandalm_binnen",
+  "zoom": 1.22,
+  "x": 0.42,
+  "y": 0.56
+ },
+ "lagen": [
+  {
+   "soort": "vuurgloed",
+   "x": 0.13,
+   "y": 0.6,
+   "straal": 0.07,
+   "sterkte": 0.5
+  },
+  {
+   "soort": "onkel",
+   "houding": [
+    [
+     0,
+     "sta"
+    ],
+    [
+     0.3,
+     "armen_wijd"
+    ],
+    [
+     2.59,
+     {
+      "basis": "vertel",
+      "hoofd": [
+       8,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     3.97,
+     "juich"
+    ],
+    [
+     5.63,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "stem/05.wav",
+    "van": 0.45
+   },
+   "x": 0.5,
+   "y": 0.8,
+   "hoogte": 0.5
+  },
+  {
+   "soort": "ding",
+   "naam": "bratljause_tafel",
+   "x": 0.5,
+   "y": 0.71,
+   "breedte": 1.12
+  },
+  {
+   "soort": "bord",
+   "kop": "Bratljause",
+   "tekst": "gebraad, spek, kaas en boerenbrood",
+   "x": 0.5,
+   "y": 0.17,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 4.07
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Binnen is het lekker warm.",
+   "van": 0.45,
+   "tot": 2.29
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu: een stevige Bratljause!",
+   "van": 2.4899999999999998,
+   "tot": 5.43
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eet smakelijk!",
+   "van": 5.53,
+   "tot": 6.97
+  }
+ ]
+}

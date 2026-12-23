@@ -108,6 +108,12 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 Stemmen en muziek zitten niet in deze map. Voor filmpjes gelden de afspraken uit `../CLAUDE.md`: Onkel spreekt
 Oostenrijks Duits met Nederlandse ondertitels, en elk filmpje eindigt op "Tschüss!".
 
+## Meer scènes en eigen decors
+
+- `plak.py film.json uit.mp4` plakt meerdere scènes tot één film met zachte overgangen, stemmen, muziek en wind. Voorbeeld: `../extra/brandalm-2026/` (`bouw.py` schrijft de scènes op de woordtijden van de stem; draai dat eerst, het maakt ook de bijgeknipte wav's).
+- `decors3d/brandalm.py buiten|pad|binnen|tafel|glas uit.jpg` tekent de decors van de Brandalm. `decors3d/basis.py` bevat de bouwstenen (blokhut-onderdelen, sneeuw, sparren, lariksen, bergen) voor andere hutten.
+- Decors `brandalm_buiten`, `brandalm_binnen` en `winterpad_brandalm` dragen de naam of het uiterlijk van de Brandalm: alleen daarvoor gebruiken.
+
 ## Wat staat waar
 
 - `maak.py`: leest het json-bestand, laat Onkel tekenen en zet alles in elkaar.
