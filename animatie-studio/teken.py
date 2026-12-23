@@ -174,12 +174,12 @@ def regels(t, font, sz, breed):
     return uit
 
 
-def ondertitel_deel(tekst, sz, breed, voortgang):
-    """Een lange zin wordt na elkaar getoond, in stukken van hooguit twee regels; voortgang 0..1 kiest het stuk."""
+def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
+    """Een lange zin wordt na elkaar getoond, in stukken van hooguit max_regels regels; voortgang 0..1 kiest het stuk."""
     def maak():
         from itertools import combinations
         w = tekst.split()
-        past = lambda s: len(regels(s, TEKST, sz, breed)) <= 2
+        past = lambda s: len(regels(s, TEKST, sz, breed)) <= max_regels
         if past(tekst):
             return [tekst]
         for n in range(2, 6):
@@ -194,7 +194,7 @@ def ondertitel_deel(tekst, sz, breed, voortgang):
             if beste:
                 return beste[1]
         return [tekst]
-    S = onthoud(('ondertiteldelen', tekst, sz, int(breed)), maak)
+    S = onthoud(('ondertiteldelen', tekst, sz, int(breed), max_regels), maak)
     v, tot = max(0., min(.9999, voortgang)) * sum(len(x) for x in S), 0
     for x in S:
         tot += len(x)
@@ -207,9 +207,9 @@ def ondertitel_deel(tekst, sz, breed, voortgang):
 KLEEF = {'de', 'het', 'een', 'en', 'of', 'in', 'op', 'van', 'bij', 'naar', 'met', 'te', 'uit', 'aan', 'zonder', 'voor', 'je', 'jouw', 'dus'}
 
 
-def ondertitel(fr, tekst, sz, y, breed):
-    """Ondertitel met een zachte donkere band erachter; y = onderkant van de laatste regel."""
-    H, W = fr.shape[:2]
+def ondertitel(fr, tekst, sz, y, breed, x=None):
+    """Ondertitel met een zachte donkere band erachter; y = onderkant van de laatste regel, x = midden."""
+    x = fr.shape[1] / 2 if x is None else x
     R = regels(tekst, TEKST, sz, breed)
     G = [letters(r, TEKST, sz, KLEUR['creme'], max(3, sz // 9), 3) for r in R]
     stap = sz * 1.22
@@ -220,9 +220,9 @@ def ondertitel(fr, tekst, sz, y, breed):
         m = cv2.GaussianBlur(m, (0, 0), sz * .3)
         return np.dstack([(m * (c / 255.)).astype(np.uint8) for c in (34, 20, 30)] + [m])
     b = onthoud(('band', h, w, sz), band)
-    plak(fr, b, W / 2, y - h / 2)
+    plak(fr, b, x, y - h / 2)
     for i, g in enumerate(G):
-        plak(fr, g, W / 2, y - h + sz * .25 + (i + .5) * stap)
+        plak(fr, g, x, y - h + sz * .25 + (i + .5) * stap)
 
 
 def bord(kop, tekst, breed, stijl='papier'):

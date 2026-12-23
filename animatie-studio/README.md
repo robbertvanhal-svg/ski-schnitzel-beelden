@@ -97,6 +97,12 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 
 ### Leesbaarheid en geluid (alle filmpjes)
 
+- `"regie": "auto"` (naast `"stijl": "jaren50"`) vult zelf het licht en de camerawissels in: afwisselend dichtbij en totaal,
+  op het moment dat er een nieuw bord of een nieuwe zin komt. Met een kaart in beeld, bij brede gebaren, als Onkel loopt of
+  iets vasthoudt blijft de camera staan. Een eigen `licht` of `shots` in het bestand gaat altijd voor.
+- Een `ondertitel` kan ook naast Onkel staan: `x` = midden, `breedte` en `regels` (standaard 2). Voor het weerbericht met kaart:
+  Onkel `x` .23, `y` .95, `hoogte` .46 en de ondertitel `x` .655, `y` .74, `breedte` .43, `regels` 4, `grootte` .055.
+
 - Een lange ondertitel wordt vanzelf in stukken van hooguit twee regels na elkaar getoond, verdeeld over `van`..`tot`.
   Er wordt bij voorkeur na een leesteken gesplitst. In staand formaat komt de tekst nooit lager dan `y` .80, ook als er
   .95 staat (daaronder zitten de knoppen van Instagram). `"vrij": true` zet die grens uit.
