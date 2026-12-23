@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel (muziek zit al in het filmpje)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-23-st-anton.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/0955-story-webcam-2026-12-23-st-anton/01-webcam-2026-12-23-st-anton.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1000-reel-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
@@ -72,7 +81,7 @@ Bron: soelden.com (officiële site), gelezen op 22 dec 2026.
 
 ---
 
-## 5. 10:05 · story (muziek zit al in het filmpje)
+## 6. 10:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1005-story-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
@@ -83,7 +92,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-wo-23dec-silvretta-bielerhoehe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1200-reel-reel-06-wo-23dec-silvretta-bielerhoehe/01-reel-06-wo-23dec-silvretta-bielerhoehe.mp4)
 - Tags: @silvretta.bielerhoehe
@@ -105,7 +114,7 @@ Bron: silvretta-bielerhoehe.at (officiële site), gelezen op 23 dec 2026.
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-wo-23dec-silvretta-bielerhoehe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1205-story-story-06-wo-23dec-silvretta-bielerhoehe/01-story-06-wo-23dec-silvretta-bielerhoehe.mp4)
 - Tags: @silvretta.bielerhoehe
@@ -116,7 +125,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1400-reel-reel-03-wo-23dec-skihotel-gradonna/01-reel-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -138,7 +147,7 @@ Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1405-story-story-03-wo-23dec-skihotel-gradonna/01-story-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -149,7 +158,7 @@ Geen caption (story).
 
 ---
 
-## 10. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-07-wo-23dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1800-reel-reel-07-wo-23dec-events-week/01-reel-07-wo-23dec-events-week.mp4)
 - Tags: @soelden.official @schmitten.at @zellamseekaprun @ski.gastein @dachsteinwest @ischgl_com @mayrhofenimzillertal @kappl_see_com
@@ -182,7 +191,7 @@ Bron: de officiële eventpagina's van soelden.com, zellamsee-kaprun.com, gastein
 
 ---
 
-## 11. 18:05 · story (muziek zit al in het filmpje)
+## 12. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-07-wo-23dec-events-week.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1805-story-story-07-wo-23dec-events-week/01-story-07-wo-23dec-events-week.mp4)
 - Tags: @soelden.official @schmitten.at @zellamseekaprun @ski.gastein @dachsteinwest @ischgl_com @mayrhofenimzillertal @kappl_see_com
@@ -193,7 +202,7 @@ Geen caption (story).
 
 ---
 
-## 12. 19:00 · reel (muziek zit al in het filmpje)
+## 13. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
@@ -215,7 +224,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 ---
 
-## 13. 19:05 · story (muziek zit al in het filmpje)
+## 14. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
