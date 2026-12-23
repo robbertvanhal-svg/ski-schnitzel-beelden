@@ -1,0 +1,159 @@
+"""De stem van Onkel Wiener: Steirisch gekleurd en met gevoel per zinsdeel.
+
+  from stem import spreek
+  woorden = spreek(tts_python, 'Servus! Heute gibt es viel Neuschnee.', 'zin01.wav')
+
+De zin wordt in stukken geknipt (na . ! ? en :). Elk stuk krijgt een eigen gevoel, dus een eigen tempo, toonhoogte en
+sterkte, en een eigen rust erna. Terug komen de woordtijden [[begin, duur, "woord"], ...] van de hele zin.
+Alleen de gesproken tekst verandert; de Nederlandse ondertitel blijft zoals hij is.
+Proef zonder geluid:  python stem.py "Heute ist das Wetter gut!"
+"""
+import array
+import json
+import os
+import re
+import subprocess
+import sys
+import wave
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+STEM = 'de-AT-JonasNeural'
+HZ = 44100
+
+# ---------- Steirisch. Bron: teksten in dialect uit het Ennstal en beschrijvingen van de steirische klanken (zie STEM.md).
+ZINSDEEL = [                                   # eerst hele uitdrukkingen; een hoofdletter aan het begin blijft
+    (r'baba und tschüss', 'pfiat enk und Tschüss'), (r'grüß euch', 'griaß enk'), (r'grüß gott', 'griaß Gott'),
+    (r'schauen wir uns', 'schau ma uns'), (r'schauen wir', 'schau ma'), (r'gehen wir', 'gemma'), (r'haben wir', 'hamma'),
+    (r'sind wir', 'samma'), (r'habt ihr', 'habts'), (r'seid ihr', 'seids'), (r'ihr schreibt', 'es schreibts'), (r'ein bisschen', 'a bissl'),
+    (r'ein wenig', 'a weng'), (r'zu Hause', 'dahoam'), (r'gibt es', "gibt's"), (r'mit dem', 'mitm'), (r'ich weiß', 'i woaß'),
+    (r'eine der (?=\w+(st|sch)en\b)', 'oane von de '), (r'(zwei|drei|vier|fünf) der (?=[A-ZÄÖÜ])', r'\1 von de '),
+]
+VAST = r'\{[^}]*\}|Tag der offenen Tür|(?:Hotel|Gasthof|Gasthaus|Pension|Familie|Restaurant|Haus|[Zz]ur|[Zz]um)(?: (?:zur|zum|am|der|[A-ZÄÖÜ][\w-]+))+'
+LICHT = dict(ich='i', nicht='net', nichts='nix', ist='is', sind='san', wir='mir', euch='enk', dich='di', mich='mi', ein='a', eine='a', einen='an',
+             einem='an', das='des', schon='scho', noch='no', heute='heit', gut='guat', gute='guate', guten='guatn', guter='guata', gutes='guats',
+             daheim='dahoam', hinauf='aufi', hinunter='owi', herunter='owa', hinein='eini', hinaus='aussi', liebe='liabe',
+             lieber='liaba', lieben='liabn', schauen='schaun', zusammen='zamm', freunde='freind', skifreunde='skifreind')
+STEVIG = dict(der='da', was='wos', etwas='wos', jetzt='hiatz', kein='koa', keine='koa', keinen='koan', klein='kloan', kleine='kloane', kleiner='kloana',
+              kleines='kloans', zwei='zwoa', eins='oans', heiß='hoaß', aber='oba', oder='oda', immer='imma', wieder='wieda', über='üba',
+              kalt='kolt', kalte='kolte', alt='olt', alte='olte', alles='olles', macht='mocht', machen='mochn', sonne='sunn', neuschnee='neischnee',
+              neu='nei', neue='neiche', wetter='wetta', bergwetter='bergwetta', winter='winta', wasser='wossa', tag='tog', nacht='nocht', abend='obnd',
+              hütte='hüttn', piste='pistn', jause='jausn', kinder='kinda', mein='mei', dein='dei', genug='gnua', ruhe='ruah', gemütlich='gmiatlich',
+              geworden='wordn', gefallen='gfolln', gesehen='gsehn', zentimeter='zentimeta')
+NAAMWOORD = {'freunde', 'skifreunde', 'lieben', 'sonne', 'neuschnee', 'wetter', 'bergwetter', 'winter', 'wasser', 'tag', 'nacht', 'abend', 'hütte',
+             'piste', 'jause', 'kinder', 'ruhe', 'zentimeter'}
+
+
+def steirisch(tekst, sterkte=2, vast=()):
+    """0 = zoals geschreven, 1 = lichte kleur, 2 = stevig. Namen blijven staan: geef ze mee in vast of schrijf {Alte Post}."""
+    if sterkte <= 0:
+        return re.sub(r'[{}]', '', tekst)
+    namen = []
+
+    def bewaar(m):                                 # namen en vaste uitdrukkingen blijven letterlijk staan
+        namen.append(m.group(0).strip('{}'))
+        return f'\x01{len(namen) - 1}\x02'
+    for n in sorted(vast, key=len, reverse=True):
+        tekst = re.sub(re.escape(n), bewaar, tekst)
+    tekst = re.sub(VAST, bewaar, tekst)
+    for a, b in ZINSDEEL:
+        def vervang(m, b=b):
+            n = m.expand(b)
+            return n[0].upper() + n[1:] if m.group(0)[0].isupper() else n
+        tekst = re.sub(r'(?i:\b' + a.replace('[A-ZÄÖÜ]', '\\w') + (r'\b)' if not a.endswith(')') else ')'), vervang, tekst)
+    kaart = {**LICHT, **(STEVIG if sterkte > 1 else {})}
+
+    def woord(m):
+        w, k = m.group(0), m.group(0).lower()
+        if k not in kaart:
+            return w
+        hoofd = w[0].isupper()
+        begin = not re.search(r'[^\s"„“(]', re.split(r'[.!?:]', tekst[:m.start()])[-1])
+        if hoofd and k not in NAAMWOORD and (not begin or k in ('alt', 'alte', 'neu', 'neue')):
+            return w                               # deel van een naam, zoals Alte Post
+        if k == 'ein' and re.match(r'\s*([.,!?;:…]|$|und\b|oder\b)', tekst[m.end():]):
+            return w                               # kehrt bei uns ein!
+        n = kaart[k]
+        return n[0].upper() + n[1:] if hoofd else n
+    tekst = re.sub(r"(?<![\w\x01])[A-Za-zÄÖÜäöüß]+(?![A-Za-zÄÖÜäöüß'’-])", woord, tekst)
+    return re.sub('\x01(\\d+)\x02', lambda m: namen[int(m.group(1))], tekst)
+
+
+# ---------- gevoel: (tempo %, toonhoogte Hz, sterkte %, rust erna in s)
+GEVOEL = {
+    'groet': (6, 14, 14, .20), 'blij': (8, 11, 14, .20), 'trots': (-1, 5, 12, .24), 'feit': (3, 1, 10, .18), 'vraag': (1, 9, 10, .34),
+    'gezellig': (-5, -4, 8, .24), 'spanning': (-9, -8, 8, .38), 'pasop': (-6, -3, 16, .30), 'afscheid': (-2, 10, 14, .20),
+}
+WOORDEN = [
+    ('afscheid', r'\b(tschüss|pfiat|baba|auf wiedersehen)\b'), ('groet', r'^\W*(servus|hallo|griaß|grüß|guten morgen)\b'),
+    ('blij', r'\b(endlich|vorbei|aufgehört)\b.*!'),
+    ('pasop', r'\b(vorsicht|achtung|aufpassen|pass(t)? auf|lawinen\w*|gefahr|gefährlich\w*|nie allein|niemals|gesperrt|sturmwarnung)\b'),
+    ('gezellig', r'\b(gemütlich\w*|stube|kachelofen|\w*schnaps|jause|kaiserschmarrn|saunas?|ruhe|kerzen|daheim|friedenslicht|heiligabend)\b'),
+    ('blij', r'\b(herrlich\w*|neuschnee|juhu|jawohl|super|endlich|sonne|weihnachten|spaß|powder|pulverschnee)\b'),
+    ('trots', r'\b(größte\w*|höchste\w*|längste\w*|älteste\w*|weltcup)\b'),
+]
+
+
+def raad(stuk):
+    """Kiest het gevoel van een stuk zin uit de woorden en het leesteken."""
+    for naam, zoek in WOORDEN:
+        if re.search(zoek, stuk, re.I):
+            return naam
+    return 'vraag' if stuk.rstrip().endswith('?') else 'blij' if stuk.rstrip().endswith('!') else 'spanning' if stuk.rstrip().endswith(('…', '...')) else 'feit'
+
+
+def stukken(tekst):
+    """Knipt na . ! ? … en :, maar niet na een korte aanloop (Sölden:), in afkortingen (St. Anton), getallen of heel korte stukken."""
+    uit = []
+    for s in re.split(r'(?<=[.!?…:])\s+', tekst.strip()):
+        if uit and (uit[-1].endswith(':') and len(uit[-1].split()) < 5 or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
+            uit[-1] += ' ' + s
+        else:
+            uit.append(s)
+    return uit
+
+
+def _inspreken(tts_python, tekst, basis, g):
+    r, p, v, _ = GEVOEL[g]
+    tts = os.path.join(HIER, '..', 'onkel-wiener', 'tts.py')
+    subprocess.run([tts_python, tts, '--voice', STEM, '--text', tekst, '--mp3', basis + '.mp3', '--json', basis + '.json',
+                    f'--rate={r:+d}%', f'--volume={v:+d}%', f'--pitch={p:+d}Hz'], check=True, timeout=90)
+    ruw = subprocess.run(['ffmpeg', '-v', 'error', '-i', basis + '.mp3', '-ac', '1', '-ar', str(HZ), '-f', 's16le', '-'],
+                         capture_output=True, check=True).stdout
+    a = array.array('h', ruw)
+    luid = [i for i in range(0, len(a), 32) if abs(a[i]) > 184]        # -45 dB
+    if not luid:
+        raise RuntimeError('geen geluid bij: ' + tekst)
+    i0, i1 = max(0, luid[0] - 220), min(len(a), luid[-1] + 900)
+    with open(basis + '.json', encoding='utf-8') as f:
+        W = [[max(0., t - i0 / HZ), d, w] for t, d, w in json.load(f)]
+    for eind in ('.mp3', '.json'):
+        os.remove(basis + eind)
+    return a[i0:i1], W
+
+
+def spreek(tts_python, tekst, wav, gevoel=None, sterkte=2, vast=()):
+    """Spreekt een zin in als wav, zonder stilte voor en na, en geeft de woordtijden terug.
+    gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
+    vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
+    S = stukken(tekst)
+    G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
+    G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
+    geluid, woorden = array.array('h'), []
+    for i, (s, g) in enumerate(zip(S, G)):
+        a, W = _inspreken(tts_python, steirisch(s, sterkte, vast), f'{wav[:-4]}-deel{i}', g)
+        t0 = len(geluid) / HZ
+        woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
+        geluid += a
+        geluid += array.array('h', [0] * int(HZ * (GEVOEL[g][3] if i < len(S) - 1 else .05)))
+    with wave.open(wav, 'wb') as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(HZ)
+        w.writeframes(geluid.tobytes())
+    return woorden
+
+
+if __name__ == '__main__':
+    for z in sys.argv[1:]:
+        for s in stukken(z):
+            print(f'{raad(s):9} {steirisch(s)}')

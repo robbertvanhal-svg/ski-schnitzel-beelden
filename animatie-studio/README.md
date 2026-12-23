@@ -97,6 +97,11 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 
 ### Leesbaarheid en geluid (alle filmpjes)
 
+- `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per
+  seconde, romp, hoofd en handen bewegen na elkaar en in een boog, de camera glijdt langzaam verder, en een bord met `touw`
+  zakt naar beneden, schommelt uit en gaat weer omhoog. Kost ongeveer twee keer zoveel tekentijd.
+- Mond op de echte klanken: geef bij `stem` ook `"woorden"` mee, een lijst of json-bestand met [[begin, duur, "woord"], ...].
+  Zonder `woorden` volgt de mond het volume, zoals eerst. De Steirische stem met gevoel staat in `stem.py`, uitleg in `STEM.md`.
 - `"regie": "auto"` (naast `"stijl": "jaren50"`) vult zelf het licht en de camerawissels in: afwisselend dichtbij en totaal,
   op het moment dat er een nieuw bord of een nieuwe zin komt. Met een kaart in beeld, bij brede gebaren, als Onkel loopt of
   iets vasthoudt blijft de camera staan. Een eigen `licht` of `shots` in het bestand gaat altijd voor.

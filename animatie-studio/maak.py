@@ -20,6 +20,7 @@ import cv2
 import numpy as np
 
 import houdingen as Hd
+import klanken
 import teken as T
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -49,14 +50,30 @@ def pad_van(spec, p):
 
 
 # ---------- stem en mond
-def mond_uit_stem(pad):
-    """Mondstanden per 1/24 seconde uit het volume van een ingesproken zin (elk bestand dat ffmpeg leest)."""
+def tekeningen(spec):
+    """Tekeningen van Onkel per seconde: 12 zoals oude tekenfilms, of 24 met "vloeiend": true."""
+    return FPS if spec.get('vloeiend') else TEKENINGEN
+
+
+def woordtijden(z):
+    """Woordtijden bij een stem: "woorden" in het json-bestand, als lijst [[begin, duur, "woord"], ...] of als bestand."""
+    w = z.get('woorden')
+    if isinstance(w, str):
+        with open(w, encoding='utf-8') as f:
+            w = json.load(f)
+    return w or None
+
+
+def mond_uit_stem(pad, woorden=None):
+    """Mondstanden per 1/24 seconde: uit de klanken van de woorden als de woordtijden er zijn, anders uit het volume."""
     ruw = subprocess.run(['ffmpeg', '-v', 'error', '-i', pad, '-ac', '1', '-ar', '12000', '-f', 's16le', '-'],
                          capture_output=True, check=True).stdout
     a = np.frombuffer(ruw, '<i2').astype(float)
     n = 12000 // FPS
     v = np.array([math.sqrt((a[i:i + n] ** 2).mean()) for i in range(0, len(a), n)])
     v = np.clip(v / (np.percentile(v, 95) + 1e-6), 0, 1)
+    if woorden:
+        return klanken.monden(woorden, v, FPS)
     uit = []
     for i, x in enumerate(v):
         rond = .5 + .5 * math.sin(i * .9)          # afwisselend ronde en open klanken
@@ -70,36 +87,37 @@ MONDEN = [(0., 0., .25), (0., .3, .12), (.12, .55, .05), (0., .85, 0.), (.3, .35
 
 def stemmen(spec, laag):
     s = laag.get('stem') or []
-    return [{'van': 0, **z, 'bestand': pad_van(spec, z['bestand'])} for z in (s if isinstance(s, list) else [s])]
+    return [{'van': 0, **z, 'bestand': pad_van(spec, z['bestand']), **({'woorden': pad_van(spec, z['woorden'])} if isinstance(z.get('woorden'), str) else {})}
+            for z in (s if isinstance(s, list) else [s])]
 
 
 # ---------- Onkel: verzamelen welke tekeningen nodig zijn, renderen, terugvinden
 def onkel_houding(spec, laag, t, film):
     h = laag.get('houding', 'sta')
     if isinstance(h, list):
-        p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50')
+        p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))
     else:
         p = {**Hd.RUST, **Hd.houding(h)}
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0))
     p = Hd.veilige_armen(Hd.wuif(p, t))      # nooit een gestrekte arm omhoog/opzij, ook niet in een overgang
     for z in stemmen(spec, laag):
-        M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand']))
+        M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand'], woordtijden(z)))
         i = int((t - z['van']) * FPS) + 1
         if 0 < i < len(M):
-            p['mond'] = min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
+            p['mond'] = M[i] if spec.get('vloeiend') or woordtijden(z) else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
     return p
 
 
 def onkel_opdracht(spec, laag, t, film, kwaliteit):
     H = spec['_maat'][1]
     per_meter = hoogste(laag.get('hoogte', .62)) * H / LENGTE
-    p = onkel_houding(spec, laag, int(t * TEKENINGEN + 1e-6) / TEKENINGEN, film)
+    p = onkel_houding(spec, laag, int(t * tekeningen(spec) + 1e-6) / tekeningen(spec), film)
     p = {k: [round(float(x), 3) for x in v] if isinstance(v, (tuple, list)) else round(float(v), 3)
          if isinstance(v, (int, float)) else v for k, v in sorted(p.items())}
     o = dict(houding=p, uitrusting=laag.get('uitrusting', 'dracht'), maat=int(round(4 * per_meter * kwaliteit['schaal'])),
              lijn=round(kwaliteit['schaal'] * max(.7, min(1.2, per_meter / 480)), 3), samples=kwaliteit['samples'])
-    zs = tekenmaat(shot_op(spec, t)[0])
+    zs = tekenmaat(shot_basis(spec, t))
     if zs > 1:                     # dichterbij: groter tekenen, zodat de inktlijnen scherp blijven
         o['maat'], o['lijn'] = int(round(o['maat'] * zs)), round(o['lijn'] * zs, 3)
     if o['uitrusting'] not in ('dracht', 'pak', 'ski'):
@@ -118,8 +136,19 @@ def shot_op(spec, t):
     if nu_ is None:
         return 1., .5, .5
     z = max(1., float(nu_.get('zoom', 1.)))
+    if nu_.get('naar'):            # de camera glijdt langzaam naar een andere zoom, tot "tot"
+        z += (max(1., float(nu_['naar'])) - z) * Hd.zacht((t - nu_.get('van', 0)) / max(.1, nu_.get('tot', nu_.get('van', 0) + 4) - nu_.get('van', 0)))
     rand = .5 / z                  # nooit buiten het decor kijken
     return z, min(max(nu_.get('x', .5), rand), 1 - rand), min(max(nu_.get('y', .5), rand), 1 - rand)
+
+
+def shot_basis(spec, t):
+    """De vaste zoom van het lopende shot: daarop is de tekening gemaakt, ook als de camera glijdt."""
+    z = 1.
+    for s in spec.get('shots', []):
+        if t + 1e-6 >= s.get('van', 0):
+            z = max(1., float(s.get('zoom', 1.)))
+    return z
 
 
 def tekenmaat(zoom):
@@ -156,6 +185,7 @@ def regie(spec):
     """Vult bij "regie": "auto" het licht en de shots in. Wat er al in het bestand staat, blijft staan."""
     if spec.get('regie') != 'auto' or spec.get('stijl') != 'jaren50':
         return spec
+    spec.setdefault('vloeiend', True)
     lagen, a = spec.get('lagen', []), spec.get('achtergrond', '')
     decor = a if isinstance(a, str) else a.get('naam', '')
     eerste = lambda *s: next((l for l in lagen if l['soort'] in s and not isinstance(l.get('x', .5), list)
@@ -199,6 +229,8 @@ def regie(spec):
             shots.append(dict(van=t0, zoom=1.))
         dicht = not (dicht and kan)
     if any(s['zoom'] > 1 for s in shots):
+        for s, tot in zip(shots, grenzen[1:] + [spec['duur']]):       # elke instelling glijdt heel rustig verder naar voren
+            s.update(naar=round(s['zoom'] * 1.045, 3), tot=tot)
         spec['shots'] = shots
     return spec
 
@@ -305,13 +337,13 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     hoogte = nu(laag.get('hoogte', .62), t)
     z = hoogte / hoogste(laag.get('hoogte', .62)) / kwaliteit['schaal']
     zs, cx, cy = spec.get('_shot', (1., .5, .5))
-    z *= zs / tekenmaat(zs)                           # de tekening is voor dit shot al groter gemaakt
+    z *= zs / tekenmaat(shot_basis(spec, t))                           # de tekening is voor dit shot al groter gemaakt
     x, y, m = nu(laag.get('x', .5), t) * W, nu(laag.get('y', .95), t) * H, hoogte * H / LENGTE
     x, y, m, hoogte = ((x / W - cx) * zs + .5) * W, ((y / H - cy) * zs + .5) * H, m * zs, hoogte * zs
     if lichtspec(spec):
         if laag.get('schaduw', True) and y < H * 1.3:
             slagschaduw(fr, l, info['voet'], x, y, z, spec, W, H)
-        sleutel = (o['uit'], spec.get('_shot'), int(t * TEKENINGEN + 1e-6))      # het licht verandert per tekening, niet per beeld
+        sleutel = (o['uit'], shot_basis(spec, t), int(t * tekeningen(spec) + 1e-6))      # het licht verandert per tekening, niet per beeld
         if T._cache.get('belicht', (None,))[0] != sleutel:
             T._cache['belicht'] = (sleutel, belicht(l, info['voet'], x, y, spec, t, W, H))
         l = T._cache['belicht'][1]
@@ -494,9 +526,22 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
         g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'))
+        zwaai = 0.
+        if l.get('touw') and spec.get('vloeiend') and film:      # zakt aan zijn touwen naar beneden, schommelt uit en gaat weer omhoog
+            pop, weg = 1., y + g.shape[0] / 2 + 30
+            if van > 0:
+                d = t - van
+                y -= weg * (1 - Hd.terug(d / .5)) if d < .5 else 0
+                zwaai = 2.4 * math.exp(-2.6 * d) * math.sin(8.5 * d)
+            if tot is not None and tot - t < .2 and tot < spec.get('duur', 0) - .1:
+                y -= weg * (1 - (tot - t) / .2) ** 2
+            r += zwaai
+            x += math.tan(math.radians(zwaai)) * y       # het draaipunt is de bovenrand van het beeld
         if l.get('touw'):          # hangt aan twee touwen vanaf de bovenrand
+            ca, sa = math.cos(math.radians(r)), math.sin(math.radians(r))
             for k in (-1, 1):
-                a = (int(x + k * g.shape[1] * .36), -20), (int(x + k * g.shape[1] * .40), int(y - g.shape[0] / 2 + 12))
+                px, py = k * g.shape[1] * .40, 12 - g.shape[0] / 2
+                a = (int(nu(l.get('x', .5), t) * W + k * g.shape[1] * .36), -20), (int(x + ca * px + sa * py), int(y - sa * px + ca * py))
                 cv2.line(fr, *a, T.INKT, 20, cv2.LINE_AA)
                 cv2.line(fr, *a, (96, 150, 190), 10, cv2.LINE_AA)
         T.plak(fr, g, x, y, pop, r)
@@ -510,7 +555,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     elif s == 'wimpels':
         T.wimpels(fr, l.get('y', .02) * H, l.get('aantal', 9), t)
     elif s == 'sneeuw':
-        T.sneeuw(fr, t, l.get('aantal', 200))
+        T.sneeuw(fr, t, l.get('aantal', 200), tekeningen(spec))
     elif s == 'schaduw':
         T.schaduw(fr, x, y, l.get('breedte', .3) * W / 2)
     elif s == 'raam':             # raam met nachtlucht en vallende sneeuw: x, y (midden), breedte, hoogte
