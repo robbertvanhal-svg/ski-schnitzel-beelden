@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 10:00 · reel (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-23.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/0830-reel-weerbericht-2026-12-23/01-weerbericht-2026-12-23.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (concept-studio). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, woensdag 23 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 1 cm verse sneeuw, -8° op de berg, 1° in het dal
+☁️ Sölden (@soelden.official): af en toe zon, -11° op de berg, 1° in het dal
+☁️ Kitzbühel (@kitzbuehel_tirol): grijs en wisselvallig, -4° op de berg, 3° in het dal
+☀️ Nassfeld (@nassfeld_presseggersee): de zon komt geregeld kijken, -2° op de berg, 7° in het dal
+🌨️ Obertauern: rond de 1 cm verse sneeuw, -7° op de berg, -3° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 1 cm verse sneeuw, -2° op de berg, 1° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in St. Anton (1 cm) of 🅱 de zon in Nassfeld (7 uur)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (23 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 10:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1000-reel-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
@@ -23,7 +52,7 @@ Bron: soelden.com (officiële site), gelezen op 22 dec 2026.
 
 ---
 
-## 2. 10:05 · story (muziek zit al in het filmpje)
+## 3. 10:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-23-nog-2-solden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1005-story-kerst-2026-12-23-nog-2-solden/01-kerst-2026-12-23-nog-2-solden.mp4)
 - Tags: @soelden.official
@@ -34,7 +63,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1400-reel-reel-03-wo-23dec-skihotel-gradonna/01-reel-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -56,7 +85,7 @@ Bron: gradonna.at (officiële site van het resort), gelezen op 22 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-wo-23dec-skihotel-gradonna.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1405-story-story-03-wo-23dec-skihotel-gradonna/01-story-03-wo-23dec-skihotel-gradonna.mp4)
 - Tags: @gradonna
@@ -67,7 +96,7 @@ Geen caption (story).
 
 ---
 
-## 5. 19:00 · reel (muziek zit al in het filmpje)
+## 6. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1900-reel-reel-05-wo-23dec-reisorganisatie-landal/01-reel-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
@@ -89,7 +118,7 @@ Bron: landal.nl (contact, over Landal, wintersport Oostenrijk) en landal.co.uk (
 
 ---
 
-## 6. 19:05 · story (muziek zit al in het filmpje)
+## 7. 19:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-05-wo-23dec-reisorganisatie-landal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-23/1905-story-story-05-wo-23dec-reisorganisatie-landal/01-story-05-wo-23dec-reisorganisatie-landal.mp4)
 - Tags: @landalnl
