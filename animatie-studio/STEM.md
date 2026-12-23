@@ -29,6 +29,9 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 
 `gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 
+Lees elk draaiboek na voor het inspreken: `python leesproef.py film.json`, of in een script `leesproef.nalezen(zinnen)`. Die let op
+lange zinnen, reclametaal, te weinig afwisseling in gevoel, te veel uitroepen en de slotgroet. Het zijn tips; een film gaat er niet op stuk.
+
 Bronnen: Alois Strimitzer over het Kasermandl in het Ennstal (musis.at, AA23), Franz Eiselt over Steirisch bij Rosegger
 (historischerverein-stmk.at, Bd. 67), Wiener Zeitung "Weltmeister des Diphthong",
 en de woordenlijsten bij "Na Servas! Steirisch in 3 Minuten" (Deutsch Ohne Grenzen) en "Sprechen Sie steirisch?" (Steiermark TV, twee afleveringen), "Der steirische Dialekt" (Bayerischer Rundfunk),
