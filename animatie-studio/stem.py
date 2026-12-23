@@ -87,6 +87,8 @@ GEVOEL = {
     'groet': (6, 14, 14, .20), 'blij': (8, 11, 14, .20), 'trots': (-1, 5, 12, .24), 'feit': (3, 1, 10, .18), 'vraag': (1, 9, 10, .34),
     'gezellig': (-5, -4, 8, .24), 'spanning': (-9, -8, 8, .38), 'pasop': (-6, -3, 16, .30), 'terzijde': (-2, -11, 4, .16), 'citaat': (6, 17, 13, .20), 'afscheid': (-2, 10, 14, .20),
 }
+TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
+         'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
 WOORDEN = [
     ('afscheid', r'\b(tschüss|pfiat|baba|auf wiedersehen)\b'), ('groet', r'^\W*(servus|hallo|griaß|grüß|guten morgen)\b'),
     ('blij', r'\b(endlich|vorbei|aufgehört)\b.*!'),
@@ -120,8 +122,24 @@ def stukken(tekst):
     return uit
 
 
-def _inspreken(tts_python, tekst, basis, g):
+def lettergrepen(woorden):
+    klinker = 'aeiouyäöü'
+    return sum(max(1, sum(1 for i, c in enumerate(w) if c in klinker and (i == 0 or w[i - 1] not in klinker))) for w in map(str.lower, woorden))
+
+
+def rustiger(W, g):
+    """Hoeveel procent langzamer een stuk moet als hij het afraffelt (0 = goed zo). Een getal in cijfers telt als weinig lettergrepen,
+    dus vergissen kan alleen naar de veilige kant: dan blijft het tempo zoals het was."""
+    duur = sum(d for _, d, _ in W)
+    if len(W) < 3 or duur <= 0:
+        return 0
+    tempo = lettergrepen([w for *_, w in W]) / duur
+    return min(18, round(100 * (1 - (TEMPO[g] + .3) / tempo))) if tempo > TEMPO[g] + .8 else 0
+
+
+def _inspreken(tts_python, tekst, basis, g, trager=0):
     r, p, v, _ = GEVOEL[g]
+    r -= trager
     tts = os.path.join(HIER, '..', 'onkel-wiener', 'tts.py')
     subprocess.run([tts_python, tts, '--voice', STEM, '--text', tekst, '--mp3', basis + '.mp3', '--json', basis + '.json',
                     f'--rate={r:+d}%', f'--volume={v:+d}%', f'--pitch={p:+d}Hz'], check=True, timeout=90)
@@ -148,7 +166,14 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
     geluid, woorden = array.array('h'), []
     for i, (s, g) in enumerate(zip(S, G)):
-        a, W = _inspreken(tts_python, re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast)), f'{wav[:-4]}-deel{i}', g)
+        kaal, basis = re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast)), f'{wav[:-4]}-deel{i}'
+        a, W = _inspreken(tts_python, kaal, basis, g)
+        trager = rustiger(W, g)
+        if trager:
+            try:
+                a, W = _inspreken(tts_python, kaal, basis, g, trager)
+            except Exception as e:                                       # de eerste opname is ook goed genoeg
+                print('tweede opname lukte niet:', e)
         t0 = len(geluid) / HZ
         woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
         geluid += a

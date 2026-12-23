@@ -20,9 +20,8 @@ import houdingen as Hd
 import maak
 import stem
 from melodie import DOEL
+from stem import TEMPO, lettergrepen
 
-TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
-         'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
 
 
 def toonhoogte(x, hz):
@@ -46,11 +45,6 @@ def toonhoogte(x, hz):
         j = int(s.argmax())
         uit.append(hz / (lo + j) if a[lo + j] > .5 else 0.)
     return np.array(uit)
-
-
-def lettergrepen(woorden):
-    klinker = 'aeiouyäöü'
-    return sum(max(1, sum(1 for i, c in enumerate(w) if c in klinker and (i == 0 or w[i - 1] not in klinker))) for w in map(str.lower, woorden))
 
 
 def zin(pad, woorden, gevoel):
