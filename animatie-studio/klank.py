@@ -56,8 +56,8 @@ def _adem(x, hz, luid, rng, duur):
     return y * luid * 10 ** (ADEM / 20) / np.sqrt((y ** 2).mean() + 1e-12)
 
 
-def maak_echt(monsters, hz, rusten=(), staart=.12, zaad=0):
-    """monsters: 16-bits getallen. rusten: (van, tot) in seconden; in een lange rust ademt hij, vlak voor het volgende stuk. Woordtijden blijven gelijk; er komt `staart` seconden bij."""
+def maak_echt(monsters, hz, rusten=(), staart=.12, zaad=0, vol=False):
+    """monsters: 16-bits getallen. rusten: (van, tot) in seconden; in een lange rust ademt hij, vlak voor het volgende stuk. Woordtijden blijven gelijk; vol = warme borststem; er komt `staart` seconden bij."""
     x = np.array(monsters, np.float64) / 32768
     e = np.sqrt(np.convolve(x ** 2, np.ones(hz // 50) / (hz // 50), 'same'))
     if len(x) < hz // 5 or e.max() < 1e-3:
@@ -65,7 +65,8 @@ def maak_echt(monsters, hz, rusten=(), staart=.12, zaad=0):
     luid = np.sqrt((x[e > .1 * e.max()] ** 2).mean())
     piek = np.abs(x).max()
     rng = np.random.default_rng(1000 + zaad)
-    y = _kleur(x, hz, [(50, -8), (90, 0), (160, 1.2), (320, 1.2), (900, 0), (2600, 0), (3400, -1.2), (4600, 0), (7000, 1.5), (11000, 2), (13000, -6)])
+    k = 2.8 if vol else 1.2
+    y = _kleur(x, hz, [(40, -10), (75, 0), (120, k), (280, k), (450, .6), (900, 0), (2600, .8 if vol else 0), (3400, -1.2), (4600, 0), (7000, 1.5), (11000, 2), (13000, -6)])
     y = np.tanh(1.3 * y / piek) / np.tanh(1.3) * piek                                          # pieken ronder
     for a, b in rusten:
         if b - a >= .45:

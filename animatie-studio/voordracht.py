@@ -9,7 +9,7 @@ de stem blijft daardoor dezelfde. De maten voor nadruk komen uit onderzoek naar 
 import numpy as np
 
 STAP = .01                                             # seconden tussen twee metingen van de toonhoogte
-LAAG, HOOG = 80., 400.                                 # hier zoeken we de toon van Onkel, in Hz
+LAAG, HOOG = 62., 400.                                 # hier zoeken we de toon van Onkel, in Hz
 # beweeglijkheid per gevoel: zoveel keer de melodie van de computerstem
 REK = {'groet': 1.1, 'blij': 1.22, 'trots': 1.1, 'feit': .95, 'vraag': 1.08, 'gezellig': .92, 'spanning': .85, 'terzijde': .85, 'citaat': 1.25,
        'pasop': 1., 'afscheid': 1.12}
@@ -154,13 +154,19 @@ def lettergrepen_uit_elkaar(x, hz, sterkte=.5, meest=3.):
     return x * 10 ** (np.convolve(np.pad(g, 2 * n, 'edge'), h / h.sum(), 'same')[2 * n:-2 * n] / 20)
 
 
-def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=()):
+def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=(), groot=1.):
     """monsters: 16-bits getallen van één stukje zin. slot: het laatste leesteken als er in dezelfde gedachte nog een stukje volgt, anders leeg. plek: 0 = begin van de gedachte, 1 = eind.
-    nadruk: nummers van woorden die moeten landen. Geeft (monsters, woorden) terug; de woordtijden schuiven mee."""
+    nadruk: nummers van woorden die moeten landen. groot: kleiner dan 1 geeft een grotere, diepere borst en keel. Geeft (monsters, woorden) terug; de woordtijden schuiven mee."""
     x = np.array(monsters, np.float64) / 32768
+    if groot != 1 and len(x) > hz // 5:                # langzamer afspelen maakt borst en keel groter; `rek` hieronder maakt hem weer even snel
+        x = np.interp(np.arange(0, len(x) - 1, groot), np.arange(len(x)), x)
+        woorden = [[a / groot, d / groot, w] for a, d, w in woorden]
+        monsters = np.clip(x * 32768, -32768, 32767)
+    else:
+        groot = 1.
     f = toonhoogte(x, hz)
     if (f > 0).sum() < 12:
-        return np.array(monsters, np.int16), woorden
+        return np.array(monsters, np.int16), [list(w) for w in woorden]
     t = np.arange(len(f)) * STAP + .0225
     stem = f > 0
     mid = np.median(f[stem])
@@ -182,7 +188,7 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=()):
         doel += NADRUK['toon'] * np.sin(np.pi * u)
     doel = np.clip(doel, -11, 12.5)
     glad = np.convolve(np.pad(doel - st, 3, 'edge'), np.ones(7) / 7, 'valid')
-    rek = lambda q: 1 + sum((NADRUK['duur'] - 1) * zacht_op(q, a, b) for a, b in N) if N else np.ones_like(q)
+    rek = lambda q: groot * (1 + sum((NADRUK['duur'] - 1) * zacht_op(q, a, b) for a, b in N)) if N else groot * np.ones_like(q)
     y, tijd = zet(x, hz, lambda q: 2 ** (np.interp(q, t, glad) / 12), rek)
     y = lettergrepen_uit_elkaar(y, hz)
     y *= np.sqrt((x ** 2).mean() / max(1e-12, (y ** 2).mean()))                                 # even luid als eerst

@@ -94,6 +94,9 @@ GEVOEL = {
     'groet': (6, 14, 14, .28), 'blij': (8, 11, 14, .28), 'trots': (-1, 5, 12, .34), 'feit': (3, 1, 10, .28), 'vraag': (1, 9, 10, .46),
     'gezellig': (-5, -4, 8, .34), 'spanning': (-9, -8, 8, .55), 'pasop': (-6, -3, 16, .42), 'terzijde': (-2, -11, 4, .24), 'citaat': (6, 17, 13, .28), 'afscheid': (-2, 10, 14, .28),
 }
+# de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
+BERGSTEM = {'gewoon': (0, 1., 0), 'laag': (-20, .93, 3), 'extra': (-32, .88, 5)}
+DIEP, GROOT, RUSTIG = BERGSTEM.get(os.environ.get('ONKEL_BERGSTEM', ''), BERGSTEM['laag'])
 ZACHTER = {'terzijde': 4., 'spanning': 3., 'gezellig': 1.5, 'feit': 1.}      # dB zachter na het inspreken: het volume van edge-tts maakt bijna geen verschil, en de eindmix van maak.py haalt er nog ongeveer een kwart af
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
          'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
@@ -147,7 +150,8 @@ def rustiger(W, g):
 
 def _inspreken(tts_python, tekst, basis, g, trager=0):
     r, p, v, _ = GEVOEL[g]
-    r -= trager
+    r -= trager + RUSTIG
+    p += DIEP
     tts = os.path.join(HIER, '..', 'onkel-wiener', 'tts.py')
     subprocess.run([tts_python, tts, '--voice', STEM, '--text', tekst, '--mp3', basis + '.mp3', '--json', basis + '.json',
                     f'--rate={r:+d}%', f'--volume={v:+d}%', f'--pitch={p:+d}Hz'], check=True, timeout=90, env={'ONKEL_TTS_FORMAAT': 'audio-24khz-96kbitrate-mono-mp3', **os.environ})
@@ -245,7 +249,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
                 print('tweede opname lukte niet:', e)
         if voordracht:
             laatst = '…' if s.rstrip().endswith('...') else s.rstrip().rstrip('“"*')[-1:]
-            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W))
+            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W), GROOT)
             a = array.array('h', b.tobytes())
         if g in ZACHTER:                                                 # alleen zachter, nooit harder: dan kan het niet kraken
             k = 10 ** (-ZACHTER[g] / 20)
@@ -258,7 +262,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
             rusten.append((t0 + len(a) / HZ, len(geluid) / HZ))
     if klank:
         try:
-            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst)).tobytes())
+            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=GROOT < 1).tobytes())
         except Exception as e:                                           # dan maar zonder kamer en adem
             print('klank lukte niet:', e)
     with wave.open(wav, 'wb') as w:
