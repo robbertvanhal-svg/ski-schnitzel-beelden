@@ -1,0 +1,4 @@
+Soort: story
+Plaatsen: zo snel mogelijk
+Bestanden (in deze volgorde):
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/4af8388b0038d3967b17477d90df096ea0a2abe7/webcam/webcam-2026-12-24-obertauern2.mp4

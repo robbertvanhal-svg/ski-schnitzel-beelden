@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 10:00 · reel (muziek zit al in het filmpje)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-24-obertauern2.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/0955-story-webcam-2026-12-24-obertauern2/01-webcam-2026-12-24-obertauern2.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 10:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-24-nog-1-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1000-reel-kerst-2026-12-24-nog-1-schladming/01-kerst-2026-12-24-nog-1-schladming.mp4)
 - Tags: @schladmingdachstein
@@ -71,7 +80,7 @@ Bron: planai.at (4-Berge-Skischaukel, Nightrace), schladming-dachstein.at (Weihn
 
 ---
 
-## 5. 10:05 · story (muziek zit al in het filmpje)
+## 6. 10:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-24-nog-1-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1005-story-kerst-2026-12-24-nog-1-schladming/01-kerst-2026-12-24-nog-1-schladming.mp4)
 - Tags: @schladmingdachstein
@@ -81,7 +90,7 @@ Geen caption (story).
 
 ---
 
-## 6. 12:00 · reel (muziek zit al in het filmpje)
+## 7. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [brandalm-onkel-wiener-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1200-reel-brandalm-2026-12-24/01-brandalm-onkel-wiener-2026-12-24.mp4)
 - Tags: @brandalm_am_dachstein @schladmingdachstein
@@ -110,7 +119,7 @@ Bron: brandhof.com/brandalm (officiële site), gelezen op 23 dec 2026.
 
 ---
 
-## 7. 12:05 · story (muziek zit al in het filmpje)
+## 8. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [brandalm-onkel-wiener-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1205-story-brandalm-2026-12-24/01-brandalm-onkel-wiener-2026-12-24.mp4)
 - Tags: @brandalm_am_dachstein @schladmingdachstein
@@ -121,7 +130,7 @@ Geen caption (story).
 
 ---
 
-## 8. 14:00 · reel (muziek zit al in het filmpje)
+## 9. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1400-reel-reel-08-do-24dec-skihotel-uebergossenealm/01-reel-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
@@ -143,7 +152,7 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 
 ---
 
-## 9. 14:05 · story (muziek zit al in het filmpje)
+## 10. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1405-story-story-08-do-24dec-skihotel-uebergossenealm/01-story-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
@@ -154,7 +163,7 @@ Geen caption (story).
 
 ---
 
-## 10. 16:00 · reel (muziek zit al in het filmpje)
+## 11. 16:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-09-do-24dec-nachtskien.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1600-reel-reel-09-do-24dec-nachtskien/01-reel-09-do-24dec-nachtskien.mp4)
 - Tags: @soelden.official @galtuer_com @saalbach_com @planai_schladming @badkleinkirchheimerbergbahnen @nassfeld_presseggersee @schmitten.at
@@ -186,7 +195,7 @@ Bron: de officiële sites soelden.com, galtuer.com, saalbach.com, planai.at, bad
 
 ---
 
-## 11. 16:05 · story (muziek zit al in het filmpje)
+## 12. 16:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-09-do-24dec-nachtskien.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1605-story-story-09-do-24dec-nachtskien/01-story-09-do-24dec-nachtskien.mp4)
 - Tags: @soelden.official @galtuer_com @saalbach_com @planai_schladming @badkleinkirchheimerbergbahnen @nassfeld_presseggersee @schmitten.at
@@ -197,7 +206,7 @@ Geen caption (story).
 
 ---
 
-## 12. 17:30 · reel (muziek zit al in het filmpje)
+## 13. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1730-reel-reel-10-do-24dec-hotspot-derwolf/01-reel-10-do-24dec-hotspot-derwolf.mp4)
 - Tags: @derwolf.ski @lechzuers
@@ -219,7 +228,7 @@ Bron: derwolf.ski (officiële site van de hut), gelezen op 24 dec 2026.
 
 ---
 
-## 13. 17:35 · story (muziek zit al in het filmpje)
+## 14. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1735-story-story-10-do-24dec-hotspot-derwolf/01-story-10-do-24dec-hotspot-derwolf.mp4)
 - Tags: @derwolf.ski @lechzuers
@@ -230,7 +239,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:00 · reel (muziek zit al in het filmpje)
+## 15. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-do-24dec-kreischberg-rosenkranz.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1900-reel-reel-12-do-24dec-kreischberg-rosenkranz/01-reel-12-do-24dec-kreischberg-rosenkranz.mp4)
 - Tags: @kreischberg
