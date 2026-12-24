@@ -129,15 +129,26 @@ def rust_voor(a, W, woord, minstens=.2):
     return a[:m] + array.array('h', [0] * n) + a[m:], [[t + (n / HZ if j >= i else 0), d, w] for j, (t, d, w) in enumerate(W)], f'{woord}: rust van {lang:.2f} naar {minstens:.2f} s'
 
 
+HAWIDERE = os.environ.get('ONKEL_HAWIDERE') or 'Habe die Ehre'      # zo leest de stem "Hawidere" voor, tot de uitspraak gekozen is
+
+
+def zoals_gezegd(tekst, vorm):
+    """Zet "Hawidere" (ook Habedere, Hawedere, Habediehre) om in de vorm die de stem moet voorlezen."""
+    def zet(m):
+        return vorm if m.group(0)[0].isupper() else vorm[0].lower() + vorm[1:]
+    return re.sub(r"\b(?:hawidere|habidere|habedere|hawedere|habediehre)\b", zet, tekst, flags=re.I)
+
+
 def spreek(jonas, tekst, wav, kortere_rust, even_luid, lettergrepen):
     """jonas(tekst, basis) geeft (geluid, woordtijden) van edge-tts: daarmee vinden we de woordtijden, en merken we het als er een woord mist."""
     tekst = gewone_tekst(tekst)
+    netjes, tekst = zoals_gezegd(tekst, 'Habe die Ehre'), zoals_gezegd(tekst, HAWIDERE)      # edge-tts leest altijd de nette vorm, voor de woordtijden
     klaar = bewaard(tekst)
     if klaar and os.path.exists(klaar + '.json'):       # al vooraf ingesproken, zie vooraf.py
         shutil.copyfile(klaar + '.wav', wav)
         with open(klaar + '.json', encoding='utf-8') as f:
             return json.load(f)
-    A, W = jonas(tekst, wav[:-4] + '-tijden')
+    A, W = jonas(netjes, wav[:-4] + '-tijden')
     A = np.array(A) / 32768
     beste = None
     for beurt in range(BEURTEN):
