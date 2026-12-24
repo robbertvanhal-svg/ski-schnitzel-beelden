@@ -154,9 +154,11 @@ def lettergrepen_uit_elkaar(x, hz, sterkte=.5, meest=3.):
     return x * 10 ** (np.convolve(np.pad(g, 2 * n, 'edge'), h / h.sum(), 'same')[2 * n:-2 * n] / 20)
 
 
-def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=(), groot=1.):
+def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=(), groot=1., anker=0., kleur=0., rekken=1.):
     """monsters: 16-bits getallen van één stukje zin. slot: het laatste leesteken als er in dezelfde gedachte nog een stukje volgt, anders leeg. plek: 0 = begin van de gedachte, 1 = eind.
-    nadruk: nummers van woorden die moeten landen. groot: kleiner dan 1 geeft een grotere, diepere borst en keel. Geeft (monsters, woorden) terug; de woordtijden schuiven mee."""
+    nadruk: nummers van woorden die moeten landen. groot: kleiner dan 1 geeft een grotere, diepere borst en keel.
+    anker: zijn vaste middentoon in Hz. De computerstem kiest per stukje een andere hoogte, soms 9 halve tonen hoger, en dan lijkt er iemand anders te praten; hier komt elk stukje terug bij zijn eigen toon.
+    kleur: halve tonen hoger of lager voor het gevoel. rekken: keer zo lang. Geeft (monsters, woorden) terug; de woordtijden schuiven mee."""
     x = np.array(monsters, np.float64) / 32768
     if groot != 1 and len(x) > hz // 5:                # langzamer afspelen maakt borst en keel groter; `rek` hieronder maakt hem weer even snel
         x = np.interp(np.arange(0, len(x) - 1, groot), np.arange(len(x)), x)
@@ -187,7 +189,11 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=(), groot
         u = np.clip((t - a) / max(.08, b - a), 0, 1)
         doel += NADRUK['toon'] * np.sin(np.pi * u)
     doel = np.clip(doel, -11, 12.5)
+    if anker:
+        weg = 12 * np.log2(mid / anker)
+        doel += np.clip(.3 * weg, -1.2, 1.5) + kleur - weg
     glad = np.convolve(np.pad(doel - st, 3, 'edge'), np.ones(7) / 7, 'valid')
+    groot *= rekken
     rek = lambda q: groot * (1 + sum((NADRUK['duur'] - 1) * zacht_op(q, a, b) for a, b in N)) if N else groot * np.ones_like(q)
     y, tijd = zet(x, hz, lambda q: 2 ** (np.interp(q, t, glad) / 12), rek)
     y = lettergrepen_uit_elkaar(y, hz)
