@@ -1,0 +1,787 @@
+{
+ "formaat": "reel",
+ "duur": 41.57,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 18,
+ "achtergrond": {
+  "naam": "bergdorp",
+  "zoom": 1.0
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.36,
+   "x": 0.38,
+   "y": 0.475,
+   "naar": 1.42,
+   "tot": 3.88
+  },
+  {
+   "van": 3.93,
+   "zoom": 1.0
+  },
+  {
+   "van": 7.03,
+   "zoom": 1.45,
+   "x": 0.64,
+   "y": 0.48,
+   "naar": 1.5,
+   "tot": 13.32
+  },
+  {
+   "van": 13.35,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.52
+  },
+  {
+   "van": 14.84,
+   "zoom": 1.75,
+   "x": 0.655,
+   "y": 0.49,
+   "naar": 1.85,
+   "tot": 15.96
+  },
+  {
+   "van": 16.01,
+   "zoom": 1.0
+  },
+  {
+   "van": 16.81,
+   "zoom": 1.38,
+   "x": 0.7,
+   "y": 0.475,
+   "naar": 1.44,
+   "tot": 22.03
+  },
+  {
+   "van": 22.08,
+   "zoom": 1.0
+  },
+  {
+   "van": 22.88,
+   "zoom": 1.38,
+   "x": 0.3,
+   "y": 0.475,
+   "naar": 1.44,
+   "tot": 26.79
+  },
+  {
+   "van": 26.84,
+   "zoom": 1.0
+  },
+  {
+   "van": 29.48,
+   "zoom": 1.75,
+   "x": 0.2,
+   "y": 0.55,
+   "naar": 1.85,
+   "tot": 31.55
+  },
+  {
+   "van": 31.6,
+   "zoom": 1.0
+  }
+ ],
+ "geluid": [
+  {
+   "bestand": "muziek.mp3",
+   "volume": 0.16,
+   "uitvloeien": 2.0
+  }
+ ],
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 90
+  },
+  {
+   "soort": "onkel",
+   "y": 0.715,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     0.97,
+     "trots"
+    ],
+    [
+     2.21,
+     "vertel"
+    ],
+    [
+     3.13,
+     "armen_wijd"
+    ],
+    [
+     4.23,
+     {
+      "basis": "wijs_rechts"
+     }
+    ],
+    [
+     5.66,
+     "knipoog"
+    ],
+    [
+     7.15,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     12.63,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     13.370000000000001,
+     "pasop"
+    ],
+    [
+     15.14,
+     {
+      "basis": "schrik",
+      "mond": [
+       0,
+       0.3,
+       0
+      ]
+     }
+    ],
+    [
+     16.009999999999998,
+     {
+      "basis": "trots",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     22.08,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     30.03,
+     {
+      "basis": "denk",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     31.65,
+     "schouders"
+    ],
+    [
+     33.14,
+     "vertel"
+    ],
+    [
+     35.2,
+     "armen_wijd"
+    ],
+    [
+     36.64,
+     "zwaai"
+    ]
+   ],
+   "x": 0.36,
+   "stem": [
+    {
+     "bestand": "stem/01.mp3",
+     "van": 0.3,
+     "woorden": "stem/01.json"
+    },
+    {
+     "bestand": "stem/02.mp3",
+     "van": 4.48,
+     "woorden": "stem/02.json"
+    },
+    {
+     "bestand": "stem/04.mp3",
+     "van": 13.47,
+     "woorden": "stem/04.json"
+    },
+    {
+     "bestand": "stem/10.mp3",
+     "van": 31.75,
+     "woorden": "stem/10.json"
+    },
+    {
+     "bestand": "stem/11.mp3",
+     "van": 36.74,
+     "woorden": "stem/11.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "y": 0.715,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     3.9300000000000006,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     4.630000000000001,
+     "zwaai"
+    ],
+    [
+     8.35,
+     "vertel"
+    ],
+    [
+     9.75,
+     "denk"
+    ],
+    [
+     12.58,
+     "trots"
+    ],
+    [
+     13.47,
+     {
+      "basis": "denk",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     15.040000000000001,
+     "pasop"
+    ],
+    [
+     16.009999999999998,
+     "knipoog"
+    ],
+    [
+     16.009999999999998,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     22.08,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     31.75,
+     {
+      "basis": "verliefd",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     36.64,
+     "zwaai"
+    ]
+   ],
+   "x": [
+    [
+     3.93,
+     1.35
+    ],
+    [
+     4.53,
+     0.655
+    ]
+   ],
+   "uitrusting": "resi",
+   "van": 3.93,
+   "stem": [
+    {
+     "bestand": "stem/03.mp3",
+     "van": 7.15,
+     "woorden": "stem/03.json"
+    },
+    {
+     "bestand": "stem/05.mp3",
+     "van": 15.14,
+     "woorden": "stem/05.json"
+    },
+    {
+     "bestand": "stem/11-resi.mp3",
+     "van": 39.67,
+     "woorden": "stem/11-resi.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "y": 0.775,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     22.08,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     22.779999999999998,
+     "sta"
+    ],
+    [
+     22.7,
+     "trots"
+    ],
+    [
+     25.84,
+     "geheim"
+    ],
+    [
+     26.99,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     29.93,
+     {
+      "basis": "denk",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     31.05,
+     {
+      "basis": "knipoog",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     33.14,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     36.64,
+     "zwaai"
+    ]
+   ],
+   "x": [
+    [
+     22.08,
+     -0.35
+    ],
+    [
+     22.68,
+     0.17
+    ]
+   ],
+   "uitrusting": "wastl",
+   "van": 22.08,
+   "stem": [
+    {
+     "bestand": "stem/07.mp3",
+     "van": 22.68,
+     "woorden": "stem/07.json"
+    },
+    {
+     "bestand": "stem/09.mp3",
+     "van": 30.03,
+     "woorden": "stem/09.json"
+    },
+    {
+     "bestand": "stem/11-wastl.mp3",
+     "van": 39.79,
+     "woorden": "stem/11-wastl.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "y": 0.775,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     16.009999999999998,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     16.61,
+     "zwaai"
+    ],
+    [
+     18.54,
+     "schouders"
+    ],
+    [
+     20.3,
+     "vertel"
+    ],
+    [
+     21.34,
+     "trots"
+    ],
+    [
+     22.08,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     26.889999999999997,
+     {
+      "basis": "vertel",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     29.23,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     31.05,
+     {
+      "basis": "schrik",
+      "mond": [
+       0,
+       0.4,
+       0
+      ]
+     }
+    ],
+    [
+     33.14,
+     {
+      "basis": "trots",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     36.64,
+     "zwaai"
+    ]
+   ],
+   "x": [
+    [
+     16.01,
+     1.35
+    ],
+    [
+     16.61,
+     0.835
+    ]
+   ],
+   "uitrusting": "poldi",
+   "van": 16.01,
+   "stem": [
+    {
+     "bestand": "stem/06.mp3",
+     "van": 16.61,
+     "woorden": "stem/06.json"
+    },
+    {
+     "bestand": "stem/08.mp3",
+     "van": 26.99,
+     "woorden": "stem/08.json"
+    },
+    {
+     "bestand": "stem/11-poldi.mp3",
+     "van": 39.73,
+     "woorden": "stem/11-poldi.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Familie Wiener",
+   "tekst": "even kennismaken",
+   "x": 0.5,
+   "y": 0.155,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 0.1,
+   "tot": 3.83
+  },
+  {
+   "soort": "bord",
+   "kop": "Tante Resi",
+   "tekst": "de baas in huis",
+   "x": 0.5,
+   "y": 0.155,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 4.23,
+   "tot": 13.37
+  },
+  {
+   "soort": "bord",
+   "kop": "Poldi",
+   "tekst": "krullen sterker dan elke hoed",
+   "x": 0.5,
+   "y": 0.155,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 16.41,
+   "tot": 21.98
+  },
+  {
+   "soort": "bord",
+   "kop": "Wastl",
+   "tekst": "altijd een Breze bij zich",
+   "x": 0.5,
+   "y": 0.155,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 22.48,
+   "tot": 26.89
+  },
+  {
+   "soort": "bord",
+   "kop": "Wie is jouw favoriet?",
+   "tekst": "Onkel, Resi, Poldi of Wastl",
+   "x": 0.5,
+   "y": 0.155,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 33.32,
+   "tot": 42.57,
+   "tag": "@de.ski.schnitzel"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Servus! Mij kennen jullie al.",
+   "van": 0.25,
+   "tot": 2.26,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar vandaag stel ik mijn familie voor!",
+   "van": 2.26,
+   "tot": 4.43,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dit is mijn Resi. De baas in huis!",
+   "van": 4.43,
+   "tot": 7.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo allemaal! Iemand moet toch op hem letten.",
+   "van": 7.1,
+   "tot": 9.8,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En bij het skiën zie ik hem altijd alleen maar achter mij.",
+   "van": 9.8,
+   "tot": 13.42,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik laat haar gewoon winnen!",
+   "van": 13.42,
+   "tot": 15.09,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nee hoor, echt niet.",
+   "van": 15.09,
+   "tot": 16.56,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Servus, ik ben Poldi! Papa’s hoed past me helaas niet.",
+   "van": 16.56,
+   "tot": 20.35,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mijn krullen zijn gewoon sterker!",
+   "van": 20.35,
+   "tot": 22.63,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En ik ben Wastl. Ik heb altijd een Breze bij me.",
+   "van": 22.63,
+   "tot": 25.89,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Voor noodgevallen.",
+   "van": 25.89,
+   "tot": 26.94,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zeg Wastl, krijg ik een stukje?",
+   "van": 26.94,
+   "tot": 29.98,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Is dit een noodgeval?",
+   "van": 29.98,
+   "tot": 31.7,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ja, zo gaat het er bij ons aan toe!",
+   "van": 31.7,
+   "tot": 33.19,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En wie is jullie favoriet? Zet het in de reacties!",
+   "van": 33.19,
+   "tot": 36.69,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat was het van ons, lieve mensen.",
+   "van": 36.69,
+   "tot": 38.64,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 38.64,
+   "tot": 41.57,
+   "y": 0.8
+  }
+ ]
+}

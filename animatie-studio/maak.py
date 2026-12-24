@@ -154,8 +154,8 @@ def onkel_tekening(spec, laag, t, film, kwaliteit):
     zs = tekenmaat(shot_basis(spec, t))
     if zs > 1:                     # dichterbij: groter tekenen, zodat de inktlijnen scherp blijven
         o['maat'], o['lijn'] = int(round(o['maat'] * zs)), round(o['lijn'] * zs, 3)
-    if o['uitrusting'] not in ('dracht', 'pak', 'ski'):
-        raise SystemExit(f"Onbekende uitrusting '{o['uitrusting']}'. Keuze: dracht, pak, ski")
+    if o['uitrusting'] not in ('dracht', 'pak', 'ski', 'resi', 'poldi', 'wastl'):
+        raise SystemExit(f"Onbekende uitrusting '{o['uitrusting']}'. Keuze: dracht, pak, ski, resi, poldi, wastl")
     o['uit'] = os.path.join(CACHE, hashlib.sha1(json.dumps(o, sort_keys=True).encode()).hexdigest()[:20])
     return o
 
