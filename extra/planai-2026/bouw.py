@@ -64,7 +64,9 @@ def scene(d, decor, onkel, lagen, voor=(), **extra):
         o['stem'] = d.stem()
     a = decor if isinstance(decor, dict) else dict(naam=decor, zoom=[[0, 1.0], [d.duur, 1.05]])
     s = dict(formaat='reel', duur=d.duur, stijl='jaren50', vloeiend='licht', crf=16, achtergrond=a, lagen=[*voor, *O, *lagen], **extra)
-    json.dump(s, open(f'{M}/{d.naam}.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    pad, tekst = f'{M}/{d.naam}.json', json.dumps(s, indent=1, ensure_ascii=False)
+    if not os.path.exists(pad) or open(pad, encoding='utf-8').read() != tekst:      # ongewijzigde scènes hoeven niet opnieuw gerenderd
+        open(pad, 'w', encoding='utf-8').write(tekst)
     S.append(dict(bestand=f'{d.naam}.json', stem=f'knip/{d.naam}.wav', stem_van=d.V))
 
 
@@ -99,7 +101,7 @@ d = Deel('s02b', '02', 'und', V=.2)
 e = d.duur
 Y = lambda y: [[0, y + .10], [e * .55, y], [e, y - .015]]
 scene(d, dict(naam='bergtop', zoom=1.35, x=[[0, .40], [e, .60]], y=[[0, .62], [e, .40]]),
-      dict(x=.5, y=Y(.87), hoogte=.43, **SKI, schaduw=False, houding=[[0, 'armen_wijd'], [d.t('von') - .1, 'vertel'], [d.t('achtzehn') - .1, dict(basis='schrik')], [d.t('Mein') - .1, dict(basis='verliefd')]]),
+      dict(x=.5, y=Y(.855), hoogte=.42, **SKI, schaduw=False, houding=[[0, 'armen_wijd'], [d.t('von') - .1, 'vertel'], [d.t('achtzehn') - .1, dict(basis='schrik')], [d.t('Mein') - .1, dict(basis='verliefd')]]),
       [dict(soort='ding', naam='planai_cabine', x=.5, y=Y(.545), breedte=.80, belicht=False), bord('Omhoog!', '750 → 1826 meter', van=d.t('von') - .1),
        *sub(d, (None, 'en hup, omhoog:'), ('von', 'van 750 naar ruim 1800 meter!'), ('Mein', '(Mijn buik komt iets later aan.)'))])
 # ---------- 3 Schladminger Hütte
@@ -119,7 +121,7 @@ scene(d, dict(naam='planai_schafalm', x=.5, y=.6),
       dict(x=.80, y=.86, hoogte=.36, **SKI, houding=[[0, dict(basis='sta')], [d.t('wartet') - .1, 'wijs_links'], [d.t('gebaut') - .1, 'vertel'], [q, 'denk'], [d.t('Net') - .1, 'schouders'], [d.t('sondern') - .1, dict(basis='armen_wijd', mond=[0, 1, 0])]]),
       [bord('Schafalm', 'open sinds 2003', van=d.t('Schafalm') - .1, tag='@schafalmplanai', tot=q), SNEEUW,
        *sub(d, (None, 'Een paar bochten lager wacht de Schafalm,'), ('gebaut', 'gebouwd van het hout van oude stallen.'), ('Und', 'En wat roepen ze daar?'), ('Net', '"Niet boe, maar bèèè!"'))],
-      shots=[dict(van=0, zoom=1., naar=1.05, tot=q), dict(van=q, zoom=1.42, x=.40, y=.66, naar=1.48, tot=d.t('Net') - .1), dict(van=d.t('Net') - .1, zoom=1.42, x=.62, y=.62, naar=1.5, tot=d.duur)], **DAG)
+      shots=[dict(van=0, zoom=1., naar=1.05, tot=q), dict(van=q, zoom=1.6, x=.32, y=.66, naar=1.66, tot=d.t('Net') - .1), dict(van=d.t('Net') - .1, zoom=1.42, x=.65, y=.62, naar=1.48, tot=d.duur)], **DAG)
 # ---------- 5 Onkel Willy
 d = Deel('s05a', '05', None, 'neunzehn', staart=.25)
 scene(d, dict(naam='planai_willy', zoom=[[0, 1.12], [d.duur, 1.0]], x=.5, y=.6),
