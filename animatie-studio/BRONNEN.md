@@ -12,6 +12,8 @@ Per bron: wat we eruit halen en waar het in de code zit. We gebruiken alleen ken
 - Salla Oona, scriptie over getekende effecten (Theseus, 2017). Rook begint snel en remt af, stoom verdwijnt meteen, vuur nooit twee keer gelijk. → `leefdecor.py`.
 - NVIDIA GPU Gems 3, hoofdstuk 16 (developer.nvidia.com), over planten in de wind: eerst buigt de stam als geheel, hoe hoger hoe meer; daar overheen bewegen de takken klein en op een ander moment, met snelheden die niet samenvallen (0,375 en 0,793 keer per seconde). → `bomen` in `leefdecor.py`.
 - Raymond Schlitter, "Pixelblog 33, wind effects" (slynyrd.com, 2021). Takken gaan na elkaar, niet allemaal tegelijk. → de wind komt van links en de tweede boom volgt later.
+- School of Motion, "Follow through": een los onderdeel volgt later en beweegt nog door als het lijf al stilstaat. Er staan geen getallen bij; de veerkracht is zelf
+  uitgeprobeerd. → `hoedveer` in `houdingen.py`: de veer op zijn hoed wordt meegesleept, zwiept door en deint uit.
 
 ## Stem en gevoel
 - Trouvain en Möbius, Universiteit van het Saarland (2018), over pauzes bij voorlezen. Mensen rusten aan het eind van een zin ongeveer 0,8 s en binnen een zin 0,3 s; computerstemmen vaak te kort. Kleine proef: zes sprekers, één verhaal. → de rust per gevoel in `stem.py` is langer, maar korter dan bij een voorlezer, omdat een reel vlot moet blijven.
@@ -21,6 +23,9 @@ Per bron: wat we eruit halen en waar het in de code zit. We gebruiken alleen ken
 - Zie de lijst onder aan `STEM.md` (Haiding, Eiselt, Steiermark TV en andere).
 - Steiermark Tourismus over de Steirische taal: in de Obersteiermark ligt een dialectgrens, dus het Ennstal klinkt anders dan Feldbach.
 - INTERSPORT Rent, dialectwoordenboek voor skiërs: Brettln (ski's), wedln (bochtjes maken), pomale (rustig aan), zach (zwaar). Algemeen Oostenrijks, niet speciaal Steirisch.
+
+- Österreichische Akademie der Wissenschaften, "Die Hürden des steirischen Dialekts": aufi, owi, umi, schiach en "schau ma mal" (meestal nee). → `STEM.md`, `stem.py`.
+- Nog te lezen: Unger en Khull, "Steirischer Wortschatz" (archive.org), een oud woordenboek. Het opende hier maar voor een klein deel.
 
 ## Korte video's
 - SocialPilot over het Reels-algoritme (2026), met Adam Mosseri van Instagram als bron: kijktijd, likes en doorsturen tellen het zwaarst. De rest van die pagina is mening van de schrijver. → eerste zin meteen met nieuws, in `leesproef.py`.

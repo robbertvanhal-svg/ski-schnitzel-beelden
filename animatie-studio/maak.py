@@ -107,6 +107,19 @@ def stemmen(spec, laag):
 
 # ---------- Onkel: verzamelen welke tekeningen nodig zijn, renderen, terugvinden
 def onkel_houding(spec, laag, t, film):
+    p = _onkel_houding(spec, laag, t, film)
+    if veert_mee(spec, film):
+        V = T.onthoud(('hoedveer', id(laag), spec['duur']), lambda: Hd.hoedveer(
+            [_onkel_houding(spec, laag, i / FPS, film) for i in range(int(spec['duur'] * FPS) + 2)], 1 / FPS))
+        p['veer'] += V[min(len(V) - 1, int(t * FPS + 1e-6))]
+    return p
+
+
+def veert_mee(spec, film):
+    return film and spec.get('stijl') == 'jaren50' and 'duur' in spec
+
+
+def _onkel_houding(spec, laag, t, film):
     h = laag.get('houding', 'sta')
     if isinstance(h, list):
         p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))
@@ -114,7 +127,7 @@ def onkel_houding(spec, laag, t, film):
         p = {**Hd.RUST, **Hd.houding(h)}
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0),
-                     None if 'tempo' in laag else spec.get('_tellen'))
+                     None if 'tempo' in laag else spec.get('_tellen'), zwiep=not veert_mee(spec, film))
     if film and spec.get('vloeiend'):
         for z in stemmen(spec, laag):
             p = Hd.nadruk(p, t, T.onthoud(('accent', z['bestand'], z['van']), lambda: accenten(woordtijden(z), z['van'])))

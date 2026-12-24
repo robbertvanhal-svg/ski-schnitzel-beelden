@@ -34,14 +34,14 @@ ZINSDEEL = [                                   # eerst hele uitdrukkingen; een h
 VAST = r'\{[^}]*\}|Tag der offenen Tür|(?:Hotel|Gasthof|Gasthaus|Pension|Familie|Restaurant|Haus|[Zz]ur|[Zz]um)(?: (?:zur|zum|am|der|[A-ZÄÖÜ][\w-]+))+'
 LICHT = dict(ich='i', nicht='net', nichts='nix', ist='is', sind='san', wir='mir', euch='enk', dich='di', mich='mi', ein='a', eine='a', einen='an',
              einem='an', das='des', schon='scho', noch='no', heute='heit', gut='guat', gute='guate', guten='guatn', guter='guata', gutes='guats',
-             daheim='dahoam', hinauf='aufi', hinunter='owi', herunter='owa', hinein='eini', hinaus='aussi', liebe='liabe',
+             daheim='dahoam', hinauf='aufi', hinüber='umi', hinunter='owi', herunter='owa', hinein='eini', hinaus='aussi', liebe='liabe',
              lieber='liaba', lieben='liabn', schauen='schaun', zusammen='zamm', freunde='freind', skifreunde='skifreind')
 STEVIG = dict(der='da', was='wos', etwas='wos', jetzt='hiatz', kein='koa', keine='koa', keinen='koan', klein='kloan', kleine='kloane', kleiner='kloana',
               kleines='kloans', zwei='zwoa', eins='oans', heiß='hoaß', aber='oba', oder='oda', immer='imma', wieder='wieda', über='üba',
               kalt='kolt', kalte='kolte', alt='olt', alte='olte', alles='olles', macht='mocht', machen='mochn', sonne='sunn', neuschnee='neischnee',
               neu='nei', neue='neiche', wetter='wetta', bergwetter='bergwetta', winter='winta', wasser='wossa', tag='tog', nacht='nocht', abend='obnd',
               hütte='hüttn', piste='pistn', jause='jausn', kinder='kinda', mein='mei', dein='dei', genug='gnua', ruhe='ruah', gemütlich='gmiatlich',
-              sagen='sogn', sagt='sogt', haben='hobn', hat='hot', leute='leit', freude='freid', euer='enka', plötzlich='gach', hinüber='umi', waschen='woschn', könntest='kannast',
+              sagen='sogn', sagt='sogt', haben='hobn', hat='hot', leute='leit', freude='freid', euer='enka', plötzlich='gach', waschen='woschn', könntest='kannast',
               geworden='wordn', gefallen='gfolln', gesehen='gsehn', zentimeter='zentimeta')
 NAAMWOORD = {'leute', 'freude', 'freunde', 'skifreunde', 'lieben', 'sonne', 'neuschnee', 'wetter', 'bergwetter', 'winter', 'wasser', 'tag', 'nacht', 'abend', 'hütte',
              'piste', 'jause', 'kinder', 'ruhe', 'zentimeter'}

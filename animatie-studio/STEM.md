@@ -12,6 +12,9 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Uit twee filmpjes met echte Steirers: heit (vandaag), neama (niet meer), woschn (wassen), kannast (zou je kunnen),
   budel di net so auf (maak je niet zo druk). Dat laatste is een mooi grapje bij storm of een drukke lift.
 - hal is spiegelglad: "Aufpassen, heit is hal!" stem.py maakt er vanzelf hal van als er glatt staat. aubandln is flirten.
+- Richtingen zijn samen een vast grapje: "Aufi, owi, umi" (omhoog, omlaag, naar de overkant). Leuk bij een lift of een rondje skiën.
+- "Schau ma mal" klinkt als misschien, maar betekent meestal nee. Goed voor een knipoog: "Noch a Schnapsl? Schau ma mal."
+- schiach is lelijk, dus schiachs Wetter is rotweer. Gebruik het nooit over een echt gebied of een echte zaak.
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
@@ -43,4 +46,5 @@ Bronnen: Alois Strimitzer over het Kasermandl in het Ennstal (musis.at, AA23), F
 (historischerverein-stmk.at, Bd. 67), Wiener Zeitung "Weltmeister des Diphthong",
 en de woordenlijsten bij "Na Servas! Steirisch in 3 Minuten" (Deutsch Ohne Grenzen) en "Sprechen Sie steirisch?" (Steiermark TV, twee afleveringen), "Der steirische Dialekt" (Bayerischer Rundfunk),
 Karl Haiding over vertellers op het Steirische platteland (historischerverein-stmk.at, Jg. 54).
+"Die Hürden des steirischen Dialekts" (Österreichische Akademie der Wissenschaften, voor aufi, owi, umi, schiach en schau ma mal).
 Van die filmpjes gebruiken we alleen de kennis, geen geluid, beeld of stem.

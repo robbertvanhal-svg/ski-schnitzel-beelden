@@ -160,9 +160,8 @@ def op_moment(sleutels, t, overgang=.35, aanloop=False, vloeiend=False):
         for k in ('mond', 'knip', 'ijs', 'buik', 'verr'):
             n[k] = tuple(max(0, min(1, x)) for x in n[k]) if isinstance(n[k], tuple) else max(0, min(1, n[k]))
         p = n
-        if aanloop and t - s < 1.2:                # hoedveer en hoofd komen later en deinen na
+        if aanloop and t - s < 1.2:                # het hoofd komt later en deint na (de hoedveer doet dat in hoedveer())
             d = t - s
-            p['veer'] = p['veer'] + 22 * math.exp(-4 * d) * math.sin(11 * d)
             p['hoofd'] = _meng(p['hoofd'], (p['hoofd'][0], p['hoofd'][1] + 5, p['hoofd'][2]), math.exp(-5 * d) * math.sin(9 * d))
             if d < .08:
                 p['knip'] = 1
@@ -190,12 +189,13 @@ def telling(t, tellen):
     return i + (t - tellen[i]) / (tellen[i + 1] - tellen[i])
 
 
-def leven(p, t, tempo=1.0, kracht=1.0, tellen=None):
+def leven(p, t, tempo=1.0, kracht=1.0, tellen=None, zwiep=True):
     """Meeveren op de maat en af en toe knipperen (tempo = tellen per seconde, kracht = hoe sterk hij veert).
     tellen: tijden van de tellen in de muziek; op elke tel zakt hij door zijn knieën, een beeld eerder dan het geluid."""
     p, b, k = dict(p), telling(t + .04, tellen) if tellen else t * tempo, kracht
     p['rek'] *= 1 - .014 * k * (math.cos(2 * math.pi * b) + .3)
-    p['veer'] += 4 * k * math.sin(2 * math.pi * b - 1)
+    if zwiep:                                          # zonder hoedveer(): een vaste zwiep
+        p['veer'] += 4 * k * math.sin(2 * math.pi * b - 1)
     r, h = p['romp'], p['hoofd']
     p['romp'] = (r[0], r[1] + 1.4 * k * math.sin(math.pi * b), r[2])
     p['hoofd'] = (h[0], h[1] - 2 * k * math.sin(math.pi * b - .4), h[2])
@@ -208,6 +208,25 @@ def leven(p, t, tempo=1.0, kracht=1.0, tellen=None):
     if abs(x) + abs(z) < .1 and n % 2 and t % 1.9 < .8:
         p['kijk'] = ((.32, -.32, .22)[n % 3], (0., .1, .25)[n % 3])
     return p
+
+
+def hoedveer(houdingen, stap, slag=1.7, demping=.2, grens=26.):
+    """De veer op zijn hoed beweegt niet zelf, maar wordt meegesleept: hij blijft achter als het hoofd draait, zwiept door als het stopt en
+    deint daarna uit. houdingen: alle houdingen achter elkaar, stap = seconden ertussen. Geeft per houding de uitwijking in graden.
+    slag = keer per seconde dat de losse veer heen en weer gaat, demping = hoe snel hij uitdeint (0-1)."""
+    kanteling = [p['hoofd'][1] + 1.6 * p['romp'][1] + p['kantel'] for p in houdingen]
+    hoogte = [1.8 * p['rek'] + p['pos'][2] for p in houdingen]
+    w, fijn = 2 * math.pi * slag, 4                                  # in vier kleine stapjes per beeld, dan blijft de som rustig
+    h, x, snel, uit = stap / fijn, 0., 0., []
+    laatste = len(houdingen) - 1
+    for i in range(len(houdingen)):
+        a, c = max(0, i - 1), min(laatste, i + 1)
+        duw = -1.7 * (kanteling[c] - 2 * kanteling[i] + kanteling[a]) / stap ** 2 + 170 * (hoogte[c] - 2 * hoogte[i] + hoogte[a]) / stap ** 2
+        for _ in range(fijn):
+            snel += h * (duw - w * w * x - 2 * demping * w * snel)
+            x += h * snel
+        uit.append(grens * math.tanh(x / grens))                     # nooit verder dan de veer kan buigen
+    return uit
 
 
 SCHOUDER, ARMLENGTE, GEBOGEN, JUICHEN = (.24, 0., 1.24), .515, .36, .43
@@ -255,7 +274,6 @@ def nadruk(p, t, accenten):
         p['hoofd'] = (h[0] - 4 * k * op + 7 * k * neer, h[1], h[2])
         p['rek'] *= 1 + .010 * k * op - .016 * k * neer
         p['verr'] = min(1, p['verr'] + .8 * k * max(op, neer, na))
-        p['veer'] += 7 * k * (neer - .6 * na)
         for a in 'LR':
             x, y, z = p[a]
             if y < -.2:                                              # alleen een hand die al voor hem hangt, niet op de heup
