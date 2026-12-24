@@ -184,3 +184,14 @@ Bron: de officiële sites soelden.com, galtuer.com, saalbach.com, planai.at, bad
 #wintersport #skivakantie #oostenrijk #skien #nachtskien
 ```
 
+---
+
+## 11. 16:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-09-do-24dec-nachtskien.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1605-story-story-09-do-24dec-nachtskien/01-story-09-do-24dec-nachtskien.mp4)
+- Tags: @soelden.official @galtuer_com @saalbach_com @planai_schladming @badkleinkirchheimerbergbahnen @nassfeld_presseggersee @schmitten.at
+  (in de story: vermeldingssticker met deze @)
+- Let op: Zelfde film als de reel van 16:00 (nachtskiën).
+
+Geen caption (story).
+
