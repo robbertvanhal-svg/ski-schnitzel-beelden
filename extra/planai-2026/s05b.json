@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 7.89,
+ "duur": 6.53,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.0
    ],
    [
-    7.89,
+    6.53,
     1.08
    ]
   ],
@@ -32,19 +32,19 @@
      "vertel"
     ],
     [
-     2.65,
+     2.33,
      "schouders"
     ],
     [
-     4.33,
+     3.6599999999999997,
      "geheim"
     ],
     [
-     6.08,
+     4.77,
      "juich"
     ],
     [
-     6.800000000000001,
+     5.550000000000001,
      "wijs_links"
     ]
    ],
@@ -62,7 +62,7 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 6.130000000000001
+   "van": 4.82
   },
   {
    "soort": "sneeuw",
@@ -72,25 +72,25 @@
    "soort": "ondertitel",
    "tekst": "in 1966 een hut bouwen,",
    "van": 0.1,
-   "tot": 2.7
+   "tot": 2.38
   },
   {
    "soort": "ondertitel",
    "tekst": "maar de sneeuw was sneller.",
-   "van": 2.7,
-   "tot": 4.38
+   "van": 2.38,
+   "tot": 3.71
   },
   {
    "soort": "ondertitel",
    "tekst": "Dus bouwde hij...",
-   "van": 4.38,
-   "tot": 6.18
+   "van": 3.71,
+   "tot": 4.87
   },
   {
    "soort": "ondertitel",
    "tekst": "een iglo, met sneeuwbar!",
-   "van": 6.18,
-   "tot": 7.89
+   "van": 4.87,
+   "tot": 6.53
   }
  ],
  "licht": {

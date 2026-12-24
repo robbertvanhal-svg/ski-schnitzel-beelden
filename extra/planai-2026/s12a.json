@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 8.41,
+ "duur": 7.53,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.12
    ],
    [
-    8.41,
+    7.53,
     1.0
    ]
   ],
@@ -38,24 +38,24 @@
      }
     ],
     [
-     1.5699999999999998,
+     1.4,
      {
       "basis": "schrik",
       "ski": 1
      }
     ],
     [
-     3.03,
+     2.2399999999999998,
      "ski_sta"
     ],
     [
-     6.090000000000001,
+     5.090000000000001,
      {
       "basis": "ski_juich"
      }
     ],
     [
-     6.86,
+     5.87,
      "ski_sta"
     ]
    ],
@@ -73,7 +73,7 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 3.03
+   "van": 2.2399999999999998
   },
   {
    "soort": "sneeuw",
@@ -83,19 +83,19 @@
    "soort": "ondertitel",
    "tekst": "En dan sta je boven aan de Zielhang...",
    "van": 0.25,
-   "tot": 3.0
+   "tot": 2.19
   },
   {
    "soort": "ondertitel",
    "tekst": "Op 26 en 27 januari rijden hier de besten van de wereld,",
-   "van": 3.0,
-   "tot": 7.02
+   "van": 2.19,
+   "tot": 6.26
   },
   {
    "soort": "ondertitel",
    "tekst": "bij de Nightrace.",
-   "van": 7.02,
-   "tot": 8.41
+   "van": 6.26,
+   "tot": 7.53
   }
  ],
  "nacht": {

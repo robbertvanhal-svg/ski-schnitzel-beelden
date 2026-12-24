@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 7.5,
+ "duur": 7.59,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -24,19 +24,19 @@
      }
     ],
     [
-     1.5299999999999998,
+     1.5899999999999999,
      "wijs_links"
     ],
     [
-     2.3,
+     2.52,
      "verliefd"
     ],
     [
-     4.39,
+     4.359999999999999,
      "vertel"
     ],
     [
-     5.54,
+     5.66,
      "armen_wijd"
     ]
    ],
@@ -54,9 +54,9 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 1.5299999999999998,
+   "van": 1.5899999999999999,
    "tag": "@kessleralm",
-   "tot": 4.39
+   "tot": 4.359999999999999
   },
   {
    "soort": "bord",
@@ -66,7 +66,7 @@
    "y": 0.2,
    "breedte": 0.9,
    "touw": true,
-   "van": 4.489999999999999
+   "van": 4.459999999999999
   },
   {
    "soort": "sneeuw",
@@ -76,19 +76,19 @@
    "soort": "ondertitel",
    "tekst": "Bij het middenstation ligt de Kessler Alm,",
    "van": 0.25,
-   "tot": 2.35
+   "tot": 2.57
   },
   {
    "soort": "ondertitel",
    "tekst": "met grote ramen richting de Dachstein.",
-   "van": 2.35,
-   "tot": 4.49
+   "van": 2.57,
+   "tot": 4.46
   },
   {
    "soort": "ondertitel",
    "tekst": "En dat zijn nog lang niet alle hutten op de Planai!",
-   "van": 4.49,
-   "tot": 7.5
+   "van": 4.46,
+   "tot": 7.59
   }
  ],
  "licht": {

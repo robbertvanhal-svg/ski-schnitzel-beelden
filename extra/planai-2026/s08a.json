@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 4.1,
+ "duur": 4.22,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.15
    ],
    [
-    4.1,
+    4.22,
     1.0
    ]
   ],
@@ -32,11 +32,11 @@
      "ski_sta"
     ],
     [
-     2.02,
+     2.01,
      "ski_juich"
     ],
     [
-     3.63,
+     3.69,
      "ski_sta"
     ]
    ],
@@ -73,7 +73,7 @@
    "soort": "ondertitel",
    "tekst": "Met de Märchenwiesebahn naar de top, 1900 meter,",
    "van": 0.25,
-   "tot": 4.1
+   "tot": 4.22
   }
  ],
  "licht": {

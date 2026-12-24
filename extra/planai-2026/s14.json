@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 11.61,
+ "duur": 10.82,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -178,19 +178,19 @@
      }
     ],
     [
-     2.35,
+     2.2,
      "schouders"
     ],
     [
-     3.79,
+     3.63,
      "vertel"
     ],
     [
-     6.08,
+     5.5600000000000005,
      "wijs_rechts"
     ],
     [
-     7.58,
+     7.07,
      "zwaai"
     ]
    ],
@@ -208,8 +208,8 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 3.79,
-   "tot": 7.58
+   "van": 3.63,
+   "tot": 7.07
   },
   {
    "soort": "bord",
@@ -219,37 +219,37 @@
    "y": 0.165,
    "breedte": 0.74,
    "touw": true,
-   "van": 7.63
+   "van": 7.12
   },
   {
    "soort": "ondertitel",
    "tekst": "Nou ja, kort was het niet.",
    "van": 0.25,
-   "tot": 2.14
+   "tot": 2.13
   },
   {
    "soort": "ondertitel",
    "tekst": "En de schnitzel is ook op.",
-   "van": 2.14,
-   "tot": 3.84
+   "van": 2.13,
+   "tot": 3.68
   },
   {
    "soort": "ondertitel",
    "tekst": "En bij welke hut blijf jij zitten?",
-   "van": 3.84,
-   "tot": 6.13
+   "van": 3.68,
+   "tot": 5.61
   },
   {
    "soort": "ondertitel",
    "tekst": "Schrijf het in de reacties!",
-   "van": 6.13,
-   "tot": 7.63
+   "van": 5.61,
+   "tot": 7.12
   },
   {
    "soort": "ondertitel",
    "tekst": "Het ga jullie goed, en tschüss!",
-   "van": 7.63,
-   "tot": 11.61
+   "van": 7.12,
+   "tot": 10.82
   }
  ],
  "shots": [
@@ -258,18 +258,18 @@
    "zoom": 1.0
   },
   {
-   "van": 2.1,
+   "van": 1.9500000000000002,
    "zoom": 1.35,
    "x": 0.5,
    "y": 0.52,
    "naar": 1.4,
-   "tot": 3.79
+   "tot": 3.63
   },
   {
-   "van": 3.79,
+   "van": 3.63,
    "zoom": 1.0,
    "naar": 1.05,
-   "tot": 11.61
+   "tot": 10.82
   }
  ],
  "licht": {

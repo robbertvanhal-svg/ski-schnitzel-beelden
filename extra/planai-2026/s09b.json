@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 8.82,
+ "duur": 9.07,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -16,7 +16,7 @@
    "y": 0.86,
    "hoogte": 0.36,
    "uitrusting": "ski",
-   "tot": 4.470000000000001,
+   "tot": 5.17,
    "houding": [
     [
      0,
@@ -25,15 +25,15 @@
      }
     ],
     [
-     0.24999999999999997,
+     0.30000000000000004,
      "wijs_links"
     ],
     [
-     1.02,
+     1.26,
      "vertel"
     ],
     [
-     2.39,
+     3.02,
      "denk"
     ]
    ],
@@ -49,7 +49,7 @@
    "y": 0.86,
    "hoogte": 0.36,
    "uitrusting": "ski",
-   "van": 4.470000000000001,
+   "van": 5.17,
    "houding": [
     [
      0,
@@ -68,7 +68,7 @@
      }
     ],
     [
-     5.91,
+     6.65,
      {
       "basis": "armen_wijd",
       "L": [
@@ -90,7 +90,7 @@
      }
     ],
     [
-     7.21,
+     7.510000000000001,
      {
       "basis": "armen_wijd",
       "L": [
@@ -133,8 +133,8 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 0.24999999999999997,
-   "tot": 2.39
+   "van": 0.30000000000000004,
+   "tot": 3.02
   },
   {
    "soort": "sneeuw",
@@ -144,31 +144,31 @@
    "soort": "ondertitel",
    "tekst": "naar de Wieslechalm van de familie Schwarzkogler.",
    "van": 0.05,
-   "tot": 2.49
+   "tot": 3.12
   },
   {
    "soort": "ondertitel",
    "tekst": "En wat staat daar op de kaart?",
-   "van": 2.49,
-   "tot": 4.52
+   "van": 3.12,
+   "tot": 5.22
   },
   {
    "soort": "ondertitel",
    "tekst": "Ennstaler Kasnockerl, noedeltjes met kaas!",
-   "van": 4.52,
-   "tot": 5.96
+   "van": 5.22,
+   "tot": 6.7
   },
   {
    "soort": "ondertitel",
    "tekst": "Nou goed...",
-   "van": 5.96,
-   "tot": 7.26
+   "van": 6.7,
+   "tot": 7.56
   },
   {
    "soort": "ondertitel",
    "tekst": "heel, heel even.",
-   "van": 7.26,
-   "tot": 8.82
+   "van": 7.56,
+   "tot": 9.07
   }
  ],
  "shots": [
@@ -176,15 +176,15 @@
    "van": 0,
    "zoom": 1.0,
    "naar": 1.05,
-   "tot": 2.39
+   "tot": 3.02
   },
   {
-   "van": 2.39,
+   "van": 3.02,
    "zoom": 1.5,
    "x": 0.7,
    "y": 0.6,
    "naar": 1.56,
-   "tot": 8.82
+   "tot": 9.07
   }
  ],
  "licht": {

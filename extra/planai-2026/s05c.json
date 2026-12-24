@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 2.6,
+ "duur": 2.48,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.0
    ],
    [
-    2.6,
+    2.48,
     1.06
    ]
   ],
@@ -32,7 +32,7 @@
      "vertel"
     ],
     [
-     1.25,
+     1.2,
      "trots"
     ]
    ],
@@ -50,7 +50,7 @@
    "soort": "ondertitel",
    "tekst": "De zomer erna stond de hut er.",
    "van": 0.1,
-   "tot": 2.6
+   "tot": 2.48
   }
  ],
  "licht": {

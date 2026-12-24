@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 9.27,
+ "duur": 10.65,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -16,7 +16,7 @@
     1.0
    ],
    [
-    9.27,
+    10.65,
     1.06
    ]
   ],
@@ -30,31 +30,31 @@
    "y": 0.865,
    "hoogte": 0.37,
    "uitrusting": "ski",
-   "tot": 5.89,
+   "tot": 7.64,
    "houding": [
     [
      0,
      "ski_juich"
     ],
     [
-     0.85,
+     1.4,
      "ski_sta"
     ],
     [
-     2.42,
+     3.2399999999999998,
      {
       "basis": "wijs_links",
       "ski": 1
      }
     ],
     [
-     3.5,
+     4.73,
      {
       "basis": "ski_juich"
      }
     ],
     [
-     4.890000000000001,
+     6.5,
      "sta"
     ]
    ],
@@ -69,7 +69,7 @@
    "x": 0.74,
    "y": 0.865,
    "hoogte": 0.37,
-   "van": 5.89,
+   "van": 7.64,
    "houding": [
     [
      0,
@@ -83,15 +83,15 @@
      }
     ],
     [
-     6.34,
+     8.09,
      "sta"
     ],
     [
-     7.33,
+     8.610000000000001,
      "geheim"
     ],
     [
-     8.040000000000001,
+     9.33,
      "knipoog"
     ]
    ],
@@ -109,7 +109,7 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 2.42,
+   "van": 3.2399999999999998,
    "tag": "@hotenne_schladming"
   },
   {
@@ -120,31 +120,31 @@
    "soort": "ondertitel",
    "tekst": "Gelukt!",
    "van": 0.25,
-   "tot": 0.9
+   "tot": 1.45
   },
   {
    "soort": "ondertitel",
    "tekst": "En meteen beneden in het stadion staat de Hohenhaus Tenne,",
-   "van": 0.9,
-   "tot": 3.32
+   "van": 1.45,
+   "tot": 4.65
   },
   {
    "soort": "ondertitel",
    "tekst": "vijf verdiepingen après-ski!",
-   "van": 3.32,
-   "tot": 4.94
+   "van": 4.65,
+   "tot": 6.55
   },
   {
    "soort": "ondertitel",
    "tekst": "Ski's uit, helm af, hoed op...",
-   "van": 4.94,
-   "tot": 7.38
+   "van": 6.55,
+   "tot": 8.66
   },
   {
    "soort": "ondertitel",
    "tekst": "maar echt heel even!",
-   "van": 7.38,
-   "tot": 9.27
+   "van": 8.66,
+   "tot": 10.65
   }
  ],
  "nacht": {

@@ -2,7 +2,7 @@
 
   python bouw.py                 daarna: python ../../animatie-studio/plak.py film.json <uit.mp4>
 Een zin kan over meer decors lopen: deel(zin, van_woord, tot_woord) knipt de stem op een pauze tussen twee woorden.
-Nieuwe opname met dezelfde tekst? stem/ vervangen en dit bestand opnieuw draaien. (Stem 15: stem.py van eaa8ef0. Alleen bij stem A eerst ../../animatie-studio/een_stem.py.)
+Nieuwe opname met dezelfde tekst? map bij STEM aanpassen en dit bestand opnieuw draaien. stem/ is stem 15 (Jonas), stem-vrolijk/ de stem die Robbert op 24-12-2026 koos.
 """
 import json
 import os
@@ -10,12 +10,13 @@ import subprocess
 
 M = os.path.dirname(os.path.abspath(__file__))
 OV = .30                                   # overvloeien tussen twee scènes
+STEM = 'stem-vrolijk'                      # map met de 14 opnames (mp3 en woordtijden)
 TAG = '@de.ski.schnitzel'
 S = []
 
 
 def woorden(n):
-    return json.load(open(f'{M}/stem/{n}.json', encoding='utf-8'))
+    return json.load(open(f'{M}/{STEM}/{n}.json', encoding='utf-8'))
 
 
 def plek(n, woord, k=0):
@@ -35,7 +36,7 @@ class Deel:
         s.w = [[round(x[0] - begin, 3), x[1], x[2]] for x in w[i:j]]
         L = eind - begin
         os.makedirs(f'{M}/knip', exist_ok=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{begin:.3f}', '-i', f'{M}/stem/{n}.mp3', '-t', f'{L:.3f}', '-ac', '1', '-ar', '48000',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{begin:.3f}', '-i', f'{M}/{STEM}/{n}.mp3', '-t', f'{L:.3f}', '-ac', '1', '-ar', '48000',
                         '-af', f'afade=t=in:d=0.01,afade=t=out:st={L - .03:.3f}:d=0.03', f'{M}/knip/{naam}.wav'], check=True)
         json.dump(s.w, open(f'{M}/knip/{naam}.json', 'w', encoding='utf-8'), ensure_ascii=False)
         s.duur = round(V + L + staart, 2)
@@ -82,8 +83,8 @@ def boom(x=1.03, b=.75, y=.88):
 
 # ---------- 1 thuis
 d = Deel('s01a', '01', None, 'Lange')
-scene(d, 'berghut_kachel', dict(x=.40, y=.80, hoogte=.50, houding=[[0, 'zwaai'], [d.t('Heit') - .1, 'armen_wijd'], [d.t('Planai') - .1, 'juich']]),
-      [bord('Onkel Wiener op de Planai', 'een dagje skiën langs de mooiste hutten', van=0), *sub(d, (None, 'Servus!'), ('Heit', 'Vandaag naar de Planai!'))],
+scene(d, 'berghut_kachel', dict(x=.40, y=.80, hoogte=.50, houding=[[0, 'zwaai'], [d.t('Heut') - .1, 'armen_wijd'], [d.t('Planai') - .1, 'juich']]),
+      [bord('Onkel Wiener op de Planai', 'een dagje skiën langs de mooiste hutten', van=0), *sub(d, (None, 'Servus!'), ('Heut', 'Vandaag naar de Planai!'))],
       voor=[dict(soort='vuurgloed', x=.535, y=.585, straal=.09, sterkte=.6)], licht=dict(x=.545, y=.6, straal=.6))
 d = Deel('s01b', '01', 'Lange', V=.2)
 h = d.t('Helm') - .05
@@ -194,7 +195,7 @@ scene(d, dict(naam='planai_wieslech', x=.5, y=.6),
        *sub(d, (None, 'naar de Wieslechalm van de familie Schwarzkogler.'), ('Und', 'En wat staat daar op de kaart?'), ('Ennstaler', 'Ennstaler Kasnockerl, noedeltjes met kaas!'), ('Na', 'Nou goed...'), ('ganz', 'heel, heel even.'))],
       shots=[dict(van=0, zoom=1., naar=1.05, tot=q), dict(van=q, zoom=1.5, x=.70, y=.60, naar=1.56, tot=d.duur)], **DAG)
 # ---------- 10 Fastenberg 6er, WM-piste
-d = Deel('s10a', '10', None, 'und', staart=.25)
+d = Deel('s10a', '10', None, 'und', staart=.15)
 e = d.duur
 scene(d, dict(naam='bergtop', zoom=1.3, x=[[0, .42], [e, .58]], y=[[0, .60], [e, .44]]),
       dict(x=[[0, .40], [e, .52]], y=[[0, .83], [e, .77]], hoogte=.40, **SKI, schaduw=False, houding=[[0, dict(basis='ski_sta')], [d.t('einmal') - .1, dict(basis='ski_sta', mond=[0, 1, 0], verr=1)]]),

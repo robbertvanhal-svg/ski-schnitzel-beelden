@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 5.57,
+ "duur": 5.59,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.0
    ],
    [
-    5.57,
+    5.59,
     1.08
    ]
   ],
@@ -34,19 +34,19 @@
      }
     ],
     [
-     0.35,
+     0.27,
      "wijs_links"
     ],
     [
-     1.44,
+     1.5899999999999999,
      "verliefd"
     ],
     [
-     3.25,
+     3.58,
      "vertel"
     ],
     [
-     4.16,
+     4.4,
      "armen_wijd"
     ]
    ],
@@ -64,7 +64,7 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 0.35
+   "van": 0.27
   },
   {
    "soort": "sneeuw",
@@ -74,19 +74,19 @@
    "soort": "ondertitel",
    "tekst": "naar de Weitmoosalm.",
    "van": 0.05,
-   "tot": 1.49
+   "tot": 1.64
   },
   {
    "soort": "ondertitel",
    "tekst": "Daar zit je warm in de wintertuin",
-   "van": 1.49,
-   "tot": 3.14
+   "van": 1.64,
+   "tot": 3.59
   },
   {
    "soort": "ondertitel",
    "tekst": "met zicht op de Dachstein.",
-   "van": 3.14,
-   "tot": 5.57
+   "van": 3.59,
+   "tot": 5.59
   }
  ],
  "licht": {
