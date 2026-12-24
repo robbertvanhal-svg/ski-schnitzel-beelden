@@ -94,6 +94,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - `"shots": [{"van": 0, "zoom": 1.75, "x": 0.4, "y": 0.53}, {"van": 2.333, "zoom": 1}]`: camerastandpunten met harde wissels. `x` en `y` is het punt dat in het midden komt. Onkel wordt per shot op maat getekend en blijft scherp. Laat de wissel samenvallen met een nieuwe zin en een nieuwe houding, elke 2 tot 5 seconden.
 - `{"soort": "voorgrond", "naam": "denneboom", "x": 1.0, "y": 0.93, "breedte": 0.8, "wazig": 10, "donker": 0.3}`: iets groots en onscherps vlak voor de camera. Het beweegt het meest mee en geeft diepte. Vooral voor buitenshots.
 - Met `nacht` én `licht` samen houdt Onkel 's nachts zijn eigen kleuren, met blauwe schaduw en warm licht.
+- Met `"regie": "auto"` ruimt de maker zelf op: een losse `@naam` (laag `tekst`) komt in het rood op de borden met ruimte in plaats van over Onkels hoed (zelf doen: `"tag": "@naam"` bij een `bord`), en een film die minstens twee keer over nachtskiën, een fakkeltocht of vuurwerk praat speelt 's nachts (uitzetten: `"nacht": false`).
 - Bij een nieuwe houding neemt hij eerst een kleine aanloop, knippert hij en deinen hoed en veer na.
 
 ### Leesbaarheid en geluid (alle filmpjes)

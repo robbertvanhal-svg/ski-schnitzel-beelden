@@ -13,6 +13,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 import wave
@@ -254,6 +255,38 @@ def sneeuwveeg(a, b, u):
     nieuw, wit = groot(np.clip(d / .05 + .5, 0, 1)), groot(np.exp(-(d / .13) ** 2) * .96)
     fr = a * (1 - nieuw) + b * nieuw
     return (fr * (1 - wit) + np.array((250, 246, 240), np.float32) * wit).astype(np.uint8)
+
+
+NACHTWOORDEN = r'nachtski|nachtrodel|nachtpiste|sterrenhemel|fakkeltocht|vuurwerk'
+
+
+def opgeruimd(spec):
+    """Bij "regie": "auto": een losse @naam die over Onkels hoed zou vallen komt op de borden met ruimte, en een film over nachtskiën speelt 's nachts."""
+    if spec.get('regie') != 'auto' or spec.get('stijl') != 'jaren50':
+        return spec
+    lagen, W = spec.get('lagen', []), spec['_maat'][0]
+    borden = [l for l in lagen if l['soort'] == 'bord']
+    for l in [l for l in lagen if l['soort'] == 'tekst' and re.fullmatch(r'@[\w.]+', l['tekst'].strip()) and 'van' not in l and 'tot' not in l]:
+        ruim = [b for b in borden if len(T.bord_regels(b.get('tekst', ''), int(b.get('breedte', .8) * W))) < 2] or borden[-1:]
+        for b in ruim:
+            b.setdefault('tag', l['tekst'].strip())
+        if ruim:
+            lagen.remove(l)
+    a = spec.get('achtergrond', '')
+    decor = a if isinstance(a, str) else a.get('naam', '')
+    if 'nacht' not in spec and not spec.get('decors') and decor in Ld.BUITEN and sum(
+            bool(re.search(NACHTWOORDEN, f"{l.get('kop', '')} {l.get('tekst', '')}", re.I)) for l in lagen if l['soort'] in ('bord', 'ondertitel')) >= 2:      # één keer noemen is nog geen nachtfilm
+        spec['nacht'] = {'ramen_vanaf': 1.} if decor in ('piste', 'bergtop') else True      # daar staan geen ramen: anders geeft de zonnige sneeuw licht
+        zon = [l for l in lagen if l['soort'] == 'zon']
+        for l in zon:
+            lagen.remove(l)
+        if any(l['soort'] in ('lantaarn', 'vuurgloed') for l in lagen):
+            pass
+        elif decor in ('piste', 'bergtop'):                      # een lamp langs de piste
+            lagen.insert(0, {'soort': 'lantaarn', 'x': .84, 'y': .42})
+        else:                                                    # het licht komt uit de ramen
+            spec.setdefault('licht', dict(x=.70, y=.60, straal=.5, diepte=.4, sterkte=.3))
+    return spec
 
 
 def regie(spec):
@@ -728,7 +761,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
                 yb = min(yb, .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
         T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
-        g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'))
+        g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''))
         zwaai = 0.
         if l.get('touw') and spec.get('vloeiend') and film:      # zakt aan zijn touwen naar beneden, schommelt uit en gaat weer omhoog
             pop, weg = 1., y + g.shape[0] / 2 + 30
@@ -962,6 +995,8 @@ def nacht(fr, ramen_vanaf=.45):
     tabel = 255 * (x[:, None] ** 1.15 * np.array((1.0, .62, .5), np.float32) * 1.05 + np.array((.06, .02, .03), np.float32))
     uit = cv2.LUT(cv2.merge([lum] * 3), np.clip(tabel.round(), 0, 255).astype(np.uint8)[None])
     y0 = int(ramen_vanaf * H)                            # daarboven geen ramen, dus geen gele avondlucht
+    if y0 >= H:
+        return uit
     d = fr[y0:]
     geel = cv2.LUT(cv2.subtract(d[..., 2], d[..., 0]), np.clip((x - .12) / .12 * 255, 0, 255).round().astype(np.uint8))
     m = cv2.multiply(cv2.LUT(lum[y0:], np.clip((x - .62) / .15 * 255, 0, 255).round().astype(np.uint8)), geel, scale=1 / 255)
@@ -1239,7 +1274,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(met_maat(met_houdingen(spec))))
+    return met_decors(regie(opgeruimd(met_maat(met_houdingen(spec)))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
