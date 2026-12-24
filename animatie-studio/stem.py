@@ -87,6 +87,7 @@ GEVOEL = {
     'groet': (6, 14, 14, .28), 'blij': (8, 11, 14, .28), 'trots': (-1, 5, 12, .34), 'feit': (3, 1, 10, .28), 'vraag': (1, 9, 10, .46),
     'gezellig': (-5, -4, 8, .34), 'spanning': (-9, -8, 8, .55), 'pasop': (-6, -3, 16, .42), 'terzijde': (-2, -11, 4, .24), 'citaat': (6, 17, 13, .28), 'afscheid': (-2, 10, 14, .28),
 }
+ZACHTER = {'terzijde': 3., 'spanning': 2., 'gezellig': 1.}      # dB zachter na het inspreken, want het volume van edge-tts maakt bijna geen verschil
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
          'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
 WOORDEN = [
@@ -174,6 +175,9 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
                 a, W = _inspreken(tts_python, kaal, basis, g, trager)
             except Exception as e:                                       # de eerste opname is ook goed genoeg
                 print('tweede opname lukte niet:', e)
+        if g in ZACHTER:                                                 # alleen zachter, nooit harder: dan kan het niet kraken
+            k = 10 ** (-ZACHTER[g] / 20)
+            a = array.array('h', (int(x * k) for x in a))
         t0 = len(geluid) / HZ
         woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
         geluid += a

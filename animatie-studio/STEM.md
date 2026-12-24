@@ -19,7 +19,7 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
   aufgloandi Ebn (steile helling; letterlijk ongeveer een schuin gezette vlakte, dus een droog grapje), Hudriwudri (rommeltje, bij een drukke lift),
   kamout (gezellig, op je gemak), dumpa (schemerig), a Noagal (het laatste slokje), Wuchtel (zoet gistgebakje met jam).
   Hooguit één per film, en niet in de zin met het nieuws. Herkomst: Sunseiti, aufgloandi Ebn en Hudriwudri uit de Zuid-Steiermark; Spotzn, kamout en Noagal uit het Mürztal.
-- Voor een hutavond of een drukke dag: gmiatli en kommot (gezellig), Potschn (pantoffels), hudln (haasten), sudern (klagen), narrisch (gek).
+- Voor een hutavond of een drukke dag: gmiatli en kommot (gezellig), Potschn (pantoffels), hudln (haasten), sudern (klagen), narrisch (gek), gschert (zonder manieren, alleen in een grapje over hemzelf).
 - Echt uit het bovenste Ennstal: Erdnudel (aardappel) en Mui(ch) (melk).
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
@@ -37,6 +37,8 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Laat hem iemand nadoen: Mein Nachbar sagt: „Na servas, wo ist mein Auto?“ Wat tussen „ en “ staat krijgt een hoger stemmetje.
 - Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
 - Een woord dat moet landen krijgt een eigen korte zin. Korte zinnen klinken natuurlijker dan een lange.
+
+Een geheimpje, een spannend stukje en iets gezelligs klinken vanzelf iets zachter dan de rest (3, 2 en 1 dB, zie `ZACHTER` in `stem.py`).
 
 `gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 

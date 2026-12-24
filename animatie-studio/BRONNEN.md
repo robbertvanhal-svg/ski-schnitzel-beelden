@@ -28,6 +28,7 @@ Per bron: wat we eruit halen en waar het in de code zit. We gebruiken alleen ken
 - "Stoasteirisch für Anfänger" (daskappel.at): woordenlijst uit de Zuid-Steiermark, met onder meer Sunseiti, aufgloandi Ebn en Hudriwudri. → `STEM.md`.
 - "Der steirische Dialekt" (woutl.at): woorden uit het Mürztal, zoals Spotzn (spierpijn) en kamout (gezellig). → `STEM.md`.
 - Weber, "Beiträge zu einer Dialektgeographie der nordwestlichen Steiermark" (1969): het enige stuk dat echt over het bovenste Ennstal gaat. Vooral boerenwoorden, niets over sneeuw.
+- "Steirisch für Anfänger" (YouTube, KlangKraft by Johannes): alleen losse woorden van het schoolbord in beeld, zoals gmiatli, hudln en Potschn. Geen tekst of klank van het lied. → `STEM.md`.
 - Nog te lezen: Unger en Khull, "Steirischer Wortschatz" (archive.org), een oud woordenboek. Het opende hier maar voor een klein deel.
 
 ## Korte video's
