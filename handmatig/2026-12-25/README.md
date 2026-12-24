@@ -25,3 +25,14 @@ Bron: katschberg-lodge.at, gelezen op 24 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #katschberg
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1405-story-story-11-vr-25dec-verblijf-katschberglodge/01-story-11-vr-25dec-verblijf-katschberglodge.mp4)
+- Tags: @katschberglodge
+  (in de story: vermeldingssticker met deze @)
+- Let op: Zelfde film als de reel van 14:00 (Katschberg Lodge).
+
+Geen caption (story).
+
