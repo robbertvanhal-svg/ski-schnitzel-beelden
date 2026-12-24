@@ -180,6 +180,8 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=(), groot
     if gevoel != 'groet':                              # alleen de groet mag hoog beginnen
         doel -= lager_inzetten(t, doel, stem)
     onder = OPEN.get(slot)
+    if onder is None and gevoel != 'afscheid':         # einde van een zin: wel omlaag, maar niet steeds even diep; alleen het afscheid mag helemaal wegzakken
+        onder = (-3., -6., -4.5)[sum(len(w[2]) for w in woorden) % 3]
     if onder is not None:                    # er komt nog iets: niet helemaal wegzakken, maar blijven hangen
         eind = t[stem][-1]
         w = np.clip(1 - (eind - t) / .55, 0, 1)
