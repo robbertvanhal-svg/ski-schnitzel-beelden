@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 2.73,
+ "duur": 2.49,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.0
    ],
    [
-    2.73,
+    2.49,
     1.05
    ]
   ]
@@ -36,11 +36,11 @@
      "zwaai"
     ],
     [
-     1.0699999999999998,
+     0.91,
      "armen_wijd"
     ],
     [
-     1.75,
+     1.5,
      "juich"
     ]
    ],
@@ -64,13 +64,13 @@
    "soort": "ondertitel",
    "tekst": "Servus!",
    "van": 0.25,
-   "tot": 1.12
+   "tot": 0.96
   },
   {
    "soort": "ondertitel",
    "tekst": "Vandaag naar de Planai!",
-   "van": 1.12,
-   "tot": 2.73
+   "van": 0.96,
+   "tot": 2.49
   }
  ],
  "licht": {

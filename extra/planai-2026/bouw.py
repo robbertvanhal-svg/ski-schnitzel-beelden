@@ -2,7 +2,7 @@
 
   python bouw.py                 daarna: python ../../animatie-studio/plak.py film.json <uit.mp4>
 Een zin kan over meer decors lopen: deel(zin, van_woord, tot_woord) knipt de stem op een pauze tussen twee woorden.
-Nieuwe opname met dezelfde tekst? stem/ vervangen, dan ../../animatie-studio/een_stem.py zinnen.json stem stem-gelijk, en dit bestand opnieuw draaien.
+Nieuwe opname met dezelfde tekst? stem/ vervangen en dit bestand opnieuw draaien. (Stem 15: stem.py van eaa8ef0. Alleen bij stem A eerst ../../animatie-studio/een_stem.py.)
 """
 import json
 import os
@@ -15,7 +15,7 @@ S = []
 
 
 def woorden(n):
-    return json.load(open(f'{M}/stem-gelijk/{n}.json', encoding='utf-8'))
+    return json.load(open(f'{M}/stem/{n}.json', encoding='utf-8'))
 
 
 def plek(n, woord, k=0):
@@ -35,7 +35,7 @@ class Deel:
         s.w = [[round(x[0] - begin, 3), x[1], x[2]] for x in w[i:j]]
         L = eind - begin
         os.makedirs(f'{M}/knip', exist_ok=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{begin:.3f}', '-i', f'{M}/stem-gelijk/{n}.mp3', '-t', f'{L:.3f}', '-ac', '1', '-ar', '48000',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{begin:.3f}', '-i', f'{M}/stem/{n}.mp3', '-t', f'{L:.3f}', '-ac', '1', '-ar', '48000',
                         '-af', f'afade=t=in:d=0.01,afade=t=out:st={L - .03:.3f}:d=0.03', f'{M}/knip/{naam}.wav'], check=True)
         json.dump(s.w, open(f'{M}/knip/{naam}.json', 'w', encoding='utf-8'), ensure_ascii=False)
         s.duur = round(V + L + staart, 2)
@@ -123,7 +123,7 @@ scene(d, dict(naam='planai_schafalm', x=.5, y=.6),
        *sub(d, (None, 'Een paar bochten lager wacht de Schafalm,'), ('gebaut', 'gebouwd van het hout van oude stallen.'), ('Und', 'En wat roepen ze daar?'), ('Net', '"Niet boe, maar bèèè!"'))],
       shots=[dict(van=0, zoom=1., naar=1.05, tot=q), dict(van=q, zoom=1.6, x=.32, y=.66, naar=1.66, tot=d.t('Net') - .1), dict(van=d.t('Net') - .1, zoom=1.42, x=.65, y=.62, naar=1.48, tot=d.duur)], **DAG)
 # ---------- 5 Onkel Willy
-d = Deel('s05a', '05', None, 'neunzehn', staart=.25)
+d = Deel('s05a', '05', None, 'neunzehn', staart=.12)
 scene(d, dict(naam='planai_willy', zoom=[[0, 1.12], [d.duur, 1.0]], x=.5, y=.6),
       dict(x=.80, y=.86, hoogte=.36, **SKI, houding=[[0, dict(basis='sta')], [d.t('besucht') - .1, 'armen_wijd'], [d.t('Onkel', 2) - .1, 'wijs_links']]),
       [bord("Onkel Willy's Hütte", '', van=d.t('Onkel', 2) - .1, tag='@onkelwillyshuette_owh'), SNEEUW, *sub(d, (None, 'En nu gaat een oom op bezoek bij een oom!'), (('Onkel', 2), 'Onkel Willy wilde'))], **DAG)

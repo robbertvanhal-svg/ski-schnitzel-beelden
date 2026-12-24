@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 9.9,
+ "duur": 8.86,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -24,19 +24,19 @@
      }
     ],
     [
-     0.86,
+     0.8300000000000001,
      "wijs_links"
     ],
     [
-     3.57,
+     3.1,
      "verliefd"
     ],
     [
-     4.640000000000001,
+     4.08,
      "armen_wijd"
     ],
     [
-     6.64,
+     5.9799999999999995,
      "geheim"
     ]
    ],
@@ -54,8 +54,8 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 0.86,
-   "tot": 6.64
+   "van": 0.8300000000000001,
+   "tot": 5.9799999999999995
   },
   {
    "soort": "sneeuw",
@@ -65,19 +65,19 @@
    "soort": "ondertitel",
    "tekst": "Daar staat de Märchenwiesenhütte, vlak bij het kinderland,",
    "van": 0.25,
-   "tot": 3.62
+   "tot": 3.15
   },
   {
    "soort": "ondertitel",
    "tekst": "en op tafel komt lekkers van de eigen boerderij.",
-   "van": 3.62,
-   "tot": 6.74
+   "van": 3.15,
+   "tot": 6.08
   },
   {
    "soort": "ondertitel",
    "tekst": "(De kinderen skiën trouwens sneller dan ik.)",
-   "van": 6.74,
-   "tot": 9.9
+   "van": 6.08,
+   "tot": 8.86
   }
  ],
  "shots": [
@@ -85,15 +85,15 @@
    "van": 0,
    "zoom": 1.0,
    "naar": 1.05,
-   "tot": 6.64
+   "tot": 5.9799999999999995
   },
   {
-   "van": 6.64,
+   "van": 5.9799999999999995,
    "zoom": 1.5,
    "x": 0.665,
    "y": 0.62,
    "naar": 1.56,
-   "tot": 9.9
+   "tot": 8.86
   }
  ],
  "licht": {

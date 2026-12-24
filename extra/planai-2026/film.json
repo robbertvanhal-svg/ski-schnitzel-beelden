@@ -127,39 +127,39 @@
    "bestand": "../../muziek/auf-die-planai.mp3",
    "volume": 0.17,
    "van": 0,
-   "tot": 57.68,
+   "tot": 52.59,
    "invloeien": 0.4,
    "uitvloeien": 1.6
   },
   {
    "bestand": "../../muziek/almhuettn-liacht.mp3",
    "volume": 0.17,
-   "van": 56.68,
-   "tot": 91.73,
+   "van": 51.59,
+   "tot": 83.94,
    "invloeien": 1.2,
    "uitvloeien": 1.6
   },
   {
    "bestand": "../../muziek/auf-die-planai.mp3",
    "volume": 0.17,
-   "van": 90.73,
-   "tot": 127.53,
+   "van": 82.94,
+   "tot": 117.04,
    "invloeien": 1.2,
    "uitvloeien": 1.6
   },
   {
    "bestand": "../../muziek/apres-ski-jawoi.mp3",
    "volume": 0.2,
-   "van": 126.13,
-   "tot": 144.24,
+   "van": 115.64,
+   "tot": 132.42,
    "invloeien": 1.2,
    "uitvloeien": 2.2
   }
  ],
  "wind": [
   [
-   110.55,
-   122.83,
+   101.35,
+   112.34,
    0.3
   ]
  ]

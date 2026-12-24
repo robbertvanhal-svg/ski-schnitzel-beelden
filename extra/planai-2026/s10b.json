@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 3.1,
+ "duur": 3.15,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.0
    ],
    [
-    3.1,
+    3.15,
     1.05
    ]
   ]
@@ -30,7 +30,7 @@
      "ski_sta"
     ],
     [
-     0.93,
+     0.92,
      {
       "basis": "ski_sta",
       "verr": 1,
@@ -42,7 +42,7 @@
      }
     ],
     [
-     1.9699999999999998,
+     1.9099999999999997,
      "ski_juich"
     ]
    ],
@@ -60,7 +60,7 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 0.93
+   "van": 0.92
   },
   {
    "soort": "sneeuw",
@@ -70,7 +70,7 @@
    "soort": "ondertitel",
    "tekst": "en nu piste 1, de WM Herrenstrecke.",
    "van": 0.05,
-   "tot": 3.1
+   "tot": 3.15
   }
  ],
  "licht": {

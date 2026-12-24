@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 8.93,
+ "duur": 8.05,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -24,23 +24,23 @@
      }
     ],
     [
-     1.77,
+     1.65,
      "wijs_links"
     ],
     [
-     3.09,
+     2.82,
      "vertel"
     ],
     [
-     5.4799999999999995,
+     5.02,
      "denk"
     ],
     [
-     7.16,
+     6.430000000000001,
      "schouders"
     ],
     [
-     7.66,
+     6.86,
      {
       "basis": "armen_wijd",
       "mond": [
@@ -65,9 +65,9 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 2.29,
+   "van": 2.12,
    "tag": "@schafalmplanai",
-   "tot": 5.4799999999999995
+   "tot": 5.02
   },
   {
    "soort": "sneeuw",
@@ -77,25 +77,25 @@
    "soort": "ondertitel",
    "tekst": "Een paar bochten lager wacht de Schafalm,",
    "van": 0.25,
-   "tot": 3.14
+   "tot": 2.87
   },
   {
    "soort": "ondertitel",
    "tekst": "gebouwd van het hout van oude stallen.",
-   "van": 3.14,
-   "tot": 5.58
+   "van": 2.87,
+   "tot": 5.12
   },
   {
    "soort": "ondertitel",
    "tekst": "En wat roepen ze daar?",
-   "van": 5.58,
-   "tot": 7.21
+   "van": 5.12,
+   "tot": 6.48
   },
   {
    "soort": "ondertitel",
    "tekst": "\"Niet boe, maar bèèè!\"",
-   "van": 7.21,
-   "tot": 8.93
+   "van": 6.48,
+   "tot": 8.05
   }
  ],
  "shots": [
@@ -103,23 +103,23 @@
    "van": 0,
    "zoom": 1.0,
    "naar": 1.05,
-   "tot": 5.4799999999999995
+   "tot": 5.02
   },
   {
-   "van": 5.4799999999999995,
+   "van": 5.02,
    "zoom": 1.6,
    "x": 0.32,
    "y": 0.66,
    "naar": 1.66,
-   "tot": 7.16
+   "tot": 6.430000000000001
   },
   {
-   "van": 7.16,
+   "van": 6.430000000000001,
    "zoom": 1.42,
    "x": 0.65,
    "y": 0.62,
    "naar": 1.48,
-   "tot": 8.93
+   "tot": 8.05
   }
  ],
  "licht": {

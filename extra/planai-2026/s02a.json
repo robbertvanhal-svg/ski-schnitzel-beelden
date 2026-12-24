@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 2.99,
+ "duur": 2.8,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.18
    ],
    [
-    2.99,
+    2.8,
     1.0
    ]
   ],
@@ -38,7 +38,7 @@
      "armen_wijd"
     ],
     [
-     1.67,
+     1.5499999999999998,
      "wijs_rechts"
     ]
    ],
@@ -66,7 +66,7 @@
    "soort": "ondertitel",
    "tekst": "In Schladming stap ik in de 10-persoonsgondel,",
    "van": 0.25,
-   "tot": 2.99
+   "tot": 2.8
   }
  ],
  "licht": {

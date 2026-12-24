@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 7.11,
+ "duur": 6.49,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.0
    ],
    [
-    7.11,
+    6.49,
     1.05
    ]
   ]
@@ -23,14 +23,14 @@
    "x": 0.42,
    "y": 0.8,
    "hoogte": 0.5,
-   "tot": 2.5500000000000003,
+   "tot": 1.99,
    "houding": [
     [
      0,
      "trots"
     ],
     [
-     1.5799999999999998,
+     1.23,
      "vertel"
     ]
    ],
@@ -45,7 +45,7 @@
    "x": 0.42,
    "y": 0.8,
    "hoogte": 0.5,
-   "van": 2.5500000000000003,
+   "van": 1.99,
    "uitrusting": "ski",
    "houding": [
     [
@@ -60,17 +60,17 @@
      }
     ],
     [
-     3.0000000000000004,
+     2.44,
      {
       "basis": "sta"
      }
     ],
     [
-     3.86,
+     3.23,
      "schnitzel"
     ],
     [
-     5.470000000000001,
+     4.75,
      "geheim"
     ]
    ],
@@ -84,31 +84,31 @@
    "soort": "ondertitel",
    "tekst": "Lange onderbroek,",
    "van": 0.1,
-   "tot": 1.63
+   "tot": 1.28
   },
   {
    "soort": "ondertitel",
    "tekst": "skischoenen,",
-   "van": 1.63,
-   "tot": 2.55
+   "van": 1.28,
+   "tot": 1.99
   },
   {
    "soort": "ondertitel",
    "tekst": "helm...",
-   "van": 2.55,
-   "tot": 3.69
+   "van": 1.99,
+   "tot": 3.09
   },
   {
    "soort": "ondertitel",
    "tekst": "en de schnitzel in mijn zak.",
-   "van": 3.69,
-   "tot": 5.52
+   "van": 3.09,
+   "tot": 4.8
   },
   {
    "soort": "ondertitel",
    "tekst": "(Alleen voor noodgevallen.)",
-   "van": 5.52,
-   "tot": 7.11
+   "van": 4.8,
+   "tot": 6.49
   }
  ],
  "licht": {

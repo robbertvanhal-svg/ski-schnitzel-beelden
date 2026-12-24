@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 9.38,
+ "duur": 8.51,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -16,7 +16,7 @@
    "y": 0.86,
    "hoogte": 0.36,
    "uitrusting": "ski",
-   "tot": 6.55,
+   "tot": 5.84,
    "houding": [
     [
      0,
@@ -25,15 +25,15 @@
      }
     ],
     [
-     2.25,
+     2.05,
      "wijs_links"
     ],
     [
-     4.380000000000001,
+     3.9099999999999997,
      "verliefd"
     ],
     [
-     5.46,
+     4.93,
      "denk"
     ]
    ],
@@ -49,7 +49,7 @@
    "y": 0.86,
    "hoogte": 0.36,
    "uitrusting": "ski",
-   "van": 6.55,
+   "van": 5.84,
    "houding": [
     [
      0,
@@ -68,7 +68,7 @@
      }
     ],
     [
-     7.7,
+     6.94,
      {
       "basis": "armen_wijd",
       "L": [
@@ -116,9 +116,9 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 2.25,
+   "van": 2.05,
    "tag": "@schlahue",
-   "tot": 5.46
+   "tot": 4.93
   },
   {
    "soort": "sneeuw",
@@ -128,31 +128,31 @@
    "soort": "ondertitel",
    "tekst": "Meteen naast het bergstation staat de Schladminger Hütte,",
    "van": 0.25,
-   "tot": 3.48
+   "tot": 3.1
   },
   {
    "soort": "ondertitel",
    "tekst": "met huisgemaakte apfelstrudel.",
-   "van": 3.48,
-   "tot": 5.56
+   "van": 3.1,
+   "tot": 5.03
   },
   {
    "soort": "ondertitel",
    "tekst": "Zal ik?",
-   "van": 5.56,
-   "tot": 6.5
+   "van": 5.03,
+   "tot": 5.79
   },
   {
    "soort": "ondertitel",
    "tekst": "Nou goed...",
-   "van": 6.5,
-   "tot": 7.75
+   "van": 5.79,
+   "tot": 6.99
   },
   {
    "soort": "ondertitel",
    "tekst": "maar heel even!",
-   "van": 7.75,
-   "tot": 9.38
+   "van": 6.99,
+   "tot": 8.51
   }
  ],
  "shots": [
@@ -160,15 +160,15 @@
    "van": 0,
    "zoom": 1.0,
    "naar": 1.05,
-   "tot": 5.46
+   "tot": 4.93
   },
   {
-   "van": 5.46,
+   "van": 4.93,
    "zoom": 1.5,
    "x": 0.7,
    "y": 0.6,
    "naar": 1.56,
-   "tot": 9.38
+   "tot": 8.51
   }
  ],
  "licht": {

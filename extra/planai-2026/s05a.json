@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 3.86,
+ "duur": 3.37,
  "stijl": "jaren50",
  "vloeiend": "licht",
  "crf": 16,
@@ -12,7 +12,7 @@
     1.12
    ],
    [
-    3.86,
+    3.37,
     1.0
    ]
   ],
@@ -34,11 +34,11 @@
      }
     ],
     [
-     0.63,
+     0.5800000000000001,
      "armen_wijd"
     ],
     [
-     2.56,
+     2.29,
      "wijs_links"
     ]
    ],
@@ -56,7 +56,7 @@
    "y": 0.165,
    "breedte": 0.84,
    "touw": true,
-   "van": 2.56,
+   "van": 2.29,
    "tag": "@onkelwillyshuette_owh"
   },
   {
@@ -67,13 +67,13 @@
    "soort": "ondertitel",
    "tekst": "En nu gaat een oom op bezoek bij een oom!",
    "van": 0.25,
-   "tot": 2.61
+   "tot": 2.34
   },
   {
    "soort": "ondertitel",
    "tekst": "Onkel Willy wilde",
-   "van": 2.61,
-   "tot": 3.86
+   "van": 2.34,
+   "tot": 3.37
   }
  ],
  "licht": {
