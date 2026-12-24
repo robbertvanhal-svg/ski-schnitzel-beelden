@@ -1,0 +1,580 @@
+{
+ "formaat": "reel",
+ "duur": 34.9,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    34.9,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.5189,
+       "Servus"
+      ],
+      [
+       0.7384,
+       0.6604,
+       "Skinachrichten"
+      ],
+      [
+       1.3226,
+       0.1179,
+       "aus"
+      ],
+      [
+       1.4405,
+       0.0943,
+       "der"
+      ],
+      [
+       1.5585,
+       0.5307,
+       "Steiermark"
+      ],
+      [
+       2.266,
+       0.1415,
+       "a"
+      ],
+      [
+       2.4311,
+       0.2594,
+       "neue"
+      ],
+      [
+       2.7141,
+       0.2005,
+       "Bahn"
+      ],
+      [
+       2.9382,
+       0.0943,
+       "am"
+      ],
+      [
+       3.0915,
+       0.5425,
+       "Kreischberg"
+      ]
+     ],
+     "tekst": "Servus! Skinachrichten aus der Steiermark: eine neue Bahn am Kreischberg.",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin02.wav",
+     "van": 5.246,
+     "woorden": [
+      [
+       0.0,
+       0.0926,
+       "Die"
+      ],
+      [
+       0.0573,
+       0.2083,
+       "neue"
+      ],
+      [
+       0.3351,
+       0.7523,
+       "Achter-Sesselbahn"
+      ],
+      [
+       1.1105,
+       0.5903,
+       "Rosenkranz"
+      ],
+      [
+       1.7008,
+       0.3356,
+       "ersetzt"
+      ],
+      [
+       2.0365,
+       0.1273,
+       "den"
+      ],
+      [
+       2.1985,
+       0.7408,
+       "Zweier-Sessellift"
+      ],
+      [
+       2.9624,
+       0.1389,
+       "aus"
+      ],
+      [
+       3.1013,
+       0.1736,
+       "dem"
+      ],
+      [
+       3.2865,
+       0.1852,
+       "Jahr"
+      ],
+      [
+       3.4717,
+       1.3889,
+       "neunzehnhundertvierundneunzig"
+      ]
+     ],
+     "tekst": "Die neue Achter-Sesselbahn Rosenkranz ersetzt den Zweier-Sessellift aus dem Jahr neunzehnhundertvierundneunzig.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin03.wav",
+     "van": 10.667,
+     "woorden": [
+      [
+       0.0,
+       0.2273,
+       "Sie"
+      ],
+      [
+       0.1604,
+       0.1705,
+       "is"
+      ],
+      [
+       0.3593,
+       0.2983,
+       "eins"
+      ],
+      [
+       0.7428,
+       0.2415,
+       "Komma"
+      ],
+      [
+       1.0126,
+       0.2699,
+       "vier"
+      ],
+      [
+       1.3678,
+       0.5682,
+       "Kilometer"
+      ],
+      [
+       1.9785,
+       0.2131,
+       "lang"
+      ],
+      [
+       2.2626,
+       0.1562,
+       "und"
+      ],
+      [
+       2.4473,
+       0.2983,
+       "fährt"
+      ],
+      [
+       2.774,
+       0.2131,
+       "bis"
+      ],
+      [
+       3.0013,
+       0.1705,
+       "auf"
+      ],
+      [
+       3.2285,
+       1.8324,
+       "zweitausendeinhundertzwanzig"
+      ],
+      [
+       5.0751,
+       0.4261,
+       "Meter"
+      ],
+      [
+       5.8933,
+       0.1515,
+       "Des"
+      ],
+      [
+       5.9751,
+       0.1136,
+       "is"
+      ],
+      [
+       6.1139,
+       0.303,
+       "wos"
+      ]
+     ],
+     "tekst": "Sie ist eins Komma vier Kilometer lang und fährt bis auf zweitausendeinhundertzwanzig Meter. Des is wos!",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin04.wav",
+     "van": 17.713,
+     "woorden": [
+      [
+       0.0,
+       0.9102,
+       "Siebenundsiebzig"
+      ],
+      [
+       0.8314,
+       0.3155,
+       "Sessel"
+      ],
+      [
+       1.1469,
+       0.1335,
+       "mit"
+      ],
+      [
+       1.2926,
+       0.4005,
+       "Haube"
+      ],
+      [
+       1.8629,
+       0.1456,
+       "für"
+      ],
+      [
+       2.045,
+       0.6068,
+       "viertausend"
+      ],
+      [
+       2.6761,
+       0.4733,
+       "Personen"
+      ],
+      [
+       3.1979,
+       0.2185,
+       "pro"
+      ],
+      [
+       3.4164,
+       0.4369,
+       "Stunde"
+      ]
+     ],
+     "tekst": "Siebenundsiebzig Sessel mit Haube, für viertausend Personen pro Stunde.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin05.wav",
+     "van": 22.157,
+     "woorden": [
+      [
+       0.0,
+       0.2261,
+       "Wann"
+      ],
+      [
+       0.1867,
+       0.2925,
+       "genau"
+      ],
+      [
+       0.5324,
+       0.2527,
+       "geht's"
+      ],
+      [
+       0.8383,
+       0.3723,
+       "los"
+      ],
+      [
+       1.6344,
+       0.133,
+       "Die"
+      ],
+      [
+       1.7359,
+       0.4787,
+       "Bergbahn"
+      ],
+      [
+       2.2279,
+       0.3989,
+       "sagt"
+      ],
+      [
+       2.8263,
+       0.1064,
+       "im"
+      ],
+      [
+       2.9726,
+       0.5452,
+       "Dezember"
+      ],
+      [
+       3.9575,
+       0.2792,
+       "Schau"
+      ],
+      [
+       4.1664,
+       0.492,
+       "vorher"
+      ],
+      [
+       4.7249,
+       0.133,
+       "auf"
+      ],
+      [
+       4.8977,
+       0.1197,
+       "den"
+      ],
+      [
+       5.0573,
+       0.7713,
+       "Liftstatus"
+      ]
+     ],
+     "tekst": "Wann genau geht's los? Die Bergbahn sagt: im Dezember. Schau vorher auf den Liftstatus.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin06.wav",
+     "van": 28.608,
+     "woorden": [
+      [
+       0.0,
+       0.3906,
+       "Haube"
+      ],
+      [
+       0.3203,
+       0.1406,
+       "zu"
+      ],
+      [
+       0.5078,
+       0.2031,
+       "oder"
+      ],
+      [
+       0.789,
+       0.3594,
+       "Haube"
+      ],
+      [
+       1.2421,
+       0.4062,
+       "offen"
+      ],
+      [
+       1.964,
+       0.5312,
+       "Schreibt's"
+      ],
+      [
+       2.39,
+       0.1094,
+       "in"
+      ],
+      [
+       2.5306,
+       0.0781,
+       "die"
+      ],
+      [
+       2.6868,
+       0.75,
+       "Kommentare"
+      ],
+      [
+       3.8075,
+       0.3444,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Haube zu oder Haube offen? Schreibt's in die Kommentare. Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Nieuwe lift",
+   "tekst": "Kreischberg · Murau · Stiermarken",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 5.246
+  },
+  {
+   "soort": "bord",
+   "kop": "8er Rosenkranz",
+   "tekst": "vervangt de 2er-lift uit 1994",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.246,
+   "tot": 10.667
+  },
+  {
+   "soort": "bord",
+   "kop": "De cijfers",
+   "tekst": "1,4 km · van 1.722 m naar 2.120 m",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 10.667,
+   "tot": 17.713
+  },
+  {
+   "soort": "bord",
+   "kop": "Comfort",
+   "tekst": "77 stoelen met kap · 4.000 pers./uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 17.713,
+   "tot": 22.157
+  },
+  {
+   "soort": "bord",
+   "kop": "Start",
+   "tekst": "december 2026 · check de liftstatus",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 22.157,
+   "tot": 28.608
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "kreischberg.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 28.608,
+   "tot": 34.903
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@kreischberg",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Skinieuws uit Stiermarken: een nieuwe lift op de Kreischberg.",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 5.246
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De nieuwe 8er-stoeltjeslift Rosenkranz vervangt de 2-persoonslift uit 1994.",
+   "y": 0.975,
+   "van": 5.246,
+   "tot": 10.667
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hij is 1,4 kilometer lang en gaat tot 2.120 meter.",
+   "y": 0.975,
+   "van": 10.667,
+   "tot": 17.713
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "77 stoelen met kap, goed voor 4.000 personen per uur.",
+   "y": 0.975,
+   "van": 17.713,
+   "tot": 22.157
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wanneer precies? De bergbaan zegt: in december. Check eerst de liftstatus.",
+   "y": 0.975,
+   "van": 22.157,
+   "tot": 28.608
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kap dicht of kap open? Zet het in de reacties. Tschüss!",
+   "y": 0.975,
+   "van": 28.608,
+   "tot": 34.903
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": false,
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-2.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
