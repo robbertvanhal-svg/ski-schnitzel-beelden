@@ -36,3 +36,4 @@ Per bron: wat we eruit halen en waar het in de code zit. We gebruiken alleen ken
 - Instagram zelf, via Social Media Today (augustus 2026): de eerste paar seconden beslissen; knip alles weg wat het begin vertraagt en kijk naar het aantal mensen dat wegveegt.
 - Emplifi, 10.110 reels op Facebook: spraak in de eerste drie seconden gaf bijna 25% meer kijkers na tien seconden, een mens in beeld ongeveer 10%. Gemeten op Facebook, niet op Instagram.
   → `"titel": {"vorm": "band"}`: Onkel is er vanaf het eerste beeld en begint meteen te praten.
+- Theune, Meijs, Heylen en Ordelman, "Generating Expressive Speech for Storytelling Applications" (IEEE, 2006): gemeten bij echte vertellers. Nadruk is ongeveer 40 Hz hoger en 2 dB harder, vertellen gaat langzamer dan nieuws lezen, en voor een verrassing valt ruim een seconde stilte. Klinkers te veel rekken vonden luisteraars overdreven. Gebruikt in `voordracht.py`, voorzichtiger dan in het onderzoek.

@@ -1,0 +1,181 @@
+"""De vaste stem van Onkel Wiener, gemaakt met Qwen3-TTS op de eigen pc. Zie stem.py (ONKEL_STEM=vrolijk) en STEM.md."""
+import array
+import atexit
+import hashlib
+import json
+import os
+import queue
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import wave
+
+import numpy as np
+
+import voordracht
+from . import woordtijden
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+HZ = 44100
+PAST = 3.1                                              # hoger = de woorden kloppen niet met de tekst (goede zinnen 2,6; verkeerde tekst 3,5)
+TOON = 208.                                             # middentoon van het voorbeeld in Hz
+BEURTEN = 3                                             # zo vaak mag hij een zin overdoen
+VERSIE = 'vrolijk-1'                                   # verandert als het voorbeeld of de bewerking verandert
+_loopt = None
+
+
+class Spreker:
+    def __init__(self):
+        py = os.environ.get('ONKEL_QWEN_PYTHON')
+        if not py:
+            raise RuntimeError('zet ONKEL_QWEN_PYTHON op de python.exe van de stemmaker')
+        thuis = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(py)))), 'hf')
+        self.p = subprocess.Popen([py, os.path.join(HIER, 'spreker.py')], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                  env={'HF_HOME': thuis, **os.environ, 'PYTHONIOENCODING': 'utf-8'})
+        self.q = queue.Queue()
+        threading.Thread(target=self._lees, daemon=True).start()
+        atexit.register(self.stop)
+        self._antwoord(float(os.environ.get('ONKEL_QWEN_START', '180')))
+
+    def _lees(self):
+        for r in self.p.stdout:
+            self.q.put(r)
+        self.q.put(None)
+
+    def _antwoord(self, wacht):
+        try:
+            r = self.q.get(timeout=wacht)
+        except queue.Empty:
+            r = None
+        if r is None:
+            self.stop()
+            raise RuntimeError('de stemmaker geeft geen antwoord')
+        return json.loads(r.decode('utf-8'))
+
+    def maak(self, tekst, wav, zaad):
+        self.p.stdin.write((json.dumps({'tekst': tekst, 'wav': os.path.abspath(wav), 'zaad': zaad}) + '\n').encode('utf-8'))
+        self.p.stdin.flush()
+        a = self._antwoord(40 + 6 * len(tekst.split()))
+        if not a.get('goed'):
+            raise RuntimeError(a.get('fout'))
+
+    def stop(self):
+        global _loopt
+        if self.p.poll() is None:
+            self.p.kill()
+        _loopt = None
+
+
+def _spreker():
+    global _loopt
+    _loopt = _loopt or Spreker()
+    return _loopt
+
+
+def _lees_wav(f):
+    ruw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(HZ), '-f', 's16le', '-'], capture_output=True, check=True).stdout
+    return array.array('h', ruw)
+
+
+def _knip(a):
+    """Zonder stilte voor en na; geeft ook hoeveel seconden er voor weg zijn."""
+    luid = [i for i in range(0, len(a), 32) if abs(a[i]) > 184]
+    if not luid:
+        raise RuntimeError('geen geluid')
+    i0, i1 = max(0, luid[0] - 220), min(len(a), luid[-1] + 1800)
+    return a[i0:i1], i0 / HZ
+
+
+def gewone_tekst(tekst):
+    """Zonder de tekens die alleen voor de computerstem van edge-tts waren."""
+    return re.sub(r'\s+', ' ', re.sub(r'[{}*()„“"”]', '', tekst)).strip()
+
+
+def bewaard(tekst):
+    """Waar deze zin bewaard wordt als ONKEL_STEM_MAP een map is, anders None."""
+    map_ = os.environ.get('ONKEL_STEM_MAP')
+    if not map_:
+        return None
+    os.makedirs(map_, exist_ok=True)
+    return os.path.join(map_, hashlib.sha256(f'{VERSIE}|{tekst}'.encode('utf-8')).hexdigest()[:20])
+
+
+def rust_voor(a, W, woord, minstens=.2):
+    """Zorgt voor een rust voor `woord`, zodat het beeld daar kan wisselen. Alleen waar hij al even stil is, anders hoor je een knip."""
+    zoek = woord.lower().split()                        # een of meer woorden achter elkaar
+    i = next((i for i in range(1, len(W)) if len(W) >= i + len(zoek) and all(W[i + k][2].lower().startswith(z) for k, z in enumerate(zoek))), None)
+    if i is None:
+        return a, W, f'{woord}: niet gevonden'
+    p, q = int((W[i - 1][0] + .5 * W[i - 1][1]) * HZ), int((W[i][0] + .05) * HZ)
+    stap, best, x = HZ // 200, (0, 0), 0
+    stil = [max(map(abs, a[y:y + stap]), default=0) < 260 for y in range(p, q, stap)]
+    while x < len(stil):
+        y = x
+        while y < len(stil) and stil[y] == stil[x]:
+            y += 1
+        if stil[x] and y - x > best[1] - best[0]:
+            best = (x, y)
+        x = y
+    lang = (best[1] - best[0]) * stap / HZ
+    if lang < .02:
+        return a, W, f'{woord}: hij praat hier door, geen rust gemaakt'
+    if lang >= minstens:
+        return a, W, f'{woord}: rust van {lang:.2f} s was er al'
+    n, m = int((minstens - lang) * HZ), p + (best[0] + best[1]) // 2 * stap
+    return a[:m] + array.array('h', [0] * n) + a[m:], [[t + (n / HZ if j >= i else 0), d, w] for j, (t, d, w) in enumerate(W)], f'{woord}: rust van {lang:.2f} naar {minstens:.2f} s'
+
+
+def spreek(jonas, tekst, wav, kortere_rust, even_luid):
+    """jonas(tekst, basis) geeft (geluid, woordtijden) van edge-tts: daarmee vinden we de woordtijden, en merken we het als er een woord mist."""
+    tekst = gewone_tekst(tekst)
+    klaar = bewaard(tekst)
+    if klaar and os.path.exists(klaar + '.json'):       # al vooraf ingesproken, zie vooraf.py
+        shutil.copyfile(klaar + '.wav', wav)
+        with open(klaar + '.json', encoding='utf-8') as f:
+            return json.load(f)
+    A, W = jonas(tekst, wav[:-4] + '-tijden')
+    A = np.array(A) / 32768
+    beste = None
+    for beurt in range(BEURTEN):
+        ruw = f'{wav[:-4]}-ruw.wav'
+        _spreker().maak(tekst, ruw, 1 + beurt)
+        try:
+            a, _ = _knip(_lees_wav(ruw))
+        except RuntimeError as e:
+            print('opnieuw:', e, flush=True)
+            continue
+        finally:
+            if os.path.exists(ruw):
+                os.remove(ruw)
+        U, past = woordtijden.zet_over(A, HZ, W, np.array(a) / 32768, HZ)
+        q = voordracht.toonhoogte(np.array(a) / 32768, HZ)
+        toon = 12 * float(np.log2(np.median(q[q > 0]) / TOON)) if (q > 0).any() else 99.
+        duur = len(a) / len(A)
+        kort = min(d for _, d, _ in U)
+        fout = max(0, past - PAST) * 5 + max(0, abs(toon) - 3) + max(0, .6 - duur) * 10 + max(0, duur - 1.7) * 10
+        print(f'vrolijk: beurt {beurt + 1}, past {past:.2f}, toon {toon:+.1f}, duur {duur:.2f} keer, kortste woord {kort:.2f} s', flush=True)
+        if beste is None or fout < beste[0]:
+            beste = (fout, a, U, past)
+        if fout == 0:
+            break
+    if beste is None or beste[3] > PAST + .25:
+        raise RuntimeError('de zin klopt niet met de tekst: ' + tekst)
+    _, a, W, _ = beste
+    a, W = kortere_rust(a, W, .9, .7, (0, 0, 0))        # alleen heel lange stiltes worden korter
+    k = 10 ** (even_luid(a) / 20)
+    k = min(k, 31800 / max(1, max(map(abs, a))))
+    a = array.array('h', (int(x * k) for x in a)) + array.array('h', [0] * int(.12 * HZ))
+    with wave.open(wav, 'wb') as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(HZ)
+        w.writeframes(a.tobytes())
+    W = [[round(t, 4), round(d, 4), w] for t, d, w in W]
+    if klaar:
+        shutil.copyfile(wav, klaar + '.wav')
+        with open(klaar + '.deel', 'w', encoding='utf-8') as f:
+            json.dump(W, f, ensure_ascii=False)
+        os.replace(klaar + '.deel', klaar + '.json')
+    return W

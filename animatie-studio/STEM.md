@@ -3,6 +3,16 @@
 Zijn stem blijft `de-AT-JonasNeural`. Gekozen is licht Steirisch: `sterkte=1`. `stem.py` maakt de Duitse zin Steirisch en geeft elk stuk zin zijn eigen gevoel.
 De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oostenrijks-Duits; `stem.py` doet de klank.
 
+## De vaste stem sinds 24 december: vrolijk
+
+Gemaakt met Qwen3-TTS (Apache 2.0) op de eigen pc, uit een beschrijving; er wordt niemand nagedaan. Het voorbeeld staat in `nieuwe_stem/vrolijk.wav`, dus elke film klinkt als dezelfde man.
+- Aan: `ONKEL_STEM=vrolijk` en `ONKEL_QWEN_PYTHON=<python van de stemmaker>`. Zonder `ONKEL_STEM` blijft alles zoals het was.
+- Vooraf inspreken: zet `ONKEL_STEM_MAP` op een map en draai `nieuwe_stem/vooraf.py`. Dan laadt de stemmaker maar een keer en kost de stem tijdens het maken van de film geen tijd.
+- De woordtijden komen van edge-tts: dezelfde zin wordt daar ook ingesproken en elastisch naast de nieuwe stem gelegd (`woordtijden.py`). Past dat slecht, dan is er een woord mis en spreekt hij de zin opnieuw in.
+- Nooit twee stemmen in een film: mislukt een zin, dan gebruikt de hele film de oude stem.
+- Hij spreekt gewoon Duits met woorden als "bisserl", net als in de gekozen opname. `ONKEL_STERKTE=1` zet de lichte steirische spelling aan; eerst laten horen.
+- Geen bewerking eroverheen: geen galm, geen andere toonhoogte. Schrijf getallen in woorden.
+
 ## Klank (Obersteiermark en Ennstal)
 - a klinkt vaak als o: Wossa, Tog, kolt. ei wordt oa: kloan, dahoam, zwoa. ie wordt ia: liab. u wordt ua: guat, Ruah.
 - Een l blijft een l (kolt, Wold); de Weense vorm koit past niet bij hem.

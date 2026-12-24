@@ -63,7 +63,7 @@ def maak_echt(monsters, hz, rusten=(), staart=.12, zaad=0, vol=0.):
     luid = np.sqrt((x[e > .1 * e.max()] ** 2).mean())
     piek = np.abs(x).max()
     rng = np.random.default_rng(1000 + zaad)
-    k = 1.2 + 1.6 * vol
+    k = -.6 + 2.6 * vol
     y = _kleur(x, hz, [(40, -10), (75, 0), (120, k), (280, k), (450, .6), (900, 0), (2600, .8 * vol), (3400, -1.2), (4600, 0), (7000, 1.5), (11000, 2), (13000, -6)])
     y = np.tanh(1.3 * y / piek) / np.tanh(1.3) * piek                                          # pieken ronder
     for a, b in rusten:

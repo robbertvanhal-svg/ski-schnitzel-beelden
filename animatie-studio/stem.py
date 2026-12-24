@@ -97,8 +97,10 @@ GEVOEL = {
 }
 # de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
 # en zijn vaste middentoon in Hz: daar komt elk stukje bij terug, zodat hij de hele film dezelfde man blijft
-BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-14, .96, -6, 139), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
-KLEUR = .05                                            # zoveel halve tonen per Hz uit GEVOEL: hooguit ruim een halve toon omhoog of omlaag per gevoel
+BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-10, .98, -6, 144), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
+# halve tonen die een heel stuk hoger of lager ligt dan zijn vaste middentoon: een enthousiaste verteller tilt hele zinnen op en laat een geheimpje zakken
+GOLF = float(os.environ.get('ONKEL_GOLF', '0'))         # 1 = hele zinnen optillen en laten zakken (opname 17), 0 = zoals de gekozen stem (opname 15)
+HOOGTE = {'blij': 1.8, 'trots': 1.6, 'citaat': 1.4, 'groet': .8, 'vraag': .9, 'afscheid': .7, 'feit': 0., 'pasop': -.4, 'gezellig': -1.2, 'spanning': -1.3, 'terzijde': -1.9}
 VUUR = float(os.environ.get('ONKEL_VUUR', '1'))         # 0 = rustige verteller, 1 = enthousiast
 HARDER = {'groet': 1.5, 'blij': 2., 'trots': 1.2, 'citaat': 1.5, 'afscheid': 1.5, 'vraag': .5}      # dB harder als hij enthousiast is
 LUID = -20.                                            # dB: zo luid spreekt hij elk stukje in
@@ -199,7 +201,7 @@ def rust_na(s, g, volgend):
         return .8 - .2 * VUUR
     if s.rstrip().endswith(':'):
         return .16
-    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - .28 * VUUR)
+    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - (.28 if not GOLF else .2 if g in ('spanning', 'pasop') else .45) * VUUR)
 
 
 def voeg_samen(S, G):
@@ -236,13 +238,33 @@ def kortere_rust(a, W, meer_dan=.38, wordt=.30, komma=(.12, .26, .10)):
     return uit, [[t - sum(d for van, d in weg if t > van), d_, w] for t, d_, w in W]
 
 
-def _even_luid(a):
-    """Hoeveel dB dit stukje harder of zachter moet om even luid te zijn als de rest (hooguit 4 dB)."""
+def _luid_verschil(a):
+    """Hoeveel dB dit stukje harder of zachter moet om even luid te zijn als de rest."""
     e = sorted(sum(x * x for x in a[i:i + 882]) / 882 for i in range(0, len(a) - 882, 882))
     hard = [x for x in e if x > .02 * e[int(.95 * (len(e) - 1))]] if e else []
     if not hard or sum(hard) <= 0:
         return 0.
-    return max(-4., min(4., LUID - 10 * math.log10(sum(hard) / len(hard) / 32768 ** 2)))
+    return LUID - 10 * math.log10(sum(hard) / len(hard) / 32768 ** 2)
+
+
+def _even_luid(a):
+    return max(-4., min(4., _luid_verschil(a)))                          # hooguit 4 dB
+
+
+def _hoogtes(S, G):
+    """Hoeveel halve tonen elk stuk hoger of lager ligt. Korte uitroepen gaan mee met hun buren, en de stap naar het volgende stuk blijft klein,
+    anders lijkt het of er iemand anders praat."""
+    if not GOLF:
+        return [GEVOEL[g][1] * .05 for g in G]
+    H = [HOOGTE.get(g, 0.) * VUUR for g in G]
+    H = [h + ((len(s) % 5) - 2) * .4 * VUUR if g == 'feit' else h for h, s, g in zip(H, S, G)]  # gewone zinnen liggen ook niet allemaal even hoog
+    for i, s in enumerate(S):
+        buren = [H[k] for k in (i - 1, i + 1) if 0 <= k < len(S) and len(S[k].split()) > 3]
+        if len(s.split()) <= 3 and buren:
+            H[i] = .3 * H[i] + .7 * sum(buren) / len(buren)
+    for i in range(1, len(H)):
+        H[i] = max(H[i - 1] - 2.6, min(H[i - 1] + 2.6, H[i]))
+    return H
 
 
 def _in_een_adem(tts_python, delen, basis):
@@ -292,6 +314,9 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
     Een woord tussen *sterretjes* krijgt nadruk: hoger, iets langer en iets harder.
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
+    if os.environ.get('ONKEL_STEM', '') == 'vrolijk':                    # de vaste stem sinds 24 december: gewoon Duits, precies zoals in de gekozen opname
+        import nieuwe_stem
+        return nieuwe_stem.spreek(lambda t, basis: _inspreken(tts_python, t, basis, 'feit', kort=False), steirisch(tekst, int(os.environ.get('ONKEL_STERKTE', '0')), vast), wav, kortere_rust, _luid_verschil)
     S = stukken(tekst)
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
@@ -302,6 +327,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     delen = _in_een_adem(tts_python, [x.replace('*', '') for x in sterren], basis) if voordracht and len(S) > 1 else None
     if voordracht and len(S) > 1:
         print('zin in één keer ingesproken' if delen else 'zin in losse stukken ingesproken', flush=True)
+    hoogte = _hoogtes(S, G)
     for i, (s, g, ster) in enumerate(zip(S, G, sterren)):
         rekken = 1.
         if delen:
@@ -319,7 +345,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
                     print('tweede opname lukte niet:', e)
         if voordracht:
             laatst = '…' if s.rstrip().endswith('...') else s.rstrip().rstrip('“"*)')[-1:]
-            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W), GROOT, ANKER, GEVOEL[g][1] * KLEUR, rekken, VUUR)
+            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W), GROOT, ANKER, hoogte[i], rekken, VUUR)
             a = array.array('h', b.tobytes())
         k = 10 ** ((_even_luid(a) - ZACHTER.get(g, 0) + HARDER.get(g, 0) * VUUR) / 20)
         k = min(k, 31800 / max(1, max(map(abs, a))))                     # nooit kraken
@@ -332,7 +358,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
             rusten.append((t0 + len(a) / HZ, len(geluid) / HZ))
     if klank:
         try:
-            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=min(1., (1 - GROOT) / .07)).tobytes())
+            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=max(0., min(1., (.965 - GROOT) / .035))).tobytes())
         except Exception as e:                                           # dan maar zonder kamer en adem
             print('klank lukte niet:', e)
     with wave.open(wav, 'wb') as w:
