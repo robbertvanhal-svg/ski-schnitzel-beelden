@@ -152,3 +152,35 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 10. 16:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-09-do-24dec-nachtskien.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1600-reel-reel-09-do-24dec-nachtskien/01-reel-09-do-24dec-nachtskien.mp4)
+- Tags: @soelden.official @galtuer_com @saalbach_com @planai_schladming @badkleinkirchheimerbergbahnen @nassfeld_presseggersee @schmitten.at
+- Let op: Onkel Wiener-film. Vandaag om 16:00 omdat 12:00 bezet is door de Brandalm-film.
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: nachtskiën in Tirol, Salzburgerland, Stiermarken en Karinthië 🌙 Na de laatste lift nog niet uitgeskied? Op deze zeven pistes gaat deze winter het licht aan. Bewaar het lijstje voor je skivakantie:
+
+🌙 Sölden, Tirol (@soelden.official): elke woensdag van 23 dec t/m 17 maart, de Gaislachkoglbahn rijdt van 17.30 tot 21 uur
+🌙 Galtür, Paznaun, Tirol (@galtuer_com): elke woensdag van 18.30 tot 21.30 uur, 2,2 kilometer in het Silvapark
+🌙 Saalbach Hinterglemm, Salzburgerland (@saalbach_com): maandag, woensdag en vrijdag van 16.30 tot 21.30 uur, een verlichte piste van 1.051 meter bij de Unterschwarzachbahn in Hinterglemm, inbegrepen in de geldige skipas
+🌙 Schladming, Stiermarken (@planai_schladming): de Hochwurzen, piste 33, ongeveer 3 kilometer. Start morgen, 25 dec; t/m 9 jan van maandag t/m zaterdag, de gondel rijdt van 19 tot 21.30 uur. Je hebt een apart avondticket nodig
+🌙 Bad Kleinkirchheim, Karinthië (@badkleinkirchheimerbergbahnen): elke donderdag van 31 dec t/m 4 maart, van 19 tot 21 uur bij de Sonnleitenlift, gratis
+🌙 Nassfeld, Karinthië (@nassfeld_presseggersee): elke zaterdag van 2 jan t/m 6 maart, van 18.30 tot 21 uur, 2,2 kilometer verlichte dalafdaling in Tröpolach
+🌙 Zell am See, Salzburgerland (@schmitten.at): dinsdag en donderdag van 5 jan t/m 25 feb (niet op 9 feb), van 17 tot 20.30 uur, piste 6 bij de Ebenbergbahn, inbegrepen in de dagskipas
+
+Dagen en tijden kunnen door weer en sneeuw wijzigen, dus check de site van het gebied voor je gaat.
+
+Jij: nachtskiën onder de lampen 🅰 of om die tijd al aan de après-ski 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+nachtskiën Oostenrijk · verlichte piste · avondskiën · Schladming · Sölden · skivakantie Oostenrijk
+
+Bron: de officiële sites soelden.com, galtuer.com, saalbach.com, planai.at, badkleinkirchheim.com, nassfeld.at en schmitten.at, gelezen op 24 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skien #nachtskien
+```
+

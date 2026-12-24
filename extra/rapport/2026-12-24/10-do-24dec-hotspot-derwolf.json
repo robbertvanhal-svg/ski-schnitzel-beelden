@@ -1,0 +1,580 @@
+{
+ "formaat": "reel",
+ "duur": 32.42,
+ "achtergrond": {
+  "naam": "skihut_deur_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    32.42,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.5189,
+       "Servus"
+      ],
+      [
+       0.7384,
+       0.1374,
+       "Der"
+      ],
+      [
+       0.8848,
+       0.6731,
+       "kulinarische"
+      ],
+      [
+       1.6128,
+       0.5495,
+       "Hotspot"
+      ],
+      [
+       2.3821,
+       0.1374,
+       "Der"
+      ],
+      [
+       2.5469,
+       0.3159,
+       "Wolf"
+      ],
+      [
+       2.8766,
+       0.1236,
+       "in"
+      ],
+      [
+       3.0551,
+       0.2335,
+       "Lech"
+      ],
+      [
+       3.3024,
+       0.1374,
+       "am"
+      ],
+      [
+       3.4947,
+       0.4945,
+       "Arlberg"
+      ]
+     ],
+     "tekst": "Servus! Der kulinarische Hotspot: Der Wolf in Lech am Arlberg.",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin02.wav",
+     "van": 5.632,
+     "woorden": [
+      [
+       0.0,
+       0.1856,
+       "Wie"
+      ],
+      [
+       0.1562,
+       0.2722,
+       "kommst"
+      ],
+      [
+       0.4284,
+       0.1114,
+       "du"
+      ],
+      [
+       0.5769,
+       0.2723,
+       "hin"
+      ],
+      [
+       1.3051,
+       0.2471,
+       "Über"
+      ],
+      [
+       1.4781,
+       0.1308,
+       "die"
+      ],
+      [
+       1.638,
+       0.9738,
+       "Bergstationen"
+      ],
+      [
+       2.6845,
+       0.7703,
+       "Petersboden"
+      ],
+      [
+       3.5275,
+       0.189,
+       "und"
+      ],
+      [
+       3.7456,
+       0.6686,
+       "Weibermahd"
+      ],
+      [
+       4.9307,
+       0.2228,
+       "oder"
+      ],
+      [
+       5.0948,
+       0.3094,
+       "gleich"
+      ],
+      [
+       5.4166,
+       0.1237,
+       "auf"
+      ],
+      [
+       5.5775,
+       0.4455,
+       "Skiern"
+      ]
+     ],
+     "tekst": "Wie kommst du hin? Über die Bergstationen Petersboden und Weibermahd... oder gleich auf Skiern.",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin03.wav",
+     "van": 12.257,
+     "woorden": [
+      [
+       0.0,
+       0.1805,
+       "Auf"
+      ],
+      [
+       0.11,
+       0.0833,
+       "der"
+      ],
+      [
+       0.2628,
+       0.3333,
+       "Karte"
+      ],
+      [
+       0.6378,
+       0.2778,
+       "steht"
+      ],
+      [
+       0.985,
+       0.2778,
+       "alles"
+      ],
+      [
+       1.3044,
+       0.1528,
+       "von"
+      ],
+      [
+       1.485,
+       0.3333,
+       "Riebel"
+      ],
+      [
+       1.8322,
+       0.1667,
+       "bis"
+      ],
+      [
+       2.0683,
+       0.3889,
+       "Curry"
+      ],
+      [
+       2.781,
+       0.3935,
+       "Herrlich"
+      ]
+     ],
+     "tekst": "Auf der Karte steht alles von Riebel bis Curry. Herrlich!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin04.wav",
+     "van": 15.934,
+     "woorden": [
+      [
+       0.0,
+       0.3157,
+       "Fast"
+      ],
+      [
+       0.2395,
+       0.2778,
+       "alles"
+      ],
+      [
+       0.5172,
+       0.1389,
+       "is"
+      ],
+      [
+       0.6814,
+       0.2525,
+       "frisch"
+      ],
+      [
+       0.9592,
+       0.4419,
+       "gekocht"
+      ],
+      [
+       1.439,
+       0.1641,
+       "und"
+      ],
+      [
+       1.6031,
+       0.3157,
+       "selbst"
+      ],
+      [
+       1.9692,
+       0.3788,
+       "gemacht"
+      ],
+      [
+       2.5248,
+       0.2273,
+       "auch"
+      ],
+      [
+       2.7647,
+       0.6818,
+       "vegetarisch"
+      ],
+      [
+       3.4844,
+       0.1641,
+       "und"
+      ],
+      [
+       3.6485,
+       0.4672,
+       "vegan"
+      ]
+     ],
+     "tekst": "Fast alles ist frisch gekocht und selbst gemacht, auch vegetarisch und vegan.",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin05.wav",
+     "van": 20.667,
+     "woorden": [
+      [
+       0.0,
+       0.1685,
+       "Im"
+      ],
+      [
+       0.0717,
+       0.309,
+       "Winter"
+      ],
+      [
+       0.4088,
+       0.1405,
+       "is"
+      ],
+      [
+       0.5633,
+       0.4495,
+       "täglich"
+      ],
+      [
+       1.0268,
+       0.1264,
+       "von"
+      ],
+      [
+       1.1953,
+       0.2809,
+       "neun"
+      ],
+      [
+       1.5043,
+       0.1405,
+       "bis"
+      ],
+      [
+       1.6447,
+       0.5337,
+       "siebzehn"
+      ],
+      [
+       2.2346,
+       0.1545,
+       "Uhr"
+      ],
+      [
+       2.5015,
+       0.3652,
+       "offen"
+      ],
+      [
+       3.1928,
+       0.6311,
+       "Reservieren"
+      ],
+      [
+       3.9983,
+       0.182,
+       "Geht"
+      ],
+      [
+       4.1249,
+       0.2427,
+       "net"
+      ]
+     ],
+     "tekst": "Im Winter ist täglich von neun bis siebzehn Uhr offen. Reservieren? Geht nicht.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin06.wav",
+     "van": 25.653,
+     "woorden": [
+      [
+       0.0,
+       0.4844,
+       "Riebel"
+      ],
+      [
+       0.4118,
+       0.2188,
+       "oder"
+      ],
+      [
+       0.7087,
+       0.4688,
+       "Curry"
+      ],
+      [
+       1.5177,
+       0.5312,
+       "Schreibt's"
+      ],
+      [
+       1.9437,
+       0.1094,
+       "in"
+      ],
+      [
+       2.0843,
+       0.0781,
+       "die"
+      ],
+      [
+       2.2406,
+       0.75,
+       "Kommentare"
+      ],
+      [
+       3.3613,
+       0.3827,
+       "Pfiat"
+      ],
+      [
+       3.7113,
+       0.2296,
+       "enk"
+      ],
+      [
+       3.9536,
+       0.1786,
+       "und"
+      ],
+      [
+       4.1577,
+       0.3571,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Riebel oder Curry? Schreibt's in die Kommentare. Pfiat enk und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Culinaire hotspot",
+   "tekst": "Der Wolf · Lech am Arlberg · Vorarlberg",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 5.632
+  },
+  {
+   "soort": "bord",
+   "kop": "Zo kom je er",
+   "tekst": "bergstations Petersboden en Weibermahd",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.632,
+   "tot": 12.257
+  },
+  {
+   "soort": "bord",
+   "kop": "Keuken",
+   "tekst": "van Riebel tot curry",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.257,
+   "tot": 15.934
+  },
+  {
+   "soort": "bord",
+   "kop": "Vers",
+   "tekst": "bijna alles zelfgemaakt · ook vegetarisch en vegan",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.934,
+   "tot": 20.667
+  },
+  {
+   "soort": "bord",
+   "kop": "Open",
+   "tekst": "dagelijks 9–17 uur · niet reserveren",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.667,
+   "tot": 25.653
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "derwolf.ski",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.653,
+   "tot": 32.425
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@derwolf.ski",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! De culinaire hotspot: Der Wolf in Lech am Arlberg.",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 5.632
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hoe kom je er? Via de bergstations Petersboden en Weibermahd, of op ski's.",
+   "y": 0.975,
+   "van": 5.632,
+   "tot": 12.257
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de kaart: van Riebel tot curry. Heerlijk!",
+   "y": 0.975,
+   "van": 12.257,
+   "tot": 15.934
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Bijna alles is vers gekookt en zelfgemaakt, ook vegetarisch en vegan.",
+   "y": 0.975,
+   "van": 15.934,
+   "tot": 20.667
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de winter elke dag open van 9 tot 17 uur. Reserveren kan niet.",
+   "y": 0.975,
+   "van": 20.667,
+   "tot": 25.653
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Riebel of curry? Zet het in de reacties. Tot ziens en Tschüss!",
+   "y": 0.975,
+   "van": 25.653,
+   "tot": 32.425
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": false,
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-3.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

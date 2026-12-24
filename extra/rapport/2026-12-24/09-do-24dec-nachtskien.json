@@ -1,0 +1,642 @@
+{
+ "formaat": "reel",
+ "duur": 38.78,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    38.78,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.5189,
+       "Servus"
+      ],
+      [
+       0.7384,
+       0.684,
+       "Skinachrichten"
+      ],
+      [
+       1.3551,
+       0.1533,
+       "aus"
+      ],
+      [
+       1.5438,
+       0.6014,
+       "Österreich"
+      ],
+      [
+       2.3221,
+       0.6132,
+       "Nachtskifahren"
+      ],
+      [
+       2.9707,
+       0.2005,
+       "unter"
+      ],
+      [
+       3.2065,
+       0.5307,
+       "Flutlicht"
+      ]
+     ],
+     "tekst": "Servus! Skinachrichten aus Österreich: Nachtskifahren unter Flutlicht.",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin02.wav",
+     "van": 5.338,
+     "woorden": [
+      [
+       0.0,
+       0.4005,
+       "Mittwoch"
+      ],
+      [
+       0.326,
+       0.1335,
+       "is"
+      ],
+      [
+       0.4838,
+       0.7646,
+       "Nachtski-Tag"
+      ],
+      [
+       1.5434,
+       0.1599,
+       "in"
+      ],
+      [
+       1.6184,
+       0.3779,
+       "Sölden"
+      ],
+      [
+       2.0254,
+       0.1744,
+       "und"
+      ],
+      [
+       2.2144,
+       0.0872,
+       "in"
+      ],
+      [
+       2.3888,
+       0.5378,
+       "Galtür"
+      ]
+     ],
+     "tekst": "Mittwoch ist Nachtski-Tag... in Sölden und in Galtür.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin03.wav",
+     "van": 8.917,
+     "woorden": [
+      [
+       0.0,
+       0.1641,
+       "In"
+      ],
+      [
+       0.0687,
+       0.5177,
+       "Hinterglemm"
+      ],
+      [
+       0.6116,
+       0.2525,
+       "brennt"
+      ],
+      [
+       0.8767,
+       0.1389,
+       "des"
+      ],
+      [
+       1.0535,
+       0.1894,
+       "Licht"
+      ],
+      [
+       1.2555,
+       0.0884,
+       "am"
+      ],
+      [
+       1.3565,
+       0.5177,
+       "Montag"
+      ],
+      [
+       2.0131,
+       0.4419,
+       "Mittwoch"
+      ],
+      [
+       2.5055,
+       0.1641,
+       "und"
+      ],
+      [
+       2.6823,
+       0.5303,
+       "Freitag"
+      ],
+      [
+       3.5793,
+       0.1515,
+       "Des"
+      ],
+      [
+       3.661,
+       0.1136,
+       "is"
+      ],
+      [
+       3.7999,
+       0.303,
+       "wos"
+      ]
+     ],
+     "tekst": "In Hinterglemm brennt das Licht am Montag, Mittwoch und Freitag. Des is wos!",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin04.wav",
+     "van": 13.65,
+     "woorden": [
+      [
+       0.0,
+       0.1786,
+       "Und"
+      ],
+      [
+       0.0889,
+       0.6181,
+       "Schladming"
+      ],
+      [
+       1.2065,
+       0.211,
+       "Ab"
+      ],
+      [
+       1.3099,
+       0.5032,
+       "morgen"
+      ],
+      [
+       1.9755,
+       0.276,
+       "dem"
+      ],
+      [
+       2.2677,
+       1.3149,
+       "fünfundzwanzigsten"
+      ],
+      [
+       3.6475,
+       0.6656,
+       "Dezember"
+      ],
+      [
+       4.6216,
+       0.3896,
+       "fährst"
+      ],
+      [
+       5.0274,
+       0.1786,
+       "du"
+      ],
+      [
+       5.2709,
+       0.487,
+       "abends"
+      ],
+      [
+       5.7742,
+       0.211,
+       "auf"
+      ],
+      [
+       6.0501,
+       0.0649,
+       "der"
+      ],
+      [
+       6.18,
+       0.7955,
+       "Hochwurzen"
+      ]
+     ],
+     "tekst": "Und Schladming? Ab morgen, dem fünfundzwanzigsten Dezember, fährst du abends auf der Hochwurzen.",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin05.wav",
+     "van": 21.279,
+     "woorden": [
+      [
+       0.0,
+       0.1158,
+       "In"
+      ],
+      [
+       0.0638,
+       0.2083,
+       "Bad"
+      ],
+      [
+       0.33,
+       0.6597,
+       "Kleinkirchheim"
+      ],
+      [
+       1.0476,
+       0.2199,
+       "geht's"
+      ],
+      [
+       1.2675,
+       0.1042,
+       "am"
+      ],
+      [
+       1.418,
+       0.4514,
+       "Donnerstag"
+      ],
+      [
+       1.8809,
+       0.3357,
+       "los"
+      ],
+      [
+       2.3671,
+       0.1273,
+       "ab"
+      ],
+      [
+       2.5059,
+       0.5324,
+       "Silvester"
+      ],
+      [
+       3.3557,
+       0.1505,
+       "und"
+      ],
+      [
+       3.4232,
+       0.0926,
+       "es"
+      ],
+      [
+       3.5736,
+       0.3241,
+       "kostet"
+      ],
+      [
+       3.9093,
+       0.3009,
+       "nix"
+      ]
+     ],
+     "tekst": "In Bad Kleinkirchheim geht's am Donnerstag los, ab Silvester... und es kostet nichts.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin06.wav",
+     "van": 26.093,
+     "woorden": [
+      [
+       0.0,
+       0.2059,
+       "Und"
+      ],
+      [
+       0.108,
+       0.147,
+       "im"
+      ],
+      [
+       0.2698,
+       0.4118,
+       "Jänner"
+      ],
+      [
+       0.9934,
+       0.182,
+       "Da"
+      ],
+      [
+       1.1559,
+       0.2306,
+       "kommt"
+      ],
+      [
+       1.3986,
+       0.4733,
+       "Nassfeld"
+      ],
+      [
+       1.9083,
+       0.1335,
+       "am"
+      ],
+      [
+       2.054,
+       0.449,
+       "Samstag"
+      ],
+      [
+       2.5394,
+       0.3277,
+       "dazu"
+      ],
+      [
+       3.2037,
+       0.2306,
+       "Zell"
+      ],
+      [
+       3.3742,
+       0.1214,
+       "am"
+      ],
+      [
+       3.5076,
+       0.1699,
+       "See"
+      ],
+      [
+       3.714,
+       0.1214,
+       "am"
+      ],
+      [
+       3.8839,
+       0.4976,
+       "Dienstag"
+      ],
+      [
+       4.4057,
+       0.1578,
+       "und"
+      ],
+      [
+       4.5635,
+       0.5583,
+       "Donnerstag"
+      ]
+     ],
+     "tekst": "Und im Jänner? Da kommt Nassfeld am Samstag dazu. Zell am See am Dienstag und Donnerstag.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin07.wav",
+     "van": 31.816,
+     "woorden": [
+      [
+       0.0,
+       0.8438,
+       "Nachtskifahren"
+      ],
+      [
+       0.7766,
+       0.1875,
+       "oder"
+      ],
+      [
+       1.0266,
+       0.4375,
+       "liaba"
+      ],
+      [
+       1.5735,
+       0.6719,
+       "Après-Ski"
+      ],
+      [
+       2.6352,
+       0.5312,
+       "Schreibt's"
+      ],
+      [
+       3.0612,
+       0.1094,
+       "in"
+      ],
+      [
+       3.2018,
+       0.0781,
+       "die"
+      ],
+      [
+       3.358,
+       0.75,
+       "Kommentare"
+      ],
+      [
+       4.4787,
+       0.3444,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Nachtskifahren oder lieber Après-Ski? Schreibt's in die Kommentare. Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skinieuws",
+   "tekst": "Nachtskiën · 7 pistes met licht",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 5.338
+  },
+  {
+   "soort": "bord",
+   "kop": "Woensdag",
+   "tekst": "Sölden @soelden.official · Galtür @galtuer_com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.338,
+   "tot": 8.917
+  },
+  {
+   "soort": "bord",
+   "kop": "Ma · wo · vr",
+   "tekst": "Hinterglemm · 16.30–21.30 uur · @saalbach_com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 8.917,
+   "tot": 13.65
+  },
+  {
+   "soort": "bord",
+   "kop": "Vanaf 25 dec",
+   "tekst": "Schladming · Hochwurzen · piste 33 · @planai_schladming",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.65,
+   "tot": 21.279
+  },
+  {
+   "soort": "bord",
+   "kop": "Vanaf 31 dec",
+   "tekst": "Bad Kleinkirchheim · donderdag · gratis",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 21.279,
+   "tot": 26.093
+  },
+  {
+   "soort": "bord",
+   "kop": "Vanaf januari",
+   "tekst": "Nassfeld za · Zell am See di + do",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 26.093,
+   "tot": 31.816
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "sites van de 7 gebieden · zie caption",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 31.816,
+   "tot": 38.782
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Skinieuws uit Oostenrijk: nachtskiën onder de lampen.",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 5.338
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Woensdag is nachtskidag: in Sölden en in Galtür.",
+   "y": 0.975,
+   "van": 5.338,
+   "tot": 8.917
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In Hinterglemm brandt het licht op maandag, woensdag en vrijdag.",
+   "y": 0.975,
+   "van": 8.917,
+   "tot": 13.65
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En Schladming? Vanaf morgen, 25 december, ski je 's avonds op de Hochwurzen.",
+   "y": 0.975,
+   "van": 13.65,
+   "tot": 21.279
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Bad Kleinkirchheim start op donderdag 31 december, en het is gratis.",
+   "y": 0.975,
+   "van": 21.279,
+   "tot": 26.093
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In januari volgen Nassfeld op zaterdag en Zell am See op dinsdag en donderdag.",
+   "y": 0.975,
+   "van": 26.093,
+   "tot": 31.816
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nachtskiën of liever après-ski? Zet het in de reacties. Tschüss!",
+   "y": 0.975,
+   "van": 31.816,
+   "tot": 38.782
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": false,
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-2.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
