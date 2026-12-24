@@ -97,8 +97,10 @@ GEVOEL = {
 }
 # de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
 # en zijn vaste middentoon in Hz: daar komt elk stukje bij terug, zodat hij de hele film dezelfde man blijft
-BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-8, .97, 2, 152), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
+BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-8, .97, 0, 152), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
 KLEUR = .05                                            # zoveel halve tonen per Hz uit GEVOEL: hooguit ruim een halve toon omhoog of omlaag per gevoel
+VUUR = float(os.environ.get('ONKEL_VUUR', '1'))         # 0 = rustige verteller, 1 = enthousiast
+HARDER = {'groet': 1.5, 'blij': 2., 'trots': 1.2, 'citaat': 1.5, 'afscheid': 1.5, 'vraag': .5}      # dB harder als hij enthousiast is
 LUID = -20.                                            # dB: zo luid spreekt hij elk stukje in
 DIEP, GROOT, RUSTIG, ANKER = BERGSTEM.get(os.environ.get('ONKEL_BERGSTEM', ''), BERGSTEM['midden'])
 ZACHTER = {'terzijde': 3., 'spanning': 2., 'gezellig': 1.5, 'feit': 1.}      # dB zachter na het inspreken: het volume van edge-tts maakt bijna geen verschil, en de eindmix van maak.py haalt er nog ongeveer een kwart af
@@ -185,16 +187,19 @@ def nadrukwoorden(stuk, W):
             i = j + 1
             if '*' in t:
                 uit.append(j)
+    if not uit and VUUR and len(W) >= 4:                                 # geen sterretje: dan krijgt het laatste zelfstandig naamwoord de nadruk
+        kan = [k for k in range(1, len(W)) if re.match(r'[A-ZÄÖÜ][a-zäöüß]{3,}', W[k][2])]
+        uit = kan[-1:]
     return uit
 
 
 def rust_na(s, g, volgend):
     """Seconden stilte na een stukje. Voor de verrassing langer, tussen „hij zegt:“ en het citaat juist kort."""
     if s.rstrip().endswith(('…', '...')):
-        return .8
+        return .8 - .15 * VUUR
     if s.rstrip().endswith(':'):
         return .16
-    return .22 if volgend == 'terzijde' else GEVOEL[g][3]
+    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - .15 * VUUR)
 
 
 def voeg_samen(S, G):
@@ -301,8 +306,8 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
         rekken = 1.
         if delen:
             a, W = delen[i]
-            wil = 1 - (GEVOEL[g][0] - GEVOEL['feit'][0]) / 100 + rustiger(W, g) / 100
-            rekken = max(.94, min(1.12, wil))
+            wil = 1 - (GEVOEL[g][0] - GEVOEL['feit'][0]) / 100 + rustiger(W, g) / 100 - (0 if g in ('spanning', 'gezellig', 'terzijde') else .08 * VUUR)
+            rekken = max(.88, min(1.12, wil))
         else:
             kaal = ster.replace('*', '')
             a, W = _inspreken(tts_python, kaal, f'{basis}{i}', g)
@@ -314,9 +319,9 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
                     print('tweede opname lukte niet:', e)
         if voordracht:
             laatst = '…' if s.rstrip().endswith('...') else s.rstrip().rstrip('“"*)')[-1:]
-            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W), GROOT, ANKER, GEVOEL[g][1] * KLEUR, rekken)
+            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W), GROOT, ANKER, GEVOEL[g][1] * KLEUR, rekken, VUUR)
             a = array.array('h', b.tobytes())
-        k = 10 ** ((_even_luid(a) - ZACHTER.get(g, 0)) / 20)
+        k = 10 ** ((_even_luid(a) - ZACHTER.get(g, 0) + HARDER.get(g, 0) * VUUR) / 20)
         k = min(k, 31800 / max(1, max(map(abs, a))))                     # nooit kraken
         a = array.array('h', (int(x * k) for x in a))
         t0 = len(geluid) / HZ
