@@ -215,7 +215,24 @@ Geen caption (story).
 
 ---
 
-## 14. 17:30 · reel (muziek zit al in het filmpje)
+## 14. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Tage wie diese – Die Toten Hosen)
+
+- Filmpje: [apres-2026-12-24-tage-wie-diese-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1632-reel-apres-2026-12-24-tage-wie-diese-reel/01-apres-2026-12-24-tage-wie-diese-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Tage wie diese van Die Toten Hosen (2012) 🎶 Wist je dat? Campino schreef de tekst samen met actrice Birgit Minichmayr. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Tage_wie_diese
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 15. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1730-reel-reel-10-do-24dec-hotspot-derwolf/01-reel-10-do-24dec-hotspot-derwolf.mp4)
 - Tags: @derwolf.ski @lechzuers
@@ -237,7 +254,7 @@ Bron: derwolf.ski (officiële site van de hut), gelezen op 24 dec 2026.
 
 ---
 
-## 15. 17:35 · story (muziek zit al in het filmpje)
+## 16. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1735-story-story-10-do-24dec-hotspot-derwolf/01-story-10-do-24dec-hotspot-derwolf.mp4)
 - Tags: @derwolf.ski @lechzuers
@@ -248,7 +265,7 @@ Geen caption (story).
 
 ---
 
-## 16. 19:00 · reel (muziek zit al in het filmpje)
+## 17. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-do-24dec-kreischberg-rosenkranz.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1900-reel-reel-12-do-24dec-kreischberg-rosenkranz/01-reel-12-do-24dec-kreischberg-rosenkranz.mp4)
 - Tags: @kreischberg
