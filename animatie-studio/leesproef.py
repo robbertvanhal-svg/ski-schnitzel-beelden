@@ -26,12 +26,15 @@ def nalezen(zinnen):
     G, tips = [stem.raad(s) for _, s in S], []
     for i, s in S:
         n = len(re.findall(r'\w+', s))
-        if n > 14:
+        if n > 24:
             tips.append(f'zin {i} heeft {n} woorden achter elkaar; knip hem in tweeën')
         if re.search(ALGEMEEN, s, re.I):
             tips.append(f'zin {i} klinkt als reclame; zeg het zoals iemand aan de stamtafel')
     if len(S) > 4 and len(set(G)) < 4:
         tips.append(f'weinig afwisseling in gevoel ({", ".join(sorted(set(G)))}); voeg een vraag, een geheimpje tussen haakjes of een nagedaan zinnetje tussen „ en “ toe')
+    kort = sum(len(re.findall(r'\w+', s)) < 7 for _, s in S)
+    if len(S) > 5 and kort > .6 * len(S):
+        tips.append(f'{kort} van de {len(S)} stukken zijn heel kort, dan hakkelt hij; verbind ze met und, weil, aber of und dann, en laat er één kort landen')
     for a in range(len(G) - 2):
         if G[a] == G[a + 1] == G[a + 2]:
             tips.append(f'drie stukken achter elkaar met hetzelfde gevoel ({G[a]}), vanaf zin {S[a][0]}')

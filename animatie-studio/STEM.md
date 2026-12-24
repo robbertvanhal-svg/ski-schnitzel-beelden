@@ -36,7 +36,8 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
   Alleen bij grapjes over hemzelf; verzin nooit een bezoek aan of oordeel over een echt gebied of een echte zaak.
 - Laat hem iemand nadoen: Mein Nachbar sagt: „Na servas, wo ist mein Auto?“ Wat tussen „ en “ staat krijgt een hoger stemmetje.
 - Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
-- Een woord dat moet landen krijgt een eigen korte zin. Korte zinnen klinken natuurlijker dan een lange.
+- Laat hem doorpraten: verbind zinnen met und, weil, aber, und dann. Echte vertellers praten gemiddeld 3 tot 5 seconden door voor ze stoppen.
+- Alleen het woord dat moet landen krijgt daarna een eigen korte zin. Zijn alle zinnen kort, dan hakkelt hij.
 
 Een geheimpje, een spannend stukje, iets gezelligs en een gewoon feit klinken vanzelf zachter dan de rest (4, 3, 1,5 en 1 dB, zie `ZACHTER` in `stem.py`). Zo springen een vraag, een citaat en iets blijs eruit.
 
@@ -48,10 +49,10 @@ Voor de verrassing, na …, is de rust 0,8 s. Tussen „hij zegt:“ en het cita
 
 ## Zo maak je van een rij feiten een verhaaltje
 Voorbeeld: `voorbeelden/verhaal-wolf.json`, met dezelfde feiten als een gewone post over een skihut.
-1. Begin met iets dat vragen oproept, ook als het uitleg nodig heeft: „In Lech am Arlberg wartet ein Wolf …“
+1. Begin met iets dat vragen oproept: „Heute erzähl ich euch von einem Wolf in Lech am Arlberg …“
 2. Laat iemand reageren: een buurman met een kort citaat. Alles tussen „ en “ blijft één stuk en krijgt één stemmetje.
-3. Bewaar de verrassing: eerst de pauze, dan pas het antwoord („Dieser Wolf beißt nicht … Er kocht!“).
-4. Vertel daarna de feiten, elk in een korte zin. Een vraag ervoor breekt een rijtje.
+3. Bewaar de verrassing: eerst de pauze, dan pas het antwoord („und der beißt nicht … Der kocht!“).
+4. Vertel daarna de feiten in één doorlopende zin per onderwerp („und da geht’s von Riebel bis Curry, fast alles frisch gekocht“). Hooguit twee feiten per zin.
 5. Eén grapje over hemzelf, zachtjes tussen haakjes. Nooit een verzonnen bezoek of oordeel.
 6. Eindig met de keuzevraag en Tschüss!
 Een lijst van zeven gebieden wordt geen verhaal: noem er in de stem hooguit drie en zet de rest op de borden.

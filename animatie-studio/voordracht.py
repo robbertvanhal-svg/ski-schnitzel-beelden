@@ -144,6 +144,9 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=()):
     st = 12 * np.log2(np.interp(t, t[stem], f[stem]) / mid)
     doel = st * REK.get(gevoel, 1.)
     doel += (1 - 2 * plek) * .9                        # een gedachte begint iets hoger en komt langzaam tot rust
+    if plek > 0:                                       # midden in een gedachte niet weer hoog beginnen; een verteller valt in rond zijn gewone toon
+        w = np.clip(1 - (t - t[stem][0]) / .45, 0, 1)
+        doel -= np.clip(doel - .5, 0, 2.) * w * w * (3 - 2 * w)
     onder = OPEN.get(slot)
     if onder is not None:                    # er komt nog iets: niet helemaal wegzakken, maar blijven hangen
         eind = t[stem][-1]

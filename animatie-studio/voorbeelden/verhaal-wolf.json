@@ -2,32 +2,32 @@
  "_uitleg": "Dezelfde feiten als een gewone post over een skihut, maar verteld als verhaaltje. Bron van de feiten: derwolf.ski, gelezen op 24 dec 2026. Inspreken: python stemproef.py <tts-python> voorbeelden/verhaal-wolf.json uit.wav",
  "zinnen": [
   {
-   "de": "Servus! In Lech am Arlberg wartet ein *Wolf* …",
-   "nl": "Hallo! In Lech am Arlberg wacht een wolf..."
+   "de": "Servus! Heute erzähl ich euch von einem *Wolf* in Lech am Arlberg …",
+   "nl": "Hallo! Vandaag vertel ik jullie over een wolf in Lech am Arlberg..."
   },
   {
-   "de": "Mein Nachbar sagt gleich: „Na servas, ein *Wolf*? Da bleib ich daheim!“ (Der Angsthase.)",
-   "nl": "Mijn buurman zegt meteen: \"Een wolf? Dan blijf ik thuis!\" (De bangerik.)"
+   "de": "Mein Nachbar hört das und sagt gleich: „Na servas, ein *Wolf*? Da bleib ich daheim!“",
+   "nl": "Mijn buurman hoort dat en zegt meteen: \"Een wolf? Dan blijf ik thuis!\""
   },
   {
-   "de": "Keine Angst! Dieser Wolf beißt nicht … Er *kocht*! {Der Wolf} ist eine Skihütte.",
-   "nl": "Geen angst! Deze wolf bijt niet... Hij kookt! Der Wolf is een skihut."
+   "de": "Dabei tut der keinem was, weil {Der Wolf}, das ist eine Skihütte, und der beißt nicht … Der *kocht*!",
+   "nl": "Maar hij doet niemand kwaad, want Der Wolf is een skihut, en die bijt niet... Die kookt!"
   },
   {
-   "de": "Und wie kommt man hin? Über die Bergstationen {Petersboden} und {Weibermahd}, oder auf Ski.",
-   "nl": "Hoe kom je er? Via de bergstations Petersboden en Weibermahd, of op ski's."
+   "de": "Hinauf kommt ihr über die Bergstationen {Petersboden} und {Weibermahd}, oder einfach auf Ski.",
+   "nl": "Je komt er via de bergstations Petersboden en Weibermahd, of gewoon op ski's."
   },
   {
-   "de": "Auf der Speisekarte? Von Riebel bis *Curry*! Fast alles ist frisch gekocht und hausgemacht. Auch vegetarisch und vegan!",
-   "nl": "Op de kaart? Van Riebel tot curry! Bijna alles is vers en zelfgemaakt. Ook vegetarisch en vegan!"
+   "de": "Und die Karte geht von Riebel bis *Curry*, und fast alles ist frisch gekocht und hausgemacht!",
+   "nl": "En de kaart gaat van Riebel tot curry, en bijna alles is vers en zelfgemaakt!"
   },
   {
-   "de": "Im Winter ist *jeden* Tag offen, von neun bis siebzehn Uhr. Reservieren geht nicht … (Mein Bauch läuft schon voraus.)",
-   "nl": "In de winter elke dag open van 9 tot 17 uur. Reserveren kan niet... (Mijn buik loopt al vooruit.)"
+   "de": "Offen ist im Winter jeden Tag von neun bis siebzehn Uhr, nur reservieren, das geht nicht … (Mein Bauch läuft schon voraus.)",
+   "nl": "In de winter elke dag open van 9 tot 17 uur, alleen reserveren kan niet... (Mijn buik loopt al vooruit.)"
   },
   {
-   "de": "Riebel oder Curry? Schreibt es in die Kommentare. Pfiat enk und Tschüss!",
-   "nl": "Riebel of curry? Zet het in de reacties. Tot ziens en Tschüss!"
+   "de": "Also, Riebel oder Curry? Schreibt es in die Kommentare, pfiat enk und Tschüss!",
+   "nl": "Dus: Riebel of curry? Zet het in de reacties, tot ziens en Tschüss!"
   }
  ]
 }

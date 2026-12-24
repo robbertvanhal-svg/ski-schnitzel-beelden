@@ -112,7 +112,7 @@ def raad(stuk):
     for naam, zoek in WOORDEN:
         if re.search(zoek, stuk, re.I):
             return naam
-    return 'vraag' if stuk.rstrip().endswith('?') else 'blij' if stuk.rstrip().endswith('!') else 'spanning' if stuk.rstrip().endswith(('…', '...')) else 'feit'
+    return 'vraag' if stuk.rstrip().endswith('?') else 'blij' if stuk.rstrip().endswith('!') else 'spanning' if stuk.rstrip().endswith(('…', '...')) and len(stuk.split()) <= 8 else 'feit'      # een lange zin met … vertelt hij gewoon, alleen het eind blijft hangen
 
 
 def stukken(tekst):
@@ -158,7 +158,7 @@ def _inspreken(tts_python, tekst, basis, g, trager=0):
         W = [[max(0., t - i0 / HZ), d, w] for t, d, w in json.load(f)]
     for eind in ('.mp3', '.json'):
         os.remove(basis + eind)
-    return a[i0:i1], W
+    return kortere_rust(a[i0:i1], W)
 
 
 def nadrukwoorden(stuk, W):
@@ -185,6 +185,37 @@ def rust_na(s, g, volgend):
     return .22 if volgend == 'terzijde' else GEVOEL[g][3]
 
 
+def voeg_samen(S, G):
+    """Buurzinnen met hetzelfde gevoel gaan in één keer door de computerstem: dan praat hij door in plaats van steeds opnieuw te beginnen."""
+    T, H = [], []
+    for s, g in zip(S, G):
+        if T and g == H[-1] and g not in ('citaat', 'terzijde', 'groet') and not T[-1].rstrip().endswith(('…', '...', ':')) and len((T[-1] + ' ' + s).split()) <= 28:
+            T[-1] += ' ' + s
+        else:
+            T.append(s)
+            H.append(g)
+    return T, H
+
+
+def kortere_rust(a, W, meer_dan=.38, wordt=.30):
+    """Een te lange stilte binnen een stukje wordt korter, en de woordtijden schuiven mee."""
+    stap = HZ // 100
+    stil = [max(map(abs, a[i:i + stap]), default=0) < 184 for i in range(0, len(a), stap)]
+    uit, weg, i, vorig = array.array('h'), [], 0, 0
+    while i < len(stil):
+        j = i
+        while j < len(stil) and stil[j] == stil[i]:
+            j += 1
+        if stil[i] and i and j < len(stil) and (j - i) / 100 > meer_dan:
+            k = int(wordt * 50)                                          # evenveel stilte aan beide kanten laten staan
+            uit += a[vorig:(i + k) * stap]
+            vorig = (j - k) * stap
+            weg.append((i / 100, (j - i - 2 * k) / 100))
+        i = j
+    uit += a[vorig:]
+    return uit, [[t - sum(d for van, d in weg if t > van), d_, w] for t, d_, w in W]
+
+
 def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     """Spreekt een zin in als wav, zonder stilte voor en na, en geeft de woordtijden terug.
     gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
@@ -193,6 +224,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     S = stukken(tekst)
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
+    S, G = voeg_samen(S, G)
     geluid, woorden = array.array('h'), []
     for i, (s, g) in enumerate(zip(S, G)):
         ster = re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast))
