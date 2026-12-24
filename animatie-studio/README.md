@@ -50,7 +50,7 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 
 | soort | velden |
 |---|---|
-| `onkel` | `houding`, `uitrusting` (`dracht`, `pak`, `ski`), `x`, `y` (voeten), `hoogte`, `vast` (ding in de hand), `stem`, `leven` |
+| `onkel` | `houding`, `uitrusting` (`dracht`, `pak`, `ski`, of een gezinslid: `resi`, `poldi`, `wastl`), `x`, `y` (voeten), `hoogte`, `vast` (ding in de hand), `stem`, `leven` |
 | `kraai` | `pose` (of `vlieg`), `x`, `y`, `hoogte`, `spiegel` |
 | `bord` | `kop`, `tekst`, `breedte`, `stijl` (`papier`, `hout`), `touw`, `draai` |
 | `tekst` | `tekst`, `grootte`, `kleur` (rood, geel, creme, groen, blauw, inkt, wit), `letter` (`slab`, `gotisch`, `gewoon`), `golf` |

@@ -20,6 +20,9 @@ from bpy_extras.object_utils import world_to_camera_view
 import figuur
 import figuur2
 import figuur4
+import poldi
+import resi
+import wastl
 import schilder
 
 BEELD = 4.0        # het vierkante beeld van de camera is op de plek van Onkel 4 x 4 meter
@@ -28,6 +31,9 @@ PAK = dict(pak=1, leder=1, laars=1, gesp=4, zak=0)
 UITRUSTING = {      # welk model, en wat hij standaard draagt
     'dracht': (figuur2, dict(zak=0)),
     'pak': (figuur4, PAK),
+    'resi': (resi, {}),          # het gezin van Onkel: zelfde houdingen, eigen figuur
+    'poldi': (poldi, {}),
+    'wastl': (wastl, {}),
     'ski': (figuur4, {**PAK, 'helm': 1, 'bril': 1, 'want': 1, 'hoedaan': 0}),
 }
 ALLEEN_PAK = ('helm', 'bril', 'want', 'dik', 'mist', 'gesp', 'pak', 'leder', 'laars', 'sok', 'flap')
@@ -50,8 +56,8 @@ def scene(uitrusting):
 def teken(sc, ar, ob, o):
     model, vast = UITRUSTING[o['uitrusting']]
     p = {k: tuple(v) if isinstance(v, list) else v for k, v in o['houding'].items()}
-    if model is figuur2:
-        p = {k: v for k, v in p.items() if k not in ALLEEN_PAK}
+    if model in (figuur2, resi, poldi, wastl):
+        p = {k: v for k, v in p.items() if k not in ALLEEN_PAK or (k == 'bril' and model is poldi)}
     model.zet({**vast, **p})
     maat = o['maat']
     sc.render.resolution_x = sc.render.resolution_y = maat
