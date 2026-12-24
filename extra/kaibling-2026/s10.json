@@ -558,10 +558,15 @@
     [
      5.4,
      {
-      "basis": "schrik",
+      "basis": "schouders",
       "kijk": [
        -1,
        -0.3
+      ],
+      "mond": [
+       0.8,
+       0,
+       0
       ]
      }
     ]

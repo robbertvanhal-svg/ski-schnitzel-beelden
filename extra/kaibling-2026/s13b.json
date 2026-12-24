@@ -510,12 +510,18 @@
     [
      1.3399999999999999,
      {
-      "basis": "schrik",
+      "basis": "armen_wijd",
       "kijk": [
        -1,
        0
       ],
-      "hoedaan": 0
+      "hoedaan": 0,
+      "verr": 1,
+      "mond": [
+       0.8,
+       0,
+       0
+      ]
      }
     ]
    ],

@@ -259,7 +259,7 @@ scene(d, hut('knappl'), dict(LINKS, x=.22, houding=[[0, 'wijs_rechts'], [d.t('wa
       voor=[dier('schaap', [(0, .87, .745), (d.duur, .87, .745)], .22, wieg=3, tel=1.6, links=True)], shots=[dict(van=0, zoom=1., naar=1.05, tot=d.duur)], **DAG)
 d = Deel('s09c', '09', 'und', V=.35)
 q = d.t('Aber') - .12
-scene(d, hut('gumpen'), dict(HUT, houding=[[0, 'wijs_links'], [d.t('Après') - .1 if any(x[2].startswith('Après') for x in d.w) else d.t('schon') - .1, 'juich'], [q, dict(basis='kou', ijs=0)]]),
+scene(d, hut('gumpen'), dict(HUT, houding=[[0, 'wijs_links'], [d.t('Après') - .1 if any(x[2].startswith('Après') for x in d.w) else d.t('schon') - .1, 'armen_wijd'], [q, dict(basis='kou', ijs=0)]]),
       [bord('Gumpenbar', 'après-ski op het terras', van=.1, tag='@hotelhoeflehner', tot=q), SNEEUW,
        *sub(d, (None, 'en bij de Gumpenbar begint de après-ski al.'), ('Aber', 'Maar mijn hoofd heeft het koud!'))],
       voor=[dier('schaap_dans', [(0, .40, .705), (d.duur, .40, .705)], .15, hop=.02, tel=2.1, wieg=9)], shots=DICHT(q, d.duur, .66, 1.30), **DAG)
@@ -267,7 +267,7 @@ scene(d, hut('gumpen'), dict(HUT, houding=[[0, 'wijs_links'], [d.t('Après') - .
 d = Deel('s10', '10', staart=.6)
 q, z = d.t('Moment') - .12, d.t('Seit') - .1
 e = d.duur
-scene(d, hut('hoeflehner'), dict(x=.82, y=.90, hoogte=.34, **SKI, houding=[[0, 'wijs_links'], [d.t('Schön') - .1, 'verliefd'], [q, 'denk'], [z, dict(basis='schrik', kijk=[-1, -.3])]]),
+scene(d, hut('hoeflehner'), dict(x=.82, y=.90, hoogte=.34, **SKI, houding=[[0, 'wijs_links'], [d.t('Schön') - .1, 'verliefd'], [q, 'denk'], [z, dict(basis='schouders', kijk=[-1, -.3], mond=[.8, 0, 0])]]),
       [bord('Höflehner', 'zwembad naast de piste', van=.1, tag='@hotelhoeflehner', tot=q), SNEEUW,
        *sub(d, (None, 'Bij Höflehner ligt het zwembad vlak naast de piste.'), ('Schön', 'Mooi, hè?'), ('Moment', 'Wacht eens...'), ('Seit', 'Sinds wanneer zwemt daar een schaap?'))],
       voor=[dier('schaap_zwem', [(0, -.2, .775), (d.t('Schön'), .16, .775), (e, .50, .775)], .21, hop=.006, tel=1.0, wieg=3)], shots=[dict(van=0, zoom=1., naar=1.04, tot=z), dict(van=z, zoom=1.22, x=.52, y=.70, naar=1.30, tot=e)], **DAG)
@@ -282,9 +282,9 @@ scene(d, hut('duundi'), dict(HUT, houding=[[0, 'wijs_links'], [d.t('Hoch') - .1,
       voor=[dier('schaap_kop', [(0, .285, .515), (d.duur, .285, .515)], .11, wieg=5, tel=1.4)], shots=[dict(van=0, zoom=1., naar=1.05, tot=d.duur)], **DAG)
 d = Deel('s11c', '11', 'Von', V=.15, staart=.4)
 q, e = d.t('Da!') - .1 if any(x[2] == 'Da!' for x in d.w) else d.t('Da') - .1, d.duur
-scene(d, hut('fis', 1.1), dict(x=.74, y=1.02, hoogte=.56, schaduw=False, **SKI, houding=[[0, dict(basis='denk', kijk=[-1, 0])], [q, dict(basis='schrik', kijk=[-1, 0])], [d.t('unten') - .1, dict(basis='wijs_links', verr=1, mond=[0, 1, 0])]]),
+scene(d, hut('fis', 1.1), dict(x=.74, y=1.02, hoogte=.56, schaduw=False, **SKI, houding=[[0, dict(basis='denk', kijk=[-1, 0])], [q, dict(basis='schouders', kijk=[-1, 0], mond=[.8, 0, 0])], [d.t('unten') - .1, dict(basis='wijs_links', verr=1, mond=[0, 1, 0])]]),
       [bord('Op de Hochsitz', 'zie je alles', van=.1, tot=q), SNEEUW, *sub(d, (None, 'Van daarboven zie ik alles.'), (q + .1, 'Daar! Daar beneden loopt het!'))],
-      voor=[dier('schaap_loop', [(q - .8, .30, .60), (e, .56, .62)], .11, hop=.012, van=q - .8)], **DAG)
+      voor=[dier('schaap_loop', [(q - .8, .26, .60), (e, .42, .62)], .11, hop=.012, van=q - .8)], **DAG)
 # ---------- 12 Stöcklhütte, FIS-Abfahrt
 d = Deel('s12a', '12', None, 'und', staart=.5)
 e = d.duur
@@ -302,14 +302,14 @@ scene(d, dict(hut('fis'), zoom=[[0, 1.0], [e, 1.06]]), B,
 AVOND = dict(nacht=dict(ramen_vanaf=.40))
 d = Deel('s13a', '13', None, 'Aber', staart=.15)
 e = d.duur
-scene(d, hut('almarena'), dict(HUT, houding=[[0, 'wijs_links'], [d.t('gefei') - .1, 'juich']]),
+scene(d, hut('almarena'), dict(HUT, houding=[[0, 'wijs_links'], [d.t('gefei') - .1, 'armen_wijd']]),
       [bord('AlmArenA', 'bij de 8er-Gondelbahn', van=.15), dict(soort='sneeuw', aantal=130), *sub(d, (None, 'In het dal staat de AlmArenA,'), ('und', 'en daar is het al feest.'))],
       voor=[dier('schaap_loop', [(.2, -.10, .80), (e * .8, .40, .715), (e, .43, .705)], [(.2, .24), (e, .13)], hop=.015, nacht=True, van=.2)], shots=[dict(van=0, zoom=1., naar=1.06, tot=e)], **AVOND, **NACHT(.45, .58, .6, (255, 200, 170), .28))
 ZAAL = dict(licht=dict(x=.5, y=.34, straal=.85, kleur=[255, 190, 150], diepte=.30, sterkte=.40))
 d = Deel('s13b', '13', 'Aber', V=.15, staart=.4)
 e = d.duur
 scene(d, dict(naam='kaibling_almarena_binnen', zoom=[[0, 1.0], [e, 1.10]], x=.5, y=.6),
-      dict(x=[[0, 1.1], [.7, .80]], y=.90, hoogte=.42, houding=[[0, dict(basis='schouders', kijk=[-1, 0], hoedaan=0)], [d.t('mitten') - .1, dict(basis='schrik', kijk=[-1, 0], hoedaan=0)]]),
+      dict(x=[[0, 1.1], [.7, .80]], y=.90, hoogte=.42, houding=[[0, dict(basis='schouders', kijk=[-1, 0], hoedaan=0)], [d.t('mitten') - .1, dict(basis='armen_wijd', kijk=[-1, 0], hoedaan=0, verr=1, mond=[.8, 0, 0])]]),
       [*sub(d, (None, 'Maar wie danst daar, midden op de dansvloer?'))],
       voor=[dier('schaap_dans', [(0, .40, .80), (e * .5, .46, .80), (e, .38, .80)], .28, hop=.035, tel=2.1, wieg=10)], **ZAAL)
 # ---------- 14 de hoed
@@ -318,7 +318,7 @@ q, w, z, e = d.t('Hm') - .1, d.t('Weißt') - .1, d.t('Komm') - .1, d.duur
 P = dict(x=.72, y=.90, hoogte=.42)
 K = lambda b, **k: dict(basis=b, hoedaan=0, **k)
 scene(d, hut('almarena_binnen'),
-      dict(P, houding=[[0, K('juich', kijk=[-1, 0])], [q, K('denk', kijk=[-1, 0])], [d.t('Eigent') - .1, K('verliefd', knip=0, kijk=[-1, 0])], [w, K('vertel', kijk=[-1, 0])], [d.t('Heute') - .1, K('verliefd')], [z, K('juich')],
+      dict(P, houding=[[0, K('juich', kijk=[-1, 0])], [q - .35, K('denk', kijk=[-1, 0])], [d.t('Eigent') - .1, K('verliefd', knip=0, kijk=[-1, 0])], [w, K('vertel', kijk=[-1, 0])], [d.t('Heute') - .1, K('verliefd')], [z, K('juich')],
                        *[[round(z + .55 + .48 * i, 2), K('dans', **(dict(kantel=-5, draai=-12) if i % 2 else {}))] for i in range(max(1, int((e - z - .6) / .48)))]]),
       [bord('Hoed terecht!', '', van=.1, tot=q), *sub(d, (None, 'Mijn hoed!'), ('Hm', 'Hm. Eigenlijk staat hij jou veel beter dan mij.'), ('Weißt', 'Weet je wat?'), ('Heute', 'Vandaag mag je hem houden.'), ('Komm', 'Kom, we dansen!'))],
       voor=[dier('schaap_dans', [(0, .32, .83), (z, .32, .83)], .30, wieg=3, tel=1.0, tot=z), dier('schaap_dans', [(z, .32, .83), (e, .36, .83)], .30, hop=.04, tel=2.1, wieg=11, van=z)],
