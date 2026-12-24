@@ -110,7 +110,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   (245 tegen 286 voor 24 s) en is dus de goede keuze voor de dagelijkse films.
 - Op de maat (alleen bij `jaren50`): Onkel veert op de tellen van het eerste bestand in `geluid`. Zit daar al stem in gemengd, geef dan het lied zelf als
   `"maat": "lied.mp3"`. `"maat": false` zet het uit. Is de maat niet duidelijk, dan veert hij zoals eerst. Meten: `python maatslag.py lied.mp3`.
-- Levend decor (alleen bij `jaren50`): rook bij `berghut_buiten` en `bergdorp`, vuur in `berghut_kachel` en buiten een ademwolkje na elk stuk zin.
+- Levend decor (alleen bij `jaren50`): rook bij `berghut_buiten` en `bergdorp`, vuur in `berghut_kachel` en buiten een ademwolkje na elk stuk zin. De grote bomen in `bergdorp`, `loipe` en `piste` wiegen in de wind.
   Code en plekken staan in `leefdecor.py`; `"leefdecor": false` zet het uit.
 - `"houding": "auto"` bij Onkel: per zin een houding die past bij het gevoel. Zet bij elke `stem` een `"gevoel"` of de Duitse
   `"tekst"`. De lijst staat in `BIJ_GEVOEL` in `houdingen.py`.

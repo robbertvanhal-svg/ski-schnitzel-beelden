@@ -15,6 +15,10 @@ import teken as T
 ROOK = {'berghut_buiten': [dict(x=.392, y=.484, maat=1.)], 'bergdorp': [dict(x=.105, y=.535, maat=.55, pijp=True), dict(x=.655, y=.532, maat=.62, pijp=True)]}
 VUUR = {'berghut_kachel': dict(x0=.424, x1=.634, boven=.561, onder=.5925)}
 BOMEN = {'bergdorp': [dict(x0=.176, x1=.298, top=.5075, voet=.6305), dict(x0=.798, x1=.935, top=.5025, voet=.6405)]}      # omtrek in achtergronden/<naam>_bomen.png
+# grote bomen voor sneeuw of bergen: daar buigt een zachte strook van de tekening mee, dus geen omtrek nodig (x = stam bij de top)
+BOMEN_ZACHT = {'piste': [dict(x=.104, b=.180, top=.300, voet=.540)],
+               'loipe': [dict(x=.089, b=.155, top=.337, voet=.566), dict(x=.283, b=.160, top=.323, voet=.562), dict(x=.430, b=.183, top=.297, voet=.567),
+                         dict(x=.636, b=.189, top=.320, voet=.570), dict(x=.876, b=.180, top=.332, voet=.572)]}
 BUITEN = ('bergdorp', 'berghut_avond', 'berghut_buiten', 'berghut_deur', 'berghut_deur_open', 'bergtop', 'dalstation', 'dalstation_leeg', 'loipe',
           'piste', 'skihut_buiten', 'skihut_buiten_leeg', 'skihut_deur', 'skihut_deur_leeg')
 
@@ -140,11 +144,42 @@ def _boom(naam, i, k):
     b = BOMEN[naam][i]
     x0, x1, y0, y1 = int(b['x0'] * w), int(b['x1'] * w), int(b['top'] * h) - 8, int(b['voet'] * h)
     p, m = l[y0:y1, x0:x1], a[y0:y1, x0:x1]
+    _, nr, deel, _ = cv2.connectedComponentsWithStats((m > 90).astype(np.uint8))                 # alleen deze boom, niet een tak van de buurman
+    m = np.where(cv2.dilate((nr == 1 + np.argmax(deel[1:, 4])).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0, m, 0).astype(np.uint8)
     leeg = cv2.inpaint(p, cv2.dilate(m, np.ones((7, 7), np.uint8)), 5, cv2.INPAINT_TELEA)        # wat er achter de boom zit
     d = cv2.dilate(m, np.ones((9, 9), np.uint8))
     maat = (max(2, round((x1 - x0) * k / w)), max(2, round((y1 - y0) * k / w)))
     g = lambda q: cv2.resize(q, maat, interpolation=cv2.INTER_LINEAR)
     return g(np.dstack([p, m])), g(leeg), g(d), x0 / w, y0 / h
+
+
+def _wind(t, x, h, i):
+    """Uitwijking van de top in beeldpunten: vlagen die van links komen, met daarin twee slingers die nooit samenvallen."""
+    s = t - 1.1 * x
+    vlaag = .55 + .45 * math.sin(2 * math.pi * .11 * s) * math.sin(2 * math.pi * .067 * s + 1)
+    return .020 * h * vlaag * (.45 + .75 * math.sin(2 * math.pi * .375 * s) + .25 * math.sin(2 * math.pi * .793 * s + 2 * i)), vlaag
+
+
+def bomen_zacht(fr, naam, t, plek):
+    """Buigt de bomen samen met een smalle, zachte rand van de achtergrond eromheen."""
+    H, W = fr.shape[:2]
+    Y0, Y1 = (min(max(int(round(plek(0, y)[1])), 0), H) for y in (min(b['top'] for b in BOMEN_ZACHT[naam]) - .02, max(b['voet'] for b in BOMEN_ZACHT[naam])))
+    if Y1 - Y0 < 8:
+        return
+    y, x = np.arange(Y0, Y1, dtype=np.float32)[:, None], np.arange(W, dtype=np.float32)[None]
+    dx, gewicht = np.zeros((Y1 - Y0, W), np.float32), np.full((Y1 - Y0, W), 1e-6, np.float32)
+    rand = .035 * plek.k
+    for i, b in enumerate(BOMEN_ZACHT[naam]):
+        (X, top), (_, voet) = plek(b['x'], b['top']), plek(b['x'], b['voet'])
+        h = voet - top
+        hoog = np.clip((voet - y) / h, 0, 1.08)
+        half = b['b'] * plek.k * .5 * np.clip(1.08 - hoog, .06, 1)                       # zo breed is de boom op deze hoogte
+        g = np.clip(1 - (abs(x - X) - half) / rand, 0, 1)
+        g = g * g * (3 - 2 * g)
+        dx += g * g * _wind(t, b['x'], h, i)[0] * hoog ** 1.8
+        gewicht += g
+    dx /= np.maximum(1, gewicht)
+    fr[Y0:Y1] = cv2.remap(fr[Y0:Y1], x - dx, np.repeat(y - Y0, W, 1), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 
 def bomen(fr, naam, t, plek):
@@ -155,26 +190,26 @@ def bomen(fr, naam, t, plek):
         X, Y = plek(x, y)
         h, w = laag.shape[:2]
         gx, gy = math.floor(X), math.floor(Y)
-        if gx < 0 or gy < 0 or gx + w > W or gy + h > H:                                         # deels buiten beeld: laat hem stilstaan
+        l0, r0, b0, o0 = max(0, -gx), min(w, W - gx), max(0, -gy), min(h, H - gy)                 # het deel dat in beeld is
+        if r0 - l0 < 2 or o0 - b0 < 2:
             continue
-        s = t - 1.1 * b['x0']
-        vlaag = .55 + .45 * math.sin(2 * math.pi * .11 * s) * math.sin(2 * math.pi * .067 * s + 1)
-        buig = .020 * h * vlaag * (.45 + .75 * math.sin(2 * math.pi * .375 * s) + .25 * math.sin(2 * math.pi * .793 * s + 2 * i))
+        buig, vlaag = _wind(t, b['x0'], h, i)
         hoog = np.linspace(1, 0, h, dtype=np.float32)[:, None]
         tril = .0022 * h * vlaag * np.sin(2 * math.pi * 1.1 * t + 9 * hoog) * hoog              # de takken iets later dan de stam
         mx = np.repeat(np.arange(w, dtype=np.float32)[None], h, 0) - buig * hoog ** 1.8 - tril - (X - gx)
         my = np.repeat(np.arange(h, dtype=np.float32)[:, None], w, 1) - (Y - gy)
         q = cv2.remap(laag, mx.astype(np.float32), my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
-        vlak = fr[gy:gy + h, gx:gx + w].astype(np.float32)
-        d_ = d[..., None].astype(np.float32) / 255
-        vlak += (leeg - vlak) * d_
-        a = q[..., 3:].astype(np.float32) / 255
-        vlak += (q[..., :3] - vlak) * a
-        fr[gy:gy + h, gx:gx + w] = vlak.astype(np.uint8)
+        hier, stuk = np.s_[gy + b0:gy + o0, gx + l0:gx + r0], np.s_[b0:o0, l0:r0]
+        vlak = fr[hier].astype(np.float32)
+        vlak += (leeg[stuk] - vlak) * (d[stuk][..., None].astype(np.float32) / 255)
+        vlak += (q[stuk][..., :3] - vlak) * (q[stuk][..., 3:].astype(np.float32) / 255)
+        fr[hier] = vlak.astype(np.uint8)
 
 
 def decor(fr, naam, t, plek):
     """Rook en vuur op het decor. plek(x, y) rekent een punt van de tekening om naar het beeld; plek.k = beeldpunten per tekeningbreedte."""
+    if naam in BOMEN_ZACHT:
+        bomen_zacht(fr, naam, t, plek)
     if naam in BOMEN:
         bomen(fr, naam, t, plek)
     if naam in VUUR:
