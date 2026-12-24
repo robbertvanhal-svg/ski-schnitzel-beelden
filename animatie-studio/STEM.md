@@ -15,6 +15,11 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Richtingen zijn samen een vast grapje: "Aufi, owi, umi" (omhoog, omlaag, naar de overkant). Leuk bij een lift of een rondje skiën.
 - "Schau ma mal" klinkt als misschien, maar betekent meestal nee. Goed voor een knipoog: "Noch a Schnapsl? Schau ma mal."
 - schiach is lelijk, dus schiachs Wetter is rotweer. Gebruik het nooit over een echt gebied of een echte zaak.
+- Skiwoorden om mee te spelen, altijd gewoon Nederlands in de ondertitel: Spotzn (spierpijn, na de eerste skidag), Sunseiti (de zonkant van de berg),
+  aufgloandi Ebn (steile helling; letterlijk ongeveer een schuin gezette vlakte, dus een droog grapje), Hudriwudri (rommeltje, bij een drukke lift),
+  kamout (gezellig, op je gemak), dumpa (schemerig), a Noagal (het laatste slokje), Wuchtel (zoet gistgebakje met jam).
+  Hooguit één per film, en niet in de zin met het nieuws. Herkomst: Sunseiti, aufgloandi Ebn en Hudriwudri uit de Zuid-Steiermark; Spotzn, kamout en Noagal uit het Mürztal.
+- Echt uit het bovenste Ennstal: Erdnudel (aardappel) en Mui(ch) (melk).
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
@@ -47,4 +52,6 @@ Bronnen: Alois Strimitzer over het Kasermandl in het Ennstal (musis.at, AA23), F
 en de woordenlijsten bij "Na Servas! Steirisch in 3 Minuten" (Deutsch Ohne Grenzen) en "Sprechen Sie steirisch?" (Steiermark TV, twee afleveringen), "Der steirische Dialekt" (Bayerischer Rundfunk),
 Karl Haiding over vertellers op het Steirische platteland (historischerverein-stmk.at, Jg. 54).
 "Die Hürden des steirischen Dialekts" (Österreichische Akademie der Wissenschaften, voor aufi, owi, umi, schiach en schau ma mal).
+"Stoasteirisch für Anfänger" (hotel das kappel, Kitzeck; tip van de opdrachtgever), "Der steirische Dialekt" (woutl.at, Mürztal), "13 Dialektwörter" (buzzfeed.at)
+en Weber, "Dialektgeographie der nordwestlichen Steiermark" (historischerverein-stmk.at, Jg. 60, over het Ennstal).
 Van die filmpjes gebruiken we alleen de kennis, geen geluid, beeld of stem.

@@ -25,7 +25,13 @@ Per bron: wat we eruit halen en waar het in de code zit. We gebruiken alleen ken
 - INTERSPORT Rent, dialectwoordenboek voor skiërs: Brettln (ski's), wedln (bochtjes maken), pomale (rustig aan), zach (zwaar). Algemeen Oostenrijks, niet speciaal Steirisch.
 
 - Österreichische Akademie der Wissenschaften, "Die Hürden des steirischen Dialekts": aufi, owi, umi, schiach en "schau ma mal" (meestal nee). → `STEM.md`, `stem.py`.
+- "Stoasteirisch für Anfänger" (daskappel.at): woordenlijst uit de Zuid-Steiermark, met onder meer Sunseiti, aufgloandi Ebn en Hudriwudri. → `STEM.md`.
+- "Der steirische Dialekt" (woutl.at): woorden uit het Mürztal, zoals Spotzn (spierpijn) en kamout (gezellig). → `STEM.md`.
+- Weber, "Beiträge zu einer Dialektgeographie der nordwestlichen Steiermark" (1969): het enige stuk dat echt over het bovenste Ennstal gaat. Vooral boerenwoorden, niets over sneeuw.
 - Nog te lezen: Unger en Khull, "Steirischer Wortschatz" (archive.org), een oud woordenboek. Het opende hier maar voor een klein deel.
 
 ## Korte video's
 - SocialPilot over het Reels-algoritme (2026), met Adam Mosseri van Instagram als bron: kijktijd, likes en doorsturen tellen het zwaarst. De rest van die pagina is mening van de schrijver. → eerste zin meteen met nieuws, in `leesproef.py`.
+- Instagram zelf, via Social Media Today (augustus 2026): de eerste paar seconden beslissen; knip alles weg wat het begin vertraagt en kijk naar het aantal mensen dat wegveegt.
+- Emplifi, 10.110 reels op Facebook: spraak in de eerste drie seconden gaf bijna 25% meer kijkers na tien seconden, een mens in beeld ongeveer 10%. Gemeten op Facebook, niet op Instagram.
+  → `"titel": {"vorm": "band"}`: Onkel is er vanaf het eerste beeld en begint meteen te praten.

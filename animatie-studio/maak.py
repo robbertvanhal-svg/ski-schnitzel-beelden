@@ -1073,9 +1073,51 @@ def titelkaart(spec, t):
     return fr
 
 
+def titelduur(spec):
+    """Seconden die de openingstitel vóór de eerste scène inneemt; een titel als band ligt over de scène heen en kost geen tijd."""
+    c = spec.get('titel')
+    return c.get('duur', 2.4) if c and c.get('vorm') != 'band' else 0
+
+
+def titelband(fr, spec, t):
+    """De naam op een rood bord met gouden rand, boven in de eerste scène. Hangt er vanaf het eerste beeld (dus ook op de omslag) en
+    wordt daarna omhooggetrokken, met een klein zakje vooraf."""
+    W, H = spec['_maat']
+    c = spec['titel']
+    weg = c.get('duur', 1.8)
+    if t >= weg:
+        return fr
+    b, h = int(W * .88), int(W * .235)
+
+    def bord():
+        p, rand = np.zeros((h + 24, b + 24, 4), np.uint8), 12
+        y, x = np.mgrid[0:h, 0:b].astype(np.float32)
+        doek = np.array((30, 24, 120), np.float32) * np.clip(1.22 - .75 * np.hypot((x - b / 2) / b, (y - h / 2) / h), .4, 1.2)[..., None]
+        p[rand:rand + h, rand:rand + b, :3], p[rand:rand + h, rand:rand + b, 3] = doek.astype(np.uint8), 255
+        cv2.rectangle(p, (rand, rand), (rand + b, rand + h), (*T.INKT[:3], 255), 9, cv2.LINE_AA)
+        for d, dik in ((16, 7), (30, 3)):
+            cv2.rectangle(p, (rand + d, rand + d), (rand + b - d, rand + h - d), (60, 170, 225, 255), dik, cv2.LINE_AA)
+        g = T.letters(c.get('tekst', 'De Ski-Schnitzel'), T.GOTISCH, int(W * .115), (250, 214, 120), 10, 12)
+        z = min(1., .86 * b / g.shape[1])
+        g = cv2.resize(g, None, fx=z, fy=z, interpolation=cv2.INTER_AREA)
+        y0, x0 = (p.shape[0] - g.shape[0]) // 2, (p.shape[1] - g.shape[1]) // 2
+        deel = p[y0:y0 + g.shape[0], x0:x0 + g.shape[1], :3]
+        deel[:] = (g[..., :3] + deel * (1 - g[..., 3:] / 255.)).clip(0, 255).astype(np.uint8)
+        return p
+    l = T.onthoud(('titelband', W, H, c.get('tekst')), bord)
+    u = max(0., (t - weg + .42) / .42)                       # eerst even zakken, dan snel omhoog
+    y = H * .125 + H * (.018 * math.sin(math.pi * min(1, u / .4)) - .34 * max(0, (u - .3) / .7) ** 2)
+    draai = 1.1 * math.sin(2 * math.pi * .7 * t) * math.exp(-.8 * t)
+    for k in (-.3, .3):                                      # de touwen
+        cv2.line(fr, (int(W * (.5 + k)), 0), (int(W * (.5 + k)), int(max(0, y - h * .45))), T.INKT, 13, cv2.LINE_AA)
+        cv2.line(fr, (int(W * (.5 + k)), 0), (int(W * (.5 + k)), int(max(0, y - h * .45))), (92, 142, 190), 7, cv2.LINE_AA)
+    T.plak(fr, l, W / 2, y, 1., draai)
+    return fr
+
+
 def voorduur(spec):
     """Seconden vóór de hoofdscène: openingstitel + voorshots."""
-    return (spec['titel'].get('duur', 2.4) if spec.get('titel') else 0) + sum(v['duur'] for v in spec.get('voorshots', []))
+    return titelduur(spec) + sum(v['duur'] for v in spec.get('voorshots', []))
 
 
 def voorshot_spec(spec, v):
@@ -1100,9 +1142,10 @@ def eerste_beeld(spec, t, film, kwaliteit):
 
 def met_titel(spec, t, film, kwaliteit):
     """Beeld op tijd t van de hele film, inclusief openingstitel en iris naar de eerste scène."""
-    td = spec['titel'].get('duur', 2.4) if spec.get('titel') else 0
+    td = titelduur(spec)
     if t >= td:
-        return eerste_beeld(spec, t - td, film, kwaliteit)
+        fr = eerste_beeld(spec, t - td, film, kwaliteit)
+        return titelband(fr, spec, t) if spec.get('titel') and not td else fr
     fr = titelkaart(spec, t)
     iris = .6
     if t > td - iris:                              # iris gaat open naar de eerste scène
