@@ -217,3 +217,14 @@ Bron: derwolf.ski (officiële site van de hut), gelezen op 24 dec 2026.
 #wintersport #skivakantie #oostenrijk #berghut #lechzuers
 ```
 
+---
+
+## 13. 17:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1735-story-story-10-do-24dec-hotspot-derwolf/01-story-10-do-24dec-hotspot-derwolf.mp4)
+- Tags: @derwolf.ski @lechzuers
+  (in de story: vermeldingssticker met deze @)
+- Let op: Zelfde film als de reel van 17:30 (Der Wolf).
+
+Geen caption (story).
+
