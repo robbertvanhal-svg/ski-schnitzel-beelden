@@ -102,6 +102,11 @@ def uit_gevoel(zinnen, wijs='wijs_rechts'):
     uit, teller = [], {}
     for van, tot, g in sorted(zinnen):
         keuze = BIJ_GEVOEL.get(g, BIJ_GEVOEL['feit'])
+        if g in ('groet', 'afscheid') and tot - (van if uit else 0) > 4.2:       # niet de hele zin blijven zwaaien: alleen bij de groet zelf
+            praat = next(h for h in ('vertel', 'armen_wijd') if not uit or h != uit[-1][1])
+            stuk = [(van - .1, keuze[0]), (van + 2.2, praat)] if g == 'groet' else [(van - .1, praat), (tot - 2.6, keuze[0])]
+            uit += [[round(max(0, t), 2) if uit or i else 0, h] for i, (t, h) in enumerate(stuk)]
+            continue
         n = 1 if len(keuze) == 1 else max(1, round((tot - van) / WISSEL))
         for i in range(n):
             j = teller.get(g, 0)
