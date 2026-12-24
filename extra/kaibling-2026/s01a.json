@@ -1,0 +1,163 @@
+{
+ "formaat": "reel",
+ "duur": 8.2,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "kaibling_dal",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": [
+   [
+    0,
+    1.1
+   ],
+   [
+    8.2,
+    1.0
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "ding",
+   "naam": "kaibling_schaap_kop_l",
+   "x": [
+    [
+     5.06,
+     1.12
+    ],
+    [
+     5.76,
+     0.9
+    ],
+    [
+     8.2,
+     0.88
+    ]
+   ],
+   "y": [
+    [
+     5.06,
+     0.7076
+    ],
+    [
+     5.76,
+     0.7076
+    ],
+    [
+     8.2,
+     0.7076
+    ]
+   ],
+   "breedte": [
+    [
+     5.06,
+     0.24
+    ],
+    [
+     5.76,
+     0.24
+    ],
+    [
+     8.2,
+     0.24
+    ]
+   ],
+   "belicht": false,
+   "van": 5.0600000000000005
+  },
+  {
+   "soort": "onkel",
+   "x": 0.4,
+   "y": 0.86,
+   "hoogte": 0.42,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     2.2399999999999998,
+     "armen_wijd"
+    ],
+    [
+     4.5600000000000005,
+     "vertel"
+    ],
+    [
+     7.0600000000000005,
+     "trots"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01a.wav",
+    "van": 0.35,
+    "woorden": "knip/s01a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Hauser Kaibling",
+   "tekst": "15 hutten · 1 hoed · 1 schaap",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.1,
+   "tag": "@hauserkaibling",
+   "tot": 4.56
+  },
+  {
+   "soort": "bord",
+   "kop": "De berg van de schapen",
+   "tekst": "meer dan 800 in de zomer",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 4.61
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo op tweede kerstdag!",
+   "van": 0.25,
+   "tot": 2.29
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vandaag gaan we naar de Hauser Kaibling, de berg van de schapen.",
+   "van": 2.29,
+   "tot": 5.55
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de zomer grazen er hier meer dan achthonderd!",
+   "van": 5.55,
+   "tot": 8.2
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

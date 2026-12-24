@@ -1,0 +1,176 @@
+{
+ "formaat": "reel",
+ "duur": 4.67,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": 1.35,
+  "x": [
+   [
+    0,
+    0.4
+   ],
+   [
+    4.67,
+    0.6
+   ]
+  ],
+  "y": [
+   [
+    0,
+    0.6
+   ],
+   [
+    4.67,
+    0.42
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "ding",
+   "naam": "kaibling_schaap_kop_l",
+   "x": [
+    [
+     1.6599999999999997,
+     1.18
+    ],
+    [
+     4.67,
+     0.7
+    ]
+   ],
+   "y": [
+    [
+     1.6599999999999997,
+     0.204
+    ],
+    [
+     4.67,
+     0.339
+    ]
+   ],
+   "breedte": 0.21,
+   "belicht": false,
+   "van": 1.6599999999999997
+  },
+  {
+   "soort": "ding",
+   "naam": "kaibling_gondel10",
+   "x": [
+    [
+     1.6599999999999997,
+     1.18
+    ],
+    [
+     4.67,
+     0.7
+    ]
+   ],
+   "y": [
+    [
+     1.6599999999999997,
+     0.2
+    ],
+    [
+     4.67,
+     0.335
+    ]
+   ],
+   "breedte": 0.42,
+   "belicht": false,
+   "van": 1.6599999999999997
+  },
+  {
+   "soort": "onkel",
+   "x": 0.36,
+   "y": [
+    [
+     0,
+     0.872
+    ],
+    [
+     4.67,
+     0.827
+    ]
+   ],
+   "hoogte": 0.31,
+   "uitrusting": "ski",
+   "schaduw": false,
+   "houding": [
+    [
+     0,
+     "vertel"
+    ],
+    [
+     2.1599999999999997,
+     {
+      "basis": "vertel",
+      "kijk": [
+       1,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.39,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       1
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s08b.wav",
+    "van": 0.15,
+    "woorden": "knip/s08b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "kaibling_gondel10",
+   "x": 0.36,
+   "y": [
+    [
+     0,
+     0.638
+    ],
+    [
+     4.67,
+     0.593
+    ]
+   ],
+   "breedte": 0.66,
+   "belicht": false
+  },
+  {
+   "soort": "bord",
+   "kop": "10 plaatsen",
+   "tekst": "verbinding met de Planai",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.1,
+   "tot": 2.16
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In één gondel passen tien mensen.",
+   "van": 0.05,
+   "tot": 2.21
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Of negen mensen en een schaap.",
+   "van": 2.21,
+   "tot": 4.67
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "formaat": "reel",
+ "duur": 9.22,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "kaibling_gipfel",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": [
+   [
+    0,
+    1.12
+   ],
+   [
+    9.22,
+    1.0
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "ding",
+   "naam": "kaibling_schaap_kop_l",
+   "x": [
+    [
+     4.6,
+     1.12
+    ],
+    [
+     5.2,
+     0.87
+    ],
+    [
+     8.92,
+     0.87
+    ],
+    [
+     9.22,
+     1.0
+    ]
+   ],
+   "y": [
+    [
+     4.6,
+     0.653
+    ],
+    [
+     5.2,
+     0.653
+    ],
+    [
+     8.92,
+     0.653
+    ],
+    [
+     9.22,
+     0.653
+    ]
+   ],
+   "breedte": [
+    [
+     4.6,
+     0.2
+    ],
+    [
+     5.2,
+     0.2
+    ],
+    [
+     8.92,
+     0.2
+    ],
+    [
+     9.22,
+     0.2
+    ]
+   ],
+   "belicht": false,
+   "van": 4.6000000000000005
+  },
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0,
+     1.15
+    ],
+    [
+     1.0,
+     0.74
+    ],
+    [
+     3.23,
+     0.74
+    ],
+    [
+     3.68,
+     0.52
+    ]
+   ],
+   "y": 0.86,
+   "hoogte": 0.38,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "ski_sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     3.23,
+     {
+      "basis": "ski_juich",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     4.2,
+     {
+      "basis": "schouders",
+      "ski": 1
+     }
+    ],
+    [
+     7.69,
+     {
+      "basis": "verliefd",
+      "ski": 1,
+      "knip": 0,
+      "verr": 1
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s04.wav",
+    "van": 0.35,
+    "woorden": "knip/s04.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Top van de Hauser Kaibling",
+   "tekst": "2015 meter",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.2,
+   "tot": 4.2
+  },
+  {
+   "soort": "bord",
+   "kop": "Het blauwe schaap",
+   "tekst": "staat echt naast het topkruis",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 4.25
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de top, op 2015 meter...",
+   "van": 0.25,
+   "tot": 3.38
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hebbes!",
+   "van": 3.38,
+   "tot": 4.27
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ach zo. Dat is het blauwe schaap van het topkruis.",
+   "van": 4.27,
+   "tot": 7.74
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Excuseer!",
+   "van": 7.74,
+   "tot": 9.22
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

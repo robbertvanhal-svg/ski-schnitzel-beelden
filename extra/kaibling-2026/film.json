@@ -1,0 +1,200 @@
+{
+ "scenes": [
+  {
+   "bestand": "s01a.json",
+   "stem": "knip/s01a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s01b.json",
+   "stem": "knip/s01b.wav",
+   "stem_van": 0.2
+  },
+  {
+   "bestand": "s02a.json",
+   "stem": "knip/s02a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s02b.json",
+   "stem": "knip/s02b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s03a.json",
+   "stem": "knip/s03a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s03b.json",
+   "stem": "knip/s03b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s04.json",
+   "stem": "knip/s04.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s05a.json",
+   "stem": "knip/s05a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s05b.json",
+   "stem": "knip/s05b.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s05c.json",
+   "stem": "knip/s05c.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s06a.json",
+   "stem": "knip/s06a.wav",
+   "stem_van": 0.3
+  },
+  {
+   "bestand": "s06b.json",
+   "stem": "knip/s06b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s07a.json",
+   "stem": "knip/s07a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s07b.json",
+   "stem": "knip/s07b.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s08a.json",
+   "stem": "knip/s08a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s08b.json",
+   "stem": "knip/s08b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s09a.json",
+   "stem": "knip/s09a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s09b.json",
+   "stem": "knip/s09b.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s09c.json",
+   "stem": "knip/s09c.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s10.json",
+   "stem": "knip/s10.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s11a.json",
+   "stem": "knip/s11a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s11b.json",
+   "stem": "knip/s11b.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s11c.json",
+   "stem": "knip/s11c.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s12a.json",
+   "stem": "knip/s12a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s12b.json",
+   "stem": "knip/s12b.wav",
+   "stem_van": 0.3
+  },
+  {
+   "bestand": "s13a.json",
+   "stem": "knip/s13a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s13b.json",
+   "stem": "knip/s13b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s14.json",
+   "stem": "knip/s14.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s15.json",
+   "stem": "knip/s15.wav",
+   "stem_van": 0.35
+  }
+ ],
+ "overgang": 0.3,
+ "muziek": [
+  {
+   "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.19,
+   "van": 0,
+   "tot": 23.01,
+   "invloeien": 0.4,
+   "uitvloeien": 1.8
+  },
+  {
+   "bestand": "../../muziek/die-berge-leuchten.mp3",
+   "volume": 0.17,
+   "van": 22.01,
+   "tot": 54.34,
+   "invloeien": 1.4,
+   "uitvloeien": 1.8
+  },
+  {
+   "bestand": "../../muziek/apres-ski-jawoi.mp3",
+   "volume": 0.17,
+   "van": 53.34,
+   "tot": 63.73,
+   "invloeien": 1.4,
+   "uitvloeien": 1.8
+  },
+  {
+   "bestand": "../../muziek/almhuettn-liacht.mp3",
+   "volume": 0.17,
+   "van": 62.73,
+   "tot": 79.42,
+   "invloeien": 1.4,
+   "uitvloeien": 1.8
+  },
+  {
+   "bestand": "../../muziek/die-berge-leuchten.mp3",
+   "volume": 0.17,
+   "van": 78.42,
+   "tot": 107.02,
+   "invloeien": 1.4,
+   "uitvloeien": 1.8
+  },
+  {
+   "bestand": "../../muziek/apres-ski-jawoi.mp3",
+   "volume": 0.2,
+   "van": 106.02,
+   "tot": 138.56,
+   "invloeien": 1.4,
+   "uitvloeien": 2.6
+  }
+ ]
+}

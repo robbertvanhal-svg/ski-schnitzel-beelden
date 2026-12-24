@@ -1,0 +1,203 @@
+{
+ "formaat": "reel",
+ "duur": 6.24,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": 1.15,
+  "x": [
+   [
+    0,
+    0.45
+   ],
+   [
+    6.24,
+    0.55
+   ]
+  ],
+  "y": [
+   [
+    0,
+    0.6
+   ],
+   [
+    6.24,
+    0.45
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "ding",
+   "naam": "kaibling_schaap_kop_l",
+   "x": [
+    [
+     0,
+     0.68
+    ],
+    [
+     1.9200000000000002,
+     0.68
+    ],
+    [
+     6.24,
+     0.7
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.495
+    ],
+    [
+     1.9200000000000002,
+     0.495
+    ],
+    [
+     6.24,
+     0.381
+    ]
+   ],
+   "breedte": [
+    [
+     0,
+     0.21
+    ],
+    [
+     1.9200000000000002,
+     0.21
+    ],
+    [
+     6.24,
+     0.126
+    ]
+   ],
+   "belicht": false
+  },
+  {
+   "soort": "ding",
+   "naam": "kaibling_cabine",
+   "x": [
+    [
+     0,
+     0.68
+    ],
+    [
+     1.9200000000000002,
+     0.68
+    ],
+    [
+     6.24,
+     0.7
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.485
+    ],
+    [
+     1.9200000000000002,
+     0.485
+    ],
+    [
+     6.24,
+     0.375
+    ]
+   ],
+   "breedte": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1.9200000000000002,
+     0.5
+    ],
+    [
+     6.24,
+     0.3
+    ]
+   ],
+   "belicht": false
+  },
+  {
+   "soort": "onkel",
+   "x": 0.27,
+   "y": 0.88,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "schouders",
+      "kijk": [
+       1,
+       0.6
+      ]
+     }
+    ],
+    [
+     1.9200000000000002,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       1
+      ]
+     }
+    ],
+    [
+     4.45,
+     {
+      "basis": "pasop",
+      "kijk": [
+       1,
+       1
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s02a.wav",
+    "van": 0.35,
+    "woorden": "knip/s02a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Tauern-Seilbahn",
+   "tekst": "810 → 1840 meter",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.92
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een schaap heeft mijn hoed gestolen,",
+   "van": 0.25,
+   "tot": 1.99
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en nu gaat het er met de Tauern-Seilbahn vandoor!",
+   "van": 1.99,
+   "tot": 4.5
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wacht maar, jou krijg ik wel!",
+   "van": 4.5,
+   "tot": 6.24
+  }
+ ]
+}

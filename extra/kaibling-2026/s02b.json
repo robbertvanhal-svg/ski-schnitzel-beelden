@@ -1,0 +1,110 @@
+{
+ "formaat": "reel",
+ "duur": 3.8,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": 1.35,
+  "x": [
+   [
+    0,
+    0.4
+   ],
+   [
+    3.8,
+    0.6
+   ]
+  ],
+  "y": [
+   [
+    0,
+    0.62
+   ],
+   [
+    3.8,
+    0.4
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": [
+    [
+     0,
+     0.905
+    ],
+    [
+     3.8,
+     0.84
+    ]
+   ],
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "schaduw": false,
+   "houding": [
+    [
+     0,
+     "armen_wijd"
+    ],
+    [
+     1.8399999999999999,
+     {
+      "basis": "denk",
+      "kijk": [
+       0.8,
+       -0.4
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s02b.wav",
+    "van": 0.15,
+    "woorden": "knip/s02b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "kaibling_cabine",
+   "x": 0.5,
+   "y": [
+    [
+     0,
+     0.5980000000000001
+    ],
+    [
+     3.8,
+     0.533
+    ]
+   ],
+   "breedte": 0.86,
+   "belicht": false
+  },
+  {
+   "soort": "bord",
+   "kop": "15 hutten",
+   "tekst": "waar zit dat schaap?",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.1
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er zijn hier vijftien hutten,",
+   "van": 0.05,
+   "tot": 1.89
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en ik kijk in elke hut binnen.",
+   "van": 1.89,
+   "tot": 3.8
+  }
+ ]
+}
