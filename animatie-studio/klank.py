@@ -2,15 +2,15 @@
 
 Waarom: een computerstem heeft tussen de woorden doodse stilte (gemeten: 105 dB onder de stem; bij echte opnames van vertellers 24 tot
 36 dB), klinkt niet in een kamer, en ademt niet. Daarom krijgt hij hier:
-- een kleine houten kamer om zich heen: korte weerkaatsingen en een zachte uitloop
+- een heel klein beetje kamer om zich heen, zonder hoorbare echo (met -15 dB en 0,28 s klonk hij hol)
 - een heel zacht ruisje van de kamer, dat ook in de rusten doorloopt
 - af en toe een zachte ademteug in een lange rust, gemaakt van ruis met de klank van zijn eigen mond
 - een beetje warmte in de lage tonen en iets rondere pieken
 """
 import numpy as np
 
-KAMER, KAMERRUIS, ADEM = -15., -50., -27.              # dB onder de stem
-NAGALM = .28                                           # seconden tot de kamer stil is
+KAMER, KAMERRUIS, ADEM = -30., -52., -28.              # dB onder de stem
+NAGALM = .10                                           # seconden tot de kamer stil is
 
 
 def _vouw(x, h):
@@ -34,8 +34,6 @@ def _kamer(hz):
     n = int(NAGALM * hz)
     t = np.arange(n) / hz
     h = g.standard_normal(n) * 10 ** (-3 * t / NAGALM) * np.clip((t - .008) / .02, 0, 1) * .05
-    for ms, k in ((5.3, .55), (8.9, -.42), (13.1, .36), (17.6, .27), (24.3, -.2), (31.7, .15)):
-        h[int(ms * hz / 1000)] += k
     h = _kleur(h, hz, [(60, -14), (180, -3), (400, 0), (2500, -2), (5000, -8), (12000, -20)])
     return h / np.sqrt((h ** 2).sum())
 

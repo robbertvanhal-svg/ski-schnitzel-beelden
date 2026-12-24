@@ -38,8 +38,9 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
 - Zijn stem ligt tussen het piepstemmetje (`gewoon`) en te laag (`laag`, `extra`) in: `BERGSTEM` in `stem.py`, standaard `midden`. `ONKEL_BERGSTEM=warm` kiest een iets lagere.
 - Hij is enthousiast: `VUUR` in `stem.py` (0 = rustig, 1 = enthousiast) geeft meer melodie, nadruk en tempo. Zonder *sterretjes* krijgt het laatste zelfstandig naamwoord de nadruk.
+- Hele stukken liggen hoger (blij, trots) of lager (geheimpje): `HOOGTE` in `stem.py`. Korte uitroepen gaan mee met hun buren en springen nooit los omhoog.
 - Een zin wordt in één keer ingesproken en daarna geknipt, en elk stukje komt terug bij zijn vaste middentoon (`ANKER`) en sterkte (`LUID`). Los ingesproken uitroepen sprongen tot 10 halve tonen omhoog, en dan leek het iemand anders.
-- `klank.py` haalt de digitale klank weg: een kleine houten kamer, zacht kamergeluid in de rusten, af en toe een ademteug en wat warmte. Zonder numpy wordt het overgeslagen.
+- `klank.py` haalt de digitale klank weg: een vleugje kamer zonder echo, zacht kamergeluid in de rusten, af en toe een ademteug en wat warmte. Zonder numpy wordt het overgeslagen.
 - Laat hem doorpraten: verbind zinnen met und, weil, aber, und dann. Echte vertellers praten gemiddeld 3 tot 5 seconden door voor ze stoppen.
 - Alleen het woord dat moet landen krijgt daarna een eigen korte zin. Zijn alle zinnen kort, dan hakkelt hij.
 
