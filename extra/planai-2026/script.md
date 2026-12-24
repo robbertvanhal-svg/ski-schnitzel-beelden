@@ -1,27 +1,40 @@
-# Onkel Wiener: een dag skiën op de Planai (script, 24 dec 2026)
+# Onkel Wiener: een dag skiën op de Planai (script versie 2, 24 dec 2026)
 
-Opdracht van Robbert (24 dec 2026): "Maak nu een filmpje met onkel wiener die dagje gaat skiën op de planai. Zich voorbereid en langs al de mooie hutten op de planai. Bereid je voor, zoek alles goed op. Bouw alles na en maak eerste een script. Mag lang filmpje zijn" en "Zoek ook de pistes op en hun namen en afsluiten doen we hohenhaus tenne".
+Vervangt versie 1 (9 scènes). Ongeveer 2,5 minuut, 14 scènes. De tekst voor de stem staat in zinnen.json.
+Rode draad: overal "nur ganz kurz", tot hij in de Hohenhaus Tenne blijft hangen. Elk bezoek is verhaal; nooit een oordeel over een echte hut.
 
-Status: alleen script en bronnen. Er zijn nog geen decors gebouwd en er is niets gerenderd. Lengte geschat op 75–85 s, 9 scènes.
-Stem: de-AT-JonasNeural via `animatie-studio/stem.py`, met sterkte 1. Nederlandse ondertitels. Slot op "Tschüss!".
-
-## Scènes
-
-| # | Plek / decor | Duits (gesproken) | Ondertitel (nl) | Bord |
+| # | Plek en beeld | Duits | Ondertitel | Bord |
 |---|---|---|---|---|
-| 1 | Thuis bij de kachel: voorbereiding | Servus! Heute geht's auf die Planai! Aber zuerst: Bergbericht lesen, Helm auf, Ski bereit. | Hallo! Vandaag gaan we de Planai op! Maar eerst: bergbericht lezen, helm op, ski's klaar. | Voorbereiding · bergbericht · helm · skipas |
-| 2 | Dalstation Schladming ("Planet Planai"), 10er-gondel | Unten in Schladming wartet die Zehner-Gondel. Zwei Sektionen, von 750 auf 1826 Meter! | Beneden in Schladming wacht de 10er-gondel. Twee stukken, van 750 naar 1826 meter! | Planaibahn I + II · 750 → 1826 m · 08:15–16:15 · @planai_schladming |
-| 3 | Boven: Schladminger Hütte | Gleich neben der Bergstation: die Schladminger Hütte, mit Sonnenterrasse und Panorama. | Vlak naast het bergstation: de Schladminger Hütte, met zonneterras en uitzicht. | Schladminger Hütte · 1830 m · @schlahue |
-| 4 | Schafalm | Ein paar Schwünge weiter: die Schafalm! Gebaut 2003, aus dem Holz alter Ställe. | Een paar bochtjes verder: de Schafalm! Gebouwd in 2003, van het hout van oude stallen. | Schafalm · gebouwd in 2003 van hout van oude stallen · @schafalmplanai |
-| 5 | Onkel Willy's Hütte (grapje) | Und dann … Onkel Willy's Hütte! Ein Onkel bei einem Onkel? Da schau ich rein. Kaiserschmarren mit Apfelmus! | En dan... Onkel Willy's Hütte! Een Onkel bij een Onkel? Daar ga ik even binnen. Kaiserschmarren met appelmoes! | Onkel Willy's Hütte · Kaiserschmarren "Onkel Willy's Erben" · @onkelwillyshuette_owh |
-| 6 | Kessler Alm bij het middenstation | Weiter runter zur Mittelstation: die Kessler Alm, mit Panoramaterrasse. | Verder naar beneden naar het middenstation: de Kessler Alm, met panoramaterras. | Kessler Alm · middenstation 1350 m · @kessleralm |
-| 7 | De grote afdaling naar het dal | Jetzt die große Abfahrt: 4,6 Kilometer bis ins Tal, über den Zielhang der Nightrace! | Nu de grote afdaling: 4,6 kilometer tot in het dal, over de finishhelling van de Nightrace! | FIS-afdaling 4,6 km · Nightrace 26 en 27 jan 2027 |
-| 8 | Hohenhaus Tenne in het Planai-Stadion (avond) | Und zum Schluss: die Hohenhaus Tenne im Planai-Stadion. Fünf Stockwerke Après-Ski! | En als afsluiter: de Hohenhaus Tenne in het Planai-Stadion. Vijf verdiepingen après-ski! | Hohenhaus Tenne · Planai-Stadion · 5 verdiepingen · @hotenne_schladming |
-| 9 | Slot | Welche Hütte ist eure Lieblingshütte? Schreibt's in die Kommentare! Pfiat enk und Tschüss! | Welke hut is jouw favoriet? Zet het in de reacties! Tot ziens en Tschüss! | Tschüss! · @de.ski.schnitzel |
+| 1 | Thuis bij de kachel. Hij trekt zijn skikleren aan, zet zijn helm op en stopt een schnitzel weg. | Servus! Heute geht's auf die Planai! Lange Unterhose, Skischuhe, Helm … und das Schnitzel in die Tasche. (Nur für den Notfall.) | Servus! Vandaag naar de Planai! Lange onderbroek, skischoenen, helm... en de schnitzel in mijn zak. (Alleen voor noodgevallen.) | Vandaag: de Planai |
+| 2 | Dalstation in Schladming. Het glazen dalstation met de geel-zwarte gondels, daarna zweeft hij omhoog. | In Schladming steige ich in die Zehnergondel, und schon geht's hinauf, von siebenhundertfünfzig auf über achtzehnhundert Meter! (Mein Bauch kommt ein bisserl später nach.) | In Schladming stap ik in de 10-persoonsgondel, en hup, omhoog: van 750 naar ruim 1800 meter! (Mijn buik komt iets later aan.) | Planaibahn · 750 → 1826 m |
+| 3 | Schladminger Hütte. De lichtgroene hut met de houten geveltjes, naast het bergstation. | Gleich neben der Bergstation steht die Schladminger Hütte, mit hausgemachtem Apfelstrudel. Soll ich? Na gut … aber nur ganz kurz! | Meteen naast het bergstation staat de Schladminger Hütte, met huisgemaakte apfelstrudel. Zal ik? Nou goed... maar heel even! | Schladminger Hütte · 1830 m · @schlahue |
+| 4 | Schafalm. De oude houten hut met het rood-wit-rode dak, het grote terras en een schaap. | Ein paar Schwünge weiter unten wartet die Schafalm, gebaut aus dem Holz von alten Ställen. Und was ruft man dort? „Net muh, sondern mäh!“ | Een paar bochten lager wacht de Schafalm, gebouwd van het hout van oude stallen. En wat roepen ze daar? "Niet boe, maar bèèè!" | Schafalm · open sinds 2003 · @schafalmplanai |
+| 5 | Onkel Willy's Hütte. Eerst de iglo van 1966, dan de witte hut met het houtsnijwerk en de Dachstein erachter. | Und jetzt besucht ein Onkel einen Onkel! Onkel Willy wollte neunzehnhundertsechsundsechzig eine Hütte bauen, aber der Schnee war schneller. Also baute er … ein Iglu, mit Schneebar! Im Sommer darauf stand dann die Hütte. | En nu gaat een oom op bezoek bij een oom! Onkel Willy wilde in 1966 een hut bouwen, maar de sneeuw was sneller. Dus bouwde hij... een iglo, met sneeuwbar! De zomer erna stond de hut er. | Onkel Willy's Hütte · @onkelwillyshuette_owh |
+| 6 | Piste 7: Märchenwieseabfahrt. Hij skiet tussen de besneeuwde sparren. | Genug gesessen! Piste sieben, die Märchenwieseabfahrt. Aus der Bahn, der Onkel kommt! | Genoeg gezeten! Piste 7, de Märchenwieseabfahrt. Aan de kant, de oom komt eraan! | Piste 7 · Märchenwieseabfahrt |
+| 7 | Märchenwiesenhütte. De houten hut in het bos, met de vrolijke figuren van het kinderland ervoor. | Dort steht die Märchenwiesenhütte, gleich beim Kinderland, und auf den Tisch kommt Gutes vom eigenen Bauernhof. (Die Kinder fahren übrigens schneller als ich.) | Daar staat de Märchenwiesenhütte, vlak bij het kinderland, en op tafel komt lekkers van de eigen boerderij. (De kinderen skiën trouwens sneller dan ik.) | Märchenwiesenhütte · familie Keinprecht |
+| 8 | Piste 8 en de Weitmoosalm. De stoeltjeslift naar de top, dan de nieuwe houten hut met de wintertuin. | Mit der Märchenwiesebahn hinauf auf den Gipfel, neunzehnhundert Meter, und dann über Piste acht, die Weitmoosabfahrt, zur Weitmoosalm. Da sitzt man warm im Wintergarten und schaut hinüber zum Dachstein. | Met de Märchenwiesebahn naar de top, 1900 meter, en dan over piste 8, de Weitmoosabfahrt, naar de Weitmoosalm. Daar zit je warm in de wintertuin met zicht op de Dachstein. | Piste 8 · Weitmoosabfahrt / Weitmoosalm |
+| 9 | Piste 3 en de Wieslechalm. Hij skiet naar de houten hut met het torentje en de weerhaan. | Piste drei, die Streicherabfahrt, bringt mich zur Wieslechalm von der Familie Schwarzkogler. Und was steht dort auf der Karte? Ennstaler Kasnockerl! Na gut … ganz, ganz kurz. | Piste 3, de Streicherabfahrt, brengt me naar de Wieslechalm van de familie Schwarzkogler. En wat staat daar op de kaart? Ennstaler Kasnockerl, noedeltjes met kaas! Nou goed... heel, heel even. | Piste 3 · Streicherabfahrt / Wieslechalm · 1300 m |
+| 10 | Piste 1: WM Herrenstrecke. Fastenberg 6er omhoog, daarna de wedstrijdpiste met poortjes. | Mit dem Fastenberg Sechser noch einmal hinauf, und jetzt kommt die Einser, die WM Herrenstrecke. Da sind zweitausenddreizehn die Weltmeister gefahren … und heute ich! (Etwas langsamer.) | Met de Fastenberg 6er nog één keer omhoog, en nu piste 1, de WM Herrenstrecke. Daar reden in 2013 de wereldkampioenen... en vandaag ik! (Iets langzamer.) | Piste 1 · WM Herrenstrecke |
+| 11 | Kessler Alm en de andere hutten. De lange hut met glazen wand bij het middenstation. Daarna een houten bord met de rest. | Bei der Mittelstation liegt die Kessler Alm, mit großen Fenstern zum Dachstein. Und das sind noch lange nicht alle Hütten auf der Planai! | Bij het middenstation ligt de Kessler Alm, met grote ramen richting de Dachstein. En dat zijn nog lang niet alle hutten op de Planai! | Kessler Alm · @kessleralm. Ook: Lärchkogelhütte, Quellbodenhütte, Da Sepp, Rindis Platzl, Mitterhausalm, Berggasthof Jager, Planaihof |
+| 12 | Zielhang van de Nightrace. De steile verlichte helling in de avond, met het stadion eronder. | Und dann stehst du oben am Zielhang … Am sechsundzwanzigsten und siebenundzwanzigsten Jänner fahren hier die Besten der Welt, beim Nightrace. (Ich mach lieber einen großen Bogen.) | En dan sta je boven aan de Zielhang... Op 26 en 27 januari rijden hier de besten van de wereld, bij de Nightrace. (Ik maak liever een grote bocht.) | THE NIGHTRACE · 26 en 27 januari 2027 |
+| 13 | Hohenhaus Tenne, buiten. Het grote houten gebouw met de balkons vol lichtjes, 's avonds. | Geschafft! Und gleich unten im Stadion steht die Hohenhaus Tenne, fünf Stockwerke Après-Ski! Ski weg, Helm ab, Hut auf … aber wirklich nur ganz kurz! | Gelukt! En meteen beneden in het stadion staat de Hohenhaus Tenne, vijf verdiepingen après-ski! Ski's weg, helm af, hoed op... maar echt maar heel even! | Hohenhaus Tenne · 5 verdiepingen · @hotenne_schladming |
+| 14 | Slot: binnen in de Hohenhaus Tenne. Feest tussen de houten galerijen. Hij danst, zijn schnitzel is op, en hij zwaait gedag. | (Na ja … kurz war das nicht. Und das Schnitzel ist auch weg.) Und bei welcher Hütte bleibst du sitzen? Schreib's in die Kommentare! Pfiat enk und Tschüss! | (Nou ja... kort was het niet. En de schnitzel is ook op.) En bij welke hut blijf jij hangen? Zet het in de reacties! Tot ziens en Tschüss! | Bij welke hut blijf jij hangen? · @de.ski.schnitzel |
 
-Let op bij het verder uitwerken:
-- Scène 5 is een verzonnen bezoek ("Da schau ich rein"). Dat past bij Robberts opdracht (een dagje skiën), maar zeg niets over hoe het eten smaakt.
-- De kaiserschmarren met appelmoes staat op de eigen site van de hut (zie bronnen). Een oordeel over het eten hoort er niet bij.
+## Waar de feiten vandaan komen
+
+Alles is nagekeken op 24 december 2026.
+
+- Pistenamen, pistenummers en liften: [bergbericht van de Planai](https://www.schladming-dachstein.at/de/info-und-service/betriebszeiten-bergbahnen-winter/planai_resort_6324.md)
+- Lijst van hutten: [planai.at](https://www.planai.at/en/inspiration/cuisine)
+- Apfelstrudel: [Schladminger Hütte](https://steiermark.com/en/Schladming-Dachstein/Vacation-planning/Excursion-destinations/Schladminger-Hutte_isd_420080)
+- Hout van oude stallen, 2003: [Schafalm](https://www.schafalm.at/de/schafalm/geschichte-und-chronik.php)
+- Iglo met sneeuwbar in 1966, hut in 1967: [Bergwelten over Onkel Willy](https://www.bergwelten.com/a/wir-wollen-keine-millionaere-werden)
+- Eigen boerderij: [Märchenwiesenhütte](https://www.schladming-dachstein.at/en/activities/tours/M-C3-A4rchenwiesen-H-C3-BCtte_tour_120523)
+- Wintertuin: [Weitmoosalm](https://www.schladming-dachstein.at/en/activities/tours/Weitmoosalm_tour_117156)
+- Ennstaler Kasnockerl: [kaart van de Wieslechalm](https://www.wieslechnerhof.at/wieslechalm/speisekarte.htm)
+- Wereldkampioenschappen 2013: [Wikipedia](https://en.wikipedia.org/wiki/Planai)
+- Nightrace op 26 en 27 januari 2027: [Schladming-Dachstein](https://www.schladming-dachstein.at/de/events/top-events/nightrace.md)
+- Vijf verdiepingen: [Hohenhaus Tenne](https://www.tenne.com/hohenhaus-tenne-schladming/)
 
 ## Bronnen per feit
 
