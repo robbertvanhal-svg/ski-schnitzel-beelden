@@ -206,7 +206,16 @@ Geen caption (story).
 
 ---
 
-## 13. 17:30 · reel (muziek zit al in het filmpje)
+## 13. 16:30 · story · **MELDING: zelf muziek toevoegen** (Tage wie diese – Die Toten Hosen)
+
+- Filmpje: [apres-2026-12-24-tage-wie-diese.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1630-story-apres-2026-12-24-tage-wie-diese/01-apres-2026-12-24-tage-wie-diese.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 14. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1730-reel-reel-10-do-24dec-hotspot-derwolf/01-reel-10-do-24dec-hotspot-derwolf.mp4)
 - Tags: @derwolf.ski @lechzuers
@@ -228,7 +237,7 @@ Bron: derwolf.ski (officiële site van de hut), gelezen op 24 dec 2026.
 
 ---
 
-## 14. 17:35 · story (muziek zit al in het filmpje)
+## 15. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-10-do-24dec-hotspot-derwolf.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1735-story-story-10-do-24dec-hotspot-derwolf/01-story-10-do-24dec-hotspot-derwolf.mp4)
 - Tags: @derwolf.ski @lechzuers
@@ -239,7 +248,7 @@ Geen caption (story).
 
 ---
 
-## 15. 19:00 · reel (muziek zit al in het filmpje)
+## 16. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-do-24dec-kreischberg-rosenkranz.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1900-reel-reel-12-do-24dec-kreischberg-rosenkranz/01-reel-12-do-24dec-kreischberg-rosenkranz.mp4)
 - Tags: @kreischberg
