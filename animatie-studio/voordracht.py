@@ -131,6 +131,26 @@ def zacht_op(t, van, tot, rand=.06):
     return np.clip(np.minimum((t - van) / rand + 1, (tot - t) / rand + 1), 0, 1)
 
 
+def lager_inzetten(t, toon, stem, boven=.5, diep=3.5, duur=.6, rust=.25):
+    """Zoveel halve tonen moet het begin van elke zinsnede omlaag: een verteller valt in rond zijn gewone toon. Na een rust begint een nieuwe zinsnede."""
+    ts = t[stem]
+    begin = ts[np.concatenate([[True], np.diff(ts) > rust])]
+    w = np.clip(1 - (t - begin[np.maximum(0, np.searchsorted(begin, t, 'right') - 1)]) / duur, 0, 1)
+    return np.clip(toon - boven, 0, diep) * w * w * (3 - 2 * w)
+
+
+def lettergrepen_uit_elkaar(x, hz, sterkte=.5, meest=3.):
+    """Harde lettergrepen iets harder en zwakke iets zachter, hooguit `meest` dB."""
+    n = int(.01 * hz)
+    if len(x) < 20 * n:
+        return x
+    som = np.cumsum(np.pad(x ** 2, (3 * n + 1, 3 * n)))                                         # lopend gemiddelde over 70 ms
+    d = 10 * np.log10(np.maximum(som[6 * n:][:len(x)] - som[:len(x)], 0) / (6 * n) + 1e-12)
+    g = np.clip(sterkte * (d - np.median(d[d > d.max() - 25])), -meest, meest)
+    h = np.hanning(4 * n)
+    return x * 10 ** (np.convolve(np.pad(g, 2 * n, 'edge'), h / h.sum(), 'same')[2 * n:-2 * n] / 20)
+
+
 def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=()):
     """monsters: 16-bits getallen van één stukje zin. slot: het laatste leesteken als er in dezelfde gedachte nog een stukje volgt, anders leeg. plek: 0 = begin van de gedachte, 1 = eind.
     nadruk: nummers van woorden die moeten landen. Geeft (monsters, woorden) terug; de woordtijden schuiven mee."""
@@ -144,9 +164,8 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=()):
     st = 12 * np.log2(np.interp(t, t[stem], f[stem]) / mid)
     doel = st * REK.get(gevoel, 1.)
     doel += (1 - 2 * plek) * .9                        # een gedachte begint iets hoger en komt langzaam tot rust
-    if plek > 0:                                       # midden in een gedachte niet weer hoog beginnen; een verteller valt in rond zijn gewone toon
-        w = np.clip(1 - (t - t[stem][0]) / .45, 0, 1)
-        doel -= np.clip(doel - .5, 0, 2.) * w * w * (3 - 2 * w)
+    if gevoel != 'groet':                              # alleen de groet mag hoog beginnen
+        doel -= lager_inzetten(t, doel, stem)
     onder = OPEN.get(slot)
     if onder is not None:                    # er komt nog iets: niet helemaal wegzakken, maar blijven hangen
         eind = t[stem][-1]
@@ -162,6 +181,7 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=()):
     glad = np.convolve(np.pad(doel - st, 3, 'edge'), np.ones(7) / 7, 'valid')
     rek = lambda q: 1 + sum((NADRUK['duur'] - 1) * zacht_op(q, a, b) for a, b in N) if N else np.ones_like(q)
     y, tijd = zet(x, hz, lambda q: 2 ** (np.interp(q, t, glad) / 12), rek)
+    y = lettergrepen_uit_elkaar(y, hz)
     y *= np.sqrt((x ** 2).mean() / max(1e-12, (y ** 2).mean()))                                 # even luid als eerst
     if N:
         q = np.arange(len(y)) / hz
