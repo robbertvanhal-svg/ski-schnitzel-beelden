@@ -129,7 +129,7 @@ def rust_voor(a, W, woord, minstens=.2):
     return a[:m] + array.array('h', [0] * n) + a[m:], [[t + (n / HZ if j >= i else 0), d, w] for j, (t, d, w) in enumerate(W)], f'{woord}: rust van {lang:.2f} naar {minstens:.2f} s'
 
 
-HAWIDERE = os.environ.get('ONKEL_HAWIDERE') or 'Habe die Ehre'      # zo leest de stem "Hawidere" voor, tot de uitspraak gekozen is
+HAWIDERE = os.environ.get('ONKEL_HAWIDERE') or 'Hawidere'      # zo leest de stem dit woord voor; gekozen op 24 december
 
 
 def zoals_gezegd(tekst, vorm):

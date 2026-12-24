@@ -19,7 +19,7 @@ Gemaakt met Qwen3-TTS (Apache 2.0) op de eigen pc, uit een beschrijving; er word
 Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is het een uitroep van verbazing: "Na hawidere, so viel Schnee!"
 - Hooguit een keer per film, als groet of als uitroep, en niet in elke film. Nooit bij gevaar of een ongeluk.
 - Ondertitel: "Goeiedag" als groet, "Nou zeg" als uitroep.
-- Schrijf in het draaiboek altijd "Hawidere". De stem leest nu "Habe die Ehre" voor, tot de uitspraak gekozen is (`ONKEL_HAWIDERE`).
+- Schrijf in het draaiboek altijd "Hawidere". Zo leest de vaste stem het ook voor (gekozen uit drie opnames). De oude stem zegt "Habe die Ehre".
 
 ## Klank (Obersteiermark en Ennstal)
 - a klinkt vaak als o: Wossa, Tog, kolt. ei wordt oa: kloan, dahoam, zwoa. ie wordt ia: liab. u wordt ua: guat, Ruah.
