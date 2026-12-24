@@ -19,6 +19,7 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
   aufgloandi Ebn (steile helling; letterlijk ongeveer een schuin gezette vlakte, dus een droog grapje), Hudriwudri (rommeltje, bij een drukke lift),
   kamout (gezellig, op je gemak), dumpa (schemerig), a Noagal (het laatste slokje), Wuchtel (zoet gistgebakje met jam).
   Hooguit één per film, en niet in de zin met het nieuws. Herkomst: Sunseiti, aufgloandi Ebn en Hudriwudri uit de Zuid-Steiermark; Spotzn, kamout en Noagal uit het Mürztal.
+- Voor een hutavond of een drukke dag: gmiatli en kommot (gezellig), Potschn (pantoffels), hudln (haasten), sudern (klagen), narrisch (gek).
 - Echt uit het bovenste Ennstal: Erdnudel (aardappel) en Mui(ch) (melk).
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
@@ -54,4 +55,5 @@ Karl Haiding over vertellers op het Steirische platteland (historischerverein-st
 "Die Hürden des steirischen Dialekts" (Österreichische Akademie der Wissenschaften, voor aufi, owi, umi, schiach en schau ma mal).
 "Stoasteirisch für Anfänger" (hotel das kappel, Kitzeck; tip van de opdrachtgever), "Der steirische Dialekt" (woutl.at, Mürztal), "13 Dialektwörter" (buzzfeed.at)
 en Weber, "Dialektgeographie der nordwestlichen Steiermark" (historischerverein-stmk.at, Jg. 60, over het Ennstal).
+"Steirisch für Anfänger" (YouTube, k0ndM8DliI4; alleen de woorden op het schoolbord gelezen).
 Van die filmpjes gebruiken we alleen de kennis, geen geluid, beeld of stem.
