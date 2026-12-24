@@ -1,0 +1,304 @@
+{
+ "formaat": "reel",
+ "duur": 8.57,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_reiteralmhuette",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 1.5,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s09.wav",
+    "van": 0.35,
+    "woorden": "knip/s09.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 1.5,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     2.82,
+     "armen_wijd"
+    ],
+    [
+     4.55,
+     "trots"
+    ],
+    [
+     5.45,
+     {
+      "basis": "verliefd",
+      "knip": 1,
+      "mond": [
+       0.1,
+       0,
+       0.3
+      ],
+      "hoofd": [
+       0,
+       14,
+       0
+      ],
+      "kantel": 5
+     }
+    ],
+    [
+     6.64,
+     {
+      "basis": "schrik"
+     }
+    ],
+    [
+     7.19,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s09.wav",
+    "van": 0.35,
+    "woorden": "knip/s09.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     1.5,
+     0.695
+    ],
+    [
+     1.56,
+     0.67
+    ],
+    [
+     1.62,
+     0.644
+    ],
+    [
+     1.69,
+     0.619
+    ],
+    [
+     1.75,
+     0.593
+    ],
+    [
+     1.81,
+     0.568
+    ],
+    [
+     1.87,
+     0.542
+    ],
+    [
+     1.93,
+     0.516
+    ],
+    [
+     2.0,
+     0.491
+    ],
+    [
+     2.06,
+     0.466
+    ],
+    [
+     2.12,
+     0.44
+    ]
+   ],
+   "y": [
+    [
+     1.5,
+     0.691
+    ],
+    [
+     1.56,
+     0.632
+    ],
+    [
+     1.62,
+     0.585
+    ],
+    [
+     1.69,
+     0.55
+    ],
+    [
+     1.75,
+     0.526
+    ],
+    [
+     1.81,
+     0.515
+    ],
+    [
+     1.87,
+     0.516
+    ],
+    [
+     1.93,
+     0.529
+    ],
+    [
+     2.0,
+     0.554
+    ],
+    [
+     2.06,
+     0.591
+    ],
+    [
+     2.12,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     1.5,
+     0.17
+    ],
+    [
+     2.12,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     1.5,
+     0
+    ],
+    [
+     2.12,
+     540
+    ]
+   ],
+   "van": 1.5,
+   "tot": 2.12,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Reiteralmhütte",
+   "tekst": "kipferl 9 · ligstoelen midden op de piste",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.5,
+   "tot": 4.55
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Midden op de piste ligt de Reiteralmhütte, met ligstoelen in de zon.",
+   "van": 0.25,
+   "tot": 4.6
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Heel even maar de ogen dicht...",
+   "van": 4.6,
+   "tot": 6.71
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Oh! We gaan verder!",
+   "van": 6.71,
+   "tot": 8.57
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 4.550000000000001
+  },
+  {
+   "van": 4.550000000000001,
+   "zoom": 1.4,
+   "x": 0.7,
+   "y": 0.6,
+   "naar": 1.62,
+   "tot": 6.64
+  },
+  {
+   "van": 6.64,
+   "zoom": 1.12,
+   "x": 0.6,
+   "y": 0.6,
+   "naar": 1.05,
+   "tot": 8.57
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

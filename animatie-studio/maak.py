@@ -1052,7 +1052,7 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
             fr, geschilderd = lichtplas(fr, spec, t), True         # lampjes en Onkel komen in het geschilderde licht
         if l['soort'] == 'wimpels' and sz > 1.15 or l['soort'] == 'voorgrond':
             continue
-        if l['soort'] in SCHERM or l['soort'] in ACHTER or (spec.get('nacht') and l['soort'] in LICHT):
+        if l['soort'] in SCHERM or l['soort'] in ACHTER or (spec.get('nacht') and (l['soort'] in LICHT or l.get('helder'))):
             continue
         if l['soort'] == 'onkel' and gloed is None:
             fr, gloed = technicolor(fr)            # kleuren van het decor, Onkel zelf blijft zoals hij is
@@ -1063,7 +1063,7 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
         n_ = spec['nacht']
         fr = nacht(fr, n_.get('ramen_vanaf', .45) if isinstance(n_, dict) else .45)
         for l in lagen:
-            if l['soort'] in LICHT:
+            if l['soort'] in LICHT or l.get('helder'):       # "helder": true houdt een ding bij Onkel 's nachts in zijn eigen kleuren
                 teken_laag(fr, spec, l, t, film, kwaliteit)
     if gloed is None:
         fr, gloed = technicolor(fr)

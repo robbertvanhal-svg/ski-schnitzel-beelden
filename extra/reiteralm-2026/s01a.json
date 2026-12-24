@@ -1,0 +1,157 @@
+{
+ "formaat": "reel",
+ "duur": 6.04,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "kerststube",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    6.04,
+    1.06
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.84,
+   "hoogte": 0.5,
+   "tot": 2.67,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     1.66,
+     "vertel"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01a.wav",
+    "van": 0.35,
+    "woorden": "knip/s01a.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.84,
+   "hoogte": 0.5,
+   "van": 2.67,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich",
+      "ski": 1,
+      "pos": [
+       0,
+       0,
+       0.12
+      ]
+     }
+    ],
+    [
+     3.17,
+     "ski_sta"
+    ],
+    [
+     3.83,
+     {
+      "basis": "ski_sta",
+      "kijk": [
+       0,
+       -1
+      ]
+     }
+    ],
+    [
+     4.87,
+     "ski_juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01a.wav",
+    "van": 0.35,
+    "woorden": "knip/s01a.json"
+   }
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.062,
+   "y": 0.47,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.21,
+   "y": 0.475,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.325,
+   "y": 0.435,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.922,
+   "y": 0.43,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "bord",
+   "kop": "Kerstdag op de Reiteralm",
+   "tekst": "langs alle 16 hutten",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vrolijk kerstfeest!",
+   "van": 0.25,
+   "tot": 1.71
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het Christkind heeft mij nieuwe ski's gebracht,",
+   "van": 1.71,
+   "tot": 3.77
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en die willen vandaag naar de Reiteralm!",
+   "van": 3.77,
+   "tot": 6.04
+  }
+ ],
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ }
+}

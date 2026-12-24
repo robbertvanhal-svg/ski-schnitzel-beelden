@@ -1,0 +1,154 @@
+{
+ "formaat": "reel",
+ "duur": 5.95,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "kerststube",
+  "zoom": 1.0
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.815,
+   "hoogte": 0.53,
+   "schaduw": false,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "verliefd",
+      "knip": 0,
+      "kijk": [
+       0,
+       -1
+      ]
+     }
+    ],
+    [
+     1.17,
+     "armen_wijd"
+    ],
+    [
+     2.8899999999999997,
+     "denk"
+    ],
+    [
+     4.0200000000000005,
+     "geheim"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01b.wav",
+    "van": 0.2,
+    "woorden": "knip/s01b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "kersttafel",
+   "x": 0.5,
+   "y": 0.72,
+   "breedte": 1.25,
+   "belicht": false
+  },
+  {
+   "soort": "ding",
+   "naam": "kipferl",
+   "x": 0.5,
+   "y": 0.612,
+   "breedte": 0.46
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.062,
+   "y": 0.47,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.21,
+   "y": 0.475,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.325,
+   "y": 0.435,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.922,
+   "y": 0.43,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "bord",
+   "kop": "17 vanillekipferl",
+   "tekst": "gaan mee in de rugzak",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.17,
+   "tot": 2.89
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In mijn rugzak gaan zeventien vanillekipferl.",
+   "van": 0.1,
+   "tot": 2.96,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Waarom zeventien?",
+   "van": 2.96,
+   "tot": 4.07,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat verklap ik je op het einde.",
+   "van": 4.07,
+   "tot": 5.95,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 2.8899999999999997
+  },
+  {
+   "van": 2.8899999999999997,
+   "zoom": 1.42,
+   "x": 0.5,
+   "y": 0.54,
+   "naar": 1.5,
+   "tot": 5.95
+  }
+ ],
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ }
+}

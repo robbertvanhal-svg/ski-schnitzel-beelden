@@ -1,0 +1,312 @@
+{
+ "formaat": "reel",
+ "duur": 8.93,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_herz",
+  "zoom": [
+   [
+    0,
+    1.18
+   ],
+   [
+    2.5,
+    1.0
+   ],
+   [
+    8.93,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.875,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 4.890000000000001,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "schrik",
+      "kijk": [
+       -0.6,
+       0.8
+      ]
+     }
+    ],
+    [
+     1.65,
+     "wijs_links"
+    ],
+    [
+     2.3,
+     "verliefd"
+    ],
+    [
+     3.4,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s05b.wav",
+    "van": 0.2,
+    "woorden": "knip/s05b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.875,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 5.98,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "van": 4.890000000000001,
+   "stem": {
+    "bestand": "knip/s05b.wav",
+    "van": 0.2,
+    "woorden": "knip/s05b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.875,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 5.98,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     6.78,
+     "vertel"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s05b.wav",
+    "van": 0.2,
+    "woorden": "knip/s05b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     5.98,
+     0.695
+    ],
+    [
+     6.04,
+     0.618
+    ],
+    [
+     6.1,
+     0.54
+    ],
+    [
+     6.17,
+     0.463
+    ],
+    [
+     6.23,
+     0.385
+    ],
+    [
+     6.29,
+     0.308
+    ],
+    [
+     6.35,
+     0.23
+    ],
+    [
+     6.41,
+     0.153
+    ],
+    [
+     6.48,
+     0.075
+    ],
+    [
+     6.54,
+     -0.002
+    ],
+    [
+     6.6,
+     -0.08
+    ]
+   ],
+   "y": [
+    [
+     5.98,
+     0.706
+    ],
+    [
+     6.04,
+     0.641
+    ],
+    [
+     6.1,
+     0.589
+    ],
+    [
+     6.17,
+     0.548
+    ],
+    [
+     6.23,
+     0.519
+    ],
+    [
+     6.29,
+     0.503
+    ],
+    [
+     6.35,
+     0.498
+    ],
+    [
+     6.41,
+     0.506
+    ],
+    [
+     6.48,
+     0.525
+    ],
+    [
+     6.54,
+     0.557
+    ],
+    [
+     6.6,
+     0.6
+    ]
+   ],
+   "breedte": [
+    [
+     5.98,
+     0.17
+    ],
+    [
+     6.6,
+     0.09
+    ]
+   ],
+   "draai": [
+    [
+     5.98,
+     0
+    ],
+    [
+     6.6,
+     540
+    ]
+   ],
+   "van": 5.98,
+   "tot": 6.6,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Steirerherz",
+   "tekst": "op 1860 meter, recht voor de Dachstein",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.3,
+   "tot": 4.89
+  },
+  {
+   "soort": "bord",
+   "kop": "Almbar",
+   "tekst": "kipferl 6 · op het hoogste punt",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 5.98
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Helemaal boven staat een reuzengroot hart,",
+   "van": 0.1,
+   "tot": 2.29
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "het Steirerherz, recht voor de Dachstein.",
+   "van": 2.29,
+   "tot": 4.94
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En een kipferl krijgt de Almbar, op het hoogste punt van de Reiteralm.",
+   "van": 4.94,
+   "tot": 8.93
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "formaat": "reel",
+ "duur": 8.16,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_lena",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 1.37,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s04b.wav",
+    "van": 0.2,
+    "woorden": "knip/s04b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 1.37,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     2.32,
+     "armen_wijd"
+    ],
+    [
+     4.21,
+     "denk"
+    ],
+    [
+     6.28,
+     "schouders"
+    ],
+    [
+     6.93,
+     "juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s04b.wav",
+    "van": 0.2,
+    "woorden": "knip/s04b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     1.37,
+     0.695
+    ],
+    [
+     1.43,
+     0.662
+    ],
+    [
+     1.49,
+     0.628
+    ],
+    [
+     1.56,
+     0.595
+    ],
+    [
+     1.62,
+     0.561
+    ],
+    [
+     1.68,
+     0.528
+    ],
+    [
+     1.74,
+     0.494
+    ],
+    [
+     1.8,
+     0.461
+    ],
+    [
+     1.87,
+     0.427
+    ],
+    [
+     1.93,
+     0.394
+    ],
+    [
+     1.99,
+     0.36
+    ]
+   ],
+   "y": [
+    [
+     1.37,
+     0.691
+    ],
+    [
+     1.43,
+     0.632
+    ],
+    [
+     1.49,
+     0.585
+    ],
+    [
+     1.56,
+     0.55
+    ],
+    [
+     1.62,
+     0.526
+    ],
+    [
+     1.68,
+     0.515
+    ],
+    [
+     1.74,
+     0.516
+    ],
+    [
+     1.8,
+     0.529
+    ],
+    [
+     1.87,
+     0.554
+    ],
+    [
+     1.93,
+     0.591
+    ],
+    [
+     1.99,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     1.37,
+     0.17
+    ],
+    [
+     1.99,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     1.37,
+     0
+    ],
+    [
+     1.99,
+     540
+    ]
+   ],
+   "van": 1.37,
+   "tot": 1.99,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Lena Alm",
+   "tekst": "kipferl 5 · Schweinsbraten",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.37,
+   "tag": "@lenaalm_reiteralm",
+   "tot": 4.21
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En langs de piste wacht de Lena Alm,",
+   "van": 0.1,
+   "tot": 2.3
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "met varkensgebraad op de kaart.",
+   "van": 2.3,
+   "tot": 4.31
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Varkensgebraad, in de voormiddag?",
+   "van": 4.31,
+   "tot": 6.33
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ach wat, het is Kerstmis!",
+   "van": 6.33,
+   "tot": 8.16
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 4.21
+  },
+  {
+   "van": 4.21,
+   "zoom": 1.5,
+   "x": 0.665,
+   "y": 0.6,
+   "naar": 1.56,
+   "tot": 8.16
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

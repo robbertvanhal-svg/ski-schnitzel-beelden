@@ -1,0 +1,340 @@
+{
+ "formaat": "reel",
+ "duur": 10.43,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_gasselhoeh",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 2.4,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s06.wav",
+    "van": 0.35,
+    "woorden": "knip/s06.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 2.4,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     4.29,
+     "verliefd"
+    ],
+    [
+     6.23,
+     "denk"
+    ]
+   ],
+   "tot": 7.9799999999999995,
+   "stem": {
+    "bestand": "knip/s06.wav",
+    "van": 0.35,
+    "woorden": "knip/s06.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 7.9799999999999995,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ],
+    [
+     8.74,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ],
+      "knip": [
+       1,
+       0
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "strudel",
+    "hand": "L",
+    "breedte": 0.36,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s06.wav",
+    "van": 0.35,
+    "woorden": "knip/s06.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     2.4,
+     0.695
+    ],
+    [
+     2.46,
+     0.668
+    ],
+    [
+     2.52,
+     0.64
+    ],
+    [
+     2.59,
+     0.613
+    ],
+    [
+     2.65,
+     0.585
+    ],
+    [
+     2.71,
+     0.557
+    ],
+    [
+     2.77,
+     0.53
+    ],
+    [
+     2.83,
+     0.502
+    ],
+    [
+     2.9,
+     0.475
+    ],
+    [
+     2.96,
+     0.448
+    ],
+    [
+     3.02,
+     0.42
+    ]
+   ],
+   "y": [
+    [
+     2.4,
+     0.691
+    ],
+    [
+     2.46,
+     0.632
+    ],
+    [
+     2.52,
+     0.585
+    ],
+    [
+     2.59,
+     0.55
+    ],
+    [
+     2.65,
+     0.526
+    ],
+    [
+     2.71,
+     0.515
+    ],
+    [
+     2.77,
+     0.516
+    ],
+    [
+     2.83,
+     0.529
+    ],
+    [
+     2.9,
+     0.554
+    ],
+    [
+     2.96,
+     0.591
+    ],
+    [
+     3.02,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     2.4,
+     0.17
+    ],
+    [
+     3.02,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     2.4,
+     0
+    ],
+    [
+     3.02,
+     540
+    ]
+   ],
+   "van": 2.4,
+   "tot": 3.02,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Gasselhöh Hütte",
+   "tekst": "kipferl 7 · bij het Reiteralmmeer",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.4,
+   "tot": 6.23
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Niet ver van het Reiteralmmeer wacht de Gasselhöh Hütte.",
+   "van": 0.25,
+   "tot": 3.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar komt de apfelstrudel vers uit de oven.",
+   "van": 3.8,
+   "tot": 6.33
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik neem maar een klein stukje.",
+   "van": 6.33,
+   "tot": 7.98
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nou goed, een groot klein stukje!",
+   "van": 7.98,
+   "tot": 10.43
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 6.2299999999999995
+  },
+  {
+   "van": 6.2299999999999995,
+   "zoom": 1.5,
+   "x": 0.7,
+   "y": 0.6,
+   "naar": 1.56,
+   "tot": 10.43
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

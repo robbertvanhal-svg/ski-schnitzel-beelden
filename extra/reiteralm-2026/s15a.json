@@ -1,0 +1,276 @@
+{
+ "formaat": "reel",
+ "duur": 6.97,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_muehlstodl",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": 1.0
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.76,
+   "y": 0.86,
+   "hoogte": 0.38,
+   "uitrusting": "ski",
+   "tot": 2.56,
+   "houding": [
+    [
+     0,
+     "trots"
+    ],
+    [
+     1.3599999999999999,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s15a.wav",
+    "van": 0.35,
+    "woorden": "knip/s15a.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.76,
+   "y": 0.86,
+   "hoogte": 0.38,
+   "uitrusting": "ski",
+   "van": 2.56,
+   "tot": 5.47,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ],
+    [
+     4.19,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ],
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s15a.wav",
+    "van": 0.35,
+    "woorden": "knip/s15a.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.76,
+   "y": 0.86,
+   "hoogte": 0.38,
+   "uitrusting": "ski",
+   "van": 5.47,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "kijk": [
+       0,
+       0
+      ],
+      "mond": [
+       1,
+       0.3,
+       0
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s15a.wav",
+    "van": 0.35,
+    "woorden": "knip/s15a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "16 hutten, 16 kipferl",
+   "tekst": "Gondlstub'n · Brunner · Mühlstodl · Steireralm · Lena Alm · Almbar · Gasselhöh Hütte · Eiskarhütte · Reiteralmhütte · Hochalm · Edelweiss · Schnepf'n Alm · Herzerl Alm · Bankwirt · Sautrogalm · Andi's Schirmbar",
+   "x": 0.5,
+   "y": 0.255,
+   "breedte": 0.92,
+   "touw": true,
+   "van": 0.1,
+   "tot": 2.56
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     5.47,
+     0.65
+    ],
+    [
+     6.17,
+     0.36
+    ],
+    [
+     6.97,
+     0.36
+    ]
+   ],
+   "y": [
+    [
+     5.47,
+     0.68
+    ],
+    [
+     6.17,
+     0.44
+    ],
+    [
+     6.97,
+     0.44
+    ]
+   ],
+   "breedte": [
+    [
+     5.47,
+     0.17
+    ],
+    [
+     6.17,
+     0.58
+    ],
+    [
+     6.97,
+     0.64
+    ]
+   ],
+   "draai": [
+    [
+     5.47,
+     0
+    ],
+    [
+     6.17,
+     360
+    ],
+    [
+     6.97,
+     366
+    ]
+   ],
+   "van": 5.47,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Kipferl 17",
+   "tekst": "is voor jou!",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 5.72
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 130
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zestien hutten, zestien kipferl,",
+   "van": 0.25,
+   "tot": 2.61
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en eentje is er nog over.",
+   "van": 2.61,
+   "tot": 4.24
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Weet je voor wie?",
+   "van": 4.24,
+   "tot": 5.57
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Die is voor jou!",
+   "van": 5.57,
+   "tot": 6.97
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "tot": 2.56
+  },
+  {
+   "van": 2.56,
+   "zoom": 1.38,
+   "x": 0.63,
+   "y": 0.58,
+   "naar": 1.46,
+   "tot": 5.47
+  },
+  {
+   "van": 5.47,
+   "zoom": 1.0
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.4
+ },
+ "licht": {
+  "x": 0.45,
+  "y": 0.62,
+  "straal": 0.6,
+  "kleur": [
+   255,
+   214,
+   150
+  ],
+  "sterkte": 0.22,
+  "diepte": 0.3,
+  "flakker": false
+ }
+}

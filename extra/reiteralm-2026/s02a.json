@@ -1,0 +1,118 @@
+{
+ "formaat": "reel",
+ "duur": 8.03,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_muehlstodl",
+  "zoom": [
+   [
+    0,
+    1.16
+   ],
+   [
+    8.03,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     2.71,
+     "armen_wijd"
+    ],
+    [
+     3.6799999999999997,
+     "vertel"
+    ],
+    [
+     5.74,
+     "wijs_links"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s02a.wav",
+    "van": 0.35,
+    "woorden": "knip/s02a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Gleiming",
+   "tekst": "dalstation van de Silver Jet",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.3,
+   "tot": 3.63
+  },
+  {
+   "soort": "bord",
+   "kop": "Kipferl 1, 2 en 3",
+   "tekst": "Gondlstub'n · Restaurant Brunner · Mühlstodl",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 3.68,
+   "tag": "@brunner.reiteralm"
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In Gleiming, vlak bij de Silver Jet, staan al drie huizen:",
+   "van": 0.25,
+   "tot": 3.73
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "de Gondlstub'n, Restaurant Brunner",
+   "van": 3.73,
+   "tot": 5.31
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en de Mühlstodl met het grote waterrad.",
+   "van": 5.31,
+   "tot": 8.03
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "formaat": "reel",
+ "duur": 2.77,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_piste1",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.77,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.438
+    ],
+    [
+     0.7,
+     0.521
+    ],
+    [
+     1.4,
+     0.42
+    ],
+    [
+     2.1,
+     0.588
+    ],
+    [
+     2.77,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.7,
+     0.513
+    ],
+    [
+     1.4,
+     0.601
+    ],
+    [
+     2.1,
+     0.72
+    ],
+    [
+     2.77,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.13
+    ],
+    [
+     0.7,
+     0.167
+    ],
+    [
+     1.4,
+     0.241
+    ],
+    [
+     2.1,
+     0.342
+    ],
+    [
+     2.77,
+     0.46
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.7,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.4,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     2.1,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     2.67,
+     "ski_juich"
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s07a.wav",
+    "van": 0.3,
+    "woorden": "knip/s07a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Piste 1",
+   "tekst": "Weltcupstrecke",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.59
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu piste 1, de Weltcupstrecke!",
+   "van": 0.2,
+   "tot": 2.77
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

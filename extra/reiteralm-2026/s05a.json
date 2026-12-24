@@ -1,0 +1,94 @@
+{
+ "formaat": "reel",
+ "duur": 4.14,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    4.14,
+    1.12
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.44,
+   "y": 0.84,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     "ski_sta"
+    ],
+    [
+     1.5499999999999998,
+     "ski_juich"
+    ],
+    [
+     2.19,
+     "ski_sta"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s05a.wav",
+    "van": 0.35,
+    "woorden": "knip/s05a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Gasselhöhebahn",
+   "tekst": "naar 1860 meter",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.3
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met de Gasselhöhebahn gaat het omhoog,",
+   "van": 0.25,
+   "tot": 2.02
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "naar 1860 meter!",
+   "van": 2.02,
+   "tot": 4.14
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "formaat": "reel",
+ "duur": 9.51,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_bankwirt",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 5.91,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     1.68,
+     "wijs_links"
+    ],
+    [
+     2.52,
+     "vertel"
+    ],
+    [
+     4.91,
+     "verliefd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s13.wav",
+    "van": 0.35,
+    "woorden": "knip/s13.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 6.05,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "van": 5.91,
+   "stem": {
+    "bestand": "knip/s13.wav",
+    "van": 0.35,
+    "woorden": "knip/s13.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 6.05,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ]
+   ],
+   "tot": 6.9,
+   "stem": {
+    "bestand": "knip/s13.wav",
+    "van": 0.35,
+    "woorden": "knip/s13.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 6.9,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ],
+    [
+     8.66,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ],
+      "knip": [
+       1,
+       0
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_schaumrol",
+    "hand": "R",
+    "breedte": 0.32,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s13.wav",
+    "van": 0.35,
+    "woorden": "knip/s13.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     6.05,
+     0.695
+    ],
+    [
+     6.11,
+     0.669
+    ],
+    [
+     6.17,
+     0.642
+    ],
+    [
+     6.24,
+     0.616
+    ],
+    [
+     6.3,
+     0.589
+    ],
+    [
+     6.36,
+     0.562
+    ],
+    [
+     6.42,
+     0.536
+    ],
+    [
+     6.48,
+     0.51
+    ],
+    [
+     6.55,
+     0.483
+    ],
+    [
+     6.61,
+     0.457
+    ],
+    [
+     6.67,
+     0.43
+    ]
+   ],
+   "y": [
+    [
+     6.05,
+     0.691
+    ],
+    [
+     6.11,
+     0.632
+    ],
+    [
+     6.17,
+     0.585
+    ],
+    [
+     6.24,
+     0.55
+    ],
+    [
+     6.3,
+     0.526
+    ],
+    [
+     6.36,
+     0.515
+    ],
+    [
+     6.42,
+     0.516
+    ],
+    [
+     6.48,
+     0.529
+    ],
+    [
+     6.55,
+     0.554
+    ],
+    [
+     6.61,
+     0.591
+    ],
+    [
+     6.67,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     6.05,
+     0.17
+    ],
+    [
+     6.67,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     6.05,
+     0
+    ],
+    [
+     6.67,
+     540
+    ]
+   ],
+   "van": 6.05,
+   "tot": 6.67,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Bankwirt",
+   "tekst": "kipferl 14 · Schaumrollen sinds 1949",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.68,
+   "tot": 5.91
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Beneden in het Preuneggtal staat de Bankwirt,",
+   "van": 0.25,
+   "tot": 2.57
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en daar maken ze sinds 1949 Schaumrollen, roomhoorntjes!",
+   "van": 2.57,
+   "tot": 5.98
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een kipferl voor een roomhoorntje,",
+   "van": 5.98,
+   "tot": 7.56
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "dat is goed geruild, hè?",
+   "van": 7.56,
+   "tot": 9.51
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 5.91
+  },
+  {
+   "van": 5.91,
+   "zoom": 1.25,
+   "x": 0.62,
+   "y": 0.6,
+   "naar": 1.35,
+   "tot": 9.51
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "formaat": "reel",
+ "duur": 4.36,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_edelweiss",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 3.54,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s12b.wav",
+    "van": 0.15,
+    "woorden": "knip/s12b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 3.54,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s12b.wav",
+    "van": 0.15,
+    "woorden": "knip/s12b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     3.54,
+     0.695
+    ],
+    [
+     3.6,
+     0.669
+    ],
+    [
+     3.66,
+     0.642
+    ],
+    [
+     3.73,
+     0.616
+    ],
+    [
+     3.79,
+     0.589
+    ],
+    [
+     3.85,
+     0.562
+    ],
+    [
+     3.91,
+     0.536
+    ],
+    [
+     3.97,
+     0.51
+    ],
+    [
+     4.04,
+     0.483
+    ],
+    [
+     4.1,
+     0.457
+    ],
+    [
+     4.16,
+     0.43
+    ]
+   ],
+   "y": [
+    [
+     3.54,
+     0.691
+    ],
+    [
+     3.6,
+     0.631
+    ],
+    [
+     3.66,
+     0.584
+    ],
+    [
+     3.73,
+     0.548
+    ],
+    [
+     3.79,
+     0.524
+    ],
+    [
+     3.85,
+     0.513
+    ],
+    [
+     3.91,
+     0.513
+    ],
+    [
+     3.97,
+     0.526
+    ],
+    [
+     4.04,
+     0.55
+    ],
+    [
+     4.1,
+     0.587
+    ],
+    [
+     4.16,
+     0.635
+    ]
+   ],
+   "breedte": [
+    [
+     3.54,
+     0.17
+    ],
+    [
+     4.16,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     3.54,
+     0
+    ],
+    [
+     4.16,
+     540
+    ]
+   ],
+   "van": 3.54,
+   "tot": 4.16,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Edelweiss",
+   "tekst": "kipferl 11 · Almdorf Reiteralm",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 3.54
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Bij de huttendorpen deel ik meteen drie kipferl uit:",
+   "van": 0.05,
+   "tot": 3.29
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "voor de Edelweiss,",
+   "van": 3.29,
+   "tot": 4.36
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 4.36
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

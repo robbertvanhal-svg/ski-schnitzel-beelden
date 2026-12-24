@@ -1,0 +1,248 @@
+{
+ "formaat": "reel",
+ "duur": 3.14,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_hochalm",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 0.67,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s10a.wav",
+    "van": 0.35,
+    "woorden": "knip/s10a.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 0.67,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     1.83,
+     "vertel"
+    ],
+    [
+     2.44,
+     "juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s10a.wav",
+    "van": 0.35,
+    "woorden": "knip/s10a.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     0.67,
+     0.695
+    ],
+    [
+     0.73,
+     0.678
+    ],
+    [
+     0.79,
+     0.66
+    ],
+    [
+     0.86,
+     0.643
+    ],
+    [
+     0.92,
+     0.625
+    ],
+    [
+     0.98,
+     0.608
+    ],
+    [
+     1.04,
+     0.59
+    ],
+    [
+     1.1,
+     0.573
+    ],
+    [
+     1.17,
+     0.555
+    ],
+    [
+     1.23,
+     0.538
+    ],
+    [
+     1.29,
+     0.52
+    ]
+   ],
+   "y": [
+    [
+     0.67,
+     0.691
+    ],
+    [
+     0.73,
+     0.632
+    ],
+    [
+     0.79,
+     0.585
+    ],
+    [
+     0.86,
+     0.55
+    ],
+    [
+     0.92,
+     0.526
+    ],
+    [
+     0.98,
+     0.515
+    ],
+    [
+     1.04,
+     0.516
+    ],
+    [
+     1.1,
+     0.529
+    ],
+    [
+     1.17,
+     0.554
+    ],
+    [
+     1.23,
+     0.591
+    ],
+    [
+     1.29,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     0.67,
+     0.17
+    ],
+    [
+     1.29,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     0.67,
+     0
+    ],
+    [
+     1.29,
+     540
+    ]
+   ],
+   "van": 0.67,
+   "tot": 1.29,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Hochalm",
+   "tekst": "kipferl 10",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.67,
+   "tag": "@hochalm_reiteralm"
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En bij de Hochalm kun je 's avonds zelfs sleeën,",
+   "van": 0.25,
+   "tot": 3.14
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 3.14
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

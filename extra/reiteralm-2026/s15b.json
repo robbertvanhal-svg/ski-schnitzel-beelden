@@ -1,0 +1,138 @@
+{
+ "formaat": "reel",
+ "duur": 9.35,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_muehlstodl",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    9.35,
+    1.06
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.76,
+   "y": 0.86,
+   "hoogte": 0.38,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     "juich"
+    ],
+    [
+     0.9700000000000001,
+     "armen_wijd"
+    ],
+    [
+     2.09,
+     "vertel"
+    ],
+    [
+     2.89,
+     "denk"
+    ],
+    [
+     3.8,
+     "wijs_links"
+    ],
+    [
+     4.87,
+     "zwaai"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s15b.wav",
+    "van": 0.2,
+    "woorden": "knip/s15b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Vrolijk kerstfeest!",
+   "tekst": "vanaf de Reiteralm",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.1,
+   "tot": 2.09
+  },
+  {
+   "soort": "bord",
+   "kop": "Bij welke hut blijf jij zitten?",
+   "tekst": "Schrijf het in de reacties",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.14,
+   "tot": 4.87
+  },
+  {
+   "soort": "bord",
+   "kop": "Tschüss!",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.74,
+   "touw": true,
+   "van": 4.92
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 170
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vrolijk kerstfeest vanaf de Reiteralm!",
+   "van": 0.1,
+   "tot": 2.16
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En bij welke hut blijf jij zitten?",
+   "van": 2.16,
+   "tot": 3.85
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Schrijf het me!",
+   "van": 3.85,
+   "tot": 4.92
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 4.92,
+   "tot": 9.35
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.4
+ },
+ "licht": {
+  "x": 0.45,
+  "y": 0.62,
+  "straal": 0.6,
+  "kleur": [
+   255,
+   214,
+   150
+  ],
+  "sterkte": 0.22,
+  "diepte": 0.3,
+  "flakker": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "formaat": "reel",
+ "duur": 3.2,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.18
+   ],
+   [
+    3.2,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.45
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.4,
+   "y": 0.84,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "ski_sta",
+      "verr": 1,
+      "kijk": [
+       0.6,
+       0.8
+      ]
+     }
+    ],
+    [
+     0.67,
+     "ski_juich"
+    ],
+    [
+     2.31,
+     {
+      "basis": "ski_sta",
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s03b.wav",
+    "van": 0.15,
+    "woorden": "knip/s03b.json"
+   }
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "voorgrond",
+   "naam": "denneboom",
+   "x": 1.03,
+   "y": 0.88,
+   "breedte": 0.75,
+   "wazig": 9,
+   "donker": 0.22
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kijk eens hoe de Dachstein glanst in de ochtendzon!",
+   "van": 0.05,
+   "tot": 3.2
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "formaat": "reel",
+ "duur": 2.89,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_mulde",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": [
+   [
+    0,
+    1.12
+   ],
+   [
+    2.89,
+    1.0
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.56,
+   "y": 0.87,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "pasop",
+      "ski": 1
+     }
+    ],
+    [
+     1.74,
+     "ski_juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s11a.wav",
+    "van": 0.35,
+    "woorden": "knip/s11a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Hollanders, opgelet!",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.25
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu opgelet, beste Hollanders!",
+   "van": 0.25,
+   "tot": 2.89
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

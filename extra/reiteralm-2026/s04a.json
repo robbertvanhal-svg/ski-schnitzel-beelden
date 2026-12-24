@@ -1,0 +1,249 @@
+{
+ "formaat": "reel",
+ "duur": 4.6,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_steireralm",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 1.6,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s04a.wav",
+    "van": 0.35,
+    "woorden": "knip/s04a.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 1.6,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     2.6,
+     "verliefd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s04a.wav",
+    "van": 0.35,
+    "woorden": "knip/s04a.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     1.6,
+     0.695
+    ],
+    [
+     1.66,
+     0.673
+    ],
+    [
+     1.72,
+     0.65
+    ],
+    [
+     1.79,
+     0.628
+    ],
+    [
+     1.85,
+     0.605
+    ],
+    [
+     1.91,
+     0.583
+    ],
+    [
+     1.97,
+     0.56
+    ],
+    [
+     2.03,
+     0.537
+    ],
+    [
+     2.1,
+     0.515
+    ],
+    [
+     2.16,
+     0.492
+    ],
+    [
+     2.22,
+     0.47
+    ]
+   ],
+   "y": [
+    [
+     1.6,
+     0.691
+    ],
+    [
+     1.66,
+     0.632
+    ],
+    [
+     1.72,
+     0.585
+    ],
+    [
+     1.79,
+     0.55
+    ],
+    [
+     1.85,
+     0.526
+    ],
+    [
+     1.91,
+     0.515
+    ],
+    [
+     1.97,
+     0.516
+    ],
+    [
+     2.03,
+     0.529
+    ],
+    [
+     2.1,
+     0.554
+    ],
+    [
+     2.16,
+     0.591
+    ],
+    [
+     2.22,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     1.6,
+     0.17
+    ],
+    [
+     2.22,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     1.6,
+     0
+    ],
+    [
+     2.22,
+     540
+    ]
+   ],
+   "van": 1.6,
+   "tot": 2.22,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Steireralm",
+   "tekst": "kipferl 4 · Kaiserschmarrn bij het Kinderland",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.6
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Naast het Kinderland staat de Steireralm,",
+   "van": 0.25,
+   "tot": 2.65
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "met huisgemaakte Kaiserschmarrn.",
+   "van": 2.65,
+   "tot": 4.6
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 4.6
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

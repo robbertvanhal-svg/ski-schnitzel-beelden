@@ -1,0 +1,193 @@
+{
+ "formaat": "reel",
+ "duur": 2.79,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_finale",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.79,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.438
+    ],
+    [
+     0.6,
+     0.517
+    ],
+    [
+     1.2,
+     0.425
+    ],
+    [
+     1.8,
+     0.57
+    ],
+    [
+     2.4,
+     0.387
+    ],
+    [
+     2.79,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.6,
+     0.503
+    ],
+    [
+     1.2,
+     0.571
+    ],
+    [
+     1.8,
+     0.663
+    ],
+    [
+     2.4,
+     0.777
+    ],
+    [
+     2.79,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.13
+    ],
+    [
+     0.6,
+     0.158
+    ],
+    [
+     1.2,
+     0.216
+    ],
+    [
+     1.8,
+     0.294
+    ],
+    [
+     2.4,
+     0.389
+    ],
+    [
+     2.79,
+     0.46
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.6,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.2,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     1.8,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     2.4,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     2.69,
+     "ski_juich"
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s12a.wav",
+    "van": 0.25,
+    "woorden": "knip/s12a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Finale Grande",
+   "tekst": "de dalafdaling",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.66
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dan komt de Finale Grande, de dalafdaling!",
+   "van": 0.15,
+   "tot": 2.79
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

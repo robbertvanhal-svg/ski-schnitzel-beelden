@@ -1,0 +1,325 @@
+{
+ "formaat": "reel",
+ "duur": 8.86,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_mulde",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    8.86,
+    1.06
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.508
+    ],
+    [
+     0.62,
+     0.571
+    ],
+    [
+     1.24,
+     0.49
+    ],
+    [
+     1.86,
+     0.576
+    ],
+    [
+     2.48,
+     0.463
+    ],
+    [
+     3.1,
+     0.588
+    ],
+    [
+     3.72,
+     0.43
+    ],
+    [
+     4.34,
+     0.606
+    ],
+    [
+     4.96,
+     0.392
+    ],
+    [
+     5.58,
+     0.63
+    ],
+    [
+     5.6,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.62,
+     0.482
+    ],
+    [
+     1.24,
+     0.505
+    ],
+    [
+     1.86,
+     0.537
+    ],
+    [
+     2.48,
+     0.576
+    ],
+    [
+     3.1,
+     0.621
+    ],
+    [
+     3.72,
+     0.673
+    ],
+    [
+     4.34,
+     0.729
+    ],
+    [
+     4.96,
+     0.791
+    ],
+    [
+     5.58,
+     0.858
+    ],
+    [
+     5.6,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.12
+    ],
+    [
+     0.62,
+     0.129
+    ],
+    [
+     1.24,
+     0.149
+    ],
+    [
+     1.86,
+     0.175
+    ],
+    [
+     2.48,
+     0.207
+    ],
+    [
+     3.1,
+     0.244
+    ],
+    [
+     3.72,
+     0.286
+    ],
+    [
+     4.34,
+     0.333
+    ],
+    [
+     4.96,
+     0.384
+    ],
+    [
+     5.58,
+     0.438
+    ],
+    [
+     5.6,
+     0.44
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.62,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.24,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     1.86,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     2.48,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     3.1,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     3.72,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     4.34,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     4.96,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     5.58,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     5.5,
+     "ski_juich"
+    ],
+    [
+     5.85,
+     {
+      "basis": "schouders",
+      "ski": 1
+     }
+    ],
+    [
+     7.140000000000001,
+     "ski_juich"
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s11b.wav",
+    "van": 0.15,
+    "woorden": "knip/s11b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Muldenpiste",
+   "tekst": "Nederlandse skikampioenschappen 2025",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.42,
+   "tot": 5.6
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de Muldenpiste werden in 2025",
+   "van": 0.05,
+   "tot": 2.98
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "de Nederlandse skikampioenschappen gehouden.",
+   "van": 2.98,
+   "tot": 5.67
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een land zonder bergen,",
+   "van": 5.67,
+   "tot": 7.19
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "maar met heel veel lef!",
+   "van": 7.19,
+   "tot": 8.86
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

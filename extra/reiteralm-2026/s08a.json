@@ -1,0 +1,253 @@
+{
+ "formaat": "reel",
+ "duur": 5.0,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_eiskar",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.2,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 0.53,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "L",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s08a.wav",
+    "van": 0.35,
+    "woorden": "knip/s08a.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.2,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 0.53,
+   "houding": [
+    [
+     0,
+     "wijs_rechts"
+    ],
+    [
+     3.09,
+     "vertel"
+    ],
+    [
+     3.95,
+     "schouders"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s08a.wav",
+    "van": 0.35,
+    "woorden": "knip/s08a.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     0.53,
+     0.305
+    ],
+    [
+     0.59,
+     0.343
+    ],
+    [
+     0.65,
+     0.38
+    ],
+    [
+     0.72,
+     0.417
+    ],
+    [
+     0.78,
+     0.455
+    ],
+    [
+     0.84,
+     0.493
+    ],
+    [
+     0.9,
+     0.53
+    ],
+    [
+     0.96,
+     0.568
+    ],
+    [
+     1.03,
+     0.605
+    ],
+    [
+     1.09,
+     0.643
+    ],
+    [
+     1.15,
+     0.68
+    ]
+   ],
+   "y": [
+    [
+     0.53,
+     0.691
+    ],
+    [
+     0.59,
+     0.632
+    ],
+    [
+     0.65,
+     0.585
+    ],
+    [
+     0.72,
+     0.55
+    ],
+    [
+     0.78,
+     0.526
+    ],
+    [
+     0.84,
+     0.515
+    ],
+    [
+     0.9,
+     0.516
+    ],
+    [
+     0.96,
+     0.529
+    ],
+    [
+     1.03,
+     0.554
+    ],
+    [
+     1.09,
+     0.591
+    ],
+    [
+     1.15,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     0.53,
+     0.17
+    ],
+    [
+     1.15,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     0.53,
+     0
+    ],
+    [
+     1.15,
+     540
+    ]
+   ],
+   "van": 0.53,
+   "tot": 1.15,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Eiskarhütte",
+   "tekst": "kipferl 8 · sinds 1971",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.53
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De Eiskarhütte staat er sinds 1971,",
+   "van": 0.25,
+   "tot": 3.14
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "in het begin met maar drie tafels!",
+   "van": 3.14,
+   "tot": 5.0
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 5.0
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

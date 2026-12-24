@@ -1,0 +1,251 @@
+{
+ "formaat": "reel",
+ "duur": 4.84,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_schirmbar",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 1.41,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s14b.wav",
+    "van": 0.2,
+    "woorden": "knip/s14b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 1.41,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     2.69,
+     "armen_wijd"
+    ],
+    [
+     3.59,
+     "juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s14b.wav",
+    "van": 0.2,
+    "woorden": "knip/s14b.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     1.41,
+     0.695
+    ],
+    [
+     1.47,
+     0.668
+    ],
+    [
+     1.53,
+     0.64
+    ],
+    [
+     1.6,
+     0.613
+    ],
+    [
+     1.66,
+     0.585
+    ],
+    [
+     1.72,
+     0.557
+    ],
+    [
+     1.78,
+     0.53
+    ],
+    [
+     1.84,
+     0.502
+    ],
+    [
+     1.91,
+     0.475
+    ],
+    [
+     1.97,
+     0.448
+    ],
+    [
+     2.03,
+     0.42
+    ]
+   ],
+   "y": [
+    [
+     1.41,
+     0.691
+    ],
+    [
+     1.47,
+     0.632
+    ],
+    [
+     1.53,
+     0.586
+    ],
+    [
+     1.6,
+     0.551
+    ],
+    [
+     1.66,
+     0.528
+    ],
+    [
+     1.72,
+     0.518
+    ],
+    [
+     1.78,
+     0.519
+    ],
+    [
+     1.84,
+     0.533
+    ],
+    [
+     1.91,
+     0.558
+    ],
+    [
+     1.97,
+     0.596
+    ],
+    [
+     2.03,
+     0.645
+    ]
+   ],
+   "breedte": [
+    [
+     1.41,
+     0.17
+    ],
+    [
+     2.03,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     1.41,
+     0
+    ],
+    [
+     2.03,
+     540
+    ]
+   ],
+   "van": 1.41,
+   "tot": 2.03,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Andi's Schirmbar",
+   "tekst": "kipferl 16 · in Pichl",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.41
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 130
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in Pichl wacht nog Andi's Schirmbar.",
+   "van": 0.1,
+   "tot": 2.74
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat was kipferl nummer zestien!",
+   "van": 2.74,
+   "tot": 4.84
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 4.84
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.4
+ },
+ "licht": {
+  "x": 0.42,
+  "y": 0.62,
+  "straal": 0.55,
+  "kleur": [
+   255,
+   214,
+   150
+  ],
+  "sterkte": 0.22,
+  "diepte": 0.3,
+  "flakker": false
+ }
+}

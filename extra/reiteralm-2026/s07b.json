@@ -1,0 +1,173 @@
+{
+ "formaat": "reel",
+ "duur": 7.15,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_piste1",
+  "x": 0.5,
+  "y": 0.6,
+  "zoom": 1.05
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.44,
+   "y": 0.86,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "tot": 6.03,
+   "houding": [
+    [
+     0,
+     "ski_sta"
+    ],
+    [
+     1.3699999999999999,
+     {
+      "basis": "ski_sta",
+      "verr": 1,
+      "mond": [
+       0,
+       0.8,
+       0.2
+      ]
+     }
+    ],
+    [
+     2.9299999999999997,
+     {
+      "basis": "schouders",
+      "ski": 1
+     }
+    ],
+    [
+     4.890000000000001,
+     {
+      "basis": "trots",
+      "ski": 1
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s07b.wav",
+    "van": 0.15,
+    "woorden": "knip/s07b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.44,
+   "y": 0.86,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "van": 6.03,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ],
+      "ski": 1,
+      "mond": [
+       1,
+       0.3,
+       0
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "L",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s07b.wav",
+    "van": 0.15,
+    "woorden": "knip/s07b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Reiteralm",
+   "tekst": "hier trainde Marcel Hirscher",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.37,
+   "tot": 2.93
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de Reiteralm heeft ook Marcel Hirscher getraind.",
+   "van": 0.05,
+   "tot": 3.0
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hij was een tikje sneller dan ik.",
+   "van": 3.0,
+   "tot": 5.08
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar ik heb dan weer meer kipferl!",
+   "van": 5.08,
+   "tot": 7.15
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 2.9299999999999997
+  },
+  {
+   "van": 2.9299999999999997,
+   "zoom": 1.42,
+   "x": 0.45,
+   "y": 0.58,
+   "naar": 1.5,
+   "tot": 7.15
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

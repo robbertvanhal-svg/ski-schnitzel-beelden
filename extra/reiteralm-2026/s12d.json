@@ -1,0 +1,250 @@
+{
+ "formaat": "reel",
+ "duur": 3.34,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "reiter_herzerl",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 0.5,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "R": [
+       -0.4,
+       -0.34,
+       1.1
+      ],
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "reiter_kipferl1",
+    "hand": "R",
+    "breedte": 0.17,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s12d.wav",
+    "van": 0.15,
+    "woorden": "knip/s12d.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 0.5,
+   "houding": [
+    [
+     0,
+     "wijs_links"
+    ],
+    [
+     1.73,
+     "verliefd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s12d.wav",
+    "van": 0.15,
+    "woorden": "knip/s12d.json"
+   }
+  },
+  {
+   "soort": "ding",
+   "naam": "reiter_kipferl1",
+   "x": [
+    [
+     0.5,
+     0.695
+    ],
+    [
+     0.56,
+     0.667
+    ],
+    [
+     0.62,
+     0.638
+    ],
+    [
+     0.69,
+     0.61
+    ],
+    [
+     0.75,
+     0.581
+    ],
+    [
+     0.81,
+     0.552
+    ],
+    [
+     0.87,
+     0.524
+    ],
+    [
+     0.93,
+     0.495
+    ],
+    [
+     1.0,
+     0.467
+    ],
+    [
+     1.06,
+     0.439
+    ],
+    [
+     1.12,
+     0.41
+    ]
+   ],
+   "y": [
+    [
+     0.5,
+     0.691
+    ],
+    [
+     0.56,
+     0.632
+    ],
+    [
+     0.62,
+     0.585
+    ],
+    [
+     0.69,
+     0.55
+    ],
+    [
+     0.75,
+     0.526
+    ],
+    [
+     0.81,
+     0.515
+    ],
+    [
+     0.87,
+     0.516
+    ],
+    [
+     0.93,
+     0.529
+    ],
+    [
+     1.0,
+     0.554
+    ],
+    [
+     1.06,
+     0.591
+    ],
+    [
+     1.12,
+     0.64
+    ]
+   ],
+   "breedte": [
+    [
+     0.5,
+     0.17
+    ],
+    [
+     1.12,
+     0.045
+    ]
+   ],
+   "draai": [
+    [
+     0.5,
+     0
+    ],
+    [
+     1.12,
+     540
+    ]
+   ],
+   "van": 0.5,
+   "tot": 1.12,
+   "belicht": false,
+   "helder": true
+  },
+  {
+   "soort": "bord",
+   "kop": "Herzerl Alm",
+   "tekst": "kipferl 13",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.5,
+   "tag": "@almweltaustria"
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en voor de Herzerl Alm,",
+   "van": 0.05,
+   "tot": 1.59
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "met het hart op het dak.",
+   "van": 1.59,
+   "tot": 3.34
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 3.34
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}
