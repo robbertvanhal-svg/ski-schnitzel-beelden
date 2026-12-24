@@ -16,7 +16,10 @@ import subprocess
 import sys
 import wave
 
-import melodie
+try:
+    import voordracht                          # laat de zinnen doorlopen en legt nadruk; heeft numpy nodig
+except ImportError:
+    voordracht = None
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 STEM = 'de-AT-JonasNeural'
@@ -155,19 +158,45 @@ def _inspreken(tts_python, tekst, basis, g, trager=0):
         W = [[max(0., t - i0 / HZ), d, w] for t, d, w in json.load(f)]
     for eind in ('.mp3', '.json'):
         os.remove(basis + eind)
-    return melodie.levendig(a[i0:i1], HZ, g), W
+    return a[i0:i1], W
+
+
+def nadrukwoorden(stuk, W):
+    """Nummers in W van de woorden die in de tekst tussen *sterretjes* staan."""
+    plat = lambda w: re.sub(r'\W', '', w).lower()
+    uit, i = [], 0
+    for t in stuk.split():
+        if not plat(t):
+            continue
+        j = next((k for k in range(i, min(len(W), i + 4)) if plat(W[k][2]) == plat(t)), None)
+        if j is not None:
+            i = j + 1
+            if '*' in t:
+                uit.append(j)
+    return uit
+
+
+def rust_na(s, g, volgend):
+    """Seconden stilte na een stukje. Voor de verrassing langer, tussen „hij zegt:“ en het citaat juist kort."""
+    if s.rstrip().endswith(('…', '...')):
+        return .8
+    if s.rstrip().endswith(':'):
+        return .16
+    return .22 if volgend == 'terzijde' else GEVOEL[g][3]
 
 
 def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     """Spreekt een zin in als wav, zonder stilte voor en na, en geeft de woordtijden terug.
     gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
+    Een woord tussen *sterretjes* krijgt nadruk: hoger, iets langer en iets harder.
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
     S = stukken(tekst)
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
     geluid, woorden = array.array('h'), []
     for i, (s, g) in enumerate(zip(S, G)):
-        kaal, basis = re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast)), f'{wav[:-4]}-deel{i}'
+        ster = re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast))
+        kaal, basis = ster.replace('*', ''), f'{wav[:-4]}-deel{i}'
         a, W = _inspreken(tts_python, kaal, basis, g)
         trager = rustiger(W, g)
         if trager:
@@ -175,13 +204,17 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
                 a, W = _inspreken(tts_python, kaal, basis, g, trager)
             except Exception as e:                                       # de eerste opname is ook goed genoeg
                 print('tweede opname lukte niet:', e)
+        if voordracht:
+            laatst = '…' if s.rstrip().endswith('...') else s.rstrip().rstrip('“"*')[-1:]
+            b, W = voordracht.draag_voor(a, HZ, g, W, laatst if i < len(S) - 1 or laatst == '…' else '', i / max(1, len(S) - 1), nadrukwoorden(ster, W))
+            a = array.array('h', b.tobytes())
         if g in ZACHTER:                                                 # alleen zachter, nooit harder: dan kan het niet kraken
             k = 10 ** (-ZACHTER[g] / 20)
             a = array.array('h', (int(x * k) for x in a))
         t0 = len(geluid) / HZ
         woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
         geluid += a
-        geluid += array.array('h', [0] * int(HZ * (GEVOEL[g][3] if i < len(S) - 1 else .05)))
+        geluid += array.array('h', [0] * int(HZ * (rust_na(s, g, G[i + 1]) if i < len(S) - 1 else .05)))
     with wave.open(wav, 'wb') as w:
         w.setnchannels(1)
         w.setsampwidth(2)

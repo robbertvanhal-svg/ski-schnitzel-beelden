@@ -40,6 +40,12 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 
 Een geheimpje, een spannend stukje, iets gezelligs en een gewoon feit klinken vanzelf zachter dan de rest (4, 3, 1,5 en 1 dB, zie `ZACHTER` in `stem.py`). Zo springen een vraag, een citaat en iets blijs eruit.
 
+## Voordracht: de zinnen lopen door
+`voordracht.py` bewerkt elk ingesproken stukje. De computerstem zakt aan het eind van elk stukje even diep weg, alsof het verhaal steeds klaar is.
+Nu blijft zijn stem hangen als er nog iets komt (na … het meest, na een punt het minst) en zakt hij pas echt aan het eind van de gedachte.
+Zet het ene woord dat moet landen tussen sterretjes: „Er *kocht*!“ Dat woord wordt hoger, iets langer en iets harder. Hooguit één per zin, en niet in elke zin.
+Voor de verrassing, na …, is de rust 0,8 s. Tussen „hij zegt:“ en het citaat juist heel kort.
+
 ## Zo maak je van een rij feiten een verhaaltje
 Voorbeeld: `voorbeelden/verhaal-wolf.json`, met dezelfde feiten als een gewone post over een skihut.
 1. Begin met iets dat vragen oproept, ook als het uitleg nodig heeft: „In Lech am Arlberg wartet ein Wolf …“
