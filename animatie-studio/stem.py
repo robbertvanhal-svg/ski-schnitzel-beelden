@@ -97,7 +97,7 @@ GEVOEL = {
 }
 # de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
 # en zijn vaste middentoon in Hz: daar komt elk stukje bij terug, zodat hij de hele film dezelfde man blijft
-BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-8, .97, 0, 152), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
+BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-14, .96, -6, 139), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
 KLEUR = .05                                            # zoveel halve tonen per Hz uit GEVOEL: hooguit ruim een halve toon omhoog of omlaag per gevoel
 VUUR = float(os.environ.get('ONKEL_VUUR', '1'))         # 0 = rustige verteller, 1 = enthousiast
 HARDER = {'groet': 1.5, 'blij': 2., 'trots': 1.2, 'citaat': 1.5, 'afscheid': 1.5, 'vraag': .5}      # dB harder als hij enthousiast is
@@ -196,10 +196,10 @@ def nadrukwoorden(stuk, W):
 def rust_na(s, g, volgend):
     """Seconden stilte na een stukje. Voor de verrassing langer, tussen „hij zegt:“ en het citaat juist kort."""
     if s.rstrip().endswith(('…', '...')):
-        return .8 - .15 * VUUR
+        return .8 - .2 * VUUR
     if s.rstrip().endswith(':'):
         return .16
-    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - .15 * VUUR)
+    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - .28 * VUUR)
 
 
 def voeg_samen(S, G):
