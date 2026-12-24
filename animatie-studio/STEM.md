@@ -36,7 +36,7 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
   Alleen bij grapjes over hemzelf; verzin nooit een bezoek aan of oordeel over een echt gebied of een echte zaak.
 - Laat hem iemand nadoen: Mein Nachbar sagt: „Na servas, wo ist mein Auto?“ Wat tussen „ en “ staat krijgt een hoger stemmetje.
 - Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
-- Hij heeft een lage, volle bergstem: `BERGSTEM` in `stem.py`. `ONKEL_BERGSTEM=gewoon`, `laag` (standaard) of `extra` kiest een andere.
+- Zijn stem ligt tussen het piepstemmetje (`gewoon`) en te laag (`laag`, `extra`) in: `BERGSTEM` in `stem.py`, standaard `midden`. `ONKEL_BERGSTEM=warm` kiest een iets lagere.
 - Een zin wordt in één keer ingesproken en daarna geknipt, en elk stukje komt terug bij zijn vaste middentoon (`ANKER`) en sterkte (`LUID`). Los ingesproken uitroepen sprongen tot 10 halve tonen omhoog, en dan leek het iemand anders.
 - `klank.py` haalt de digitale klank weg: een kleine houten kamer, zacht kamergeluid in de rusten, af en toe een ademteug en wat warmte. Zonder numpy wordt het overgeslagen.
 - Laat hem doorpraten: verbind zinnen met und, weil, aber, und dann. Echte vertellers praten gemiddeld 3 tot 5 seconden door voor ze stoppen.

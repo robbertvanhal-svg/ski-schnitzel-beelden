@@ -191,7 +191,7 @@ def draag_voor(monsters, hz, gevoel, woorden, slot='', plek=0., nadruk=(), groot
     doel = np.clip(doel, -11, 12.5)
     if anker:
         weg = 12 * np.log2(mid / anker)
-        doel += np.clip(.3 * weg, -1.2, 1.5) + kleur - weg
+        doel += np.clip(.2 * weg, -1., 1.) + kleur - weg
     glad = np.convolve(np.pad(doel - st, 3, 'edge'), np.ones(7) / 7, 'valid')
     groot *= rekken
     rek = lambda q: groot * (1 + sum((NADRUK['duur'] - 1) * zacht_op(q, a, b) for a, b in N)) if N else groot * np.ones_like(q)

@@ -97,10 +97,10 @@ GEVOEL = {
 }
 # de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
 # en zijn vaste middentoon in Hz: daar komt elk stukje bij terug, zodat hij de hele film dezelfde man blijft
-BERGSTEM = {'gewoon': (0, 1., 0, 160), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
-KLEUR = .07                                            # zoveel halve tonen per Hz uit GEVOEL: hooguit ruim een halve toon omhoog of omlaag per gevoel
+BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-8, .97, 2, 152), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
+KLEUR = .05                                            # zoveel halve tonen per Hz uit GEVOEL: hooguit ruim een halve toon omhoog of omlaag per gevoel
 LUID = -20.                                            # dB: zo luid spreekt hij elk stukje in
-DIEP, GROOT, RUSTIG, ANKER = BERGSTEM.get(os.environ.get('ONKEL_BERGSTEM', ''), BERGSTEM['laag'])
+DIEP, GROOT, RUSTIG, ANKER = BERGSTEM.get(os.environ.get('ONKEL_BERGSTEM', ''), BERGSTEM['midden'])
 ZACHTER = {'terzijde': 3., 'spanning': 2., 'gezellig': 1.5, 'feit': 1.}      # dB zachter na het inspreken: het volume van edge-tts maakt bijna geen verschil, en de eindmix van maak.py haalt er nog ongeveer een kwart af
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
          'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
@@ -327,7 +327,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
             rusten.append((t0 + len(a) / HZ, len(geluid) / HZ))
     if klank:
         try:
-            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=GROOT < 1).tobytes())
+            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=min(1., (1 - GROOT) / .07)).tobytes())
         except Exception as e:                                           # dan maar zonder kamer en adem
             print('klank lukte niet:', e)
     with wave.open(wav, 'wb') as w:
