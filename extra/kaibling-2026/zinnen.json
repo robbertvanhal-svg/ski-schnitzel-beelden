@@ -1,0 +1,80 @@
+{
+ "_uitleg": "Onkel Wiener op Stefanitag (26 december) op de Hauser Kaibling: een schaap steelt zijn hoed. Stem vrolijk (nieuwe_stem/vooraf.py). Feiten en bronnen in script.md.",
+ "zinnen": [
+  {
+   "id": "01",
+   "de": "Griaß di am Stefanitag! Heute geht es auf den Hauser Kaibling, den Berg der Schafe. Im Sommer grasen hier mehr als achthundert! Also schnell: Hut ab, Helm auf... He! Mein Hut!",
+   "nl": "Hallo op tweede kerstdag! Vandaag gaan we naar de Hauser Kaibling, de berg van de schapen. In de zomer grazen er hier meer dan achthonderd! Dus snel: hoed af, helm op... Hé! Mijn hoed!"
+  },
+  {
+   "id": "02",
+   "de": "Ein Schaf hat meinen Hut gestohlen, und jetzt fährt es mit der Tauernseilbahn davon! Na wart, dich krieg ich! Fünfzehn Hütten gibt es hier, und ich schau in jede hinein.",
+   "nl": "Een schaap heeft mijn hoed gestolen, en nu gaat het er met de Tauern-Seilbahn vandoor! Wacht maar, jou krijg ik wel! Er zijn hier vijftien hutten, en ik kijk in elke hut binnen."
+  },
+  {
+   "id": "03",
+   "de": "Ganz oben steht das Tomiziel, rundherum aus Glas und Holz. Kein Schaf. Daneben die Krummholzhütte, die älteste Hütte am Berg. Auch kein Schaf! Aber einen Kaiserschmarrn gibt es.",
+   "nl": "Helemaal boven staat het TOMiziel, rondom van glas en hout. Geen schaap. Daarnaast de Krummholzhütte, de oudste hut op de berg. Ook geen schaap! Maar ze hebben wel Kaiserschmarrn."
+  },
+  {
+   "id": "04",
+   "de": "Am Gipfel, auf zweitausendfünfzehn Metern... Hab ich dich! Ach so. Das ist ja das blaue Schaf vom Gipfelkreuz. Entschuldigung!",
+   "nl": "Op de top, op 2015 meter... Hebbes! Ach zo. Dat is het blauwe schaap van het topkruis. Excuseer!"
+  },
+  {
+   "id": "05",
+   "de": "In der Kaiblingalm gibt es Spinatknödel, in der Genussalm den Blick auf den Dachstein, und im Lärchenpavillon hausgemachte Pizza. Und mein Hut? Nirgends!",
+   "nl": "In de Kaiblingalm hebben ze spinazieknoedels, in de Genussalm uitzicht op de Dachstein, en in het Lärchenpavillon huisgemaakte pizza. En mijn hoed? Nergens!"
+  },
+  {
+   "id": "06",
+   "de": "Jetzt aber schnell, die Weltcup-Abfahrt hinunter! Am Hauser Kaibling sind schon die besten Skifahrerinnen der Welt gefahren. Und heute, da fährt ein Schaf.",
+   "nl": "En nu vlug, de Weltcup-Abfahrt naar beneden! Op de Hauser Kaibling hebben de beste skiesters van de wereld al geskied. En vandaag skiet er een schaap."
+  },
+  {
+   "id": "07",
+   "de": "Bei der Schoarlhütte gibt es Schweinsbraten, und in Stonis Rauchkuchl hausgemachte Krapfen. Moment! Da fehlt ein Krapfen. Und da liegt Wolle!",
+   "nl": "Bij de Schoarlhütte hebben ze varkensgebraad, en in Stoni's Rauchkuchl huisgemaakte krapfen. Wacht eens! Er ontbreekt een krapfen. En daar ligt wol!"
+  },
+  {
+   "id": "08",
+   "de": "Mit der neuen Senderbahn geht es wieder hinauf. Zehn Leute passen in eine Gondel. Oder neun Leute und ein Schaf.",
+   "nl": "Met de nieuwe Senderbahn gaan we weer omhoog. In één gondel passen tien mensen. Of negen mensen en een schaap."
+  },
+  {
+   "id": "09",
+   "de": "Im Bergschlössl bestell ich mir ein Backhendl, in der Knapplhütte wärm ich mich am offenen Feuer, und bei der Gumpenbar geht schon das Après-Ski los. Aber mein Kopf, der friert!",
+   "nl": "In het Bergschlössl bestel ik een Backhendl, in de Knapplhütte warm ik mij aan het open vuur, en bij de Gumpenbar begint de après-ski al. Maar mijn hoofd heeft het koud!"
+  },
+  {
+   "id": "10",
+   "de": "Beim Höflehner liegt das Schwimmbad gleich neben der Piste. Schön, gell? Moment... Seit wann schwimmt da ein Schaf?",
+   "nl": "Bij Höflehner ligt het zwembad vlak naast de piste. Mooi, hè? Wacht eens... Sinds wanneer zwemt daar een schaap?"
+  },
+  {
+   "id": "11",
+   "de": "Bei der Schmiedhütte gibt es Hirschgulasch, und die Du und I Alm hat einen Hochsitz. Von da oben seh ich alles. Da! Da unten läuft es!",
+   "nl": "Bij de Schmiedhütte hebben ze hertengoulash, en de Du & I Alm heeft een Hochsitz, een uitkijkpost. Van daarboven zie ik alles. Daar! Daar beneden loopt het!"
+  },
+  {
+   "id": "12",
+   "de": "Hinterher! Vorbei an der Stöcklhütte mit den riesigen Kasknödeln, und die FIS-Abfahrt hinunter bis ins Tal!",
+   "nl": "Erachteraan! Voorbij de Stöcklhütte met haar reusachtige kaasknoedels, en over de FIS-Abfahrt naar beneden tot in het dal!"
+  },
+  {
+   "id": "13",
+   "de": "Im Tal steht die Almarena, und da wird schon gefeiert. Aber wer tanzt denn da, mitten auf der Tanzfläche?",
+   "nl": "In het dal staat de AlmArenA, en daar is het al feest. Maar wie danst daar, midden op de dansvloer?"
+  },
+  {
+   "id": "14",
+   "de": "Mein Hut! Hm. Eigentlich steht er dir viel besser als mir. Weißt was? Heute darfst du ihn behalten. Komm, wir tanzen!",
+   "nl": "Mijn hoed! Hm. Eigenlijk staat hij jou veel beter dan mij. Weet je wat? Vandaag mag je hem houden. Kom, we dansen!"
+  },
+  {
+   "id": "15",
+   "de": "Fünfzehn Hütten, ein Hut und ein freches Schaf. Wie oft hast du es gesehen? Schreib es mir! Pfiat euch, und tschüss!",
+   "nl": "Vijftien hutten, één hoed en één brutaal schaap. Hoe vaak heb jij het gezien? Schrijf het me! Het ga jullie goed, en tschüss!"
+  }
+ ]
+}
