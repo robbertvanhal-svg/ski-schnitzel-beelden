@@ -238,13 +238,17 @@ def kortere_rust(a, W, meer_dan=.38, wordt=.30, komma=(.12, .26, .10)):
     return uit, [[t - sum(d for van, d in weg if t > van), d_, w] for t, d_, w in W]
 
 
-def _even_luid(a):
-    """Hoeveel dB dit stukje harder of zachter moet om even luid te zijn als de rest (hooguit 4 dB)."""
+def _luid_verschil(a):
+    """Hoeveel dB dit stukje harder of zachter moet om even luid te zijn als de rest."""
     e = sorted(sum(x * x for x in a[i:i + 882]) / 882 for i in range(0, len(a) - 882, 882))
     hard = [x for x in e if x > .02 * e[int(.95 * (len(e) - 1))]] if e else []
     if not hard or sum(hard) <= 0:
         return 0.
-    return max(-4., min(4., LUID - 10 * math.log10(sum(hard) / len(hard) / 32768 ** 2)))
+    return LUID - 10 * math.log10(sum(hard) / len(hard) / 32768 ** 2)
+
+
+def _even_luid(a):
+    return max(-4., min(4., _luid_verschil(a)))                          # hooguit 4 dB
 
 
 def _hoogtes(S, G):
@@ -310,6 +314,9 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
     Een woord tussen *sterretjes* krijgt nadruk: hoger, iets langer en iets harder.
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
+    if os.environ.get('ONKEL_STEM', '') == 'vrolijk':                    # de vaste stem sinds 24 december: gewoon Duits, precies zoals in de gekozen opname
+        import nieuwe_stem
+        return nieuwe_stem.spreek(lambda t, basis: _inspreken(tts_python, t, basis, 'feit', kort=False), steirisch(tekst, int(os.environ.get('ONKEL_STERKTE', '0')), vast), wav, kortere_rust, _luid_verschil)
     S = stukken(tekst)
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
