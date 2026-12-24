@@ -1,0 +1,642 @@
+{
+ "formaat": "reel",
+ "duur": 33.04,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 18,
+ "achtergrond": {
+  "naam": "kerststube",
+  "zoom": 1.0
+ },
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.06,
+   "tot": 4.8500000000000005
+  },
+  {
+   "van": 4.9,
+   "zoom": 1.4,
+   "x": 0.5,
+   "y": 0.52,
+   "naar": 1.46,
+   "tot": 6.7
+  },
+  {
+   "van": 6.7,
+   "zoom": 1.0
+  },
+  {
+   "van": 10.98,
+   "zoom": 1.42,
+   "x": 0.5,
+   "y": 0.55,
+   "naar": 1.48,
+   "tot": 12.200000000000001
+  },
+  {
+   "van": 12.22,
+   "zoom": 1.0
+  },
+  {
+   "van": 18.4,
+   "zoom": 1.42,
+   "x": 0.5,
+   "y": 0.55,
+   "naar": 1.48,
+   "tot": 20.74
+  },
+  {
+   "van": 20.74,
+   "zoom": 1.15,
+   "x": 0.5,
+   "y": 0.57,
+   "naar": 1.5,
+   "tot": 24.68
+  },
+  {
+   "van": 24.92,
+   "zoom": 1.12,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.0,
+   "tot": 27.42
+  }
+ ],
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.815,
+   "hoogte": 0.53,
+   "schaduw": false,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     1.22,
+     "vertel"
+    ],
+    [
+     2.95,
+     "trots"
+    ],
+    [
+     5.050000000000001,
+     {
+      "basis": "vertel",
+      "verr": 1,
+      "hoofd": [
+       0,
+       7,
+       0
+      ]
+     }
+    ],
+    [
+     7.0,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     8.51,
+     "armen_wijd"
+    ],
+    [
+     9.780000000000001,
+     {
+      "basis": "armen_wijd",
+      "verr": 1,
+      "kijk": [
+       0,
+       -1
+      ],
+      "mond": [
+       0,
+       0.7,
+       0.3
+      ]
+     }
+    ],
+    [
+     11.0,
+     "denk"
+    ],
+    [
+     12.520000000000001,
+     {
+      "basis": "schrik",
+      "kijk": [
+       0,
+       -0.8
+      ]
+     }
+    ],
+    [
+     13.22,
+     {
+      "basis": "schouders"
+     }
+    ],
+    [
+     14.89,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     17.15,
+     "vertel"
+    ],
+    [
+     18.42,
+     "denk"
+    ],
+    [
+     19.07,
+     {
+      "basis": "trots",
+      "kijk": [
+       0,
+       -0.8
+      ]
+     }
+    ],
+    [
+     20.74,
+     "vertel"
+    ],
+    [
+     23.68,
+     {
+      "basis": "verliefd",
+      "knip": 0
+     }
+    ],
+    [
+     24.92,
+     "armen_wijd"
+    ],
+    [
+     26.63,
+     "juich"
+    ],
+    [
+     27.91,
+     "knipoog"
+    ],
+    [
+     29.32,
+     "zwaai"
+    ]
+   ],
+   "stem": [
+    {
+     "bestand": "stem/01.mp3",
+     "van": 0.35,
+     "woorden": "stem/01.json"
+    },
+    {
+     "bestand": "stem/02.mp3",
+     "van": 5.15,
+     "woorden": "stem/02.json"
+    },
+    {
+     "bestand": "stem/03.mp3",
+     "van": 9.82,
+     "woorden": "stem/03.json"
+    },
+    {
+     "bestand": "stem/04.mp3",
+     "van": 14.94,
+     "woorden": "stem/04.json"
+    },
+    {
+     "bestand": "stem/05.mp3",
+     "van": 21.04,
+     "woorden": "stem/05.json"
+    },
+    {
+     "bestand": "stem/06.mp3",
+     "van": 25.17,
+     "woorden": "stem/06.json"
+    }
+   ]
+  },
+  {
+   "soort": "ding",
+   "naam": "kersttafel",
+   "x": 0.5,
+   "y": 0.72,
+   "breedte": 1.25,
+   "belicht": false
+  },
+  {
+   "soort": "ding",
+   "naam": "soep",
+   "x": [
+    [
+     6.7,
+     1.35
+    ],
+    [
+     7.25,
+     0.49
+    ],
+    [
+     7.42,
+     0.505
+    ],
+    [
+     7.55,
+     0.5
+    ],
+    [
+     9.48,
+     0.5
+    ],
+    [
+     9.88,
+     -0.4
+    ]
+   ],
+   "y": 0.59,
+   "breedte": 0.36,
+   "van": 6.7,
+   "tot": 9.93
+  },
+  {
+   "soort": "ding",
+   "naam": "schnitzelbord",
+   "x": [
+    [
+     9.48,
+     1.35
+    ],
+    [
+     10.030000000000001,
+     0.49
+    ],
+    [
+     10.200000000000001,
+     0.505
+    ],
+    [
+     10.33,
+     0.5
+    ],
+    [
+     14.59,
+     0.5
+    ],
+    [
+     14.99,
+     -0.4
+    ]
+   ],
+   "y": 0.612,
+   "breedte": 0.47,
+   "van": 9.48,
+   "tot": 15.04
+  },
+  {
+   "soort": "ding",
+   "naam": "schnitzelberg",
+   "x": [
+    [
+     12.22,
+     0.5
+    ],
+    [
+     14.59,
+     0.5
+    ],
+    [
+     14.99,
+     -0.4
+    ]
+   ],
+   "y": [
+    [
+     12.22,
+     -0.15
+    ],
+    [
+     12.540000000000001,
+     0.575
+    ],
+    [
+     12.64,
+     0.555
+    ],
+    [
+     12.760000000000002,
+     0.572
+    ]
+   ],
+   "breedte": 0.36,
+   "van": 12.22,
+   "tot": 15.04
+  },
+  {
+   "soort": "ding",
+   "naam": "kipferl",
+   "x": [
+    [
+     14.59,
+     1.35
+    ],
+    [
+     15.14,
+     0.49
+    ],
+    [
+     15.31,
+     0.505
+    ],
+    [
+     15.44,
+     0.5
+    ],
+    [
+     34.04,
+     0.5
+    ],
+    [
+     34.44,
+     -0.4
+    ]
+   ],
+   "y": 0.612,
+   "breedte": 0.43,
+   "van": 14.59,
+   "tot": 34.49
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.062,
+   "y": 0.47,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.21,
+   "y": 0.475,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.325,
+   "y": 0.435,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.922,
+   "y": 0.43,
+   "straal": 0.045,
+   "sterkte": 0.35
+  },
+  {
+   "soort": "bord",
+   "kop": "Voorgerecht",
+   "tekst": "Frittatensuppe",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 7.0,
+   "tot": 9.38
+  },
+  {
+   "soort": "bord",
+   "kop": "Hoofdgerecht",
+   "tekst": "Wiener Schnitzel",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 9.78,
+   "tot": 10.95
+  },
+  {
+   "soort": "bord",
+   "kop": "Nog een hoofdgerecht",
+   "tekst": "nog een schnitzel",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 12.57,
+   "tot": 14.49
+  },
+  {
+   "soort": "bord",
+   "kop": "Nagerecht",
+   "tekst": "Vanillekipferl",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 14.89,
+   "tot": 18.35
+  },
+  {
+   "soort": "bord",
+   "kop": "Vrolijk kerstfeest!",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.8,
+   "touw": true,
+   "van": 26.38,
+   "tot": 34.04,
+   "tag": "@de.ski.schnitzel"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Servus!",
+   "van": 0.3,
+   "tot": 1.27,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vanavond is het kerstavond,",
+   "van": 1.27,
+   "tot": 2.78,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en de oom zit al lang aan tafel.",
+   "van": 2.78,
+   "tot": 5.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Willen jullie mijn kerstmenu horen?",
+   "van": 5.1,
+   "tot": 7.0,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eerst een Frittatensuppe, lekker heet!",
+   "van": 7.0,
+   "tot": 9.77,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dan een schnitzel.",
+   "van": 9.77,
+   "tot": 11.05,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En daarna...",
+   "van": 11.05,
+   "tot": 12.07,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "nog een schnitzel!",
+   "van": 12.07,
+   "tot": 13.27,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het is tenslotte Kerstmis.",
+   "van": 13.27,
+   "tot": 14.89,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En als toetje Vanillekipferl.",
+   "van": 14.89,
+   "tot": 17.2,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eentje voor jullie...",
+   "van": 17.2,
+   "tot": 18.47,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "nou goed, de rest is voor mij!",
+   "van": 18.47,
+   "tot": 20.99,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar het mooiste aan Kerstmis is niet de schnitzel.",
+   "van": 20.99,
+   "tot": 23.78,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat zijn jullie!",
+   "van": 23.78,
+   "tot": 25.12,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik wens jullie allemaal van harte een vrolijk kerstfeest!",
+   "van": 25.12,
+   "tot": 27.96,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eet smakelijk.",
+   "van": 27.96,
+   "tot": 29.37,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 29.37,
+   "tot": 33.04,
+   "y": 0.8
+  }
+ ],
+ "voorshots": [
+  {
+   "duur": 2.8,
+   "overvloei": 0.6,
+   "achtergrond": {
+    "naam": "berghut_buiten",
+    "zoom": [
+     [
+      0,
+      1.05
+     ],
+     [
+      2.8,
+      1.35
+     ]
+    ],
+    "x": 0.5,
+    "y": 0.62
+   },
+   "nacht": {
+    "ramen_vanaf": 0.45
+   },
+   "lagen": [
+    {
+     "soort": "sneeuw",
+     "aantal": 170
+    },
+    {
+     "soort": "bord",
+     "kop": "Kerstavond",
+     "tekst": "het menu van Onkel Wiener",
+     "x": 0.5,
+     "y": 0.2,
+     "breedte": 0.8,
+     "touw": true,
+     "van": 0.1
+    }
+   ]
+  }
+ ],
+ "geluid": [
+  {
+   "bestand": "../../muziek-kerst/kerst-in-de-alpen.mp3",
+   "volume": 0.2,
+   "uitvloeien": 2.4
+  }
+ ]
+}
