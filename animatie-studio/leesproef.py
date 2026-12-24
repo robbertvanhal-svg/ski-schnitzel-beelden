@@ -13,6 +13,9 @@ import stem
 UITROEPEN = r'\b(jo mei|na servas|herrlich|des is wos|das ist was|geh weida)\b'
 ALGEMEEN = r'\b(entdecken sie|erleben sie|unvergesslich\w*|traumhaft\w*|einzigartig\w*|perfekt\w*|willkommen in der welt|nicht nur\b.*\bsondern auch)\b'
 
+GROET = r'^\W*(servus|hallo|griaß enk|grüß euch|grüß gott|guten morgen)\b[^.!?…]*[.!?…]?'
+OMWEG = r'\b(skinachrichten|neuigkeiten|nachrichten) aus österreich\b|\bhier ist (der )?onkel wiener\b|\bheute (geht es um|sprechen wir über)\b'
+
 
 def nalezen(zinnen):
     """Tips bij een lijst Duitse zinnen, in de volgorde van de film."""
@@ -43,6 +46,9 @@ def nalezen(zinnen):
         tips.append('dezelfde uitroep komt twee keer voor')
     if len(S) > 4 and not any('?' in s for _, s in S):
         tips.append('hij vraagt de kijker niets; een vraag geeft vanzelf een spanningspauze')
+    kern = re.sub(GROET, '', zinnen[0], count=1, flags=re.I).strip()                # wat hij na het groeten zegt
+    if len(zinnen) > 2 and (re.search(OMWEG, zinnen[0], re.I) or not kern and not re.search(r'\d|[?]', zinnen[0])):
+        tips.append('de eerste zin heeft nog geen nieuws; groet kort en begin meteen met het leukste feit of een vraag, want kijkers beslissen in de eerste seconden')
     if not re.search(r'tschüss\W*$', zinnen[-1], re.I):
         tips.insert(0, 'LET OP: de laatste zin eindigt niet op Tschüss!')
     return tips

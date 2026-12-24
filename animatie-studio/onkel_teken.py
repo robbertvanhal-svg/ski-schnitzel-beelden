@@ -37,7 +37,10 @@ def scene(uitrusting):
     sc, ar, ob = UITRUSTING[uitrusting][0].scene(1, 8)
     r = sc.render
     sc.cycles.use_denoising = False
+    sc.cycles.use_auto_tile = sc.cycles.use_light_tree = False      # één klein beeld en twee lampen: scheelt zoekwerk
     r.use_border = r.use_crop_to_border = True
+    r.image_settings.exr_codec = 'RLE'      # tijdelijk bestand: licht inpakken is sneller dan klein maken
+    cv2.setNumThreads(int(os.environ.get('STUDIO_DRADEN', '2')))
     r.threads_mode = 'FIXED'
     r.threads = int(os.environ.get('STUDIO_DRADEN', '2'))
     figuur.kijk((0, AFSTAND, 1.45), (0, 0, KIJKHOOGTE), 36 * AFSTAND / BEELD)

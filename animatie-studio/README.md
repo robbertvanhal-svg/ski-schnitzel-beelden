@@ -82,6 +82,7 @@ automatisch, ook tijdens overgangen. Zwaaien (`zwaai`) is wuiven met de hand naa
 - Decors `dalstation_leeg`, `skihut_buiten_leeg` en `skihut_deur_leeg` zijn dezelfde tekeningen zonder het opschrift (Rittisbergbahn/Rittisstadl): die mogen bij elk gebied. De versies met opschrift alleen bij Rittisberg.
 - `"stijl": "jaren50"` (optioneel): sfeer van een oude kersttekenfilm. Verzadigder, warmer decor met gloed rond lichtbronnen, decor en voorgrond bewegen apart (multiplane) met een trage camerabeweging, sterker meeveren van Onkel, lichte flikkering, donkere hoeken en een fijn raster. Onkel zelf wordt niet anders getekend. Borden, tekst en ondertitels liggen vast op het beeld.
 - `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
+- `"titel": {"vorm": "band", "duur": 1.8}` (optioneel): snel begin. Geen titelkaart vooraf; de naam hangt als bord boven in de eerste scène en gaat na `duur` omhoog. Kost geen tijd, dus de stem mag al op `van` .1 beginnen. Zet het eerste gewone `bord` op `van` = `duur` - .1. Eigen tekst: `"tekst"`.
 - `"voorshots": [{"achtergrond": {...}, "duur": 3.4, "nacht": {"ramen_vanaf": .5}, "overvloei": .8, "lagen": [...]}]` (optioneel): korte shots vóór de hoofdscène, bv. de hut buiten in de blauwe nacht (`nacht`: alles koud blauw, warme ramen blijven geel en hun licht valt op de sneeuw). Ze vloeien over in de hoofdscène.
 - Met titel of voorshots blijven alle tijden in de hoofdscène gelijk; de stemmen schuiven mee. `geluid` begint bij de titel, dus maak de muziek `duur` + titel + voorshots lang.
 
@@ -93,6 +94,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - `"shots": [{"van": 0, "zoom": 1.75, "x": 0.4, "y": 0.53}, {"van": 2.333, "zoom": 1}]`: camerastandpunten met harde wissels. `x` en `y` is het punt dat in het midden komt. Onkel wordt per shot op maat getekend en blijft scherp. Laat de wissel samenvallen met een nieuwe zin en een nieuwe houding, elke 2 tot 5 seconden.
 - `{"soort": "voorgrond", "naam": "denneboom", "x": 1.0, "y": 0.93, "breedte": 0.8, "wazig": 10, "donker": 0.3}`: iets groots en onscherps vlak voor de camera. Het beweegt het meest mee en geeft diepte. Vooral voor buitenshots.
 - Met `nacht` én `licht` samen houdt Onkel 's nachts zijn eigen kleuren, met blauwe schaduw en warm licht.
+- Met `"regie": "auto"` ruimt de maker zelf op: een losse `@naam` (laag `tekst`) komt in het rood op de borden met ruimte in plaats van over Onkels hoed (zelf doen: `"tag": "@naam"` bij een `bord`), en een film die minstens twee keer over nachtskiën, een fakkeltocht of vuurwerk praat speelt 's nachts (uitzetten: `"nacht": false`).
 - Bij een nieuwe houding neemt hij eerst een kleine aanloop, knippert hij en deinen hoed en veer na.
 
 ### Leesbaarheid en geluid (alle filmpjes)
@@ -105,6 +107,12 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   Zonder `woorden` volgt de mond het volume, zoals eerst. De Steirische stem met gevoel staat in `stem.py`, uitleg in `STEM.md`.
 - Met `vloeiend` en `woorden` samen zet hij vanzelf kracht bij de langste woorden: een knikje, wenkbrauwen, veer en een kleine
   handbeweging. De armen blijven daarbij altijd laag en gebogen.
+- `"vloeiend": "licht"`: rustige beweging vloeiend, snelle beweging op 12 tekeningen per seconde. Vraagt minder tekeningen dan `false`
+  (245 tegen 286 voor 24 s) en is dus de goede keuze voor de dagelijkse films.
+- Op de maat (alleen bij `jaren50`): Onkel veert op de tellen van het eerste bestand in `geluid`. Zit daar al stem in gemengd, geef dan het lied zelf als
+  `"maat": "lied.mp3"`. `"maat": false` zet het uit. Is de maat niet duidelijk, dan veert hij zoals eerst. Meten: `python maatslag.py lied.mp3`.
+- Levend decor (alleen bij `jaren50`): rook bij `berghut_buiten` en `bergdorp`, vuur in `berghut_kachel` en buiten een ademwolkje na elk stuk zin. De grote bomen in `bergdorp`, `loipe` en `piste` wiegen in de wind.
+  Code en plekken staan in `leefdecor.py`; `"leefdecor": false` zet het uit.
 - `"houding": "auto"` bij Onkel: per zin een houding die past bij het gevoel. Zet bij elke `stem` een `"gevoel"` of de Duitse
   `"tekst"`. De lijst staat in `BIJ_GEVOEL` in `houdingen.py`.
 - Mimiek: `kijk` (waar hij heen kijkt, de ogen gaan voor het hoofd uit), `frons` (1 streng, -1 bezorgd), `knip` .5 = ogen half dicht.
@@ -143,3 +151,4 @@ Oostenrijks Duits met Nederlandse ondertitels, en elk filmpje eindigt op "Tschü
 - `schilder.py`: maakt van een 3D-weergave een tekening met inktlijn en verfvlakken. `teken.py`: borden, letters en filmlook.
 - `houdingen.py`: de houdingen en de overgangen daartussen.
 - `beelden/`: geschilderde decors, losse dingen en de kraai.
+- Twee versies van de stem vergelijken: `python stemproef.py <tts-python> voorbeelden/verhaal-wolf.json nieuw.wav` spreekt een rij zinnen in zonder muziek.

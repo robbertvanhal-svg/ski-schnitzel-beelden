@@ -63,7 +63,8 @@ def over(fr, laag, M, op=1.):
     if op < 1:
         g = (g * max(0, op)).astype(np.uint8)
     r = fr[y0:y1, x0:x1]
-    r[:] = np.clip(r.astype(np.uint16) * (255 - g[..., 3:].astype(np.uint16)) // 255 + g[..., :3], 0, 255)
+    a = 255 - g[..., 3]
+    r[:] = cv2.add(cv2.multiply(r, cv2.merge([a, a, a]), scale=1 / 255), cv2.cvtColor(g, cv2.COLOR_BGRA2BGR))
 
 
 def leg(fr, laag, anker, x, y, z=1., draai=0., spiegel=False, op=1.):
@@ -92,6 +93,17 @@ def achtergrond(W, H, naam, zoom=1., x=.5, y=.5, wazig=0.):
     bx, by = min(max(x * w * k, W / 2), w * k - W / 2), min(max(y * h * k, H / 2), h * k - H / 2)
     M = np.array([[k, 0, W / 2 - bx], [0, k, H / 2 - by]])
     return cv2.warpAffine(l, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+
+
+def decor_plek(W, H, naam, zoom=1., x=.5, y=.5):
+    """Functie die een punt van de decortekening (0-1) omrekent naar het beeld van achtergrond(); .k = breedte van het decor in beeldpunten."""
+    h, w = onthoud(('bg', naam), lambda: None).shape[:2]
+    k = max(W / w, H / h) * max(1., zoom)
+    bx, by = min(max(x * w * k, W / 2), w * k - W / 2), min(max(y * h * k, H / 2), h * k - H / 2)
+    def plek(px, py):
+        return px * w * k + W / 2 - bx, py * h * k + H / 2 - by
+    plek.k = w * k
+    return plek
 
 
 def stralen(W, H, t=0., A=(34, 30, 150), B=(44, 60, 205)):
@@ -227,12 +239,17 @@ def ondertitel(fr, tekst, sz, y, breed, x=None):
         plak(fr, g, x, y - h + sz * .25 + (i + .5) * stap)
 
 
-def bord(kop, tekst, breed, stijl='papier'):
-    """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. Geeft een laag terug."""
+def bord_regels(tekst, breed):
+    """De regels waarin de tekst op een bord van deze breedte valt."""
+    return regels(tekst, TEKST, int(breed * .062), breed - 2 * int(breed * .07)) if tekst else []
+
+
+def bord(kop, tekst, breed, stijl='papier', tag=''):
+    """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. tag: een @naam, in het rood onderaan. Geeft een laag terug."""
     def maak():
         sk, st, rand = int(breed * .098), int(breed * .062), int(breed * .07)
         K = regels(kop, GOTISCH, sk, breed - 2.6 * rand) if kop else []
-        T = regels(tekst, TEKST, st, breed - 2 * rand) if tekst else []
+        T = bord_regels(tekst, breed) + ([tag] if tag else [])
         hk, ht = int(sk * 1.12), int(st * 1.32)
         balk = len(K) * hk + int(sk * .5) if K else 0
         ruit_h = int(breed * .04)
@@ -264,13 +281,14 @@ def bord(kop, tekst, breed, stijl='papier'):
         y = balk + int(st * .45)
         im = Image.fromarray(g[..., ::-1])
         d, f = ImageDraw.Draw(im), ImageFont.truetype(os.path.join(FONTS, TEKST), st)
-        for r in T:
-            d.text((breed / 2, y + ht / 2), r, font=f, fill=(52, 44, 44), anchor='mm', stroke_width=max(1, st // 40), stroke_fill=(52, 44, 44))
+        for i, r in enumerate(T):
+            kl = (168, 38, 40) if tag and i == len(T) - 1 else (52, 44, 44)
+            d.text((breed / 2, y + ht / 2), r, font=f, fill=kl, anchor='mm', stroke_width=max(1, st // 40), stroke_fill=kl)
             y += ht
         g = np.array(im)[..., ::-1].copy()
         cv2.rectangle(g, (0, 0), (breed - 1, h - 1), INKT, 14)
         return np.dstack([g, np.full(g.shape[:2], 255, np.uint8)])
-    return onthoud(('bord', kop, tekst, breed, stijl), maak)
+    return onthoud(('bord', kop, tekst, breed, stijl, tag), maak)
 
 
 def foto(pad, breed, hoog=None):

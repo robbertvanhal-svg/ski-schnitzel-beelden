@@ -12,9 +12,20 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Uit twee filmpjes met echte Steirers: heit (vandaag), neama (niet meer), woschn (wassen), kannast (zou je kunnen),
   budel di net so auf (maak je niet zo druk). Dat laatste is een mooi grapje bij storm of een drukke lift.
 - hal is spiegelglad: "Aufpassen, heit is hal!" stem.py maakt er vanzelf hal van als er glatt staat. aubandln is flirten.
+- Richtingen zijn samen een vast grapje: "Aufi, owi, umi" (omhoog, omlaag, naar de overkant). Leuk bij een lift of een rondje skiën.
+- "Schau ma mal" klinkt als misschien, maar betekent meestal nee. Goed voor een knipoog: "Noch a Schnapsl? Schau ma mal."
+- schiach is lelijk, dus schiachs Wetter is rotweer. Gebruik het nooit over een echt gebied of een echte zaak.
+- Skiwoorden om mee te spelen, altijd gewoon Nederlands in de ondertitel: Spotzn (spierpijn, na de eerste skidag), Sunseiti (de zonkant van de berg),
+  aufgloandi Ebn (steile helling; letterlijk ongeveer een schuin gezette vlakte, dus een droog grapje), Hudriwudri (rommeltje, bij een drukke lift),
+  kamout (gezellig, op je gemak), dumpa (schemerig), a Noagal (het laatste slokje), Wuchtel (zoet gistgebakje met jam).
+  Hooguit één per film, en niet in de zin met het nieuws. Herkomst: Sunseiti, aufgloandi Ebn en Hudriwudri uit de Zuid-Steiermark; Spotzn, kamout en Noagal uit het Mürztal.
+- Voor een hutavond of een drukke dag: gmiatli en kommot (gezellig), Potschn (pantoffels), hudln (haasten), sudern (klagen), narrisch (gek), gschert (zonder manieren, alleen in een grapje over hemzelf).
+- Echt uit het bovenste Ennstal: Erdnudel (aardappel) en Mui(ch) (melk).
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
+- De eerste zin: een korte groet en dan meteen het leukste feit of een vraag. Niet: "Skinachrichten aus Österreich".
+  Wel: "Servus! Wisst ihr, wo am ersten Weihnachtstag die Lifte starten?"
 - Eén gedachte per zin, met een korte reactie ervoor of erna: "Neischnee! Do lacht des Herz."
 - Wissel af: verbazing, trots, gezelligheid, een geheimpje, een knipoog. Niet elke zin een uitroep.
 - Een vraag of drie puntjes geven vanzelf een spanningspauze.
@@ -27,6 +38,18 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
 - Een woord dat moet landen krijgt een eigen korte zin. Korte zinnen klinken natuurlijker dan een lange.
 
+Een geheimpje, een spannend stukje, iets gezelligs en een gewoon feit klinken vanzelf zachter dan de rest (4, 3, 1,5 en 1 dB, zie `ZACHTER` in `stem.py`). Zo springen een vraag, een citaat en iets blijs eruit.
+
+## Zo maak je van een rij feiten een verhaaltje
+Voorbeeld: `voorbeelden/verhaal-wolf.json`, met dezelfde feiten als een gewone post over een skihut.
+1. Begin met iets dat vragen oproept, ook als het uitleg nodig heeft: „In Lech am Arlberg wartet ein Wolf …“
+2. Laat iemand reageren: een buurman met een kort citaat. Alles tussen „ en “ blijft één stuk en krijgt één stemmetje.
+3. Bewaar de verrassing: eerst de pauze, dan pas het antwoord („Dieser Wolf beißt nicht … Er kocht!“).
+4. Vertel daarna de feiten, elk in een korte zin. Een vraag ervoor breekt een rijtje.
+5. Eén grapje over hemzelf, zachtjes tussen haakjes. Nooit een verzonnen bezoek of oordeel.
+6. Eindig met de keuzevraag en Tschüss!
+Een lijst van zeven gebieden wordt geen verhaal: noem er in de stem hooguit drie en zet de rest op de borden.
+
 `gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 
 Raffelt de computerstem een stuk af, dan neemt `stem.py` dat stuk vanzelf één keer rustiger op.
@@ -34,8 +57,15 @@ Raffelt de computerstem een stuk af, dan neemt `stem.py` dat stuk vanzelf één 
 Lees elk draaiboek na voor het inspreken: `python leesproef.py film.json`, of in een script `leesproef.nalezen(zinnen)`. Die let op
 lange zinnen, reclametaal, te weinig afwisseling in gevoel, te veel uitroepen en de slotgroet. Het zijn tips; een film gaat er niet op stuk.
 
+Voor het weerbericht maakt `weerpraat.zinnen(gebieden, dag)` per gebied een andere zin met dezelfde feiten, plus het gevoel per stuk.
+`gevoel` bij een stem mag één naam zijn of een lijst met een naam per stuk zin.
+
 Bronnen: Alois Strimitzer over het Kasermandl in het Ennstal (musis.at, AA23), Franz Eiselt over Steirisch bij Rosegger
 (historischerverein-stmk.at, Bd. 67), Wiener Zeitung "Weltmeister des Diphthong",
 en de woordenlijsten bij "Na Servas! Steirisch in 3 Minuten" (Deutsch Ohne Grenzen) en "Sprechen Sie steirisch?" (Steiermark TV, twee afleveringen), "Der steirische Dialekt" (Bayerischer Rundfunk),
 Karl Haiding over vertellers op het Steirische platteland (historischerverein-stmk.at, Jg. 54).
+"Die Hürden des steirischen Dialekts" (Österreichische Akademie der Wissenschaften, voor aufi, owi, umi, schiach en schau ma mal).
+"Stoasteirisch für Anfänger" (hotel das kappel, Kitzeck; tip van de opdrachtgever), "Der steirische Dialekt" (woutl.at, Mürztal), "13 Dialektwörter" (buzzfeed.at)
+en Weber, "Dialektgeographie der nordwestlichen Steiermark" (historischerverein-stmk.at, Jg. 60, over het Ennstal).
+"Steirisch für Anfänger" (YouTube, k0ndM8DliI4; alleen de woorden op het schoolbord gelezen).
 Van die filmpjes gebruiken we alleen de kennis, geen geluid, beeld of stem.
