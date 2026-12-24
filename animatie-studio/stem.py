@@ -20,6 +20,10 @@ try:
     import voordracht                          # laat de zinnen doorlopen en legt nadruk; heeft numpy nodig
 except ImportError:
     voordracht = None
+try:
+    import klank                               # haalt de digitale klank eruit: kamer, adem en warmte; heeft numpy nodig
+except ImportError:
+    klank = None
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 STEM = 'de-AT-JonasNeural'
@@ -146,7 +150,7 @@ def _inspreken(tts_python, tekst, basis, g, trager=0):
     r -= trager
     tts = os.path.join(HIER, '..', 'onkel-wiener', 'tts.py')
     subprocess.run([tts_python, tts, '--voice', STEM, '--text', tekst, '--mp3', basis + '.mp3', '--json', basis + '.json',
-                    f'--rate={r:+d}%', f'--volume={v:+d}%', f'--pitch={p:+d}Hz'], check=True, timeout=90)
+                    f'--rate={r:+d}%', f'--volume={v:+d}%', f'--pitch={p:+d}Hz'], check=True, timeout=90, env={'ONKEL_TTS_FORMAAT': 'audio-24khz-96kbitrate-mono-mp3', **os.environ})
     ruw = subprocess.run(['ffmpeg', '-v', 'error', '-i', basis + '.mp3', '-ac', '1', '-ar', str(HZ), '-f', 's16le', '-'],
                          capture_output=True, check=True).stdout
     a = array.array('h', ruw)
@@ -197,8 +201,9 @@ def voeg_samen(S, G):
     return T, H
 
 
-def kortere_rust(a, W, meer_dan=.38, wordt=.30):
-    """Een te lange stilte binnen een stukje wordt korter, en de woordtijden schuiven mee."""
+def kortere_rust(a, W, meer_dan=.38, wordt=.30, komma=(.12, .26, .10)):
+    """Een te lange stilte binnen een stukje wordt korter, en de woordtijden schuiven mee.
+    komma = (van, tot, wordt): een klein rustje bij een komma wordt korter, dan praat hij door."""
     stap = HZ // 100
     stil = [max(map(abs, a[i:i + stap]), default=0) < 184 for i in range(0, len(a), stap)]
     uit, weg, i, vorig = array.array('h'), [], 0, 0
@@ -206,8 +211,10 @@ def kortere_rust(a, W, meer_dan=.38, wordt=.30):
         j = i
         while j < len(stil) and stil[j] == stil[i]:
             j += 1
-        if stil[i] and i and j < len(stil) and (j - i) / 100 > meer_dan:
-            k = int(wordt * 50)                                          # evenveel stilte aan beide kanten laten staan
+        lang = (j - i) / 100
+        nieuw = wordt if lang > meer_dan else komma[2] if komma[0] < lang <= komma[1] else None
+        if stil[i] and i and j < len(stil) and nieuw:
+            k = int(nieuw * 50)                                          # evenveel stilte aan beide kanten laten staan
             uit += a[vorig:(i + k) * stap]
             vorig = (j - k) * stap
             weg.append((i / 100, (j - i - 2 * k) / 100))
@@ -225,7 +232,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]
     S, G = voeg_samen(S, G)
-    geluid, woorden = array.array('h'), []
+    geluid, woorden, rusten = array.array('h'), [], []
     for i, (s, g) in enumerate(zip(S, G)):
         ster = re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast))
         kaal, basis = ster.replace('*', ''), f'{wav[:-4]}-deel{i}'
@@ -247,6 +254,13 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
         woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
         geluid += a
         geluid += array.array('h', [0] * int(HZ * (rust_na(s, g, G[i + 1]) if i < len(S) - 1 else .05)))
+        if i < len(S) - 1 and len(S[i + 1].split()) > 5:                 # voor een langer stuk haalt hij adem
+            rusten.append((t0 + len(a) / HZ, len(geluid) / HZ))
+    if klank:
+        try:
+            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst)).tobytes())
+        except Exception as e:                                           # dan maar zonder kamer en adem
+            print('klank lukte niet:', e)
     with wave.open(wav, 'wb') as w:
         w.setnchannels(1)
         w.setsampwidth(2)

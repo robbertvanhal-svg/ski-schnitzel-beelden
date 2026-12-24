@@ -140,13 +140,16 @@ def lager_inzetten(t, toon, stem, boven=.5, diep=3.5, duur=.6, rust=.25):
 
 
 def lettergrepen_uit_elkaar(x, hz, sterkte=.5, meest=3.):
-    """Harde lettergrepen iets harder en zwakke iets zachter, hooguit `meest` dB."""
+    """Harde lettergrepen iets harder en zwakke iets zachter, hooguit `meest` dB. Scherpe medeklinkers (s, f, t) blijven zoals ze zijn, anders klinkt hij dof."""
     n = int(.01 * hz)
     if len(x) < 20 * n:
         return x
     som = np.cumsum(np.pad(x ** 2, (3 * n + 1, 3 * n)))                                         # lopend gemiddelde over 70 ms
     d = 10 * np.log10(np.maximum(som[6 * n:][:len(x)] - som[:len(x)], 0) / (6 * n) + 1e-12)
     g = np.clip(sterkte * (d - np.median(d[d > d.max() - 25])), -meest, meest)
+    dx = np.cumsum(np.pad(np.diff(x, prepend=x[:1]) ** 2, (3 * n + 1, 3 * n)))
+    scherp = (dx[6 * n:][:len(x)] - dx[:len(x)]) / np.maximum(som[6 * n:][:len(x)] - som[:len(x)], 1e-9)
+    g = np.where(scherp > (2 * np.pi * 2500 / hz) ** 2, np.maximum(g, 0), g)                    # veel hoge tonen: medeklinker
     h = np.hanning(4 * n)
     return x * 10 ** (np.convolve(np.pad(g, 2 * n, 'edge'), h / h.sum(), 'same')[2 * n:-2 * n] / 20)
 

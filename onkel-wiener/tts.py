@@ -3,6 +3,19 @@ Gebruik: python tts.py --voice de-AT-JonasNeural --text "Servus!" --mp3 uit.mp3 
 Draait met de Python waarin edge-tts staat (--tts-python van de filmscripts)."""
 import argparse, asyncio, json, os
 
+NORMAAL = 'audio-24khz-48kbitrate-mono-mp3'
+
+
+def betere_kwaliteit(formaat):
+    """edge-tts vraagt altijd om 48 kbit. Hiermee vraagt hij om een ander formaat, zonder het pakket te veranderen."""
+    import aiohttp
+    echt = aiohttp.ClientWebSocketResponse.send_str
+    async def send_str(self, data, *a, **k):
+        return await echt(self, data.replace(NORMAAL, formaat), *a, **k)
+    aiohttp.ClientWebSocketResponse.send_str = send_str
+    return lambda: setattr(aiohttp.ClientWebSocketResponse, 'send_str', echt)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--voice', required=True); ap.add_argument('--text', required=True)
@@ -25,6 +38,16 @@ def main():
                 elif ch['type'] == 'WordBoundary':
                     woorden.append([ch['offset'] / 1e7, ch['duration'] / 1e7, ch['text']])
         json.dump(woorden, open(a.json, 'w', encoding='utf-8'), ensure_ascii=False)
+    formaat = os.environ.get('ONKEL_TTS_FORMAAT')       # bijvoorbeeld audio-24khz-96kbitrate-mono-mp3
+    if formaat and formaat != NORMAAL:
+        terug = betere_kwaliteit(formaat)
+        try:
+            asyncio.run(run())
+            if os.path.getsize(a.mp3) > 1000:
+                return
+        except Exception as e:
+            print('betere kwaliteit lukte niet, gewone dan:', e)
+        terug()
     asyncio.run(run())
 
 if __name__ == '__main__':
