@@ -97,8 +97,9 @@ GEVOEL = {
 }
 # de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
 # en zijn vaste middentoon in Hz: daar komt elk stukje bij terug, zodat hij de hele film dezelfde man blijft
-BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-14, .96, -6, 139), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
+BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-10, .98, -6, 144), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
 # halve tonen die een heel stuk hoger of lager ligt dan zijn vaste middentoon: een enthousiaste verteller tilt hele zinnen op en laat een geheimpje zakken
+GOLF = float(os.environ.get('ONKEL_GOLF', '0'))         # 1 = hele zinnen optillen en laten zakken (opname 17), 0 = zoals de gekozen stem (opname 15)
 HOOGTE = {'blij': 1.8, 'trots': 1.6, 'citaat': 1.4, 'groet': .8, 'vraag': .9, 'afscheid': .7, 'feit': 0., 'pasop': -.4, 'gezellig': -1.2, 'spanning': -1.3, 'terzijde': -1.9}
 VUUR = float(os.environ.get('ONKEL_VUUR', '1'))         # 0 = rustige verteller, 1 = enthousiast
 HARDER = {'groet': 1.5, 'blij': 2., 'trots': 1.2, 'citaat': 1.5, 'afscheid': 1.5, 'vraag': .5}      # dB harder als hij enthousiast is
@@ -200,7 +201,7 @@ def rust_na(s, g, volgend):
         return .8 - .2 * VUUR
     if s.rstrip().endswith(':'):
         return .16
-    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - (.2 if g in ('spanning', 'pasop') else .45) * VUUR)
+    return .22 if volgend == 'terzijde' else GEVOEL[g][3] * (1 - (.28 if not GOLF else .2 if g in ('spanning', 'pasop') else .45) * VUUR)
 
 
 def voeg_samen(S, G):
@@ -249,6 +250,8 @@ def _even_luid(a):
 def _hoogtes(S, G):
     """Hoeveel halve tonen elk stuk hoger of lager ligt. Korte uitroepen gaan mee met hun buren, en de stap naar het volgende stuk blijft klein,
     anders lijkt het of er iemand anders praat."""
+    if not GOLF:
+        return [GEVOEL[g][1] * .05 for g in G]
     H = [HOOGTE.get(g, 0.) * VUUR for g in G]
     H = [h + ((len(s) % 5) - 2) * .4 * VUUR if g == 'feit' else h for h, s, g in zip(H, S, G)]  # gewone zinnen liggen ook niet allemaal even hoog
     for i, s in enumerate(S):
@@ -348,7 +351,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
             rusten.append((t0 + len(a) / HZ, len(geluid) / HZ))
     if klank:
         try:
-            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=min(1., (1 - GROOT) / .07)).tobytes())
+            geluid = array.array('h', klank.maak_echt(geluid, HZ, rusten, zaad=len(tekst), vol=max(0., min(1., (.965 - GROOT) / .035))).tobytes())
         except Exception as e:                                           # dan maar zonder kamer en adem
             print('klank lukte niet:', e)
     with wave.open(wav, 'wb') as w:
