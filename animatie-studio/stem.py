@@ -34,14 +34,14 @@ ZINSDEEL = [                                   # eerst hele uitdrukkingen; een h
 VAST = r'\{[^}]*\}|Tag der offenen Tür|(?:Hotel|Gasthof|Gasthaus|Pension|Familie|Restaurant|Haus|[Zz]ur|[Zz]um)(?: (?:zur|zum|am|der|[A-ZÄÖÜ][\w-]+))+'
 LICHT = dict(ich='i', nicht='net', nichts='nix', ist='is', sind='san', wir='mir', euch='enk', dich='di', mich='mi', ein='a', eine='a', einen='an',
              einem='an', das='des', schon='scho', noch='no', heute='heit', gut='guat', gute='guate', guten='guatn', guter='guata', gutes='guats',
-             daheim='dahoam', hinauf='aufi', hinunter='owi', herunter='owa', hinein='eini', hinaus='aussi', liebe='liabe',
+             daheim='dahoam', hinauf='aufi', hinüber='umi', hinunter='owi', herunter='owa', hinein='eini', hinaus='aussi', liebe='liabe',
              lieber='liaba', lieben='liabn', schauen='schaun', zusammen='zamm', freunde='freind', skifreunde='skifreind')
 STEVIG = dict(der='da', was='wos', etwas='wos', jetzt='hiatz', kein='koa', keine='koa', keinen='koan', klein='kloan', kleine='kloane', kleiner='kloana',
               kleines='kloans', zwei='zwoa', eins='oans', heiß='hoaß', aber='oba', oder='oda', immer='imma', wieder='wieda', über='üba',
               kalt='kolt', kalte='kolte', alt='olt', alte='olte', alles='olles', macht='mocht', machen='mochn', sonne='sunn', neuschnee='neischnee',
               neu='nei', neue='neiche', wetter='wetta', bergwetter='bergwetta', winter='winta', wasser='wossa', tag='tog', nacht='nocht', abend='obnd',
               hütte='hüttn', piste='pistn', jause='jausn', kinder='kinda', mein='mei', dein='dei', genug='gnua', ruhe='ruah', gemütlich='gmiatlich',
-              sagen='sogn', sagt='sogt', haben='hobn', hat='hot', leute='leit', freude='freid', euer='enka', plötzlich='gach', hinüber='umi', waschen='woschn', könntest='kannast',
+              sagen='sogn', sagt='sogt', haben='hobn', hat='hot', leute='leit', freude='freid', euer='enka', plötzlich='gach', waschen='woschn', könntest='kannast',
               geworden='wordn', gefallen='gfolln', gesehen='gsehn', zentimeter='zentimeta')
 NAAMWOORD = {'leute', 'freude', 'freunde', 'skifreunde', 'lieben', 'sonne', 'neuschnee', 'wetter', 'bergwetter', 'winter', 'wasser', 'tag', 'nacht', 'abend', 'hütte',
              'piste', 'jause', 'kinder', 'ruhe', 'zentimeter'}
@@ -84,9 +84,10 @@ def steirisch(tekst, sterkte=1, vast=()):
 
 # ---------- gevoel: (tempo %, toonhoogte Hz, sterkte %, rust erna in s)
 GEVOEL = {
-    'groet': (6, 14, 14, .20), 'blij': (8, 11, 14, .20), 'trots': (-1, 5, 12, .24), 'feit': (3, 1, 10, .18), 'vraag': (1, 9, 10, .34),
-    'gezellig': (-5, -4, 8, .24), 'spanning': (-9, -8, 8, .38), 'pasop': (-6, -3, 16, .30), 'terzijde': (-2, -11, 4, .16), 'citaat': (6, 17, 13, .20), 'afscheid': (-2, 10, 14, .20),
+    'groet': (6, 14, 14, .28), 'blij': (8, 11, 14, .28), 'trots': (-1, 5, 12, .34), 'feit': (3, 1, 10, .28), 'vraag': (1, 9, 10, .46),
+    'gezellig': (-5, -4, 8, .34), 'spanning': (-9, -8, 8, .55), 'pasop': (-6, -3, 16, .42), 'terzijde': (-2, -11, 4, .24), 'citaat': (6, 17, 13, .28), 'afscheid': (-2, 10, 14, .28),
 }
+ZACHTER = {'terzijde': 4., 'spanning': 3., 'gezellig': 1.5, 'feit': 1.}      # dB zachter na het inspreken: het volume van edge-tts maakt bijna geen verschil, en de eindmix van maak.py haalt er nog ongeveer een kwart af
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
          'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
 WOORDEN = [
@@ -112,10 +113,10 @@ def raad(stuk):
 
 
 def stukken(tekst):
-    """Knipt na . ! ? … en :, maar niet na een korte aanloop (Sölden:), in afkortingen (St. Anton), getallen of heel korte stukken."""
+    """Knipt na . ! ? … en :, maar niet na een korte aanloop (Sölden:), in afkortingen (St. Anton), getallen, heel korte stukken of midden in een „citaat“."""
     uit = []
     for s in re.split(r'(?<=[.!?…:)“])\s+|\s+(?=\()', tekst.strip()):
-        if uit and (uit[-1].endswith(':') and len(uit[-1].split()) < 5 and not s.startswith(('„', '"', '“')) or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
+        if uit and (uit[-1].count('„') > uit[-1].count('“') or uit[-1].endswith(':') and len(uit[-1].split()) < 5 and not s.startswith(('„', '"', '“')) or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
             uit[-1] += ' ' + s
         else:
             uit.append(s)
@@ -174,6 +175,9 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
                 a, W = _inspreken(tts_python, kaal, basis, g, trager)
             except Exception as e:                                       # de eerste opname is ook goed genoeg
                 print('tweede opname lukte niet:', e)
+        if g in ZACHTER:                                                 # alleen zachter, nooit harder: dan kan het niet kraken
+            k = 10 ** (-ZACHTER[g] / 20)
+            a = array.array('h', (int(x * k) for x in a))
         t0 = len(geluid) / HZ
         woorden += [[round(t0 + t, 4), round(d, 4), w] for t, d, w in W]
         geluid += a
