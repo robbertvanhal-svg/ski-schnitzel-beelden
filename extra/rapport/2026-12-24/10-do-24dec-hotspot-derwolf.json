@@ -35,7 +35,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin01.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\10-do-24dec-hotspot-derwolf-stem\\zin01.wav",
      "van": 1.0,
      "woorden": [
       [
@@ -93,7 +93,7 @@
      "gevoel": "groet"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin02.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\10-do-24dec-hotspot-derwolf-stem\\zin02.wav",
      "van": 5.632,
      "woorden": [
       [
@@ -171,7 +171,7 @@
      "gevoel": "vraag"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin03.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\10-do-24dec-hotspot-derwolf-stem\\zin03.wav",
      "van": 12.257,
      "woorden": [
       [
@@ -229,7 +229,7 @@
      "gevoel": "blij"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin04.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\10-do-24dec-hotspot-derwolf-stem\\zin04.wav",
      "van": 15.934,
      "woorden": [
       [
@@ -297,7 +297,7 @@
      "gevoel": "trots"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin05.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\10-do-24dec-hotspot-derwolf-stem\\zin05.wav",
      "van": 20.667,
      "woorden": [
       [
@@ -370,7 +370,7 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-10-do-24dec-hotspot-derwolf-stem\\zin06.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\10-do-24dec-hotspot-derwolf-stem\\zin06.wav",
      "van": 25.653,
      "woorden": [
       [
@@ -554,7 +554,7 @@
  ],
  "stijl": "jaren50",
  "regie": "auto",
- "vloeiend": false,
+ "vloeiend": "licht",
  "titel": {
   "duur": 1.4,
   "regels": [
@@ -572,7 +572,7 @@
  },
  "geluid": [
   {
-   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-3.mp3",
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\apres-ski-jawoi.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }

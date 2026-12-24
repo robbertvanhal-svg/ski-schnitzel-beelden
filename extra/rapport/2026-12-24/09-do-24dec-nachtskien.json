@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 38.78,
+ "duur": 38.79,
  "achtergrond": {
   "naam": "piste",
   "zoom": [
@@ -9,7 +9,7 @@
     1.0
    ],
    [
-    38.78,
+    38.79,
     1.08
    ]
   ],
@@ -35,7 +35,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin01.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin01.wav",
      "van": 1.0,
      "woorden": [
       [
@@ -78,7 +78,7 @@
      "gevoel": "groet"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin02.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin02.wav",
      "van": 5.338,
      "woorden": [
       [
@@ -97,27 +97,27 @@
        "Nachtski-Tag"
       ],
       [
-       1.5434,
+       1.5529,
        0.1599,
        "in"
       ],
       [
-       1.6184,
+       1.6278,
        0.3779,
        "Sölden"
       ],
       [
-       2.0254,
+       2.0348,
        0.1744,
        "und"
       ],
       [
-       2.2144,
+       2.2238,
        0.0872,
        "in"
       ],
       [
-       2.3888,
+       2.3982,
        0.5378,
        "Galtür"
       ]
@@ -126,8 +126,8 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin03.wav",
-     "van": 8.917,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin03.wav",
+     "van": 8.927,
      "woorden": [
       [
        0.0,
@@ -199,8 +199,8 @@
      "gevoel": "trots"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin04.wav",
-     "van": 13.65,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin04.wav",
+     "van": 13.659,
      "woorden": [
       [
        0.0,
@@ -272,8 +272,8 @@
      "gevoel": "spanning"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin05.wav",
-     "van": 21.279,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin05.wav",
+     "van": 21.288,
      "woorden": [
       [
        0.0,
@@ -345,8 +345,8 @@
      "gevoel": "blij"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin06.wav",
-     "van": 26.093,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin06.wav",
+     "van": 26.102,
      "woorden": [
       [
        0.0,
@@ -433,8 +433,8 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-09-do-24dec-nachtskien-stem\\zin07.wav",
-     "van": 31.816,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\09-do-24dec-nachtskien-stem\\zin07.wav",
+     "van": 31.825,
      "woorden": [
       [
        0.0,
@@ -507,7 +507,7 @@
    "breedte": 0.86,
    "touw": true,
    "van": 5.338,
-   "tot": 8.917
+   "tot": 8.927
   },
   {
    "soort": "bord",
@@ -517,8 +517,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 8.917,
-   "tot": 13.65
+   "van": 8.927,
+   "tot": 13.659
   },
   {
    "soort": "bord",
@@ -528,8 +528,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 13.65,
-   "tot": 21.279
+   "van": 13.659,
+   "tot": 21.288
   },
   {
    "soort": "bord",
@@ -539,8 +539,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 21.279,
-   "tot": 26.093
+   "van": 21.288,
+   "tot": 26.102
   },
   {
    "soort": "bord",
@@ -550,8 +550,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 26.093,
-   "tot": 31.816
+   "van": 26.102,
+   "tot": 31.825
   },
   {
    "soort": "bord",
@@ -561,8 +561,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 31.816,
-   "tot": 38.782
+   "van": 31.825,
+   "tot": 38.792
   },
   {
    "soort": "ondertitel",
@@ -576,47 +576,47 @@
    "tekst": "Woensdag is nachtskidag: in Sölden en in Galtür.",
    "y": 0.975,
    "van": 5.338,
-   "tot": 8.917
+   "tot": 8.927
   },
   {
    "soort": "ondertitel",
    "tekst": "In Hinterglemm brandt het licht op maandag, woensdag en vrijdag.",
    "y": 0.975,
-   "van": 8.917,
-   "tot": 13.65
+   "van": 8.927,
+   "tot": 13.659
   },
   {
    "soort": "ondertitel",
    "tekst": "En Schladming? Vanaf morgen, 25 december, ski je 's avonds op de Hochwurzen.",
    "y": 0.975,
-   "van": 13.65,
-   "tot": 21.279
+   "van": 13.659,
+   "tot": 21.288
   },
   {
    "soort": "ondertitel",
    "tekst": "Bad Kleinkirchheim start op donderdag 31 december, en het is gratis.",
    "y": 0.975,
-   "van": 21.279,
-   "tot": 26.093
+   "van": 21.288,
+   "tot": 26.102
   },
   {
    "soort": "ondertitel",
    "tekst": "In januari volgen Nassfeld op zaterdag en Zell am See op dinsdag en donderdag.",
    "y": 0.975,
-   "van": 26.093,
-   "tot": 31.816
+   "van": 26.102,
+   "tot": 31.825
   },
   {
    "soort": "ondertitel",
    "tekst": "Nachtskiën of liever après-ski? Zet het in de reacties. Tschüss!",
    "y": 0.975,
-   "van": 31.816,
-   "tot": 38.782
+   "van": 31.825,
+   "tot": 38.792
   }
  ],
  "stijl": "jaren50",
  "regie": "auto",
- "vloeiend": false,
+ "vloeiend": "licht",
  "titel": {
   "duur": 1.4,
   "regels": [
@@ -634,7 +634,7 @@
  },
  "geluid": [
   {
-   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-2.mp3",
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\almhuettn-liacht.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }

@@ -1,17 +1,15 @@
-1 {'gevoel': 'groet', 'toon': 160, 'melodie': 4.95, 'doel': 5.0, 'kracht': 7.6, 'tempo': 5.0, 'doeltempo': 5.0, 'pauzes': 1, 'langste_pauze': 0.34}
-2 {'gevoel': 'blij', 'toon': 145, 'melodie': 5.38, 'doel': 5.2, 'kracht': 6.9, 'tempo': 5.9, 'doeltempo': 5.2, 'pauzes': 0, 'langste_pauze': 0.06}
-3 {'gevoel': 'blij', 'toon': 172, 'melodie': 4.31, 'doel': 5.2, 'kracht': 6.9, 'tempo': 5.1, 'doeltempo': 5.2, 'pauzes': 2, 'langste_pauze': 0.21}
-4 {'gevoel': 'blij', 'toon': 167, 'melodie': 3.99, 'doel': 5.2, 'kracht': 7.5, 'tempo': 5.2, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.17}
-5 {'gevoel': 'blij', 'toon': 160, 'melodie': 3.96, 'doel': 5.2, 'kracht': 7.5, 'tempo': 5.3, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.19}
-6 {'gevoel': 'blij', 'toon': 162, 'melodie': 4.28, 'doel': 5.2, 'kracht': 7.5, 'tempo': 5.1, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.17}
-7 {'gevoel': 'blij', 'toon': 165, 'melodie': 4.4, 'doel': 5.2, 'kracht': 7.2, 'tempo': 5.1, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.19}
-8 {'gevoel': 'blij', 'toon': 165, 'melodie': 4.0, 'doel': 5.2, 'kracht': 7.1, 'tempo': 5.2, 'doeltempo': 5.2, 'pauzes': 2, 'langste_pauze': 0.21}
-9 {'gevoel': 'blij', 'toon': 168, 'melodie': 4.97, 'doel': 5.2, 'kracht': 7.5, 'tempo': 4.5, 'doeltempo': 5.2, 'pauzes': 2, 'langste_pauze': 0.28}
-mimiek {'houdingen': 4, 'langst_zelfde': 4.5, 'knippert': 27, 'blikken': 22, 'wenkbrauwen': 0.0, 'onveilige_armen': 0}
-- zin 3 (blij) klinkt vlak: melodie 4.31 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
-- zin 4 (blij) klinkt vlak: melodie 3.99 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
-- zin 5 (blij) klinkt vlak: melodie 3.96 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
-- zin 6 (blij) klinkt vlak: melodie 4.28 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
-- zin 8 (blij) klinkt vlak: melodie 4.0 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
-- te weinig verschil in gevoel tussen de zinnen
-- maar 4 verschillende houdingen
+1 {'gevoel': 'groet', 'toon': 162, 'melodie': 4.89, 'doel': 5.0, 'kracht': 7.7, 'tempo': 5.0, 'doeltempo': 5.0, 'pauzes': 1, 'langste_pauze': 0.33}
+2 {'gevoel': 'blij', 'toon': 145, 'melodie': 5.47, 'doel': 5.2, 'kracht': 7.1, 'tempo': 5.9, 'doeltempo': 5.2, 'pauzes': 0, 'langste_pauze': 0.06}
+3 {'gevoel': 'blij', 'toon': 167, 'melodie': 3.99, 'doel': 5.2, 'kracht': 7.1, 'tempo': 5.1, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.52}
+4 {'gevoel': 'blij', 'toon': 184, 'melodie': 4.0, 'doel': 5.2, 'kracht': 7.8, 'tempo': 5.1, 'doeltempo': 5.2, 'pauzes': 3, 'langste_pauze': 0.37}
+5 {'gevoel': 'blij', 'toon': 170, 'melodie': 3.93, 'doel': 5.2, 'kracht': 8.4, 'tempo': 5.3, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.47}
+6 {'gevoel': 'blij', 'toon': 170, 'melodie': 3.88, 'doel': 5.2, 'kracht': 7.4, 'tempo': 5.4, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.46}
+7 {'gevoel': 'trots', 'toon': 151, 'melodie': 4.13, 'doel': 4.6, 'kracht': 7.3, 'tempo': 4.8, 'doeltempo': 4.6, 'pauzes': 0, 'langste_pauze': 0.09}
+8 {'gevoel': 'blij', 'toon': 167, 'melodie': 3.78, 'doel': 5.2, 'kracht': 7.4, 'tempo': 4.9, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.48}
+9 {'gevoel': 'blij', 'toon': 167, 'melodie': 5.05, 'doel': 5.2, 'kracht': 7.4, 'tempo': 4.5, 'doeltempo': 5.2, 'pauzes': 2, 'langste_pauze': 0.28}
+mimiek {'houdingen': 7, 'langst_zelfde': 3.5, 'knippert': 30, 'blikken': 28, 'wenkbrauwen': 0.35, 'onveilige_armen': 0}
+- zin 3 (blij) klinkt vlak: melodie 3.99 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 4 (blij) klinkt vlak: melodie 4.0 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 5 (blij) klinkt vlak: melodie 3.93 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 6 (blij) klinkt vlak: melodie 3.88 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 8 (blij) klinkt vlak: melodie 3.78 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel

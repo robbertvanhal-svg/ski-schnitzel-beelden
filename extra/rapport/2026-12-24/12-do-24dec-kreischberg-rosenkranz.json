@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 34.9,
+ "duur": 34.91,
  "achtergrond": {
   "naam": "loipe",
   "zoom": [
@@ -9,7 +9,7 @@
     1.0
    ],
    [
-    34.9,
+    34.91,
     1.08
    ]
   ],
@@ -35,7 +35,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin01.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\12-do-24dec-kreischberg-rosenkranz-stem\\zin01.wav",
      "van": 1.0,
      "woorden": [
       [
@@ -93,7 +93,7 @@
      "gevoel": "groet"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin02.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\12-do-24dec-kreischberg-rosenkranz-stem\\zin02.wav",
      "van": 5.246,
      "woorden": [
       [
@@ -156,7 +156,7 @@
      "gevoel": "blij"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin03.wav",
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\12-do-24dec-kreischberg-rosenkranz-stem\\zin03.wav",
      "van": 10.667,
      "woorden": [
       [
@@ -225,17 +225,17 @@
        "Meter"
       ],
       [
-       5.8933,
+       5.8984,
        0.1515,
        "Des"
       ],
       [
-       5.9751,
+       5.9801,
        0.1136,
        "is"
       ],
       [
-       6.1139,
+       6.119,
        0.303,
        "wos"
       ]
@@ -244,8 +244,8 @@
      "gevoel": "trots"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin04.wav",
-     "van": 17.713,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\12-do-24dec-kreischberg-rosenkranz-stem\\zin04.wav",
+     "van": 17.718,
      "woorden": [
       [
        0.0,
@@ -297,8 +297,8 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin05.wav",
-     "van": 22.157,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\12-do-24dec-kreischberg-rosenkranz-stem\\zin05.wav",
+     "van": 22.162,
      "woorden": [
       [
        0.0,
@@ -321,52 +321,52 @@
        "los"
       ],
       [
-       1.6344,
+       1.6337,
        0.133,
        "Die"
       ],
       [
-       1.7359,
+       1.7351,
        0.4787,
        "Bergbahn"
       ],
       [
-       2.2279,
+       2.2272,
        0.3989,
        "sagt"
       ],
       [
-       2.8263,
+       2.8256,
        0.1064,
        "im"
       ],
       [
-       2.9726,
+       2.9718,
        0.5452,
        "Dezember"
       ],
       [
-       3.9575,
+       3.9567,
        0.2792,
        "Schau"
       ],
       [
-       4.1664,
+       4.1656,
        0.492,
        "vorher"
       ],
       [
-       4.7249,
+       4.7241,
        0.133,
        "auf"
       ],
       [
-       4.8977,
+       4.897,
        0.1197,
        "den"
       ],
       [
-       5.0573,
+       5.0566,
        0.7713,
        "Liftstatus"
       ]
@@ -375,8 +375,8 @@
      "gevoel": "pasop"
     },
     {
-     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-do-24dec-kreischberg-rosenkranz-stem\\zin06.wav",
-     "van": 28.608,
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\12-do-24dec-kreischberg-rosenkranz-stem\\zin06.wav",
+     "van": 28.613,
      "woorden": [
       [
        0.0,
@@ -465,7 +465,7 @@
    "breedte": 0.86,
    "touw": true,
    "van": 10.667,
-   "tot": 17.713
+   "tot": 17.718
   },
   {
    "soort": "bord",
@@ -475,8 +475,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 17.713,
-   "tot": 22.157
+   "van": 17.718,
+   "tot": 22.162
   },
   {
    "soort": "bord",
@@ -486,8 +486,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 22.157,
-   "tot": 28.608
+   "van": 22.162,
+   "tot": 28.613
   },
   {
    "soort": "bord",
@@ -497,8 +497,8 @@
    "y": 0.19,
    "breedte": 0.86,
    "touw": true,
-   "van": 28.608,
-   "tot": 34.903
+   "van": 28.613,
+   "tot": 34.908
   },
   {
    "soort": "tekst",
@@ -528,33 +528,33 @@
    "tekst": "Hij is 1,4 kilometer lang en gaat tot 2.120 meter.",
    "y": 0.975,
    "van": 10.667,
-   "tot": 17.713
+   "tot": 17.718
   },
   {
    "soort": "ondertitel",
    "tekst": "77 stoelen met kap, goed voor 4.000 personen per uur.",
    "y": 0.975,
-   "van": 17.713,
-   "tot": 22.157
+   "van": 17.718,
+   "tot": 22.162
   },
   {
    "soort": "ondertitel",
    "tekst": "Wanneer precies? De bergbaan zegt: in december. Check eerst de liftstatus.",
    "y": 0.975,
-   "van": 22.157,
-   "tot": 28.608
+   "van": 22.162,
+   "tot": 28.613
   },
   {
    "soort": "ondertitel",
    "tekst": "Kap dicht of kap open? Zet het in de reacties. Tschüss!",
    "y": 0.975,
-   "van": 28.608,
-   "tot": 34.903
+   "van": 28.613,
+   "tot": 34.908
   }
  ],
  "stijl": "jaren50",
  "regie": "auto",
- "vloeiend": false,
+ "vloeiend": "licht",
  "titel": {
   "duur": 1.4,
   "regels": [
@@ -572,7 +572,7 @@
  },
  "geluid": [
   {
-   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-2.mp3",
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\oesterreich-ausm-bilderbuch.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }

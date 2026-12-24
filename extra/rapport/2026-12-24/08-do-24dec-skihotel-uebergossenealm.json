@@ -1,0 +1,494 @@
+{
+ "formaat": "reel",
+ "duur": 29.4,
+ "achtergrond": {
+  "naam": "slaapkamer",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    29.4,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\08-do-24dec-skihotel-uebergossenealm-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.5189,
+       "Servus"
+      ],
+      [
+       0.7384,
+       0.1111,
+       "Des"
+      ],
+      [
+       0.7766,
+       0.5833,
+       "Skihotel"
+      ],
+      [
+       1.3738,
+       0.1667,
+       "des"
+      ],
+      [
+       1.5682,
+       0.5278,
+       "Tages"
+      ],
+      [
+       2.3877,
+       0.1805,
+       "des"
+      ],
+      [
+       2.6099,
+       0.6528,
+       "Übergossene"
+      ],
+      [
+       3.346,
+       0.1667,
+       "Alm"
+      ],
+      [
+       3.5544,
+       0.4167,
+       "Resort"
+      ],
+      [
+       3.9988,
+       0.1111,
+       "in"
+      ],
+      [
+       4.1932,
+       0.3472,
+       "Dienten"
+      ],
+      [
+       4.5544,
+       0.1111,
+       "am"
+      ],
+      [
+       4.6932,
+       0.7361,
+       "Hochkönig"
+      ]
+     ],
+     "tekst": "Servus! Das Skihotel des Tages: das Übergossene Alm Resort in Dienten am Hochkönig!"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\08-do-24dec-skihotel-uebergossenealm-stem\\zin02.wav",
+     "van": 7.021,
+     "woorden": [
+      [
+       0.0,
+       0.103,
+       "Der"
+      ],
+      [
+       0.0497,
+       0.4706,
+       "Skilift"
+      ],
+      [
+       0.5203,
+       0.1323,
+       "is"
+      ],
+      [
+       0.6674,
+       0.4265,
+       "direkt"
+      ],
+      [
+       1.1085,
+       0.147,
+       "vor"
+      ],
+      [
+       1.2703,
+       0.0882,
+       "der"
+      ],
+      [
+       1.4321,
+       0.353,
+       "Tür"
+      ],
+      [
+       2.1283,
+       0.4745,
+       "Ski-in"
+      ],
+      [
+       2.6485,
+       0.4398,
+       "Ski-out"
+      ],
+      [
+       3.0999,
+       0.1273,
+       "im"
+      ],
+      [
+       3.2504,
+       0.5324,
+       "Salzburger"
+      ],
+      [
+       3.8291,
+       0.2315,
+       "Land"
+      ]
+     ],
+     "tekst": "Der Skilift ist direkt vor der Tür. Ski-in, Ski-out im Salzburger Land!"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\08-do-24dec-skihotel-uebergossenealm-stem\\zin03.wav",
+     "van": 11.708,
+     "woorden": [
+      [
+       0.0,
+       0.0971,
+       "Die"
+      ],
+      [
+       0.052,
+       0.6189,
+       "Skiregion"
+      ],
+      [
+       0.6709,
+       0.5947,
+       "Hochkönig"
+      ],
+      [
+       1.2656,
+       0.1578,
+       "hat"
+      ],
+      [
+       1.4597,
+       0.6917,
+       "hundertzwanzig"
+      ],
+      [
+       2.1758,
+       0.534,
+       "Kilometer"
+      ],
+      [
+       2.7462,
+       0.3398,
+       "Piste"
+      ],
+      [
+       3.1345,
+       0.182,
+       "und"
+      ],
+      [
+       3.3165,
+       0.7646,
+       "zweiunddreißig"
+      ],
+      [
+       4.1054,
+       0.3641,
+       "Lifte"
+      ]
+     ],
+     "tekst": "Die Skiregion Hochkönig hat hundertzwanzig Kilometer Piste und zweiunddreißig Lifte."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\08-do-24dec-skihotel-uebergossenealm-stem\\zin04.wav",
+     "van": 16.792,
+     "woorden": [
+      [
+       0.0,
+       0.2198,
+       "Nach"
+      ],
+      [
+       0.1569,
+       0.1648,
+       "dem"
+      ],
+      [
+       0.3492,
+       0.6044,
+       "Skifahren"
+      ],
+      [
+       1.1871,
+       0.1374,
+       "a"
+      ],
+      [
+       1.3382,
+       0.6181,
+       "Saunadorf"
+      ],
+      [
+       1.9838,
+       0.1374,
+       "mit"
+      ],
+      [
+       2.1212,
+       0.3022,
+       "sieben"
+      ],
+      [
+       2.4509,
+       0.4121,
+       "Saunen"
+      ],
+      [
+       2.8767,
+       0.1786,
+       "und"
+      ],
+      [
+       3.069,
+       0.0824,
+       "a"
+      ],
+      [
+       3.1652,
+       0.5495,
+       "Hallenbad"
+      ],
+      [
+       3.7283,
+       0.1648,
+       "mit"
+      ],
+      [
+       3.9618,
+       0.7143,
+       "Außenbecken"
+      ]
+     ],
+     "tekst": "Nach dem Skifahren: ein Saunadorf mit sieben Saunen und ein Hallenbad mit Außenbecken!"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\test-render\\d\\08-do-24dec-skihotel-uebergossenealm-stem\\zin05.wav",
+     "van": 22.111,
+     "woorden": [
+      [
+       0.0,
+       0.6169,
+       "Zuerst"
+      ],
+      [
+       0.5085,
+       0.1136,
+       "in"
+      ],
+      [
+       0.6546,
+       0.0812,
+       "die"
+      ],
+      [
+       0.8007,
+       0.4708,
+       "Sauna"
+      ],
+      [
+       1.3527,
+       0.2435,
+       "oder"
+      ],
+      [
+       1.6611,
+       0.211,
+       "no"
+      ],
+      [
+       1.9533,
+       0.1299,
+       "a"
+      ],
+      [
+       2.2455,
+       0.5357,
+       "Abfahrt"
+      ],
+      [
+       3.1998,
+       0.4704,
+       "Schreibt's"
+      ],
+      [
+       3.565,
+       0.0941,
+       "in"
+      ],
+      [
+       3.6859,
+       0.0672,
+       "die"
+      ],
+      [
+       3.8203,
+       0.6317,
+       "Kommentare"
+      ],
+      [
+       4.7966,
+       0.3444,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Zuerst in die Sauna oder noch eine Abfahrt? Schreibt's in die Kommentare! Tschüss!"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Übergossene Alm Resort · Dienten am Hochkönig",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 7.021
+  },
+  {
+   "soort": "bord",
+   "kop": "Aan de piste",
+   "tekst": "Gabühellift voor de deur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.021,
+   "tot": 11.708
+  },
+  {
+   "soort": "bord",
+   "kop": "Skigebied",
+   "tekst": "120 km piste · 32 liften",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 11.708,
+   "tot": 16.792
+  },
+  {
+   "soort": "bord",
+   "kop": "Na het skiën",
+   "tekst": "7 sauna's · binnen- en buitenbad",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 16.792,
+   "tot": 22.111
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "uebergossenealm.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 22.111,
+   "tot": 29.395
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@uebergossenealmresort",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Skihotel van de dag: Übergossene Alm Resort in Dienten am Hochkönig!",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 7.021
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De skilift ligt voor de deur. Ski-in, ski-out in Salzburgerland!",
+   "y": 0.975,
+   "van": 7.021,
+   "tot": 11.708
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De skiregio Hochkönig heeft 120 kilometer piste en 32 liften.",
+   "y": 0.975,
+   "van": 11.708,
+   "tot": 16.792
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Na het skiën: een saunadorp met 7 sauna's en een binnen- en buitenbad!",
+   "y": 0.975,
+   "van": 16.792,
+   "tot": 22.111
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eerst de sauna of nog één afdaling? Zet het in de reacties! Tschüss!",
+   "y": 0.975,
+   "van": 22.111,
+   "tot": 29.395
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-2.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
