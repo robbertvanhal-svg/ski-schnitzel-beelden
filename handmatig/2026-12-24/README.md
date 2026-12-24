@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (24 dec 2026).
 
 ---
 
-## 2. 09:15 · story (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/0831-story-weerbericht-2026-12-24/01-weerbericht-2026-12-24.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 09:15 · story (muziek zit al in het filmpje)
 
 - Filmpje: [pisteregel-2026-12-24-29.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/0915-story-pisteregel-2026-12-24-29/01-pisteregel-2026-12-24-29.mp4)
 - Tags: geen
@@ -43,7 +54,7 @@ Geen caption (story).
 
 ---
 
-## 3. 10:00 · reel (muziek zit al in het filmpje)
+## 4. 10:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-24-nog-1-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1000-reel-kerst-2026-12-24-nog-1-schladming/01-kerst-2026-12-24-nog-1-schladming.mp4)
 - Tags: @schladmingdachstein
@@ -60,7 +71,7 @@ Bron: planai.at (4-Berge-Skischaukel, Nightrace), schladming-dachstein.at (Weihn
 
 ---
 
-## 4. 10:05 · story (muziek zit al in het filmpje)
+## 5. 10:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [kerst-2026-12-24-nog-1-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1005-story-kerst-2026-12-24-nog-1-schladming/01-kerst-2026-12-24-nog-1-schladming.mp4)
 - Tags: @schladmingdachstein
@@ -70,7 +81,7 @@ Geen caption (story).
 
 ---
 
-## 5. 12:00 · reel (muziek zit al in het filmpje)
+## 6. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [brandalm-onkel-wiener-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1200-reel-brandalm-2026-12-24/01-brandalm-onkel-wiener-2026-12-24.mp4)
 - Tags: @brandalm_am_dachstein @schladmingdachstein
@@ -99,7 +110,7 @@ Bron: brandhof.com/brandalm (officiële site), gelezen op 23 dec 2026.
 
 ---
 
-## 6. 12:05 · story (muziek zit al in het filmpje)
+## 7. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [brandalm-onkel-wiener-2026-12-24.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1205-story-brandalm-2026-12-24/01-brandalm-onkel-wiener-2026-12-24.mp4)
 - Tags: @brandalm_am_dachstein @schladmingdachstein
@@ -110,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 7. 14:00 · reel (muziek zit al in het filmpje)
+## 8. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1400-reel-reel-08-do-24dec-skihotel-uebergossenealm/01-reel-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
@@ -132,7 +143,7 @@ Bron: uebergossenealm.at, gelezen op 23 dec 2026.
 
 ---
 
-## 8. 14:05 · story (muziek zit al in het filmpje)
+## 9. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-do-24dec-skihotel-uebergossenealm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1405-story-story-08-do-24dec-skihotel-uebergossenealm/01-story-08-do-24dec-skihotel-uebergossenealm.mp4)
 - Tags: @uebergossenealmresort @hochkoenig
