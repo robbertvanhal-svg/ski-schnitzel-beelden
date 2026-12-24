@@ -1,0 +1,5 @@
+Soort: reel
+Plaatsen: Fri 25 Dec 2026 19:30 (Brussel)
+Bron: branch familie-wiener, commit 5761f70 (extra/familie-wiener-2026/familie-wiener.mp4 + bijschrift.txt)
+Tags: geen
+Notitie: introductie familie Wiener (goedgekeurd door Robbert 24 dec)

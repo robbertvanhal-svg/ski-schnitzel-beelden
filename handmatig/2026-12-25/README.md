@@ -36,3 +36,23 @@ Bron: katschberg-lodge.at, gelezen op 24 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 19:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
+- Tags: geen
+- Let op: introductie familie Wiener
+
+Caption:
+
+```text
+Maak kennis met de familie Wiener! 🎿🥨
+
+Onkel Wiener kennen jullie al. Maar vandaag stelt hij zijn gezin voor: Tante Resi, die op de piste altijd als eerste beneden is, Poldi met krullen die sterker zijn dan elke hoed, en Wastl, die altijd een Breze bij zich heeft. Voor noodgevallen.
+
+Wie is jouw favoriet: Onkel, Resi, Poldi of Wastl? Zet het in de reacties en stuur dit naar je skimaatje!
+
+#onkelwiener #deskischnitzel #oostenrijk #wintersport #skihumor
+```
+
