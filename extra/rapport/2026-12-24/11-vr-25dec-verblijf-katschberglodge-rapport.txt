@@ -1,0 +1,8 @@
+1 {'gevoel': 'groet', 'toon': 165, 'melodie': 4.83, 'doel': 5.0, 'kracht': 7.4, 'tempo': 5.3, 'doeltempo': 5.0, 'pauzes': 2, 'langste_pauze': 0.32}
+2 {'gevoel': 'trots', 'toon': 160, 'melodie': 4.89, 'doel': 4.6, 'kracht': 7.4, 'tempo': 4.5, 'doeltempo': 4.6, 'pauzes': 3, 'langste_pauze': 0.37}
+3 {'gevoel': 'feit', 'toon': 145, 'melodie': 3.75, 'doel': 4.0, 'kracht': 7.4, 'tempo': 5.2, 'doeltempo': 4.9, 'pauzes': 0, 'langste_pauze': 0.07}
+4 {'gevoel': 'gezellig', 'toon': 153, 'melodie': 3.91, 'doel': 3.4, 'kracht': 7.0, 'tempo': 4.9, 'doeltempo': 4.2, 'pauzes': 3, 'langste_pauze': 0.37}
+5 {'gevoel': 'feit', 'toon': 144, 'melodie': 4.37, 'doel': 4.0, 'kracht': 8.0, 'tempo': 5.2, 'doeltempo': 4.9, 'pauzes': 0, 'langste_pauze': 0.07}
+6 {'gevoel': 'afscheid', 'toon': 170, 'melodie': 4.23, 'doel': 5.0, 'kracht': 7.0, 'tempo': 4.6, 'doeltempo': 4.4, 'pauzes': 2, 'langste_pauze': 0.37}
+mimiek {'houdingen': 7, 'langst_zelfde': 6.6, 'knippert': 21, 'blikken': 21, 'wenkbrauwen': 0.0, 'onveilige_armen': 0}
+- een houding blijft 6.6 s staan; zet "houding": "auto" of voeg er een toe

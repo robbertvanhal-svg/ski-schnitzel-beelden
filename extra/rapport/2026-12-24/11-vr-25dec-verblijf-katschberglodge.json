@@ -1,0 +1,535 @@
+{
+ "formaat": "reel",
+ "duur": 33.05,
+ "achtergrond": {
+  "naam": "bergdorp",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    33.05,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-11-vr-25dec-verblijf-katschberglodge-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.4599,
+       "Servus"
+      ],
+      [
+       0.3984,
+       0.1533,
+       "und"
+      ],
+      [
+       0.5635,
+       0.3184,
+       "frohe"
+      ],
+      [
+       0.8937,
+       0.566,
+       "Weihnachten"
+      ],
+      [
+       1.7761,
+       0.1197,
+       "Die"
+      ],
+      [
+       1.9085,
+       0.6383,
+       "Unterkunft"
+      ],
+      [
+       2.5601,
+       0.133,
+       "des"
+      ],
+      [
+       2.733,
+       0.5053,
+       "Tages"
+      ],
+      [
+       3.4777,
+       0.0931,
+       "die"
+      ],
+      [
+       3.6372,
+       0.5053,
+       "Katschberg"
+      ],
+      [
+       4.1825,
+       0.2261,
+       "Lodge"
+      ],
+      [
+       4.4085,
+       0.1064,
+       "in"
+      ],
+      [
+       4.608,
+       0.492,
+       "Kärnten"
+      ]
+     ],
+     "tekst": "Servus und frohe Weihnachten! Die Unterkunft des Tages: die Katschberg Lodge in Kärnten.",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-11-vr-25dec-verblijf-katschberglodge-stem\\zin02.wav",
+     "van": 6.707,
+     "woorden": [
+      [
+       0.0,
+       0.2652,
+       "Kein"
+      ],
+      [
+       0.1968,
+       0.505,
+       "Hotel"
+      ],
+      [
+       1.0629,
+       0.4938,
+       "sondern"
+      ],
+      [
+       1.4706,
+       0.355,
+       "sieben"
+      ],
+      [
+       1.9027,
+       0.3858,
+       "eigene"
+      ],
+      [
+       2.3502,
+       0.5864,
+       "Lodges"
+      ],
+      [
+       3.1682,
+       0.4784,
+       "direkt"
+      ],
+      [
+       3.662,
+       0.1235,
+       "an"
+      ],
+      [
+       3.8317,
+       0.0772,
+       "der"
+      ],
+      [
+       3.986,
+       0.5092,
+       "Piste"
+      ],
+      [
+       4.8678,
+       0.505,
+       "Ski-in"
+      ],
+      [
+       5.4307,
+       0.5555,
+       "Ski-out"
+      ]
+     ],
+     "tekst": "Kein Hotel... sondern sieben eigene Lodges, direkt an der Piste. Ski-in, Ski-out!",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-11-vr-25dec-verblijf-katschberglodge-stem\\zin03.wav",
+     "van": 13.332,
+     "woorden": [
+      [
+       0.0,
+       0.1478,
+       "Die"
+      ],
+      [
+       0.1238,
+       0.3495,
+       "Aineck"
+      ],
+      [
+       0.5404,
+       0.4704,
+       "Almbahn"
+      ],
+      [
+       1.0647,
+       0.2419,
+       "liegt"
+      ],
+      [
+       1.32,
+       0.3898,
+       "direkt"
+      ],
+      [
+       1.7232,
+       0.1344,
+       "vor"
+      ],
+      [
+       1.8577,
+       0.0537,
+       "der"
+      ],
+      [
+       1.9786,
+       0.5242,
+       "Haustür"
+      ]
+     ],
+     "tekst": "Die Aineck Almbahn liegt direkt vor der Haustür.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-11-vr-25dec-verblijf-katschberglodge-stem\\zin04.wav",
+     "van": 16.491,
+     "woorden": [
+      [
+       0.0,
+       0.1974,
+       "Und"
+      ],
+      [
+       0.0968,
+       0.4342,
+       "drinnen"
+      ],
+      [
+       0.8844,
+       0.211,
+       "A"
+      ],
+      [
+       1.0747,
+       0.4383,
+       "eigene"
+      ],
+      [
+       1.578,
+       0.487,
+       "Sauna"
+      ],
+      [
+       2.1137,
+       0.211,
+       "und"
+      ],
+      [
+       2.3572,
+       0.1136,
+       "a"
+      ],
+      [
+       2.6007,
+       0.4221,
+       "offener"
+      ],
+      [
+       3.0877,
+       0.5682,
+       "Kamin"
+      ],
+      [
+       4.029,
+       0.1923,
+       "Na"
+      ],
+      [
+       4.1119,
+       0.5769,
+       "servas"
+      ],
+      [
+       4.8972,
+       0.1282,
+       "is"
+      ],
+      [
+       5.0414,
+       0.2083,
+       "des"
+      ],
+      [
+       5.3139,
+       0.6891,
+       "gemütlich"
+      ]
+     ],
+     "tekst": "Und drinnen? Eine eigene Sauna und ein offener Kamin. Na servas, is des gemütlich!",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-11-vr-25dec-verblijf-katschberglodge-stem\\zin05.wav",
+     "van": 23.107,
+     "woorden": [
+      [
+       0.0,
+       0.1136,
+       "Des"
+      ],
+      [
+       0.067,
+       0.625,
+       "Skigebiet"
+      ],
+      [
+       0.7346,
+       0.8239,
+       "Katschberg-Aineck"
+      ],
+      [
+       1.5726,
+       0.1989,
+       "hat"
+      ],
+      [
+       1.8425,
+       0.4972,
+       "achtzig"
+      ],
+      [
+       2.3681,
+       1.0085,
+       "Pistenkilometer"
+      ]
+     ],
+     "tekst": "Das Skigebiet Katschberg-Aineck hat achtzig Pistenkilometer.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-11-vr-25dec-verblijf-katschberglodge-stem\\zin06.wav",
+     "van": 27.143,
+     "woorden": [
+      [
+       0.0,
+       0.4688,
+       "Sauna"
+      ],
+      [
+       0.4347,
+       0.2344,
+       "oder"
+      ],
+      [
+       0.7472,
+       0.5156,
+       "Kamin"
+      ],
+      [
+       1.5801,
+       0.5312,
+       "Schreibt's"
+      ],
+      [
+       2.0061,
+       0.1094,
+       "in"
+      ],
+      [
+       2.1467,
+       0.0781,
+       "die"
+      ],
+      [
+       2.303,
+       0.75,
+       "Kommentare"
+      ],
+      [
+       3.4237,
+       0.3444,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Sauna oder Kamin? Schreibt's in die Kommentare. Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Verblijf van de dag",
+   "tekst": "Katschberg Lodge · Katschberghöhe · Karinthië",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.707
+  },
+  {
+   "soort": "bord",
+   "kop": "Aan de piste",
+   "tekst": "7 lodges · ski-in/ski-out",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.707,
+   "tot": 13.332
+  },
+  {
+   "soort": "bord",
+   "kop": "Lift",
+   "tekst": "Aineck Almbahn voor de deur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.332,
+   "tot": 16.491
+  },
+  {
+   "soort": "bord",
+   "kop": "Privéwellness",
+   "tekst": "sauna · stoomdouche · open haard",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 16.491,
+   "tot": 23.107
+  },
+  {
+   "soort": "bord",
+   "kop": "Skigebied",
+   "tekst": "Katschberg/Aineck · 80 km piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 23.107,
+   "tot": 27.143
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "katschberg-lodge.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 27.143,
+   "tot": 33.055
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@katschberglodge",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo en vrolijk kerstfeest! Verblijf van de dag: de Katschberg Lodge in Karinthië.",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.707
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Geen hotel, maar zeven eigen lodges, direct aan de piste. Ski-in, ski-out!",
+   "y": 0.975,
+   "van": 6.707,
+   "tot": 13.332
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De Aineck Almbahn ligt direct voor de deur.",
+   "y": 0.975,
+   "van": 13.332,
+   "tot": 16.491
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En binnen? Een eigen sauna en een open haard. Wat gezellig!",
+   "y": 0.975,
+   "van": 16.491,
+   "tot": 23.107
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het skigebied Katschberg/Aineck heeft 80 kilometer piste.",
+   "y": 0.975,
+   "van": 23.107,
+   "tot": 27.143
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Sauna of open haard? Zet het in de reacties. Tschüss!",
+   "y": 0.975,
+   "van": 27.143,
+   "tot": 33.055
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": false,
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\die-berge-leuchten.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

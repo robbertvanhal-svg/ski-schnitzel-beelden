@@ -228,3 +228,25 @@ Bron: derwolf.ski (officiële site van de hut), gelezen op 24 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 14. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-12-do-24dec-kreischberg-rosenkranz.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-24/1900-reel-reel-12-do-24dec-kreischberg-rosenkranz/01-reel-12-do-24dec-kreischberg-rosenkranz.mp4)
+- Tags: @kreischberg
+- Let op: Onkel Wiener-film, extra donderdagreel (geen story). Tag in beeld: @kreischberg.
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Kreischberg bij Murau in Stiermarken (@kreischberg) krijgt een nieuwe 8-persoonsstoeltjeslift 🚡 Volgens de bergbaan gaat de 8er-Sesselbahn Rosenkranz in december 2026 in bedrijf. Hij vervangt de 2-persoonsstoeltjeslift uit 1994. De cijfers van kreischberg.at: 1,4 kilometer lang, van 1.722 naar 2.120 meter (398 hoogtemeters), 77 stoelen voor acht personen met kap en een capaciteit van 4.000 personen per uur. Het skigebied telt 42 kilometer piste en 13 kabelbanen en liften. Een openingsbericht met een exacte datum vonden we niet op de site: check dus de liftstatus op kreischberg.at voor je gaat. Vandaag, op kerstavond, draaien de liften er van 8.30 tot 14 uur.
+
+Jij in de stoeltjeslift: kap dicht 🅰 of kap open 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Kreischberg · nieuwe stoeltjeslift · Murau · skiën in Stiermarken · skivakantie Oostenrijk
+
+Bron: kreischberg.at (officiële site van de bergbaan), gelezen op 24 dec 2026.
+
+#wintersport #skilift #oostenrijk #skivakantie #kreischberg
+```
+
