@@ -1,0 +1,8 @@
+1 {'gevoel': 'groet', 'toon': 141, 'melodie': 4.53, 'doel': 5.0, 'kracht': 7.1, 'tempo': 5.1, 'doeltempo': 5.0, 'pauzes': 2, 'langste_pauze': 0.23}
+2 {'gevoel': 'feit', 'toon': 167, 'melodie': 4.66, 'doel': 4.0, 'kracht': 8.1, 'tempo': 4.0, 'doeltempo': 4.9, 'pauzes': 2, 'langste_pauze': 0.28}
+3 {'gevoel': 'pasop', 'toon': 151, 'melodie': 4.34, 'doel': 4.4, 'kracht': 7.1, 'tempo': 4.6, 'doeltempo': 4.2, 'pauzes': 3, 'langste_pauze': 0.44}
+4 {'gevoel': 'trots', 'toon': 162, 'melodie': 4.25, 'doel': 4.6, 'kracht': 7.4, 'tempo': 4.9, 'doeltempo': 4.6, 'pauzes': 2, 'langste_pauze': 0.38}
+5 {'gevoel': 'afscheid', 'toon': 175, 'melodie': 4.14, 'doel': 5.0, 'kracht': 7.7, 'tempo': 4.5, 'doeltempo': 4.4, 'pauzes': 1, 'langste_pauze': 0.31}
+mimiek {'houdingen': 4, 'langst_zelfde': 5.7, 'knippert': 21, 'blikken': 14, 'wenkbrauwen': 0.12, 'onveilige_armen': 0}
+- zin 5 (afscheid) klinkt vlak: melodie 4.14 waar 5.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- een houding blijft 5.7 s staan; zet "houding": "auto" of voeg er een toe

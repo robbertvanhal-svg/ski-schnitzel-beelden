@@ -1,0 +1,455 @@
+{
+ "formaat": "reel",
+ "duur": 26.36,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    26.36,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-24-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.5189,
+       "Servus"
+      ],
+      [
+       0.7384,
+       0.1289,
+       "Die"
+      ],
+      [
+       0.8425,
+       0.6185,
+       "Pistenregel"
+      ],
+      [
+       1.4868,
+       0.1675,
+       "des"
+      ],
+      [
+       1.6801,
+       0.4897,
+       "Tages"
+      ],
+      [
+       2.4017,
+       0.1933,
+       "Mach"
+      ],
+      [
+       2.6079,
+       0.6315,
+       "rechtzeitig"
+      ],
+      [
+       3.2909,
+       0.3995,
+       "Pause"
+      ]
+     ],
+     "tekst": "Servus! Die Pistenregel des Tages: Mach rechtzeitig Pause.",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-24-stem\\zin02.wav",
+     "van": 5.314,
+     "woorden": [
+      [
+       0.0,
+       0.2185,
+       "Drei"
+      ],
+      [
+       0.2402,
+       0.2306,
+       "Tipps"
+      ],
+      [
+       0.5072,
+       0.1335,
+       "vom"
+      ],
+      [
+       0.6893,
+       0.4612,
+       "ÖKAS"
+      ],
+      [
+       1.4324,
+       0.4976,
+       "Erstens"
+      ],
+      [
+       2.0992,
+       0.267,
+       "Wärm"
+      ],
+      [
+       2.4026,
+       0.3155,
+       "di"
+      ],
+      [
+       2.7909,
+       0.2913,
+       "guat"
+      ],
+      [
+       3.1429,
+       0.3277,
+       "auf"
+      ]
+     ],
+     "tekst": "Drei Tipps vom ÖKAS. Erstens: Wärm dich gut auf.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-24-stem\\zin03.wav",
+     "van": 9.351,
+     "woorden": [
+      [
+       0.0,
+       0.625,
+       "Zweitens"
+      ],
+      [
+       0.7887,
+       0.1729,
+       "Was"
+      ],
+      [
+       0.9616,
+       0.3191,
+       "sagt"
+      ],
+      [
+       1.2807,
+       0.1463,
+       "dein"
+      ],
+      [
+       1.5201,
+       0.3856,
+       "Körper"
+      ],
+      [
+       2.3317,
+       0.2632,
+       "Hör"
+      ],
+      [
+       2.5512,
+       0.1809,
+       "auf"
+      ],
+      [
+       2.7486,
+       0.2632,
+       "seine"
+      ],
+      [
+       3.0611,
+       0.6743,
+       "Signale"
+      ],
+      [
+       4.1802,
+       0.2287,
+       "und"
+      ],
+      [
+       4.3239,
+       0.2287,
+       "mach"
+      ],
+      [
+       4.5982,
+       0.1525,
+       "zum"
+      ],
+      [
+       4.8117,
+       0.5488,
+       "Beispiel"
+      ],
+      [
+       5.3757,
+       0.122,
+       "a"
+      ],
+      [
+       5.5739,
+       0.5183,
+       "Pause"
+      ]
+     ],
+     "tekst": "Zweitens: Was sagt dein Körper? Hör auf seine Signale... und mach zum Beispiel eine Pause.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-24-stem\\zin04.wav",
+     "van": 16.079,
+     "woorden": [
+      [
+       0.0,
+       0.5056,
+       "Drittens"
+      ],
+      [
+       0.6455,
+       0.2387,
+       "Fahr"
+      ],
+      [
+       0.8983,
+       0.2528,
+       "so"
+      ],
+      [
+       1.3618,
+       0.1826,
+       "wie"
+      ],
+      [
+       1.5584,
+       0.1545,
+       "es"
+      ],
+      [
+       1.7129,
+       0.1966,
+       "zu"
+      ],
+      [
+       1.9376,
+       0.2809,
+       "deinem"
+      ],
+      [
+       2.2888,
+       0.2387,
+       "Können"
+      ],
+      [
+       2.5837,
+       0.4073,
+       "passt"
+      ],
+      [
+       3.3711,
+       0.1846,
+       "Des"
+      ],
+      [
+       3.4643,
+       0.1278,
+       "is"
+      ],
+      [
+       3.6632,
+       0.2983,
+       "g'scheit"
+      ]
+     ],
+     "tekst": "Drittens: Fahr so, wie es zu deinem Können passt. Des is g'scheit!",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-24-stem\\zin05.wav",
+     "van": 20.719,
+     "woorden": [
+      [
+       0.0,
+       0.3827,
+       "Also"
+      ],
+      [
+       0.5001,
+       0.6378,
+       "rechtzeitig"
+      ],
+      [
+       1.1762,
+       0.3444,
+       "Pause"
+      ],
+      [
+       1.5333,
+       0.3954,
+       "machen"
+      ],
+      [
+       2.2383,
+       0.3827,
+       "Pfiat"
+      ],
+      [
+       2.5883,
+       0.2296,
+       "enk"
+      ],
+      [
+       2.8306,
+       0.1786,
+       "und"
+      ],
+      [
+       3.0347,
+       0.3571,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also: rechtzeitig Pause machen. Pfiat enk und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Neem op tijd pauze",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 5.314
+  },
+  {
+   "soort": "bord",
+   "kop": "Tip 1",
+   "tekst": "Warm je op",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.314,
+   "tot": 9.351
+  },
+  {
+   "soort": "bord",
+   "kop": "Tip 2",
+   "tekst": "Luister naar je lichaam",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 9.351,
+   "tot": 16.079
+  },
+  {
+   "soort": "bord",
+   "kop": "Tip 3",
+   "tekst": "Rij naar je eigen kunnen",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 16.079,
+   "tot": 20.719
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "alpinesicherheit.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.719,
+   "tot": 26.357
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! De pisteregel van de dag: neem op tijd pauze.",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 5.314
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Drie tips van het ÖKAS. Eén: warm je goed op.",
+   "y": 0.975,
+   "van": 5.314,
+   "tot": 9.351
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Twee: luister naar de signalen van je lichaam. Neem bijvoorbeeld pauze.",
+   "y": 0.975,
+   "van": 9.351,
+   "tot": 16.079
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Drie: rij zoals bij je eigen kunnen past. Dat is verstandig!",
+   "y": 0.975,
+   "van": 16.079,
+   "tot": 20.719
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: neem op tijd pauze. Tot ziens en Tschüss!",
+   "y": 0.975,
+   "van": 20.719,
+   "tot": 26.357
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": false,
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\die-berge-leuchten.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
