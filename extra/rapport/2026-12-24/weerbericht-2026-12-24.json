@@ -1,0 +1,859 @@
+{
+ "formaat": "reel",
+ "duur": 41.9,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    41.9,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.23,
+   "y": 0.95,
+   "hoogte": 0.46,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.5071,
+       "Servus"
+      ],
+      [
+       0.5945,
+       0.5543,
+       "Skifreind"
+      ],
+      [
+       1.4858,
+       0.125,
+       "Der"
+      ],
+      [
+       1.5986,
+       0.2917,
+       "Onkel"
+      ],
+      [
+       1.918,
+       0.3055,
+       "Wiener"
+      ],
+      [
+       2.2375,
+       0.2083,
+       "mitm"
+      ],
+      [
+       2.4875,
+       0.5139,
+       "Bergwetter"
+      ],
+      [
+       3.0292,
+       0.1667,
+       "von"
+      ],
+      [
+       3.1958,
+       0.3472,
+       "heit"
+      ]
+     ],
+     "tekst": "Servus, Skifreunde! Der Onkel Wiener mit dem Bergwetter von heute!"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin02.wav",
+     "van": 5.223,
+     "woorden": [
+      [
+       0.0,
+       0.243,
+       "Schau"
+      ],
+      [
+       0.1868,
+       0.0926,
+       "ma"
+      ],
+      [
+       0.3141,
+       0.1505,
+       "uns"
+      ],
+      [
+       0.5224,
+       0.1852,
+       "ganz"
+      ],
+      [
+       0.7423,
+       0.4977,
+       "Österreich"
+      ],
+      [
+       1.2632,
+       0.1852,
+       "an"
+      ]
+     ],
+     "tekst": "Schauen wir uns ganz Österreich an!"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin03.wav",
+     "van": 7.277,
+     "woorden": [
+      [
+       0.0,
+       0.3357,
+       "St."
+      ],
+      [
+       0.2902,
+       0.3588,
+       "Anton"
+      ],
+      [
+       0.6837,
+       0.1042,
+       "am"
+      ],
+      [
+       0.8458,
+       0.463,
+       "Arlberg"
+      ],
+      [
+       1.5171,
+       0.2083,
+       "rund"
+      ],
+      [
+       1.7254,
+       0.2315,
+       "zehn"
+      ],
+      [
+       1.9916,
+       0.5324,
+       "Zentimeter"
+      ],
+      [
+       2.5356,
+       0.4514,
+       "Neuschnee"
+      ],
+      [
+       3.1721,
+       0.3704,
+       "minus"
+      ],
+      [
+       3.5773,
+       0.2315,
+       "fünf"
+      ],
+      [
+       3.8666,
+       0.2546,
+       "Grad"
+      ],
+      [
+       4.156,
+       0.1158,
+       "am"
+      ],
+      [
+       4.3064,
+       0.2778,
+       "Berg"
+      ]
+     ],
+     "tekst": "St. Anton am Arlberg: rund zehn Zentimeter Neuschnee, minus fünf Grad am Berg."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin04.wav",
+     "van": 12.479,
+     "woorden": [
+      [
+       0.0,
+       0.4051,
+       "Sölden"
+      ],
+      [
+       0.5318,
+       0.2199,
+       "rund"
+      ],
+      [
+       0.7633,
+       0.4051,
+       "zwanzig"
+      ],
+      [
+       1.1916,
+       0.5208,
+       "Zentimeter"
+      ],
+      [
+       1.7355,
+       0.4514,
+       "Neuschnee"
+      ],
+      [
+       2.3605,
+       0.3704,
+       "minus"
+      ],
+      [
+       2.7888,
+       0.243,
+       "acht"
+      ],
+      [
+       3.0897,
+       0.2662,
+       "Grad"
+      ],
+      [
+       3.3906,
+       0.1158,
+       "am"
+      ],
+      [
+       3.5411,
+       0.2778,
+       "Berg"
+      ]
+     ],
+     "tekst": "Sölden: rund zwanzig Zentimeter Neuschnee, minus acht Grad am Berg."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin05.wav",
+     "van": 16.912,
+     "woorden": [
+      [
+       0.0,
+       0.5555,
+       "Kitzbühel"
+      ],
+      [
+       0.6418,
+       0.2083,
+       "rund"
+      ],
+      [
+       0.8733,
+       0.3935,
+       "vierzehn"
+      ],
+      [
+       1.3016,
+       0.5208,
+       "Zentimeter"
+      ],
+      [
+       1.8339,
+       0.4514,
+       "Neuschnee"
+      ],
+      [
+       2.4705,
+       0.3472,
+       "minus"
+      ],
+      [
+       2.8525,
+       0.2315,
+       "drei"
+      ],
+      [
+       3.1534,
+       0.2662,
+       "Grad"
+      ],
+      [
+       3.4543,
+       0.1158,
+       "am"
+      ],
+      [
+       3.6048,
+       0.2778,
+       "Berg"
+      ]
+     ],
+     "tekst": "Kitzbühel: rund vierzehn Zentimeter Neuschnee, minus drei Grad am Berg."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin06.wav",
+     "van": 21.416,
+     "woorden": [
+      [
+       0.0,
+       0.5208,
+       "Nassfeld"
+      ],
+      [
+       0.6346,
+       0.2199,
+       "rund"
+      ],
+      [
+       0.8776,
+       0.1273,
+       "a"
+      ],
+      [
+       1.0281,
+       0.5092,
+       "Zentimeter"
+      ],
+      [
+       1.5605,
+       0.4514,
+       "Neuschnee"
+      ],
+      [
+       2.1855,
+       0.3472,
+       "minus"
+      ],
+      [
+       2.5327,
+       0.3009,
+       "zwei"
+      ],
+      [
+       2.8915,
+       0.2778,
+       "Grad"
+      ],
+      [
+       3.204,
+       0.1158,
+       "am"
+      ],
+      [
+       3.3545,
+       0.2546,
+       "Berg"
+      ]
+     ],
+     "tekst": "Nassfeld: rund ein Zentimeter Neuschnee, minus zwei Grad am Berg."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin07.wav",
+     "van": 25.649,
+     "woorden": [
+      [
+       0.0,
+       0.7292,
+       "Obertauern"
+      ],
+      [
+       0.8198,
+       0.2199,
+       "rund"
+      ],
+      [
+       1.0975,
+       0.7408,
+       "achtundzwanzig"
+      ],
+      [
+       1.8498,
+       0.5208,
+       "Zentimeter"
+      ],
+      [
+       2.3823,
+       0.463,
+       "Neuschnee"
+      ],
+      [
+       3.0304,
+       0.3704,
+       "minus"
+      ],
+      [
+       3.4355,
+       0.2315,
+       "fünf"
+      ],
+      [
+       3.7248,
+       0.2662,
+       "Grad"
+      ],
+      [
+       4.0373,
+       0.1158,
+       "am"
+      ],
+      [
+       4.1878,
+       0.2893,
+       "Berg"
+      ]
+     ],
+     "tekst": "Obertauern: rund achtundzwanzig Zentimeter Neuschnee, minus fünf Grad am Berg."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin08.wav",
+     "van": 30.75,
+     "woorden": [
+      [
+       0.0,
+       0.4167,
+       "Ramsau"
+      ],
+      [
+       0.4255,
+       0.0926,
+       "am"
+      ],
+      [
+       0.5528,
+       0.5787,
+       "Dachstein"
+      ],
+      [
+       1.2936,
+       0.2199,
+       "rund"
+      ],
+      [
+       1.5482,
+       0.7292,
+       "neunundzwanzig"
+      ],
+      [
+       2.3005,
+       0.5092,
+       "Zentimeter"
+      ],
+      [
+       2.8213,
+       0.4398,
+       "Neuschnee"
+      ],
+      [
+       3.4695,
+       0.382,
+       "minus"
+      ],
+      [
+       3.9093,
+       0.243,
+       "eins"
+      ],
+      [
+       4.2334,
+       0.243,
+       "Grad"
+      ],
+      [
+       4.5112,
+       0.1158,
+       "am"
+      ],
+      [
+       4.6616,
+       0.2778,
+       "Berg"
+      ]
+     ],
+     "tekst": "Ramsau am Dachstein: rund neunundzwanzig Zentimeter Neuschnee, minus eins Grad am Berg."
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\concept-studio\\weerbericht\\vandaag\\onkel\\weerbericht-2026-12-24-stem\\zin09.wav",
+     "van": 36.311,
+     "woorden": [
+      [
+       0.0,
+       0.2546,
+       "Viel"
+      ],
+      [
+       0.1375,
+       0.3357,
+       "Spaß"
+      ],
+      [
+       0.4731,
+       0.1273,
+       "auf"
+      ],
+      [
+       0.6351,
+       0.0463,
+       "der"
+      ],
+      [
+       0.7393,
+       0.3357,
+       "Piste"
+      ],
+      [
+       1.237,
+       0.2083,
+       "meine"
+      ],
+      [
+       1.4916,
+       0.4051,
+       "Liabn"
+      ],
+      [
+       2.1773,
+       0.3827,
+       "Pfiat"
+      ],
+      [
+       2.5273,
+       0.2296,
+       "enk"
+      ],
+      [
+       2.7697,
+       0.1786,
+       "und"
+      ],
+      [
+       2.9737,
+       0.3571,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Viel Spaß auf der Piste, meine Lieben! Pfiat enk und Tschüss!"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Bergweer",
+   "tekst": "Donderdag 24 december",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 5.223
+  },
+  {
+   "soort": "bord",
+   "kop": "Oostenrijk",
+   "tekst": "Temperatuur op de berg",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.223,
+   "tot": 7.277
+  },
+  {
+   "soort": "bord",
+   "kop": "St. Anton · sneeuw",
+   "tekst": "Berg -5° · dal 4° · 10 cm",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.277,
+   "tot": 12.479
+  },
+  {
+   "soort": "bord",
+   "kop": "Sölden · sneeuw",
+   "tekst": "Berg -8° · dal 4° · 20 cm",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.479,
+   "tot": 16.912
+  },
+  {
+   "soort": "bord",
+   "kop": "Kitzbühel · sneeuw",
+   "tekst": "Berg -3° · dal 4° · 14 cm",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 16.912,
+   "tot": 21.416
+  },
+  {
+   "soort": "bord",
+   "kop": "Nassfeld · sneeuw",
+   "tekst": "Berg -2° · dal 6° · 1 cm",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 21.416,
+   "tot": 25.649
+  },
+  {
+   "soort": "bord",
+   "kop": "Obertauern · sneeuw",
+   "tekst": "Berg -5° · dal -1° · 28 cm",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.649,
+   "tot": 30.75
+  },
+  {
+   "soort": "bord",
+   "kop": "Ramsau · sneeuw",
+   "tekst": "Berg -1° · dal 2° · 29 cm",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 30.75,
+   "tot": 36.311
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "Open-Meteo · MET Norway · GeoSphere",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 36.311,
+   "tot": 41.899
+  },
+  {
+   "soort": "kaart",
+   "x": 0.5,
+   "y": 0.385,
+   "breedte": 0.84,
+   "pins": [
+    {
+     "naam": "St. Anton",
+     "lat": 47.13,
+     "lon": 10.27,
+     "icoon": "sneeuw",
+     "temp": -5
+    },
+    {
+     "naam": "Sölden",
+     "lat": 46.97,
+     "lon": 11.01,
+     "icoon": "sneeuw",
+     "temp": -8
+    },
+    {
+     "naam": "Kitzbühel",
+     "lat": 47.45,
+     "lon": 12.39,
+     "icoon": "sneeuw",
+     "temp": -3
+    },
+    {
+     "naam": "Nassfeld",
+     "lat": 46.56,
+     "lon": 13.28,
+     "icoon": "sneeuw",
+     "temp": -2
+    },
+    {
+     "naam": "Obertauern",
+     "lat": 47.25,
+     "lon": 13.56,
+     "icoon": "sneeuw",
+     "temp": -5
+    },
+    {
+     "naam": "Ramsau",
+     "lat": 47.42,
+     "lon": 13.64,
+     "icoon": "sneeuw",
+     "temp": -1
+    }
+   ],
+   "van": 5.223,
+   "licht": [
+    [
+     5.223,
+     -1
+    ],
+    [
+     7.277,
+     0
+    ],
+    [
+     12.479,
+     1
+    ],
+    [
+     16.912,
+     2
+    ],
+    [
+     21.416,
+     3
+    ],
+    [
+     25.649,
+     4
+    ],
+    [
+     30.75,
+     5
+    ],
+    [
+     36.311,
+     -1
+    ]
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Servus! Onkel Wiener met het bergweer van vandaag!",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 1.0,
+   "tot": 5.223
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo ziet het er vandaag uit in Oostenrijk.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 5.223,
+   "tot": 7.277
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "St. Anton: 10 cm verse sneeuw, -5° op de berg.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 7.277,
+   "tot": 12.479
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Sölden: 20 cm verse sneeuw, -8° op de berg.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 12.479,
+   "tot": 16.912
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kitzbühel: 14 cm verse sneeuw, -3° op de berg.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 16.912,
+   "tot": 21.416
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nassfeld: 1 cm verse sneeuw, -2° op de berg.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 21.416,
+   "tot": 25.649
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Obertauern: 28 cm verse sneeuw, -5° op de berg.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 25.649,
+   "tot": 30.75
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ramsau: 29 cm verse sneeuw, -1° op de berg.",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 30.75,
+   "tot": 36.311
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Veel plezier op de piste! Dag allemaal en Tschüss!",
+   "x": 0.655,
+   "y": 0.74,
+   "breedte": 0.43,
+   "regels": 4,
+   "grootte": 0.055,
+   "van": 36.311,
+   "tot": 41.899
+  }
+ ],
+ "stijl": "jaren50",
+ "vloeiend": false,
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
