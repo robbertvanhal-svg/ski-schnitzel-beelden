@@ -87,7 +87,7 @@ GEVOEL = {
     'groet': (6, 14, 14, .28), 'blij': (8, 11, 14, .28), 'trots': (-1, 5, 12, .34), 'feit': (3, 1, 10, .28), 'vraag': (1, 9, 10, .46),
     'gezellig': (-5, -4, 8, .34), 'spanning': (-9, -8, 8, .55), 'pasop': (-6, -3, 16, .42), 'terzijde': (-2, -11, 4, .24), 'citaat': (6, 17, 13, .28), 'afscheid': (-2, 10, 14, .28),
 }
-ZACHTER = {'terzijde': 3., 'spanning': 2., 'gezellig': 1.}      # dB zachter na het inspreken, want het volume van edge-tts maakt bijna geen verschil
+ZACHTER = {'terzijde': 4., 'spanning': 3., 'gezellig': 1.5, 'feit': 1.}      # dB zachter na het inspreken: het volume van edge-tts maakt bijna geen verschil, en de eindmix van maak.py haalt er nog ongeveer een kwart af
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
          'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
 WOORDEN = [
@@ -113,10 +113,10 @@ def raad(stuk):
 
 
 def stukken(tekst):
-    """Knipt na . ! ? … en :, maar niet na een korte aanloop (Sölden:), in afkortingen (St. Anton), getallen of heel korte stukken."""
+    """Knipt na . ! ? … en :, maar niet na een korte aanloop (Sölden:), in afkortingen (St. Anton), getallen, heel korte stukken of midden in een „citaat“."""
     uit = []
     for s in re.split(r'(?<=[.!?…:)“])\s+|\s+(?=\()', tekst.strip()):
-        if uit and (uit[-1].endswith(':') and len(uit[-1].split()) < 5 and not s.startswith(('„', '"', '“')) or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
+        if uit and (uit[-1].count('„') > uit[-1].count('“') or uit[-1].endswith(':') and len(uit[-1].split()) < 5 and not s.startswith(('„', '"', '“')) or re.search(r'\b(St|Dr|ca|bzw|z\.B|\d+)\.$', uit[-1]) or not re.search(r'\w', s)):
             uit[-1] += ' ' + s
         else:
             uit.append(s)

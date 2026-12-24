@@ -38,7 +38,17 @@ De ondertitels blijven gewoon Nederlands. Schrijf het draaiboek in gewoon Oosten
 - Laat hem er iets zachtjes achteraan zeggen (und zwar ordentlich). Wat tussen haakjes staat klinkt lager en stiller.
 - Een woord dat moet landen krijgt een eigen korte zin. Korte zinnen klinken natuurlijker dan een lange.
 
-Een geheimpje, een spannend stukje en iets gezelligs klinken vanzelf iets zachter dan de rest (3, 2 en 1 dB, zie `ZACHTER` in `stem.py`).
+Een geheimpje, een spannend stukje, iets gezelligs en een gewoon feit klinken vanzelf zachter dan de rest (4, 3, 1,5 en 1 dB, zie `ZACHTER` in `stem.py`). Zo springen een vraag, een citaat en iets blijs eruit.
+
+## Zo maak je van een rij feiten een verhaaltje
+Voorbeeld: `voorbeelden/verhaal-wolf.json`, met dezelfde feiten als een gewone post over een skihut.
+1. Begin met iets dat vragen oproept, ook als het uitleg nodig heeft: „In Lech am Arlberg wartet ein Wolf …“
+2. Laat iemand reageren: een buurman met een kort citaat. Alles tussen „ en “ blijft één stuk en krijgt één stemmetje.
+3. Bewaar de verrassing: eerst de pauze, dan pas het antwoord („Dieser Wolf beißt nicht … Er kocht!“).
+4. Vertel daarna de feiten, elk in een korte zin. Een vraag ervoor breekt een rijtje.
+5. Eén grapje over hemzelf, zachtjes tussen haakjes. Nooit een verzonnen bezoek of oordeel.
+6. Eindig met de keuzevraag en Tschüss!
+Een lijst van zeven gebieden wordt geen verhaal: noem er in de stem hooguit drie en zet de rest op de borden.
 
 `gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 

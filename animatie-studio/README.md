@@ -151,3 +151,4 @@ Oostenrijks Duits met Nederlandse ondertitels, en elk filmpje eindigt op "Tschü
 - `schilder.py`: maakt van een 3D-weergave een tekening met inktlijn en verfvlakken. `teken.py`: borden, letters en filmlook.
 - `houdingen.py`: de houdingen en de overgangen daartussen.
 - `beelden/`: geschilderde decors, losse dingen en de kraai.
+- Twee versies van de stem vergelijken: `python stemproef.py <tts-python> voorbeelden/verhaal-wolf.json nieuw.wav` spreekt een rij zinnen in zonder muziek.
