@@ -23,7 +23,7 @@ PAST = 3.1                                              # hoger = de woorden klo
 TOON = 208.                                             # middentoon van het voorbeeld in Hz
 BEURTEN = 3                                             # zo vaak mag hij een zin inspreken als er iets niet klopt
 LEVENDIG = int(os.environ.get('ONKEL_LEVENDIG', '1'))   # zo veel beurten krijgt een zin die wel klopt maar vlak of gehaast klinkt; de levendigste wint
-MELODIE, HAAST = 3.6, 6.6                               # halve tonen op en neer, en lettergrepen per seconde (Planai-zinnen: 3,3 tot 5,9 en 5,3 tot 7,0)
+MELODIE, HAAST = 3.6, 6.4                               # halve tonen op en neer, en lettergrepen per seconde (Planai-zinnen: 3,3 tot 5,9 en 5,3 tot 7,0)
 VERSIE = f'vrolijk-1-{LEVENDIG}'                                   # verandert als het voorbeeld of de bewerking verandert
 _loopt = None
 
