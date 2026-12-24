@@ -33,36 +33,37 @@ def cm(n):
     return 'ein Zentimeter' if round(n) == 1 else zahl(n) + ' Zentimeter'
 
 
-# per soort weer: (Duits, Nederlands, gevoel per stuk). {n} naam, {s} sneeuw, {g} graden
+# per soort weer: (Duits, Nederlands, gevoel per stuk). {n} naam, {s} sneeuw, {g} graden.
+# Hooguit twee stukken per gebied en niet elke keer de graden: die staan altijd op het bord. Zo blijft het filmpje kort.
 VORM = {
     'veel': [                                                                                    # 10 cm of meer
-        ('{n}: {s} Neuschnee! Do lacht das Herz. Und {g} am Berg.', '{n}: {s} verse sneeuw! Daar word je blij van. {g} op de berg.', ('blij', 'gezellig', 'feit')),
-        ('Und jetzt haltet euch fest … {s} Neuschnee in {n}! Bei {g} am Berg.', 'Hou je vast... {s} verse sneeuw in {n}! {g} op de berg.', ('spanning', 'blij', 'feit')),
-        ('Wer braucht eine Schaufel? In {n} gibt es {s} Neuschnee! Am Berg {g}.', 'Wie heeft er een schop nodig? {n}: {s} verse sneeuw! {g} op de berg.', ('vraag', 'blij', 'feit')),
+        ('{n}: {s} Neuschnee! Do lacht das Herz.', '{n}: {s} verse sneeuw! Daar word je blij van.', ('blij', 'gezellig')),
+        ('Wer braucht eine Schaufel? {n}, mit {s}!', 'Wie heeft er een schop nodig? {n}, met {s} sneeuw!', ('vraag', 'blij')),
+        ('{n}: {s} Neuschnee bei {g} am Berg.', '{n}: {s} verse sneeuw, {g} op de berg.', ('trots',)),
+        ('Und {n} … {s} Neuschnee!', 'En {n}... {s} verse sneeuw!', ('spanning', 'blij')),
     ],
     'wat': [                                                                                     # 1 tot 9 cm
-        ('{n}: rund {s} Neuschnee! Am Berg {g}.', '{n}: {s} verse sneeuw! {g} op de berg.', ('blij', 'feit')),
-        ('Neuschnee in {n}? Ja, rund {s}! Und {g} am Berg.', 'Verse sneeuw in {n}? Ja, {s}! {g} op de berg.', ('vraag', 'blij', 'feit')),
-        ('In {n} rund {s} Neuschnee (besser als nix). Am Berg {g}.', '{n}: {s} verse sneeuw (beter dan niks). {g} op de berg.', ('feit', 'terzijde', 'feit')),
-        ('In {n} kommt frischer Schnee dazu! Rund {s}. {G} am Berg.', '{n} krijgt er sneeuw bij! {s}. {g} op de berg.', ('blij', 'gezellig', 'feit')),
+        ('{n}: rund {s} Neuschnee bei {g}.', '{n}: {s} verse sneeuw, {g} op de berg.', ('feit',)),
+        ('Neuschnee in {n}? Ja, rund {s}!', 'Verse sneeuw in {n}? Ja, {s}!', ('vraag', 'blij')),
+        ('In {n} rund {s} Neuschnee (besser als nix).', '{n}: {s} verse sneeuw (beter dan niks).', ('feit', 'terzijde')),
     ],
     'zon': [                                                                                     # 3 uur zon of meer
-        ('{n}: die Sonne schaut oft vorbei! Am Berg {g}.', '{n}: geregeld zon! {g} op de berg.', ('blij', 'feit')),
-        ('Wo ist die Sonne? In {n} schaut sie oft vorbei! {G} am Berg.', 'Waar is de zon? In {n}, geregeld! {g} op de berg.', ('vraag', 'blij', 'feit')),
-        ('Sonnenbrille nicht vergessen! In {n} schaut oft die Sonne vorbei. Am Berg {g}.', 'Zonnebril mee! In {n} geregeld zon. {g} op de berg.', ('blij', 'gezellig', 'feit')),
+        ('{n}: die Sonne schaut oft vorbei!', '{n}: geregeld zon!', ('blij',)),
+        ('Wo ist die Sonne? Oft in {n}!', 'Waar is de zon? Vaak in {n}!', ('vraag', 'blij')),
+        ('{n}: oft Sonne bei {g} am Berg.', '{n}: geregeld zon, {g} op de berg.', ('feit',)),
     ],
     'beetje': [                                                                                  # 1 tot 3 uur zon
-        ('{n}: ab und zu Sonne. Am Berg {g}.', '{n}: af en toe zon. {g} op de berg.', ('gezellig', 'feit')),
-        ('In {n} spielt die Sonne Verstecken … ab und zu schaut sie vorbei. {G} am Berg.', '{n}: de zon speelt verstoppertje. {g} op de berg.', ('spanning', 'gezellig', 'feit')),
-        ('Und {n}? Ab und zu Sonne. Am Berg {g}.', 'En {n}? Af en toe zon. {g} op de berg.', ('vraag', 'gezellig', 'feit')),
+        ('{n}: ab und zu Sonne bei {g} am Berg.', '{n}: af en toe zon, {g} op de berg.', ('gezellig',)),
+        ('In {n} spielt die Sonne Verstecken …', '{n}: de zon speelt verstoppertje.', ('spanning',)),
+        ('Und {n}? Ab und zu Sonne.', 'En {n}? Af en toe zon.', ('vraag', 'gezellig')),
     ],
     'grijs': [
-        ('{n}: grau und wechselhaft. Am Berg {g}.', '{n}: grijs en wisselvallig. {g} op de berg.', ('feit', 'feit')),
-        ('In {n} grau und wechselhaft (Hüttenwetter). {G} am Berg.', '{n}: grijs en wisselvallig (weer voor de hut). {g} op de berg.', ('feit', 'terzijde', 'feit')),
-        ('Und {n}? Grau und wechselhaft. {G} am Berg.', 'En {n}? Grijs en wisselvallig. {g} op de berg.', ('vraag', 'feit', 'feit')),
+        ('{n}: grau und wechselhaft bei {g} am Berg.', '{n}: grijs en wisselvallig, {g} op de berg.', ('feit',)),
+        ('In {n} grau und wechselhaft (Hüttenwetter).', '{n}: grijs en wisselvallig (weer voor de hut).', ('feit', 'terzijde')),
+        ('Und {n}? Grau und wechselhaft.', 'En {n}? Grijs en wisselvallig.', ('vraag', 'feit')),
     ],
 }
-KOUDST = (' Am kältesten auf unserer Karte!', ' op de berg, het koudst van allemaal!', 'trots')
+KOUDST = (' Und {g}, am kältesten!', ' En {g}, het koudst van allemaal!', 'trots')
 
 
 def soort(g):
@@ -83,7 +84,10 @@ def zinnen(gebieden, dag):
         z = dict(de=de.format(n=g.get('vol', g['naam']), s=sneeuw, g=graden, G=graden[0].upper() + graden[1:]),
                  nl=nl.format(n=g['naam'], s=f"{round(g['sneeuw_cm'])} cm", g=f"{round(g['berg'])}°"), gevoel=list(gevoel))
         if len(kou) > 2 and round(g['berg']) == kou[0] < min(kou[1], -7):          # alleen als er echt één het koudst is
-            z = dict(de=z['de'] + KOUDST[0], nl=z['nl'].replace(' op de berg.', KOUDST[1]), gevoel=z['gevoel'] + [KOUDST[2]])
+            if graden in z['de']:                                                # de graden zijn al genoemd
+                z = dict(de=z['de'] + ' Am kältesten von allen!', nl=z['nl'] + ' Het koudst van allemaal!', gevoel=z['gevoel'] + [KOUDST[2]])
+            else:
+                z = dict(de=z['de'] + KOUDST[0].format(g=graden), nl=z['nl'] + KOUDST[1].format(g=f"{round(g['berg'])}°"), gevoel=z['gevoel'] + [KOUDST[2]])
         uit.append(z)
     return uit
 

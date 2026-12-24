@@ -16,6 +16,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import wave
 
 import cv2
@@ -978,13 +979,13 @@ def kamera(t, duur):
 def technicolor(fr):
     """Verzadigder, warmer decor en de gloed van lichtbronnen (vuur, lampjes, lamp)."""
     hsv = cv2.cvtColor(fr, cv2.COLOR_BGR2HSV)
-    hsv[..., 1] = np.clip(hsv[..., 1].astype(np.uint16) * 125 // 100, 0, 255).astype(np.uint8)
+    cv2.insertChannel(cv2.LUT(cv2.extractChannel(hsv, 1), np.clip(np.arange(256) * 125 // 100, 0, 255).astype(np.uint8)), hsv, 1)
     fr = cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR)
     H, W = fr.shape[:2]
     k = cv2.resize(fr, (W // 4, H // 4), interpolation=cv2.INTER_AREA).astype(np.float32)
     helder = np.clip((k.max(axis=2, keepdims=True) - 200) / 55, 0, 1) * k
     gloed = cv2.GaussianBlur(helder, (0, 0), 9) * np.array((.55, .8, 1.05), np.float32) * .7
-    return fr, cv2.resize(np.clip(gloed, 0, 255), (W, H)).round().astype(np.uint8)
+    return fr, cv2.convertScaleAbs(cv2.resize(np.minimum(gloed, 255).astype(np.float32), (W, H)))
 
 
 def nacht(fr, ramen_vanaf=.45):
@@ -1325,7 +1326,9 @@ def maak_film(spec, uit, kwaliteit, werkers):
     n, (W, H) = int(round((spec['duur'] + td) * FPS)), spec['_maat']
     zin = lambda l, t: l.get('van', 0) <= t and (l.get('tot') is None or t < l['tot'])
     onkels = [l for l in spec.get('lagen', []) if l['soort'] == 'onkel']
+    klok = [time.time()]
     render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS)], werkers)
+    klok.append(time.time())
     geluid = [{**z, 'van': z['van'] + td} for l in onkels for z in stemmen(spec, l)]   # stemmen na de titel
     geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]   # alleen stemmen schuiven; muziek ('geluid') loopt vanaf de titel
     omgeving = None
@@ -1357,6 +1360,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     p.stdin.close()
     if p.wait():
         raise SystemExit('ffmpeg gaf een fout')
+    print(f'tijd: tekenen {klok[1] - klok[0]:.0f} s, geluid en montage {time.time() - klok[1]:.0f} s, {os.cpu_count()} processorkernen', flush=True)
     for f in (mix, omgeving):
         if f and os.path.exists(f):
             os.remove(f)

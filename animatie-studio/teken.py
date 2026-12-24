@@ -63,7 +63,8 @@ def over(fr, laag, M, op=1.):
     if op < 1:
         g = (g * max(0, op)).astype(np.uint8)
     r = fr[y0:y1, x0:x1]
-    r[:] = np.clip(r.astype(np.uint16) * (255 - g[..., 3:].astype(np.uint16)) // 255 + g[..., :3], 0, 255)
+    a = 255 - g[..., 3]
+    r[:] = cv2.add(cv2.multiply(r, cv2.merge([a, a, a]), scale=1 / 255), cv2.cvtColor(g, cv2.COLOR_BGRA2BGR))
 
 
 def leg(fr, laag, anker, x, y, z=1., draai=0., spiegel=False, op=1.):
