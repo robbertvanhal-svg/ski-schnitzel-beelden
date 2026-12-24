@@ -316,7 +316,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
     if os.environ.get('ONKEL_STEM', '') == 'vrolijk':                    # de vaste stem sinds 24 december: gewoon Duits, precies zoals in de gekozen opname
         import nieuwe_stem
-        return nieuwe_stem.spreek(lambda t, basis: _inspreken(tts_python, t, basis, 'feit', kort=False), steirisch(tekst, int(os.environ.get('ONKEL_STERKTE', '0')), vast), wav, kortere_rust, _luid_verschil)
+        return nieuwe_stem.spreek(lambda t, basis: _inspreken(tts_python, t, basis, 'feit', kort=False), steirisch(tekst, int(os.environ.get('ONKEL_STERKTE', '0')), vast), wav, kortere_rust, _luid_verschil, lettergrepen)
     S = stukken(tekst)
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]

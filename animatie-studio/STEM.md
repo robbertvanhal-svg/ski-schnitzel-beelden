@@ -9,6 +9,7 @@ Gemaakt met Qwen3-TTS (Apache 2.0) op de eigen pc, uit een beschrijving; er word
 - Aan: `ONKEL_STEM=vrolijk` en `ONKEL_QWEN_PYTHON=<python van de stemmaker>`. Zonder `ONKEL_STEM` blijft alles zoals het was.
 - Vooraf inspreken: zet `ONKEL_STEM_MAP` op een map en draai `nieuwe_stem/vooraf.py`. Dan laadt de stemmaker maar een keer en kost de stem tijdens het maken van de film geen tijd.
 - De woordtijden komen van edge-tts: dezelfde zin wordt daar ook ingesproken en elastisch naast de nieuwe stem gelegd (`woordtijden.py`). Past dat slecht, dan is er een woord mis en spreekt hij de zin opnieuw in.
+- `ONKEL_LEVENDIG=3`: een zin die vlak of gehaast klinkt mag tot drie keer opnieuw, en de levendigste wint. Kost extra rekentijd; standaard 1.
 - Nooit twee stemmen in een film: mislukt een zin, dan gebruikt de hele film de oude stem.
 - Hij spreekt gewoon Duits met woorden als "bisserl", net als in de gekozen opname. `ONKEL_STERKTE=1` zet de lichte steirische spelling aan; eerst laten horen.
 - Geen bewerking eroverheen: geen galm, geen andere toonhoogte. Schrijf getallen in woorden.
