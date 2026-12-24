@@ -295,6 +295,8 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
     sterren = [re.sub(r'[()„“"]', '', steirisch(s, sterkte, vast)) for s in S]
     basis = f'{wav[:-4]}-deel'
     delen = _in_een_adem(tts_python, [x.replace('*', '') for x in sterren], basis) if voordracht and len(S) > 1 else None
+    if voordracht and len(S) > 1:
+        print('zin in één keer ingesproken' if delen else 'zin in losse stukken ingesproken', flush=True)
     for i, (s, g, ster) in enumerate(zip(S, G, sterren)):
         rekken = 1.
         if delen:
