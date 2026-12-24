@@ -310,14 +310,19 @@ def _in_een_adem(tts_python, delen, basis):
     return uit
 
 
-def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=()):
+def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=(), wie='onkel'):
     """Spreekt een zin in als wav, zonder stilte voor en na, en geeft de woordtijden terug.
     gevoel: één naam uit GEVOEL voor de hele zin, een lijst met een naam per stuk, of None om zelf te kiezen.
     Een woord tussen *sterretjes* krijgt nadruk: hoger, iets langer en iets harder.
-    vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied."""
+    vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied.
+    wie: onkel, resi, poldi of wastl. Het gezin spreekt alleen met de nieuwe stemmaker (ONKEL_STEM=vrolijk)."""
+    if wie not in ('onkel', 'resi', 'poldi', 'wastl'):
+        raise ValueError('onbekende spreker: ' + str(wie))
+    if wie != 'onkel' and os.environ.get('ONKEL_STEM', '') != 'vrolijk':
+        raise RuntimeError(f'{wie} heeft geen oude stem; zet ONKEL_STEM=vrolijk')
     if os.environ.get('ONKEL_STEM', '') == 'vrolijk':                    # de vaste stem sinds 24 december: gewoon Duits, precies zoals in de gekozen opname
         import nieuwe_stem
-        return nieuwe_stem.spreek(lambda t, basis: _inspreken(tts_python, t, basis, 'feit', kort=False), steirisch(tekst, int(os.environ.get('ONKEL_STERKTE', '0')), vast), wav, kortere_rust, _luid_verschil, lettergrepen)
+        return nieuwe_stem.spreek(lambda t, basis: _inspreken(tts_python, t, basis, 'feit', kort=False), steirisch(tekst, int(os.environ.get('ONKEL_STERKTE', '0')), vast), wav, kortere_rust, _luid_verschil, lettergrepen, 'vrolijk' if wie == 'onkel' else wie)
     S = stukken(tekst)
     G = [gevoel] * len(S) if isinstance(gevoel, str) else list(gevoel or [])
     G = [g if g in GEVOEL else raad(s) for s, g in zip(S, G + [None] * len(S))]

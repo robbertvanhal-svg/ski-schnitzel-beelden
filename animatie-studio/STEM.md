@@ -14,6 +14,12 @@ Gemaakt met Qwen3-TTS (Apache 2.0) op de eigen pc, uit een beschrijving; er word
 - Hij spreekt gewoon Duits met woorden als "bisserl", net als in de gekozen opname. `ONKEL_STERKTE=1` zet de lichte steirische spelling aan; eerst laten horen.
 - Geen bewerking eroverheen: geen galm, geen andere toonhoogte. Schrijf getallen in woorden.
 
+## Het gezin
+
+Tante Resi, Poldi en Wastl hebben elk een eigen vaste stem in `nieuwe_stem/`, ook uit een beschrijving. Kies ze met `"wie": "resi"` (of poldi, wastl) bij een zin, en met `stem.spreek(..., wie='resi')`.
+- Resi is snel en droog, Poldi praat veel en enthousiast, Wastl zegt korte zinnen met een droog grapje. Houd het lief en gewoon.
+- Zij hebben geen oude stem. Mislukt hun zin, dan kan de film met die sprekers niet door.
+
 ## Hawidere
 
 Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is het een uitroep van verbazing: "Na hawidere, so viel Schnee!"
