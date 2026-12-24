@@ -2,7 +2,7 @@
 
   python bouw.py                 daarna: python ../../animatie-studio/plak.py film.json <uit.mp4>
 Een zin kan over meer decors lopen: deel(zin, van_woord, tot_woord) knipt de stem op een pauze tussen twee woorden.
-Nieuwe opname met dezelfde tekst? Alleen stem/ vervangen en dit bestand opnieuw draaien.
+Nieuwe opname met dezelfde tekst? stem/ vervangen, dan ../../animatie-studio/een_stem.py zinnen.json stem stem-gelijk, en dit bestand opnieuw draaien.
 """
 import json
 import os
@@ -15,7 +15,7 @@ S = []
 
 
 def woorden(n):
-    return json.load(open(f'{M}/stem/{n}.json', encoding='utf-8'))
+    return json.load(open(f'{M}/stem-gelijk/{n}.json', encoding='utf-8'))
 
 
 def plek(n, woord, k=0):
@@ -35,7 +35,7 @@ class Deel:
         s.w = [[round(x[0] - begin, 3), x[1], x[2]] for x in w[i:j]]
         L = eind - begin
         os.makedirs(f'{M}/knip', exist_ok=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{begin:.3f}', '-i', f'{M}/stem/{n}.mp3', '-t', f'{L:.3f}', '-ac', '1', '-ar', '48000',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{begin:.3f}', '-i', f'{M}/stem-gelijk/{n}.mp3', '-t', f'{L:.3f}', '-ac', '1', '-ar', '48000',
                         '-af', f'afade=t=in:d=0.01,afade=t=out:st={L - .03:.3f}:d=0.03', f'{M}/knip/{naam}.wav'], check=True)
         json.dump(s.w, open(f'{M}/knip/{naam}.json', 'w', encoding='utf-8'), ensure_ascii=False)
         s.duur = round(V + L + staart, 2)
