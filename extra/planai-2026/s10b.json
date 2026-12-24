@@ -1,0 +1,94 @@
+{
+ "formaat": "reel",
+ "duur": 3.1,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_piste1",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    3.1,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.4,
+   "y": 0.85,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     "ski_sta"
+    ],
+    [
+     0.93,
+     {
+      "basis": "ski_sta",
+      "verr": 1,
+      "mond": [
+       0,
+       0.8,
+       0.2
+      ]
+     }
+    ],
+    [
+     1.9699999999999998,
+     "ski_juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s10b.wav",
+    "van": 0.15,
+    "woorden": "knip/s10b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Piste 1",
+   "tekst": "WM Herrenstrecke",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.93
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en nu piste 1, de WM Herrenstrecke.",
+   "van": 0.05,
+   "tot": 3.1
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "formaat": "reel",
+ "duur": 5.59,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_weitmoos",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    5.59,
+    1.08
+   ]
+  ],
+  "x": 0.42,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     0.36,
+     "wijs_links"
+    ],
+    [
+     1.49,
+     "verliefd"
+    ],
+    [
+     3.35,
+     "vertel"
+    ],
+    [
+     4.2700000000000005,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s08c.wav",
+    "van": 0.15,
+    "woorden": "knip/s08c.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Weitmoosalm",
+   "tekst": "wintertuin met zicht op de Dachstein",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.36
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "naar de Weitmoosalm.",
+   "van": 0.05,
+   "tot": 1.54
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar zit je warm in de wintertuin",
+   "van": 1.54,
+   "tot": 3.23
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "met zicht op de Dachstein.",
+   "van": 3.23,
+   "tot": 5.59
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

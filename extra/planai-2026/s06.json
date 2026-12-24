@@ -1,0 +1,229 @@
+{
+ "formaat": "reel",
+ "duur": 5.73,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_piste7",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    5.73,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.438
+    ],
+    [
+     0.85,
+     0.514
+    ],
+    [
+     1.7,
+     0.429
+    ],
+    [
+     2.55,
+     0.554
+    ],
+    [
+     3.4,
+     0.402
+    ],
+    [
+     4.25,
+     0.611
+    ],
+    [
+     4.76,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.85,
+     0.495
+    ],
+    [
+     1.7,
+     0.545
+    ],
+    [
+     2.55,
+     0.614
+    ],
+    [
+     3.4,
+     0.698
+    ],
+    [
+     4.25,
+     0.795
+    ],
+    [
+     4.76,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.1
+    ],
+    [
+     0.85,
+     0.123
+    ],
+    [
+     1.7,
+     0.169
+    ],
+    [
+     2.55,
+     0.233
+    ],
+    [
+     3.4,
+     0.31
+    ],
+    [
+     4.25,
+     0.4
+    ],
+    [
+     4.76,
+     0.46
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.85,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.7,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     2.55,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     3.4,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     4.25,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     4.66,
+     "ski_juich"
+    ],
+    [
+     5.5600000000000005,
+     "ski_sta"
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s06.wav",
+    "van": 0.3,
+    "woorden": "knip/s06.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Piste 7",
+   "tekst": "Märchenwieseabfahrt",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.26
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Genoeg gezeten!",
+   "van": 0.2,
+   "tot": 1.31
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Piste 7, de Märchenwieseabfahrt.",
+   "van": 1.31,
+   "tot": 3.61
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Aan de kant, de oom komt eraan!",
+   "van": 3.61,
+   "tot": 5.73
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

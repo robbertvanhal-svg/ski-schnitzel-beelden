@@ -1,0 +1,117 @@
+{
+ "formaat": "reel",
+ "duur": 9.9,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_maerchenwiese",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     0.86,
+     "wijs_links"
+    ],
+    [
+     3.57,
+     "verliefd"
+    ],
+    [
+     4.640000000000001,
+     "armen_wijd"
+    ],
+    [
+     6.64,
+     "geheim"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s07.wav",
+    "van": 0.35,
+    "woorden": "knip/s07.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Märchenwiesenhütte",
+   "tekst": "van de familie Keinprecht, bij het kinderland",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.86,
+   "tot": 6.64
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar staat de Märchenwiesenhütte, vlak bij het kinderland,",
+   "van": 0.25,
+   "tot": 3.62
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en op tafel komt lekkers van de eigen boerderij.",
+   "van": 3.62,
+   "tot": 6.74
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "(De kinderen skiën trouwens sneller dan ik.)",
+   "van": 6.74,
+   "tot": 9.9
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 6.64
+  },
+  {
+   "van": 6.64,
+   "zoom": 1.5,
+   "x": 0.665,
+   "y": 0.62,
+   "naar": 1.56,
+   "tot": 9.9
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

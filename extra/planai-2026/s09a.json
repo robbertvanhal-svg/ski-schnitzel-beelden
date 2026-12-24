@@ -1,0 +1,193 @@
+{
+ "formaat": "reel",
+ "duur": 3.13,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_piste3",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    3.13,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.438
+    ],
+    [
+     0.7,
+     0.518
+    ],
+    [
+     1.4,
+     0.424
+    ],
+    [
+     2.1,
+     0.574
+    ],
+    [
+     2.8,
+     0.383
+    ],
+    [
+     3.13,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.7,
+     0.506
+    ],
+    [
+     1.4,
+     0.578
+    ],
+    [
+     2.1,
+     0.676
+    ],
+    [
+     2.8,
+     0.796
+    ],
+    [
+     3.13,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.13
+    ],
+    [
+     0.7,
+     0.16
+    ],
+    [
+     1.4,
+     0.221
+    ],
+    [
+     2.1,
+     0.304
+    ],
+    [
+     2.8,
+     0.406
+    ],
+    [
+     3.13,
+     0.46
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.7,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.4,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     2.1,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     2.8,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     3.03,
+     "ski_juich"
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s09a.wav",
+    "van": 0.35,
+    "woorden": "knip/s09a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Piste 3",
+   "tekst": "Streicherabfahrt",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.3
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Piste 3, de Streicherabfahrt, brengt me",
+   "van": 0.25,
+   "tot": 3.13
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

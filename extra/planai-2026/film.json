@@ -1,0 +1,166 @@
+{
+ "scenes": [
+  {
+   "bestand": "s01a.json",
+   "stem": "knip/s01a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s01b.json",
+   "stem": "knip/s01b.wav",
+   "stem_van": 0.2
+  },
+  {
+   "bestand": "s02a.json",
+   "stem": "knip/s02a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s02b.json",
+   "stem": "knip/s02b.wav",
+   "stem_van": 0.2
+  },
+  {
+   "bestand": "s03.json",
+   "stem": "knip/s03.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s04.json",
+   "stem": "knip/s04.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s05a.json",
+   "stem": "knip/s05a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s05b.json",
+   "stem": "knip/s05b.wav",
+   "stem_van": 0.2
+  },
+  {
+   "bestand": "s05c.json",
+   "stem": "knip/s05c.wav",
+   "stem_van": 0.2
+  },
+  {
+   "bestand": "s06.json",
+   "stem": "knip/s06.wav",
+   "stem_van": 0.3
+  },
+  {
+   "bestand": "s07.json",
+   "stem": "knip/s07.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s08a.json",
+   "stem": "knip/s08a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s08b.json",
+   "stem": "knip/s08b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s08c.json",
+   "stem": "knip/s08c.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s09a.json",
+   "stem": "knip/s09a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s09b.json",
+   "stem": "knip/s09b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s10a.json",
+   "stem": "knip/s10a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s10b.json",
+   "stem": "knip/s10b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s10c.json",
+   "stem": "knip/s10c.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s11.json",
+   "stem": "knip/s11.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s12a.json",
+   "stem": "knip/s12a.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s12b.json",
+   "stem": "knip/s12b.wav",
+   "stem_van": 0.15
+  },
+  {
+   "bestand": "s13.json",
+   "stem": "knip/s13.wav",
+   "stem_van": 0.35
+  },
+  {
+   "bestand": "s14.json",
+   "stem": "knip/s14.wav",
+   "stem_van": 0.35
+  }
+ ],
+ "overgang": 0.3,
+ "muziek": [
+  {
+   "bestand": "../../muziek/auf-die-planai.mp3",
+   "volume": 0.17,
+   "van": 0,
+   "tot": 57.68,
+   "invloeien": 0.4,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/almhuettn-liacht.mp3",
+   "volume": 0.17,
+   "van": 56.68,
+   "tot": 91.73,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/auf-die-planai.mp3",
+   "volume": 0.17,
+   "van": 90.73,
+   "tot": 127.53,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/apres-ski-jawoi.mp3",
+   "volume": 0.2,
+   "van": 126.13,
+   "tot": 144.24,
+   "invloeien": 1.2,
+   "uitvloeien": 2.2
+  }
+ ],
+ "wind": [
+  [
+   110.55,
+   122.83,
+   0.3
+  ]
+ ]
+}

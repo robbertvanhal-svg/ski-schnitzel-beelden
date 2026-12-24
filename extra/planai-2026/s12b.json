@@ -1,0 +1,110 @@
+{
+ "formaat": "reel",
+ "duur": 2.97,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_zielhang",
+  "zoom": 1.12,
+  "x": 0.5,
+  "y": 0.62
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0,
+     0.34
+    ],
+    [
+     1.3365,
+     0.7
+    ],
+    [
+     2.97,
+     0.42
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.86
+    ],
+    [
+     1.3365,
+     0.74
+    ],
+    [
+     2.97,
+     0.665
+    ]
+   ],
+   "hoogte": [
+    [
+     0,
+     0.4
+    ],
+    [
+     1.3365,
+     0.27
+    ],
+    [
+     2.97,
+     0.14
+    ]
+   ],
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "ski_daal",
+      "draai": 62,
+      "kantel": -7
+     }
+    ],
+    [
+     1.3365,
+     {
+      "basis": "ski_daal",
+      "draai": -62,
+      "kantel": 9
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s12b.wav",
+    "van": 0.15,
+    "woorden": "knip/s12b.json"
+   }
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 140
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "(Ik maak liever een grote bocht.)",
+   "van": 0.05,
+   "tot": 2.97
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.44
+ },
+ "licht": {
+  "x": 0.52,
+  "y": 0.6,
+  "straal": 0.36,
+  "kleur": [
+   205,
+   218,
+   255
+  ],
+  "sterkte": 0.3,
+  "diepte": 0.3,
+  "flakker": false
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "formaat": "reel",
+ "duur": 7.11,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "slaapkamer",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    7.11,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.42,
+   "y": 0.8,
+   "hoogte": 0.5,
+   "tot": 2.5500000000000003,
+   "houding": [
+    [
+     0,
+     "trots"
+    ],
+    [
+     1.5799999999999998,
+     "vertel"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01b.wav",
+    "van": 0.2,
+    "woorden": "knip/s01b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.42,
+   "y": 0.8,
+   "hoogte": 0.5,
+   "van": 2.5500000000000003,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich",
+      "pos": [
+       0,
+       0,
+       0.12
+      ]
+     }
+    ],
+    [
+     3.0000000000000004,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     3.86,
+     "schnitzel"
+    ],
+    [
+     5.470000000000001,
+     "geheim"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01b.wav",
+    "van": 0.2,
+    "woorden": "knip/s01b.json"
+   }
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Lange onderbroek,",
+   "van": 0.1,
+   "tot": 1.63
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "skischoenen,",
+   "van": 1.63,
+   "tot": 2.55
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "helm...",
+   "van": 2.55,
+   "tot": 3.69
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en de schnitzel in mijn zak.",
+   "van": 3.69,
+   "tot": 5.52
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "(Alleen voor noodgevallen.)",
+   "van": 5.52,
+   "tot": 7.11
+  }
+ ],
+ "licht": {
+  "x": 0.7,
+  "y": 0.36,
+  "straal": 0.85,
+  "diepte": 0.4,
+  "sterkte": 0.45,
+  "flakker": false
+ }
+}

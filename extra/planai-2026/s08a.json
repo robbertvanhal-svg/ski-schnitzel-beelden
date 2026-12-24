@@ -1,0 +1,97 @@
+{
+ "formaat": "reel",
+ "duur": 4.5,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.15
+   ],
+   [
+    4.5,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.42,
+   "y": 0.83,
+   "hoogte": 0.42,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     "ski_sta"
+    ],
+    [
+     2.19,
+     "ski_juich"
+    ],
+    [
+     3.98,
+     "ski_sta"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s08a.wav",
+    "van": 0.35,
+    "woorden": "knip/s08a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Märchenwiesebahn",
+   "tekst": "naar de top op 1900 meter",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.2
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "voorgrond",
+   "naam": "denneboom",
+   "x": 1.03,
+   "y": 0.88,
+   "breedte": 0.75,
+   "wazig": 9,
+   "donker": 0.22
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met de Märchenwiesebahn naar de top, 1900 meter,",
+   "van": 0.25,
+   "tot": 4.5
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

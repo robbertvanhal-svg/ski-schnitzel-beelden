@@ -1,0 +1,114 @@
+{
+ "formaat": "reel",
+ "duur": 8.4,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_iglo",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    8.4,
+    1.08
+   ]
+  ],
+  "x": 0.45,
+  "y": 0.62
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     "vertel"
+    ],
+    [
+     2.9,
+     "schouders"
+    ],
+    [
+     4.74,
+     "geheim"
+    ],
+    [
+     6.71,
+     "juich"
+    ],
+    [
+     7.42,
+     "wijs_links"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s05b.wav",
+    "van": 0.2,
+    "woorden": "knip/s05b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "1966",
+   "tekst": "eerst een iglo met sneeuwbar",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 6.760000000000001
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 260
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "in 1966 een hut bouwen,",
+   "van": 0.1,
+   "tot": 2.95
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "maar de sneeuw was sneller.",
+   "van": 2.95,
+   "tot": 4.79
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus bouwde hij...",
+   "van": 4.79,
+   "tot": 6.81
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "een iglo, met sneeuwbar!",
+   "van": 6.81,
+   "tot": 8.4
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

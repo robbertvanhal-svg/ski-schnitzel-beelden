@@ -1,0 +1,208 @@
+{
+ "formaat": "reel",
+ "duur": 9.23,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_wieslech",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "tot": 4.98,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     0.28,
+     "wijs_links"
+    ],
+    [
+     1.17,
+     "vertel"
+    ],
+    [
+     2.68,
+     "denk"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s09b.wav",
+    "van": 0.15,
+    "woorden": "knip/s09b.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "van": 4.98,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ]
+     }
+    ],
+    [
+     6.24,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ],
+      "verr": 0,
+      "mond": [
+       0.3,
+       0.2,
+       0
+      ]
+     }
+    ],
+    [
+     7.49,
+     {
+      "basis": "armen_wijd",
+      "L": [
+       0.4,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.34,
+       -0.06,
+       0.97
+      ],
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "vast": {
+    "naam": "planai_kasnockerl",
+    "hand": "L",
+    "breedte": 0.36,
+    "anker": [
+     0.5,
+     0.75
+    ]
+   },
+   "stem": {
+    "bestand": "knip/s09b.wav",
+    "van": 0.15,
+    "woorden": "knip/s09b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Wieslechalm",
+   "tekst": "1300 m · familie Schwarzkogler",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.28,
+   "tot": 2.68
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "naar de Wieslechalm van de familie Schwarzkogler.",
+   "van": 0.05,
+   "tot": 2.78
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En wat staat daar op de kaart?",
+   "van": 2.78,
+   "tot": 5.03
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ennstaler Kasnockerl, noedeltjes met kaas!",
+   "van": 5.03,
+   "tot": 6.29
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nou goed...",
+   "van": 6.29,
+   "tot": 7.54
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "heel, heel even.",
+   "van": 7.54,
+   "tot": 9.23
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 2.68
+  },
+  {
+   "van": 2.68,
+   "zoom": 1.5,
+   "x": 0.7,
+   "y": 0.6,
+   "naar": 1.56,
+   "tot": 9.23
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

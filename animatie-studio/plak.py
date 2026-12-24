@@ -4,6 +4,7 @@
   python plak.py film.json uit.mp4 [--snel]
 film.json: {"scenes": [{"bestand": "s1.json", "stem": "stem/01.wav", "stem_van": .4, "geluid": [...]}], "overgang": .35,
             "muziek": {"bestand": "x.mp3", "volume": .2, "uitvloeien": 2.5}, "wind": [[van, tot, volume]]}
+"muziek" mag ook een lijst zijn; dan heeft elk nummer een "van" en "tot" (seconden) en vloeien ze in elkaar over ("invloeien").
 Elke scène wordt naast de uitvoer bewaard en alleen opnieuw gemaakt als het json-bestand nieuwer is.
 """
 import argparse
@@ -53,11 +54,11 @@ def main():
             F.append(f'[{n}:a]aresample=48000,adelay={ms}:all=1,volume=1.0,aformat=channel_layouts=stereo[a{n}]')
             A.append(f'[a{n}]')
             n += 1
-    if f.get('muziek'):
-        g = f['muziek']
+    for g in [f['muziek']] if isinstance(f.get('muziek'), dict) else f.get('muziek', []):
+        van, tot = g.get('van', 0), min(t, g.get('tot', t))
         cmd += ['-stream_loop', '-1', '-i', os.path.join(m, g['bestand'])]
         uv = g.get('uitvloeien', 2.5)
-        F.append(f'[{n}:a]aresample=48000,atrim=0:{t:.3f},volume={g.get("volume", .2)},afade=t=in:d=0.4,afade=t=out:st={t - uv:.3f}:d={uv},aformat=channel_layouts=stereo[a{n}]')
+        F.append(f'[{n}:a]aresample=48000,atrim=0:{tot - van:.3f},volume={g.get("volume", .2)},afade=t=in:d={g.get("invloeien", .4)},afade=t=out:st={tot - van - uv:.3f}:d={uv},adelay={int(van * 1000)}:all=1,aformat=channel_layouts=stereo[a{n}]')
         A.append(f'[a{n}]')
         n += 1
     for van, tot, vol in f.get('wind', []):

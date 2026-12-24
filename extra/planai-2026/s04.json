@@ -1,0 +1,143 @@
+{
+ "formaat": "reel",
+ "duur": 8.93,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_schafalm",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     1.77,
+     "wijs_links"
+    ],
+    [
+     3.09,
+     "vertel"
+    ],
+    [
+     5.4799999999999995,
+     "denk"
+    ],
+    [
+     7.16,
+     "schouders"
+    ],
+    [
+     7.66,
+     {
+      "basis": "armen_wijd",
+      "mond": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s04.wav",
+    "van": 0.35,
+    "woorden": "knip/s04.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Schafalm",
+   "tekst": "open sinds 2003",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.29,
+   "tag": "@schafalmplanai",
+   "tot": 5.4799999999999995
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een paar bochten lager wacht de Schafalm,",
+   "van": 0.25,
+   "tot": 3.14
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "gebouwd van het hout van oude stallen.",
+   "van": 3.14,
+   "tot": 5.58
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En wat roepen ze daar?",
+   "van": 5.58,
+   "tot": 7.21
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "\"Niet boe, maar bèèè!\"",
+   "van": 7.21,
+   "tot": 8.93
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 5.4799999999999995
+  },
+  {
+   "van": 5.4799999999999995,
+   "zoom": 1.42,
+   "x": 0.4,
+   "y": 0.66,
+   "naar": 1.48,
+   "tot": 7.16
+  },
+  {
+   "van": 7.16,
+   "zoom": 1.42,
+   "x": 0.62,
+   "y": 0.62,
+   "naar": 1.5,
+   "tot": 8.93
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

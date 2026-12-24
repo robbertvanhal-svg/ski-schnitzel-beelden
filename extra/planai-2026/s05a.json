@@ -1,0 +1,97 @@
+{
+ "formaat": "reel",
+ "duur": 3.86,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_willy",
+  "zoom": [
+   [
+    0,
+    1.12
+   ],
+   [
+    3.86,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     0.63,
+     "armen_wijd"
+    ],
+    [
+     2.56,
+     "wijs_links"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s05a.wav",
+    "van": 0.35,
+    "woorden": "knip/s05a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Onkel Willy's Hütte",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.56,
+   "tag": "@onkelwillyshuette_owh"
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu gaat een oom op bezoek bij een oom!",
+   "van": 0.25,
+   "tot": 2.61
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Onkel Willy wilde",
+   "van": 2.61,
+   "tot": 3.86
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

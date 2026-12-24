@@ -1,0 +1,166 @@
+{
+ "formaat": "reel",
+ "duur": 10.03,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_tenne",
+  "zoom": [
+   [
+    0,
+    1.14
+   ],
+   [
+    2.5,
+    1.0
+   ],
+   [
+    10.03,
+    1.06
+   ]
+  ],
+  "x": 0.45,
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.74,
+   "y": 0.865,
+   "hoogte": 0.37,
+   "uitrusting": "ski",
+   "tot": 6.489999999999999,
+   "houding": [
+    [
+     0,
+     "ski_juich"
+    ],
+    [
+     0.9800000000000001,
+     "ski_sta"
+    ],
+    [
+     2.6999999999999997,
+     {
+      "basis": "wijs_links",
+      "ski": 1
+     }
+    ],
+    [
+     3.9199999999999995,
+     {
+      "basis": "ski_juich"
+     }
+    ],
+    [
+     5.41,
+     "sta"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s13.wav",
+    "van": 0.35,
+    "woorden": "knip/s13.json"
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.74,
+   "y": 0.865,
+   "hoogte": 0.37,
+   "van": 6.489999999999999,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich",
+      "pos": [
+       0,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     6.9399999999999995,
+     "sta"
+    ],
+    [
+     8.040000000000001,
+     "geheim"
+    ],
+    [
+     8.75,
+     "knipoog"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s13.wav",
+    "van": 0.35,
+    "woorden": "knip/s13.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Hohenhaus Tenne",
+   "tekst": "5 verdiepingen après-ski in Schladming",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 2.6999999999999997,
+   "tag": "@hotenne_schladming"
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 150
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Gelukt!",
+   "van": 0.25,
+   "tot": 1.03
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En meteen beneden in het stadion staat de Hohenhaus Tenne,",
+   "van": 1.03,
+   "tot": 3.72
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "vijf verdiepingen après-ski!",
+   "van": 3.72,
+   "tot": 5.46
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ski's uit, helm af, hoed op...",
+   "van": 5.46,
+   "tot": 8.09
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "maar echt heel even!",
+   "van": 8.09,
+   "tot": 10.03
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.3
+ },
+ "licht": {
+  "x": 0.4,
+  "y": 0.62,
+  "straal": 0.6,
+  "kleur": [
+   255,
+   214,
+   150
+  ],
+  "sterkte": 0.22,
+  "diepte": 0.3,
+  "flakker": false
+ }
+}

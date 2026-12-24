@@ -1,0 +1,287 @@
+{
+ "formaat": "reel",
+ "duur": 12.18,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_tenne_binnen",
+  "x": 0.5,
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.83,
+   "hoogte": 0.47,
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "dans",
+      "draai": -14,
+      "kantel": -5,
+      "L": [
+       0.5,
+       -0.22,
+       1.12
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.36
+      ],
+      "pos": [
+       0,
+       0,
+       0.02
+      ]
+     }
+    ],
+    [
+     0.3,
+     {
+      "basis": "dans",
+      "draai": 14,
+      "kantel": 5,
+      "L": [
+       0.5,
+       -0.22,
+       1.36
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.12
+      ],
+      "pos": [
+       0,
+       0,
+       0.08
+      ]
+     }
+    ],
+    [
+     0.6,
+     {
+      "basis": "dans",
+      "draai": -14,
+      "kantel": -5,
+      "L": [
+       0.5,
+       -0.22,
+       1.12
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.36
+      ],
+      "pos": [
+       0,
+       0,
+       0.02
+      ]
+     }
+    ],
+    [
+     0.9,
+     {
+      "basis": "dans",
+      "draai": 14,
+      "kantel": 5,
+      "L": [
+       0.5,
+       -0.22,
+       1.36
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.12
+      ],
+      "pos": [
+       0,
+       0,
+       0.08
+      ]
+     }
+    ],
+    [
+     1.2,
+     {
+      "basis": "dans",
+      "draai": -14,
+      "kantel": -5,
+      "L": [
+       0.5,
+       -0.22,
+       1.12
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.36
+      ],
+      "pos": [
+       0,
+       0,
+       0.02
+      ]
+     }
+    ],
+    [
+     1.5,
+     {
+      "basis": "dans",
+      "draai": 14,
+      "kantel": 5,
+      "L": [
+       0.5,
+       -0.22,
+       1.36
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.12
+      ],
+      "pos": [
+       0,
+       0,
+       0.08
+      ]
+     }
+    ],
+    [
+     1.8,
+     {
+      "basis": "dans",
+      "draai": -14,
+      "kantel": -5,
+      "L": [
+       0.5,
+       -0.22,
+       1.12
+      ],
+      "R": [
+       -0.5,
+       -0.22,
+       1.36
+      ],
+      "pos": [
+       0,
+       0,
+       0.02
+      ]
+     }
+    ],
+    [
+     2.35,
+     "schouders"
+    ],
+    [
+     3.9200000000000004,
+     "vertel"
+    ],
+    [
+     6.61,
+     "wijs_rechts"
+    ],
+    [
+     8.280000000000001,
+     "zwaai"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s14.wav",
+    "van": 0.35,
+    "woorden": "knip/s14.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Bij welke hut blijf jij zitten?",
+   "tekst": "Schrijf het in de reacties",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 3.9200000000000004,
+   "tot": 8.280000000000001
+  },
+  {
+   "soort": "bord",
+   "kop": "Tschüss!",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.74,
+   "touw": true,
+   "van": 8.330000000000002
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nou ja, kort was het niet.",
+   "van": 0.25,
+   "tot": 2.23
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En de schnitzel is ook op.",
+   "van": 2.23,
+   "tot": 3.97
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En bij welke hut blijf jij zitten?",
+   "van": 3.97,
+   "tot": 6.66
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Schrijf het in de reacties!",
+   "van": 6.66,
+   "tot": 8.33
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 8.33,
+   "tot": 12.18
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0
+  },
+  {
+   "van": 2.1,
+   "zoom": 1.35,
+   "x": 0.5,
+   "y": 0.52,
+   "naar": 1.4,
+   "tot": 3.9200000000000004
+  },
+  {
+   "van": 3.9200000000000004,
+   "zoom": 1.0,
+   "naar": 1.05,
+   "tot": 12.18
+  }
+ ],
+ "licht": {
+  "x": 0.5,
+  "y": 0.42,
+  "straal": 0.85,
+  "kleur": [
+   255,
+   150,
+   90
+  ],
+  "diepte": 0.4,
+  "sterkte": 0.5
+ }
+}

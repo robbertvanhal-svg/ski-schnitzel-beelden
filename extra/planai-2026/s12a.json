@@ -1,0 +1,117 @@
+{
+ "formaat": "reel",
+ "duur": 9.41,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_zielhang",
+  "zoom": [
+   [
+    0,
+    1.12
+   ],
+   [
+    9.41,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.36,
+   "y": 0.86,
+   "hoogte": 0.4,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "ski_sta",
+      "kijk": [
+       0.6,
+       0.8
+      ]
+     }
+    ],
+    [
+     1.88,
+     {
+      "basis": "schrik",
+      "ski": 1
+     }
+    ],
+    [
+     3.36,
+     "ski_sta"
+    ],
+    [
+     6.890000000000001,
+     {
+      "basis": "ski_juich"
+     }
+    ],
+    [
+     7.73,
+     "ski_sta"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s12a.wav",
+    "van": 0.35,
+    "woorden": "knip/s12a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "The Nightrace",
+   "tekst": "26 en 27 januari 2027 · Zielhang",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 3.36
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 140
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En dan sta je boven aan de Zielhang...",
+   "van": 0.25,
+   "tot": 3.32
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op 26 en 27 januari rijden hier de besten van de wereld,",
+   "van": 3.32,
+   "tot": 8.02
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "bij de Nightrace.",
+   "van": 8.02,
+   "tot": 9.41
+  }
+ ],
+ "nacht": {
+  "ramen_vanaf": 0.44
+ },
+ "licht": {
+  "x": 0.52,
+  "y": 0.6,
+  "straal": 0.36,
+  "kleur": [
+   205,
+   218,
+   255
+  ],
+  "sterkte": 0.3,
+  "diepte": 0.3,
+  "flakker": false
+ }
+}

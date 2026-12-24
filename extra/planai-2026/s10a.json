@@ -1,0 +1,130 @@
+{
+ "formaat": "reel",
+ "duur": 2.83,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": 1.3,
+  "x": [
+   [
+    0,
+    0.42
+   ],
+   [
+    2.83,
+    0.58
+   ]
+  ],
+  "y": [
+   [
+    0,
+    0.6
+   ],
+   [
+    2.83,
+    0.44
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "ding",
+   "naam": "planai_stoel",
+   "x": [
+    [
+     0,
+     0.4
+    ],
+    [
+     2.83,
+     0.52
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.6
+    ],
+    [
+     2.83,
+     0.54
+    ]
+   ],
+   "breedte": 1.05,
+   "belicht": false
+  },
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0,
+     0.4
+    ],
+    [
+     2.83,
+     0.52
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.83
+    ],
+    [
+     2.83,
+     0.77
+    ]
+   ],
+   "hoogte": 0.4,
+   "uitrusting": "ski",
+   "schaduw": false,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "ski_sta"
+     }
+    ],
+    [
+     1.6099999999999999,
+     {
+      "basis": "ski_sta",
+      "mond": [
+       0,
+       1,
+       0
+      ],
+      "verr": 1
+     }
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s10a.wav",
+    "van": 0.35,
+    "woorden": "knip/s10a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Fastenberg 6er",
+   "tekst": "nog één keer omhoog",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.25
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met de Fastenberg 6er nog één keer omhoog,",
+   "van": 0.25,
+   "tot": 2.83
+  }
+ ]
+}

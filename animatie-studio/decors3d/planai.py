@@ -1,7 +1,8 @@
 """Decors van de Planai in Schladming, nagebouwd naar foto's van de echte plekken (de foto's zelf staan niet in de repo).
 
   python decors3d/planai.py <decor> <uit.jpg> [--deel .4]
-decor: dalstation, schladminger, schafalm, iglo, willy, piste7, maerchenwiese, weitmoos, wieslech, piste1, kessler, zielhang, tenne, tenne_binnen
+decor: dalstation, schladminger, schafalm, iglo, willy, piste7, maerchenwiese, piste8, weitmoos, piste3, wieslech, piste1, kessler, zielhang, tenne, tenne_binnen
+losse dingen (png): cabine (gondel met open raam), stoel (zesstoelslift), kasnockerl
 zielhang en tenne zijn overdag getekend; maak.py maakt er met "nacht" avond van, de gele ramen en lampen blijven dan branden.
 """
 import argparse
@@ -819,9 +820,93 @@ def tenne_binnen(a):
     schilder_af(a.uit, 1350, 2400, False, a.deel, a.samples, ((1, .62, .48), .32), bol=8, schaduw=(.58, .38, .42), warm=(1.10, .98, .86))
 
 
+def piste8(a):
+    """Piste 8, de Weitmoosabfahrt: open en zonnig, met losse sparren en veel uitzicht."""
+    begin()
+
+    def v(g, l):
+        pistepaal(-3.35, -1.5, g(-3.35, -1.5), 8)
+    afdaling(8, 5.2, 17, 7, .10, v)
+    klaar(a, (0, -17, 3.6), (0, 0, 4.2), 38)
+
+
+def piste3(a):
+    """Piste 3, de Streicherabfahrt: smaller, door het bos."""
+    begin()
+
+    def v(g, l):
+        pistepaal(3.1, -1.5, g(3.1, -1.5), 3)
+    afdaling(3, 3.7, 52, 9, .18, v)
+    klaar(a, (0, -17, 3.6), (0, 0, 4.7), 38)
+
+
+def los(a, B, H, oog, doel, hoek, **kw):
+    """Los ding met doorzichtige achtergrond."""
+    camera(oog, doel, hoek)
+    zon((.45, .75, -.6), 3.0, (1, .93, .82), 6)
+    schilder_af(a.uit, B, H, False, a.deel, a.samples, ((.8, .85, 1), .8), bol=4, licht_wit=True, S=B * a.deel / 1080, **kw)
+
+
+def cabine(a):
+    """Zwart-gele Planaibahn-cabine met open raam: Onkel staat erachter en kijkt erdoor."""
+    begin()
+    zw = '#2b2b33'
+    blok((0, 0, .52), (2.5, .10, 1.04), zw, rond=.05)
+    blok((0, -.07, .72), (2.44, .05, .26), '#f7c81e', (0, 5, 0))
+    blok((0, -.07, .36), (2.42, .05, .10), '#f7c81e', (0, 3, 0))
+    blok((0, 0, 2.66), (2.5, .12, .36), zw, rond=.05)
+    for s in (-1, 1):
+        blok((s * 1.17, 0, 1.75), (.16, .10, 1.65), zw)
+    blok((0, 0, 2.92), (2.3, .5, .18), SNEEUW, rond=.08)
+    blok((0, .1, 3.35), (.14, .14, .95), '#8d959c')
+    blok((0, .1, 3.86), (.75, .16, .16), '#5b626a', rond=.04)
+    letters('PLANAI', (0, -.09, 2.65), .30, '#f7c81e', font='AlfaSlabOne-Regular.ttf', diep=.01)
+    los(a, 1100, 1700, (0, -12, 1.95), (0, 0, 1.95), 12.5)
+
+
+def stoel(a):
+    """Zesstoelslift: bank met rugleuning, zes plaatsen, aan de kabel."""
+    begin()
+    for i in range(6):
+        x = -1.5 + .6 * i
+        blok((x, 0, 1.25), (.54, .12, .75), '#2f3a48', (-8, 0, 0), rond=.05)
+        blok((x, -.32, .86), (.54, .62, .13), '#3c4a5c', rond=.05)
+    for s in (-1, 1):
+        buis((s * 1.9, 0, .8), (s * 1.9, 0, 2.3), .05, '#aeb6be', n=10)
+        blok((s * 1.86, -.32, 1.12), (.10, .62, .08), '#aeb6be')
+    buis((-1.9, 0, 2.3), (1.9, 0, 2.3), .055, '#aeb6be', n=10)
+    buis((0, 0, 2.3), (0, 0, 3.6), .06, '#aeb6be', n=10)
+    buis((-2.3, 0, 3.6), (2.3, 0, 3.75), .035, '#2b2b31', n=8)
+    blok((0, 0, 3.66), (.5, .14, .16), '#5b626a', rond=.04)
+    los(a, 1300, 1150, (0, -14, 2.3), (0, 0, 2.2), 19)
+
+
+def kasnockerl(a):
+    """IJzeren pannetje met Ennstaler Kasnockerl: deegknikkers met kaas en gebakken ui."""
+    begin()
+    draaivorm((0, 0, 0), [(0, 0), (.52, 0), (.66, .20), (.70, .20), (.72, .23), (.66, .24), (.60, .16), (0, .16)], '#2f2d31')
+    draaivorm((0, 0, 0), [(.57, .19), (.4, .28), (0, .33)], '#eec25a')
+    for s in (-1, 1):
+        for i in range(8):
+            t0, t1 = math.pi * i / 8 - math.pi / 2, math.pi * (i + 1) / 8 - math.pi / 2
+            buis((s * (.68 + .20 * math.cos(t0)), .17 * math.sin(t0), .21), (s * (.68 + .20 * math.cos(t1)), .17 * math.sin(t1), .21), .035, '#2f2d31', n=8)
+    rng = np.random.default_rng(3)
+    for i in range(110):
+        r, t = .56 * math.sqrt(rng.random()), 6.28 * rng.random()
+        bol((r * math.cos(t), r * math.sin(t), .18 + .22 * (1 - (r / .56) ** 2) * rng.random() + .03), (.085, .07, .06), ('#f3cf6a', '#f0c050', '#f7dc8c')[i % 3], n=12)
+    for i in range(16):
+        r, t, q = .42 * math.sqrt(rng.random()), 6.28 * rng.random(), 6.28 * rng.random()
+        x, y, z = r * math.cos(t), r * math.sin(t), .43 - .2 * (r / .56) ** 2
+        buis((x - .07 * math.cos(q), y - .07 * math.sin(q), z), (x + .07 * math.cos(q), y + .07 * math.sin(q), z + .02), .018, '#a65c22', n=7)
+    for i in range(14):
+        r, t = .4 * rng.random(), 6.28 * rng.random()
+        blok((r * math.cos(t), r * math.sin(t), .45 - .2 * (r / .56) ** 2), (.05, .018, .018), '#4ea24b', (0, 0, 360 * rng.random()))
+    los(a, 900, 620, (0, -4, 2.1), (0, 0, .16), 25)
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
-    p.add_argument('wat', choices=['dalstation', 'schladminger', 'schafalm', 'iglo', 'willy', 'piste7', 'maerchenwiese', 'weitmoos', 'wieslech', 'piste1', 'kessler', 'zielhang', 'tenne', 'tenne_binnen'])
+    p.add_argument('wat', choices=['dalstation', 'schladminger', 'schafalm', 'iglo', 'willy', 'piste7', 'maerchenwiese', 'weitmoos', 'wieslech', 'piste1', 'kessler', 'zielhang', 'tenne', 'tenne_binnen', 'piste8', 'piste3', 'cabine', 'stoel', 'kasnockerl'])
     p.add_argument('uit')
     p.add_argument('--deel', type=float, default=1.)
     p.add_argument('--samples', type=int, default=20)

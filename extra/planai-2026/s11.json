@@ -1,0 +1,112 @@
+{
+ "formaat": "reel",
+ "duur": 8.35,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_kessler",
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta"
+     }
+    ],
+    [
+     1.63,
+     "wijs_links"
+    ],
+    [
+     2.48,
+     "verliefd"
+    ],
+    [
+     4.71,
+     "vertel"
+    ],
+    [
+     6.15,
+     "armen_wijd"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s11.wav",
+    "van": 0.35,
+    "woorden": "knip/s11.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Kessler Alm",
+   "tekst": "bij het middenstation",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 1.63,
+   "tag": "@kessleralm",
+   "tot": 4.71
+  },
+  {
+   "soort": "bord",
+   "kop": "En nog meer hutten",
+   "tekst": "Lärchkogelhütte · Quellbodenhütte · Da Sepp · Rindi's Platzl · Mitterhausalm · Berggasthof Jager · Planaihof",
+   "x": 0.5,
+   "y": 0.2,
+   "breedte": 0.9,
+   "touw": true,
+   "van": 4.81
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Bij het middenstation ligt de Kessler Alm,",
+   "van": 0.25,
+   "tot": 2.53
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "met grote ramen richting de Dachstein.",
+   "van": 2.53,
+   "tot": 4.81
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En dat zijn nog lang niet alle hutten op de Planai!",
+   "van": 4.81,
+   "tot": 8.35
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

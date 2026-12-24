@@ -1,0 +1,81 @@
+{
+ "formaat": "reel",
+ "duur": 2.73,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "berghut_kachel",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.73,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "vuurgloed",
+   "x": 0.535,
+   "y": 0.585,
+   "straal": 0.09,
+   "sterkte": 0.6
+  },
+  {
+   "soort": "onkel",
+   "x": 0.4,
+   "y": 0.8,
+   "hoogte": 0.5,
+   "houding": [
+    [
+     0,
+     "zwaai"
+    ],
+    [
+     1.0699999999999998,
+     "armen_wijd"
+    ],
+    [
+     1.75,
+     "juich"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s01a.wav",
+    "van": 0.35,
+    "woorden": "knip/s01a.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Onkel Wiener op de Planai",
+   "tekst": "een dagje skiën langs de mooiste hutten",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Servus!",
+   "van": 0.25,
+   "tot": 1.12
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vandaag naar de Planai!",
+   "van": 1.12,
+   "tot": 2.73
+  }
+ ],
+ "licht": {
+  "x": 0.545,
+  "y": 0.6,
+  "straal": 0.6
+ }
+}

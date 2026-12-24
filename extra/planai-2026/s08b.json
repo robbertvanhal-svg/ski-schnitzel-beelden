@@ -1,0 +1,193 @@
+{
+ "formaat": "reel",
+ "duur": 3.5,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_piste8",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    3.5,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.528
+    ],
+    [
+     0.75,
+     0.588
+    ],
+    [
+     1.5,
+     0.477
+    ],
+    [
+     2.25,
+     0.602
+    ],
+    [
+     3.0,
+     0.4
+    ],
+    [
+     3.5,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.75,
+     0.503
+    ],
+    [
+     1.5,
+     0.571
+    ],
+    [
+     2.25,
+     0.662
+    ],
+    [
+     3.0,
+     0.775
+    ],
+    [
+     3.5,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.13
+    ],
+    [
+     0.75,
+     0.158
+    ],
+    [
+     1.5,
+     0.215
+    ],
+    [
+     2.25,
+     0.293
+    ],
+    [
+     3.0,
+     0.388
+    ],
+    [
+     3.5,
+     0.46
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.75,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.5,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     2.25,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     3.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     3.4,
+     "ski_juich"
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s08b.wav",
+    "van": 0.15,
+    "woorden": "knip/s08b.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Piste 8",
+   "tekst": "Weitmoosabfahrt",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.4
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en dan over piste 8, de Weitmoosabfahrt,",
+   "van": 0.05,
+   "tot": 3.5
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "formaat": "reel",
+ "duur": 6.74,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_piste1",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    6.74,
+    1.05
+   ]
+  ]
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": [
+    [
+     0.0,
+     0.407
+    ],
+    [
+     0.62,
+     0.485
+    ],
+    [
+     1.24,
+     0.412
+    ],
+    [
+     1.86,
+     0.522
+    ],
+    [
+     2.48,
+     0.403
+    ],
+    [
+     3.1,
+     0.569
+    ],
+    [
+     3.72,
+     0.385
+    ],
+    [
+     4.34,
+     0.624
+    ],
+    [
+     4.46,
+     0.5
+    ]
+   ],
+   "y": [
+    [
+     0.0,
+     0.47
+    ],
+    [
+     0.62,
+     0.487
+    ],
+    [
+     1.24,
+     0.52
+    ],
+    [
+     1.86,
+     0.566
+    ],
+    [
+     2.48,
+     0.622
+    ],
+    [
+     3.1,
+     0.688
+    ],
+    [
+     3.72,
+     0.762
+    ],
+    [
+     4.34,
+     0.843
+    ],
+    [
+     4.46,
+     0.86
+    ]
+   ],
+   "hoogte": [
+    [
+     0.0,
+     0.13
+    ],
+    [
+     0.62,
+     0.145
+    ],
+    [
+     1.24,
+     0.175
+    ],
+    [
+     1.86,
+     0.216
+    ],
+    [
+     2.48,
+     0.267
+    ],
+    [
+     3.1,
+     0.326
+    ],
+    [
+     3.72,
+     0.392
+    ],
+    [
+     4.34,
+     0.465
+    ],
+    [
+     4.46,
+     0.48
+    ]
+   ],
+   "houding": [
+    [
+     0.0,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     0.62,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     1.24,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     1.86,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     2.48,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     3.1,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     3.72,
+     {
+      "basis": "ski_daal",
+      "draai": 42,
+      "kantel": -9
+     }
+    ],
+    [
+     4.34,
+     {
+      "basis": "ski_daal",
+      "draai": -42,
+      "kantel": 9
+     }
+    ],
+    [
+     4.36,
+     "ski_juich"
+    ],
+    [
+     4.96,
+     {
+      "basis": "ski_sta",
+      "knip": [
+       1,
+       0
+      ],
+      "hoofd": [
+       0,
+       6,
+       0
+      ]
+     }
+    ]
+   ],
+   "uitrusting": "ski",
+   "stem": {
+    "bestand": "knip/s10c.wav",
+    "van": 0.15,
+    "woorden": "knip/s10c.json"
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "WK 2013",
+   "tekst": "hier ging het om goud",
+   "x": 0.5,
+   "y": 0.165,
+   "breedte": 0.84,
+   "touw": true,
+   "van": 0.5700000000000001,
+   "tot": 4.46
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar ging het in 2013 om goud...",
+   "van": 0.05,
+   "tot": 2.78
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en vandaag om mij!",
+   "van": 2.78,
+   "tot": 4.56
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "(Ik ga wel iets langzamer.)",
+   "van": 4.56,
+   "tot": 6.74
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}

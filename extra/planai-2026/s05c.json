@@ -1,0 +1,74 @@
+{
+ "formaat": "reel",
+ "duur": 2.79,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 16,
+ "achtergrond": {
+  "naam": "planai_willy",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    2.79,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.8,
+   "y": 0.86,
+   "hoogte": 0.36,
+   "uitrusting": "ski",
+   "houding": [
+    [
+     0,
+     "vertel"
+    ],
+    [
+     1.42,
+     "trots"
+    ]
+   ],
+   "stem": {
+    "bestand": "knip/s05c.wav",
+    "van": 0.2,
+    "woorden": "knip/s05c.json"
+   }
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 70
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De zomer erna stond de hut er.",
+   "van": 0.1,
+   "tot": 2.79
+  }
+ ],
+ "licht": {
+  "x": 0.86,
+  "y": 0.3,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   226,
+   160
+  ],
+  "schaduw": [
+   0.55,
+   0.62,
+   0.92
+  ],
+  "diepte": 0.32,
+  "flakker": false,
+  "sterkte": 0.45
+ }
+}
