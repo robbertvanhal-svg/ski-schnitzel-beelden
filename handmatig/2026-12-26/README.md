@@ -1,0 +1,26 @@
+# Zelf posten: zaterdag 26 december 2026
+
+Buffer is geblokkeerd (API-quotum op tot ca. 31 dec 2026). Alles hieronder staat klaar om zelf in Instagram te plaatsen, op tijd gesorteerd.
+Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik op het kopieer-icoon rechts boven een caption om die te kopiëren.
+
+---
+
+## 1. 14:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1400-reel-reel-13-za-26dec-skihotel-berghof-riesneralm/01-reel-13-za-26dec-skihotel-berghof-riesneralm.mp4)
+- Tags: @riesneralm
+
+Caption:
+
+```text
+Skihotel Oostenrijk: Hotel Berghof, Riesneralm in Donnersbachwald, Stiermarken (@riesneralm) 🎿 Naar dit driesterrenhotel rijd je niet met de auto: volgens de eigen site ligt het aan het middenstation, direct aan de piste, en is het alleen met de kabelbaan bereikbaar (de stoeltjeslift Riesnerbahn). Je auto blijft gratis bij het dalstation staan. Het hotel heeft 22 kamers, een Finse sauna, een kruidensauna, een infraroodcabine en een whirlpool met panorama-uitzicht, en een skistal met droger voor je skischoenen. 's Ochtends sta je als hotelgast vroeg op de vers geprepareerde pistes. Het skigebied Riesneralm telt 32 kilometer piste. Het hotel is alleen in de winter open, dit seizoen van 28 november 2026 tot 4 april 2027.
+
+Jij na het skiën: de sauna in 🅰 of in de whirlpool met uitzicht 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skihotel aan de piste · Riesneralm · Donnersbachwald · skiën in Stiermarken · skivakantie Oostenrijk
+
+Bron: riesneralm-hotelberghof.at en riesneralm.at, gelezen op 25 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skihotel #riesneralm
+```
+
