@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (25 dec 2026).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-25.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/0831-story-weerbericht-2026-12-25/01-weerbericht-2026-12-25.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1400-reel-reel-11-vr-25dec-verblijf-katschberglodge/01-reel-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -56,7 +67,7 @@ Bron: katschberg-lodge.at, gelezen op 24 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1405-story-story-11-vr-25dec-verblijf-katschberglodge/01-story-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -67,7 +78,7 @@ Geen caption (story).
 
 ---
 
-## 4. 19:30 · reel (muziek zit al in het filmpje)
+## 5. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
