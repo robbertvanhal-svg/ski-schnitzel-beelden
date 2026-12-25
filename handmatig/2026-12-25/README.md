@@ -158,7 +158,28 @@ Geen caption (story).
 
 ---
 
-## 10. 19:30 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-15-vr-25dec-weekendtip-skiarlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1800-reel-reel-15-vr-25dec-weekendtip-skiarlberg/01-reel-15-vr-25dec-weekendtip-skiarlberg.mp4)
+- Tags: @skiarlberg @stantonamarlberg @lechzuers
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: weekendtip voor zaterdag 26 en zondag 27 december is Ski Arlberg, Tirol en Vorarlberg (@skiarlberg) ⛷️ In het gebied van St. Anton (@stantonamarlberg), Lech Zürs (@lechzuers) en Warth-Schröcken ligt volgens het sneeuwbericht 185 cm sneeuw op de berg en 60 cm in het dal. Van de 301 kilometer piste zijn er 229 open, en 82 van de 85 liften draaien; de dalafdaling is open. Het weer op 2.300 meter: zaterdag veel zon (ruim 7 uur) bij -1 tot 4 graden en weinig wind, zondag bewolkt met ongeveer 7 cm verse sneeuw en 's ochtends tot -10 graden. Zaterdag dus voor de zon, zondag voor de verse sneeuw. Het weerbericht kan nog verschuiven: check het voor je vertrekt.
+
+Jij: skiën in de zon 🅰 of in de verse sneeuw 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+weekendtip skiën · Ski Arlberg · St. Anton am Arlberg · Lech Zürs · sneeuwbericht Oostenrijk
+
+Bron: skiresort.com (sneeuwbericht van 24 dec 2026) en Open-Meteo (verwachting op 2.300 m, opgehaald op 25 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #skien #arlberg
+```
+
+---
+
+## 11. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
