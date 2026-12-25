@@ -87,7 +87,37 @@ Geen caption (story).
 
 ---
 
-## 6. 19:30 · reel (muziek zit al in het filmpje)
+## 6. 16:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1630-reel-reel-14-vr-25dec-sneeuwhoogtes/01-reel-14-vr-25dec-sneeuwhoogtes.mp4)
+- Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
+- Let op: Sneeuwhoogtes blijft een beeldpost (geen Onkel-film). Obertauern niet taggen.
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: sneeuwhoogtes op eerste kerstdag in Tirol, Vorarlberg en Salzburgerland ❄️ Zoveel sneeuw ligt er volgens de sneeuwberichten (berg / dal):
+
+❄️ Ski Arlberg, Tirol en Vorarlberg (@skiarlberg): 185 / 60 cm
+❄️ Sölden, Ötztal, Tirol (@soelden.official): 170 / 20 cm
+❄️ Ischgl, Paznaun, Tirol (@ischgl_com): 110 / 30 cm
+❄️ Obertauern, Salzburgerland: 105 / 75 cm
+❄️ Kitzbühel, Tirol (@kitzski): 60 / 30 cm
+
+Sölden stond een week geleden nog op 85 / 0 cm en staat nu op 170 / 20 cm. De berichten zijn van 24 en 25 december; de sneeuw die vandaag valt, zit er mogelijk nog niet in.
+
+Jij: liever een dik pak sneeuw op de berg 🅰 of wit tot in het dal 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+sneeuwhoogte Oostenrijk · sneeuwbericht · Arlberg · Sölden · Ischgl · skivakantie kerst
+
+Bron: skiresort.com, sneeuwberichten van 24 en 25 dec 2026.
+
+#wintersport #sneeuwhoogte #skivakantie #oostenrijk #arlberg
+```
+
+---
+
+## 7. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
