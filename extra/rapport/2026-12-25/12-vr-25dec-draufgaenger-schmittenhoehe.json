@@ -1,0 +1,750 @@
+{
+ "formaat": "reel",
+ "duur": 38.54,
+ "achtergrond": {
+  "naam": "dalstation_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    38.54,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-vr-25dec-draufgaenger-schmittenhoehe-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.55,
+       "Servus"
+      ],
+      [
+       0.55,
+       0.04,
+       "und"
+      ],
+      [
+       0.6092,
+       0.3408,
+       "frohe"
+      ],
+      [
+       0.9706,
+       0.6194,
+       "Weihnachten"
+      ],
+      [
+       1.88,
+       0.17,
+       "Wisst"
+      ],
+      [
+       2.06,
+       0.1,
+       "ihr"
+      ],
+      [
+       2.16,
+       0.37,
+       "schon"
+      ],
+      [
+       2.57,
+       0.11,
+       "was"
+      ],
+      [
+       2.6803,
+       0.1397,
+       "am"
+      ],
+      [
+       2.8379,
+       0.4121,
+       "Sonntag"
+      ],
+      [
+       3.38,
+       0.17,
+       "oben"
+      ],
+      [
+       3.5774,
+       0.1626,
+       "auf"
+      ],
+      [
+       3.78,
+       0.04,
+       "der"
+      ],
+      [
+       3.8753,
+       0.5947,
+       "Schmittenhöhe"
+      ],
+      [
+       4.5573,
+       0.1127,
+       "in"
+      ],
+      [
+       4.7019,
+       0.2781,
+       "Zell"
+      ],
+      [
+       5.0026,
+       0.1274,
+       "am"
+      ],
+      [
+       5.1445,
+       0.1255,
+       "See"
+      ],
+      [
+       5.3552,
+       0.3548,
+       "los"
+      ],
+      [
+       5.7129,
+       0.2071,
+       "ist"
+      ]
+     ],
+     "tekst": "Servus und frohe Weihnachten! Wisst ihr schon, was am Sonntag oben auf der Schmittenhöhe in Zell am See los ist …?",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-vr-25dec-draufgaenger-schmittenhoehe-stem\\zin02.wav",
+     "van": 7.768,
+     "woorden": [
+      [
+       0.0,
+       0.21,
+       "Da"
+      ],
+      [
+       0.21,
+       0.19,
+       "spielen"
+      ],
+      [
+       0.49,
+       0.06,
+       "um"
+      ],
+      [
+       0.5531,
+       0.4169,
+       "vierzehn"
+      ],
+      [
+       0.9774,
+       0.1326,
+       "Uhr"
+      ],
+      [
+       1.125,
+       0.085,
+       "Die"
+      ],
+      [
+       1.2797,
+       0.5303,
+       "Draufgänger"
+      ],
+      [
+       1.8643,
+       0.2957,
+       "live"
+      ],
+      [
+       2.1622,
+       0.1578,
+       "auf"
+      ],
+      [
+       2.38,
+       0.04,
+       "der"
+      ],
+      [
+       2.4874,
+       0.3626,
+       "Terrasse"
+      ],
+      [
+       2.8773,
+       0.1527,
+       "vom"
+      ],
+      [
+       3.06,
+       0.54,
+       "Berghotel"
+      ],
+      [
+       3.8,
+       0.1,
+       "mit"
+      ],
+      [
+       3.9324,
+       0.7476,
+       "Volksmusik"
+      ],
+      [
+       4.71,
+       0.45,
+       "Schlager"
+      ],
+      [
+       5.2189,
+       0.2011,
+       "und"
+      ],
+      [
+       5.4791,
+       0.6409,
+       "Partyhits"
+      ]
+     ],
+     "tekst": "Da spielen um vierzehn Uhr {Die Draufgänger} live auf der Terrasse vom Berghotel, mit Volksmusik, Schlager und Partyhits!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-vr-25dec-draufgaenger-schmittenhoehe-stem\\zin03.wav",
+     "van": 14.484,
+     "woorden": [
+      [
+       0.01,
+       0.21,
+       "Mein"
+      ],
+      [
+       0.22,
+       0.32,
+       "Nachbar"
+      ],
+      [
+       0.5688,
+       0.3112,
+       "fragt"
+      ],
+      [
+       0.95,
+       0.34,
+       "natürlich"
+      ],
+      [
+       1.3281,
+       0.4219,
+       "gleich"
+      ],
+      [
+       1.98,
+       0.04,
+       "Und"
+      ],
+      [
+       2.0524,
+       0.2076,
+       "was"
+      ],
+      [
+       2.34,
+       0.3,
+       "kostet"
+      ],
+      [
+       2.6804,
+       0.0396,
+       "der"
+      ],
+      [
+       2.7468,
+       0.4632,
+       "Spaß"
+      ]
+     ],
+     "tekst": "Mein Nachbar fragt natürlich gleich: „Und was kostet der Spaß?“",
+     "gevoel": "citaat"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-vr-25dec-draufgaenger-schmittenhoehe-stem\\zin04.wav",
+     "van": 18.33,
+     "woorden": [
+      [
+       0.0,
+       0.06,
+       "Der"
+      ],
+      [
+       0.08,
+       0.38,
+       "Eintritt"
+      ],
+      [
+       0.4898,
+       0.1402,
+       "ist"
+      ],
+      [
+       0.6526,
+       0.3074,
+       "frei"
+      ],
+      [
+       1.37,
+       0.04,
+       "ihr"
+      ],
+      [
+       1.4291,
+       0.3909,
+       "braucht"
+      ],
+      [
+       1.82,
+       0.16,
+       "nur"
+      ],
+      [
+       2.0222,
+       0.0678,
+       "ein"
+      ],
+      [
+       2.19,
+       0.43,
+       "gültiges"
+      ],
+      [
+       2.6212,
+       0.8088,
+       "Seilbahnticket"
+      ],
+      [
+       3.7,
+       0.04,
+       "und"
+      ],
+      [
+       3.7589,
+       0.3511,
+       "hinauf"
+      ],
+      [
+       4.16,
+       0.16,
+       "geht"
+      ],
+      [
+       4.3267,
+       0.1333,
+       "es"
+      ],
+      [
+       4.4887,
+       0.1313,
+       "mit"
+      ],
+      [
+       4.6449,
+       0.0351,
+       "der"
+      ],
+      [
+       4.7367,
+       0.8433,
+       "Schmittenhöhebahn"
+      ]
+     ],
+     "tekst": "Der Eintritt ist frei, ihr braucht nur ein gültiges Seilbahnticket, und hinauf geht es mit der Schmittenhöhebahn.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-vr-25dec-draufgaenger-schmittenhoehe-stem\\zin05.wav",
+     "van": 24.511,
+     "woorden": [
+      [
+       0.0,
+       0.19,
+       "Und"
+      ],
+      [
+       0.19,
+       0.07,
+       "um"
+      ],
+      [
+       0.2733,
+       0.2567,
+       "halb"
+      ],
+      [
+       0.5441,
+       0.2359,
+       "vier"
+      ],
+      [
+       0.8,
+       0.42,
+       "übernimmt"
+      ],
+      [
+       1.2289,
+       0.1011,
+       "dann"
+      ],
+      [
+       1.376,
+       0.054,
+       "der"
+      ],
+      [
+       1.45,
+       0.24,
+       "DJ"
+      ],
+      [
+       1.7253,
+       0.6447,
+       "In-Style"
+      ],
+      [
+       2.68,
+       0.04,
+       "und"
+      ],
+      [
+       2.7424,
+       0.0776,
+       "die"
+      ],
+      [
+       2.8671,
+       0.3429,
+       "Party"
+      ],
+      [
+       3.2239,
+       0.1761,
+       "geht"
+      ],
+      [
+       3.4131,
+       0.2869,
+       "weiter"
+      ],
+      [
+       3.7098,
+       0.1402,
+       "bis"
+      ],
+      [
+       3.85,
+       0.4,
+       "sechzehn"
+      ],
+      [
+       4.2947,
+       0.1853,
+       "Uhr"
+      ]
+     ],
+     "tekst": "Und um halb vier übernimmt dann der {DJ In-Style}, und die Party geht weiter bis sechzehn Uhr.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-12-vr-25dec-draufgaenger-schmittenhoehe-stem\\zin06.wav",
+     "van": 29.621,
+     "woorden": [
+      [
+       0.0,
+       0.36,
+       "Also"
+      ],
+      [
+       0.58,
+       0.24,
+       "tanzt"
+      ],
+      [
+       0.8299,
+       0.1001,
+       "ihr"
+      ],
+      [
+       0.9431,
+       0.3369,
+       "vorne"
+      ],
+      [
+       1.2942,
+       0.0858,
+       "an"
+      ],
+      [
+       1.4303,
+       0.0497,
+       "der"
+      ],
+      [
+       1.5302,
+       0.3498,
+       "Bühne"
+      ],
+      [
+       1.9047,
+       0.2653,
+       "oder"
+      ],
+      [
+       2.2353,
+       0.2547,
+       "schaut"
+      ],
+      [
+       2.55,
+       0.04,
+       "ihr"
+      ],
+      [
+       2.6154,
+       0.2346,
+       "lieber"
+      ],
+      [
+       2.8606,
+       0.4094,
+       "gemütlich"
+      ],
+      [
+       3.3,
+       0.2,
+       "zu"
+      ],
+      [
+       4.08,
+       0.27,
+       "Schreibt"
+      ],
+      [
+       4.41,
+       0.07,
+       "es"
+      ],
+      [
+       4.4878,
+       0.0522,
+       "in"
+      ],
+      [
+       4.5976,
+       0.0324,
+       "die"
+      ],
+      [
+       4.6768,
+       0.6032,
+       "Kommentare"
+      ],
+      [
+       5.48,
+       0.25,
+       "pfiat"
+      ],
+      [
+       5.82,
+       0.2,
+       "enk"
+      ],
+      [
+       6.03,
+       0.11,
+       "und"
+      ],
+      [
+       6.1721,
+       0.4179,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, tanzt ihr vorne an der Bühne oder schaut ihr lieber gemütlich zu? Schreibt es in die Kommentare, pfiat enk und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Evenement",
+   "tekst": "Zo 27 dec · Schmittenhöhe · Zell am See",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 7.768
+  },
+  {
+   "soort": "bord",
+   "kop": "Live",
+   "tekst": "Die Draufgänger · 14 uur · terras Berghotel",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.768,
+   "tot": 14.484
+  },
+  {
+   "soort": "bord",
+   "kop": "Toegang",
+   "tekst": "gratis met geldig kabelbaanticket",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.484,
+   "tot": 18.33
+  },
+  {
+   "soort": "bord",
+   "kop": "Omhoog",
+   "tekst": "met de Schmittenhöhebahn",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.33,
+   "tot": 24.511
+  },
+  {
+   "soort": "bord",
+   "kop": "Daarna",
+   "tekst": "15.30 uur DJ In-Style · tot 16 uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 24.511,
+   "tot": 29.621
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "schmitten.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 29.621,
+   "tot": 38.535
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@schmitten.at",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vrolijk kerstfeest! Weet je al wat er zondag op de Schmittenhöhe in Zell am See is?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 7.768
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Om 14 uur spelen Die Draufgänger live op het terras van het Berghotel!",
+   "y": 0.975,
+   "van": 7.768,
+   "tot": 14.484
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mijn buurman vraagt natuurlijk meteen: \"En wat kost dat?\"",
+   "y": 0.975,
+   "van": 14.484,
+   "tot": 18.33
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Gratis toegang met een geldig kabelbaanticket. Omhoog met de Schmittenhöhebahn.",
+   "y": 0.975,
+   "van": 18.33,
+   "tot": 24.511
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Om half vier neemt DJ In-Style het over, en het feest gaat door tot 16 uur.",
+   "y": 0.975,
+   "van": 24.511,
+   "tot": 29.621
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dans je vooraan of kijk je liever rustig toe? Zet het in de reacties. Tschüss!",
+   "y": 0.975,
+   "van": 29.621,
+   "tot": 38.535
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

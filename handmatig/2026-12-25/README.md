@@ -54,7 +54,28 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-12-vr-25dec-draufgaenger-schmittenhoehe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1200-reel-reel-12-vr-25dec-draufgaenger-schmittenhoehe/01-reel-12-vr-25dec-draufgaenger-schmittenhoehe.mp4)
+- Tags: @schmitten.at @zellamseekaprun @die_draufgaenger
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: Schmittenhöhe in Zell am See, Salzburgerland (@schmitten.at, @zellamseekaprun) krijgt zondag een feest op de berg 🎉 Op zondag 27 december spelen Die Draufgänger (@die_draufgaenger) live op het terras van het Berghotel Schmittenhöhe. De partyband uit Stiermarken, bekend van "Cordula Grün", begint om 14 uur met een mix van volksmuziek, schlager en partyhits. Om 15.30 uur neemt DJ In-Style het over; het programma loopt tot 16 uur. Het concert hoort bij de reeks Schmitten Sound: volgens de bergbaan is de toegang gratis met een geldig kabelbaanticket, en je komt er met de Schmittenhöhebahn. Het is buiten, dus bij slecht weer kan het programma wijzigen: check schmitten.at voor je gaat.
+
+Jij: vooraan dansen bij het podium 🅰 of rustig toekijken met een drankje 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+après-ski Zell am See · Schmittenhöhe · Die Draufgänger · events skigebieden · kerstvakantie wintersport
+
+Bron: schmitten.at en zellamsee-kaprun.com (officiële eventpagina's), die-draufgaenger.at, gelezen op 25 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #zellamsee
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1400-reel-reel-11-vr-25dec-verblijf-katschberglodge/01-reel-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -76,7 +97,7 @@ Bron: katschberg-lodge.at, gelezen op 24 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1405-story-story-11-vr-25dec-verblijf-katschberglodge/01-story-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -87,7 +108,7 @@ Geen caption (story).
 
 ---
 
-## 6. 16:30 · reel (muziek zit al in het filmpje)
+## 7. 16:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1630-reel-reel-14-vr-25dec-sneeuwhoogtes/01-reel-14-vr-25dec-sneeuwhoogtes.mp4)
 - Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
@@ -117,7 +138,7 @@ Bron: skiresort.com, sneeuwberichten van 24 en 25 dec 2026.
 
 ---
 
-## 7. 16:35 · story (muziek zit al in het filmpje)
+## 8. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1635-story-story-14-vr-25dec-sneeuwhoogtes/01-story-14-vr-25dec-sneeuwhoogtes.mp4)
 - Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
@@ -127,7 +148,7 @@ Geen caption (story).
 
 ---
 
-## 8. 19:30 · reel (muziek zit al in het filmpje)
+## 9. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen

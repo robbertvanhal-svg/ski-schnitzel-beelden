@@ -1,0 +1,599 @@
+{
+ "formaat": "reel",
+ "duur": 33.95,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    33.95,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-15-vr-25dec-weekendtip-skiarlberg-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.02,
+       0.51,
+       "Servus"
+      ],
+      [
+       0.9,
+       0.14,
+       "Wisst"
+      ],
+      [
+       1.043,
+       0.117,
+       "ihr"
+      ],
+      [
+       1.1877,
+       0.2723,
+       "schon"
+      ],
+      [
+       1.5691,
+       0.1509,
+       "wohin"
+      ],
+      [
+       1.769,
+       0.061,
+       "am"
+      ],
+      [
+       1.8827,
+       0.6073,
+       "Wochenende"
+      ],
+      [
+       2.87,
+       0.18,
+       "Mein"
+      ],
+      [
+       3.0865,
+       0.1535,
+       "Tipp"
+      ],
+      [
+       3.2585,
+       0.1115,
+       "für"
+      ],
+      [
+       3.4176,
+       0.4224,
+       "Samstag"
+      ],
+      [
+       3.8563,
+       0.0937,
+       "und"
+      ],
+      [
+       3.9539,
+       0.3561,
+       "Sonntag"
+      ],
+      [
+       4.3301,
+       0.0999,
+       "ist"
+      ],
+      [
+       4.4515,
+       0.0685,
+       "der"
+      ],
+      [
+       4.6111,
+       0.3389,
+       "Arlberg"
+      ]
+     ],
+     "tekst": "Servus! Wisst ihr schon, wohin am Wochenende …? Mein Tipp für Samstag und Sonntag ist der *Arlberg*!",
+     "gevoel": "groet"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-15-vr-25dec-weekendtip-skiarlberg-stem\\zin02.wav",
+     "van": 6.592,
+     "woorden": [
+      [
+       0.0,
+       0.34,
+       "Oben"
+      ],
+      [
+       0.34,
+       0.06,
+       "am"
+      ],
+      [
+       0.46,
+       0.3,
+       "Berg"
+      ],
+      [
+       0.83,
+       0.17,
+       "liegen"
+      ],
+      [
+       1.0469,
+       1.0531,
+       "hundertfünfundachtzig"
+      ],
+      [
+       2.1401,
+       0.5599,
+       "Zentimeter"
+      ],
+      [
+       2.7324,
+       0.2876,
+       "Schnee"
+      ],
+      [
+       3.055,
+       0.135,
+       "und"
+      ],
+      [
+       3.2099,
+       0.1101,
+       "im"
+      ],
+      [
+       3.35,
+       0.2,
+       "Tal"
+      ],
+      [
+       3.6028,
+       0.5272,
+       "sechzig"
+      ],
+      [
+       4.31,
+       0.11,
+       "na"
+      ],
+      [
+       4.4567,
+       0.5033,
+       "servas"
+      ]
+     ],
+     "tekst": "Oben am Berg liegen hundertfünfundachtzig Zentimeter Schnee und im Tal sechzig, na servas!",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-15-vr-25dec-weekendtip-skiarlberg-stem\\zin03.wav",
+     "van": 12.196,
+     "woorden": [
+      [
+       0.0,
+       0.19,
+       "Und"
+      ],
+      [
+       0.19,
+       0.26,
+       "offen"
+      ],
+      [
+       0.49,
+       0.24,
+       "sind"
+      ],
+      [
+       0.7674,
+       1.3626,
+       "zweihundertneunundzwanzig"
+      ],
+      [
+       2.1516,
+       0.1384,
+       "von"
+      ],
+      [
+       2.3294,
+       0.7706,
+       "dreihunderteins"
+      ],
+      [
+       3.16,
+       0.95,
+       "Pistenkilometern"
+      ],
+      [
+       4.14,
+       0.2,
+       "und"
+      ],
+      [
+       4.34,
+       0.91,
+       "zweiundachtzig"
+      ],
+      [
+       5.2751,
+       0.1149,
+       "von"
+      ],
+      [
+       5.4159,
+       0.7441,
+       "fünfundachtzig"
+      ],
+      [
+       6.1939,
+       0.3461,
+       "Liften"
+      ]
+     ],
+     "tekst": "Und offen sind zweihundertneunundzwanzig von dreihunderteins Pistenkilometern und zweiundachtzig von fünfundachtzig Liften.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-15-vr-25dec-weekendtip-skiarlberg-stem\\zin04.wav",
+     "van": 19.385,
+     "woorden": [
+      [
+       0.0,
+       0.18,
+       "Am"
+      ],
+      [
+       0.18,
+       0.47,
+       "Samstag"
+      ],
+      [
+       0.6628,
+       0.2672,
+       "scheint"
+      ],
+      [
+       0.9462,
+       0.1538,
+       "lang"
+      ],
+      [
+       1.1545,
+       0.0755,
+       "die"
+      ],
+      [
+       1.2716,
+       0.3284,
+       "Sonne"
+      ],
+      [
+       1.96,
+       0.12,
+       "aber"
+      ],
+      [
+       2.11,
+       0.13,
+       "am"
+      ],
+      [
+       2.2607,
+       0.5893,
+       "Sonntag"
+      ],
+      [
+       3.32,
+       0.04,
+       "da"
+      ],
+      [
+       3.36,
+       0.33,
+       "schneit"
+      ],
+      [
+       3.6946,
+       0.1454,
+       "es"
+      ],
+      [
+       3.8751,
+       0.3149,
+       "wieder"
+      ],
+      [
+       4.47,
+       0.09,
+       "so"
+      ],
+      [
+       4.6891,
+       0.0909,
+       "um"
+      ],
+      [
+       4.8367,
+       0.0533,
+       "die"
+      ],
+      [
+       4.9699,
+       0.3301,
+       "sieben"
+      ],
+      [
+       5.3,
+       0.59,
+       "Zentimeter"
+      ]
+     ],
+     "tekst": "Am Samstag scheint lang die Sonne, aber am Sonntag … da schneit es wieder, so um die sieben Zentimeter.",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-15-vr-25dec-weekendtip-skiarlberg-stem\\zin05.wav",
+     "van": 25.911,
+     "woorden": [
+      [
+       0.0,
+       0.38,
+       "Also"
+      ],
+      [
+       0.47,
+       0.21,
+       "fahrt"
+      ],
+      [
+       0.75,
+       0.05,
+       "ihr"
+      ],
+      [
+       0.8466,
+       0.2234,
+       "lieber"
+      ],
+      [
+       1.09,
+       0.09,
+       "in"
+      ],
+      [
+       1.1936,
+       0.0864,
+       "der"
+      ],
+      [
+       1.34,
+       0.28,
+       "Sonne"
+      ],
+      [
+       1.7321,
+       0.2179,
+       "oder"
+      ],
+      [
+       1.9785,
+       0.1215,
+       "im"
+      ],
+      [
+       2.1146,
+       0.2954,
+       "frischen"
+      ],
+      [
+       2.4372,
+       0.3428,
+       "Schnee"
+      ],
+      [
+       3.3,
+       0.25,
+       "Schreibt"
+      ],
+      [
+       3.5583,
+       0.1217,
+       "es"
+      ],
+      [
+       3.6817,
+       0.0483,
+       "in"
+      ],
+      [
+       3.7777,
+       0.0323,
+       "die"
+      ],
+      [
+       3.8694,
+       0.6306,
+       "Kommentare"
+      ],
+      [
+       4.66,
+       0.27,
+       "pfiat"
+      ],
+      [
+       4.97,
+       0.23,
+       "enk"
+      ],
+      [
+       5.2126,
+       0.1374,
+       "und"
+      ],
+      [
+       5.3646,
+       0.4054,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, fahrt ihr lieber in der Sonne oder im frischen Schnee? Schreibt es in die Kommentare, pfiat enk und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Weekendtip",
+   "tekst": "Ski Arlberg · 26–27 december",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.592
+  },
+  {
+   "soort": "bord",
+   "kop": "Sneeuw",
+   "tekst": "185 cm berg · 60 cm dal",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.592,
+   "tot": 12.196
+  },
+  {
+   "soort": "bord",
+   "kop": "Open",
+   "tekst": "229 van 301 km · 82 van 85 liften",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.196,
+   "tot": 19.385
+  },
+  {
+   "soort": "bord",
+   "kop": "Het weer",
+   "tekst": "za: veel zon · zo: ± 7 cm sneeuw",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.385,
+   "tot": 25.911
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "skiresort.com · Open-Meteo",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.911,
+   "tot": 33.946
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@skiarlberg",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Weet je al waar je dit weekend heen gaat? Mijn tip voor zaterdag en zondag: de Arlberg!",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.592
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Boven op de berg ligt 185 centimeter sneeuw en in het dal 60. Niet mis!",
+   "y": 0.975,
+   "van": 6.592,
+   "tot": 12.196
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Open zijn 229 van de 301 kilometer piste en 82 van de 85 liften.",
+   "y": 0.975,
+   "van": 12.196,
+   "tot": 19.385
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zaterdag schijnt lang de zon, maar zondag sneeuwt het weer: ongeveer 7 centimeter.",
+   "y": 0.975,
+   "van": 19.385,
+   "tot": 25.911
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ski je liever in de zon of in de verse sneeuw? Zet het in de reacties. Tschüss!",
+   "y": 0.975,
+   "van": 25.911,
+   "tot": 33.946
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\vierter-dezember.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

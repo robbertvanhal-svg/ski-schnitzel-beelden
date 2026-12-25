@@ -1,0 +1,12 @@
+1 {'gevoel': 'vraag', 'toon': 220, 'melodie': 2.85, 'doel': 4.8, 'kracht': 8.0, 'tempo': 5.7, 'doeltempo': 4.7, 'pauzes': 1, 'langste_pauze': 0.32}
+2 {'gevoel': 'trots', 'toon': 197, 'melodie': 4.53, 'doel': 4.6, 'kracht': 7.5, 'tempo': 6.3, 'doeltempo': 4.6, 'pauzes': 2, 'langste_pauze': 0.37}
+3 {'gevoel': 'citaat', 'toon': 197, 'melodie': 3.96, 'doel': 5.4, 'kracht': 8.1, 'tempo': 5.3, 'doeltempo': 5.1, 'pauzes': 2, 'langste_pauze': 0.55}
+4 {'gevoel': 'gezellig', 'toon': 197, 'melodie': 4.14, 'doel': 3.4, 'kracht': 7.3, 'tempo': 6.0, 'doeltempo': 4.2, 'pauzes': 2, 'langste_pauze': 0.41}
+5 {'gevoel': 'feit', 'toon': 178, 'melodie': 3.65, 'doel': 4.0, 'kracht': 7.7, 'tempo': 5.7, 'doeltempo': 4.9, 'pauzes': 0, 'langste_pauze': 0.05}
+6 {'gevoel': 'afscheid', 'toon': 208, 'melodie': 4.57, 'doel': 5.0, 'kracht': 7.6, 'tempo': 5.2, 'doeltempo': 4.4, 'pauzes': 4, 'langste_pauze': 0.42}
+mimiek {'houdingen': 8, 'langst_zelfde': 5.1, 'knippert': 22, 'blikken': 22, 'wenkbrauwen': 0.43, 'onveilige_armen': 0}
+- zin 1 (vraag) klinkt vlak: melodie 2.85 waar 4.8 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 2 (trots) is te snel: 6.3 lettergrepen per seconde, 4.6 past beter
+- zin 3 (citaat) klinkt vlak: melodie 3.96 waar 5.4 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 4 (gezellig) is te snel: 6.0 lettergrepen per seconde, 4.2 past beter
+- een houding blijft 5.1 s staan; zet "houding": "auto" of voeg er een toe
