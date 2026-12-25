@@ -873,9 +873,80 @@ def _weer_icoon(fr, soort, x, y, r):
                 cv2.line(fr, (int(cx - d[0]), int(cy - d[1])), (int(cx + d[0]), int(cy + d[1])), (190, 120, 60), max(2, int(r / 10)), cv2.LINE_AA)
 
 
+def _weerkaartje(naam, temp, icoon, sz):
+    """Papieren kaartje met een plaatsnaam en de temperatuur; met icoon als er een soort weer is meegegeven."""
+    def maak():
+        n = T.letters(naam, T.TEKST, sz, T.KLEUR['inkt'], 0, 0)
+        g = T.letters(f'{temp}°', T.TEKST, sz, (32, 88, 168) if temp < 0 else (176, 44, 32), max(1, sz // 34), 0)
+        rand, ruim = int(sz * .42), int(sz * .34)
+        ir = sz * .52 if icoon else 0
+        w = int(2 * rand + n.shape[1] + ruim + g.shape[1] + (ruim * .6 + ir * 2.7 if ir else 0))
+        h = int(sz * (1.95 if ir else 1.5))
+        k = np.zeros((h + 6, w + 6, 4), np.uint8)
+        k[6:, 6:] = (*T.INKT, 90)                            # zachte slagschaduw
+        k[:h, :w] = (222, 246, 255, 255)
+        cv2.rectangle(k, (0, 0), (w - 1, h - 1), (*T.INKT, 255), max(3, sz // 12) * 2)
+        vlak = k[..., :3].copy()
+        T.plak(vlak, n, rand + n.shape[1] / 2, h / 2)
+        T.plak(vlak, g, rand + n.shape[1] + ruim + g.shape[1] / 2, h / 2)
+        if ir:
+            _weer_icoon(vlak, icoon, w - rand - ir * 1.2, h / 2 - ir * .3, ir)
+        a = k[..., 3:].astype(np.float32) / 255
+        return np.dstack([(vlak * a).astype(np.uint8), k[..., 3]])
+    return T.onthoud(('weerkaartje', naam, temp, icoon, sz), maak)
+
+
+def _kruist(a, b, c, d):
+    zij = lambda p, q, r: (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    return zij(a, b, c) * zij(a, b, d) < 0 and zij(c, d, a) * zij(c, d, b) < 0
+
+
+def _raakt(p, q, R):
+    """Loopt de lijn p-q door rechthoek R?"""
+    return any(R[0] < p[0] + (q[0] - p[0]) * k / 24 < R[2] and R[1] < p[1] + (q[1] - p[1]) * k / 24 < R[3] for k in range(25))
+
+
+def _kaartjes_plek(pins, maten, alle, bw, bh):
+    """Zoekt voor elk kaartje een vrije plek: niet over een ander kaartje of een pin, met een korte lijn die geen andere lijn kruist."""
+    m, r = bw * .025, bw * .017
+
+    def beste(i, plek):
+        (px, py), (w, h), keus = pins[i], maten[i], None
+        for cx in np.linspace(m + w / 2, bw - m - w / 2, 20).tolist():
+            for cy in np.linspace(m + h / 2, bh - m - h / 2, 22).tolist():
+                R = (cx - w / 2 - 6, cy - h / 2 - 6, cx + w / 2 + 6, cy + h / 2 + 6)
+                eind = (min(max(px, R[0] + 18), R[2] - 18), min(max(py, R[1] + 6), R[3] - 6))
+                s = math.hypot(px - eind[0], py - eind[1])
+                s += 4000 * sum(R[0] - r < a < R[2] + r and R[1] - r < b < R[3] + r for a, b in alle)
+                s += 6000 * sum(min(R[2], R2[2]) > max(R[0], R2[0]) and min(R[3], R2[3]) > max(R[1], R2[1]) for j, (_, R2, _) in plek.items() if j != i)
+                if keus and s >= keus[0]:
+                    continue
+                s += 900 * sum(_raakt((px, py), eind, (a - r, b - r, a + r, b + r)) for a, b in alle if (a, b) != (px, py))
+                for j, (_, R2, e2) in plek.items():
+                    if j != i:
+                        s += 1500 * (_kruist((px, py), eind, pins[j], e2) + _raakt((px, py), eind, R2) + _raakt(pins[j], e2, R))
+                if keus is None or s < keus[0]:
+                    keus = (s, R, eind)
+        return keus
+    best = None
+    hussel = np.random.default_rng(5)
+    for poging in range(16):                                                       # begint steeds met een ander kaartje
+        plek = {}
+        volgorde = sorted(range(len(pins)), key=lambda i: pins[i][0]) if poging == 0 else hussel.permutation(len(pins)).tolist()
+        for ronde in range(3):                                                     # eerst neerleggen, daarna nog twee keer verschuiven
+            for i in volgorde:
+                plek[i] = beste(i, plek)
+        som = sum(beste(i, plek)[0] for i in volgorde)
+        if best is None or som < best[0]:
+            best = (som, plek)
+        if som < 900:                                                              # niets raakt elkaar: goed genoeg
+            break
+    return {i: v[1:] for i, v in best[1].items()}
+
+
 def kaart(fr, l, t, x, y, bw):
     """Kaart met pins. pins: [{naam, lat, lon, icoon, temp}]; licht: [[t, i]] = vanaf t licht pin i op
-    (-1 = overzicht: alle pins met naam). De labels wisselen boven/onder, zodat buren elkaar niet raken."""
+    (-1 = overzicht: alle pins met een kaartje). Elk kaartje hangt met een lijntje aan zijn eigen pin."""
     bw = int(bw)
     if bw < 40:
         return
@@ -884,58 +955,37 @@ def kaart(fr, l, t, x, y, bw):
     x0, y0 = x - bw / 2, y - bh / 2
     T.plak(fr, basis, x, y)
     proj, _ = _kaart_proj(bw)
-    licht = -1
+    licht, sinds = -1, l.get('van', 0) or 0
     for tt, i in l.get('licht', []):
         if t >= tt:
-            licht = i
+            licht, sinds = i, max(tt, l.get('van', 0) or 0)
     pins = l.get('pins', [])
-    sz = int(bw * .046)
-    pos = [(x0 + proj(p['lon'], p['lat'])[0], y0 + proj(p['lon'], p['lat'])[1]) for p in pins]
-    bezet = [(px - bw * .02, py - bw * .02, px + bw * .02, py + bw * .02) for px, py in pos]     # de pins zelf
-    plaats = {}
-    for i in sorted(range(len(pins)), key=lambda i: (i != licht, pins[i]['lon'])):   # oplichtende pin kiest eerst
-        p, (px, py) = pins[i], pos[i]
-        aan = i == licht
-        if not aan and licht != -1:          # bij één oplichtende pin: de andere alleen als stip (rustiger op de telefoon)
-            continue
-        tekst = f"{p['naam']} {p['temp']}°"
-        g = T.letters(tekst, T.TEKST, int(sz * (1.3 if aan else 1.0)),
-                      T.KLEUR['geel' if aan else 'creme'], max(3, sz // 9), max(2, sz // 12))
-        ir = bw * .032 if aan and p.get('icoon') else 0
-        w, h = g.shape[1] + ir * 2.6, g.shape[0]
-        r = bw * (.03 if aan else .016)
-        keuzes = [(0, -(r + h / 2)), (0, r + h / 2), (r + w / 2, 0), (-(r + w / 2), 0),
-                  (r + w / 2, -(r + h / 2)), (-(r + w / 2), -(r + h / 2)), (r + w / 2, r + h / 2), (-(r + w / 2), r + h / 2)]
-        beste, straf = None, None
-        for dx, dy in keuzes:
-            cx = min(max(px + dx, x0 + w / 2 + 6), x0 + bw - w / 2 - 6)
-            cy = min(max(py + dy, y0 + h / 2 + 6), y0 + bh - h / 2 - 6)
-            R = (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
-            o = sum(max(0, min(R[2], b[2]) - max(R[0], b[0])) * max(0, min(R[3], b[3]) - max(R[1], b[1])) for b in bezet)
-            if straf is None or o < straf - 1:
-                beste, straf = (cx, cy, R), o
-        cx, cy, R = beste
-        bezet.append(R)
-        plaats[i] = (g, cx - ir * 1.3, cy, ir, cx + w / 2 - ir * 1.3)
-    for fase in (0, 1):                      # eerst de gewone pins, dan de oplichtende erbovenop
-        for i, p in enumerate(pins):
-            aan = i == licht
-            if (fase == 1) != aan:
-                continue
-            px, py = pos[i]
-            r = bw * (.022 if aan else .014)
-            if aan:
-                puls = .5 + .5 * math.sin(t * 6)
-                cv2.circle(fr, (int(px), int(py)), int(r * (2.1 + .5 * puls)), (80, 212, 254), max(3, int(r / 4)), cv2.LINE_AA)
-            cv2.circle(fr, (int(px), int(py)), int(r), (52, 48, 214), -1, cv2.LINE_AA)
-            cv2.circle(fr, (int(px), int(py)), int(r), T.INKT, max(2, int(r / 4)), cv2.LINE_AA)
-        for i, p in enumerate(pins):
-            if (fase == 1) != (i == licht) or i not in plaats:
-                continue
-            g, lx, ly, ir, rx = plaats[i]
-            T.plak(fr, g, lx, ly)
-            if ir:
-                _weer_icoon(fr, p['icoon'], rx, ly - ir * .25, ir)
+    pos = [proj(p['lon'], p['lat']) for p in pins]
+    toon = [licht] if 0 <= licht < len(pins) else list(range(len(pins)))
+    sz = int(bw * (.075 if licht != -1 else .056 if len(pins) <= 6 else .046))
+    beeld = {i: _weerkaartje(pins[i]['naam'], pins[i].get('temp', 0), pins[i].get('icoon') if licht != -1 else None, sz) for i in toon}
+    plek = T.onthoud(('kaartjes', bw, licht, sz, json.dumps(pins, sort_keys=True)), lambda: dict(zip(toon, (
+        v for _, v in sorted(_kaartjes_plek([pos[i] for i in toon], [beeld[i].shape[1::-1] for i in toon], pos, bw, bh).items())))))
+    op = {i: min(1., max(0., (t - sinds - .09 * k) / .22)) for k, i in enumerate(toon)}      # de kaartjes komen een voor een op
+    dik = max(3, bw // 240)
+    for i in toon:
+        (_, eind), (px, py), u = plek[i], pos[i], op[i]
+        if u > 0:
+            q = (int(x0 + px + (eind[0] - px) * u), int(y0 + py + (eind[1] - py) * u))
+            cv2.line(fr, (int(x0 + px), int(y0 + py)), q, T.INKT, dik, cv2.LINE_AA)
+    for i in sorted(range(len(pins)), key=lambda i: i == licht):                             # de oplichtende pin bovenop
+        px, py = int(x0 + pos[i][0]), int(y0 + pos[i][1])
+        r = bw * (.022 if i == licht else .014)
+        if i == licht:
+            puls = .5 + .5 * math.sin(t * 6)
+            cv2.circle(fr, (px, py), int(r * (2.1 + .5 * puls)), (80, 212, 254), max(3, int(r / 4)), cv2.LINE_AA)
+        cv2.circle(fr, (px, py), int(r), (52, 48, 214), -1, cv2.LINE_AA)
+        cv2.circle(fr, (px, py), int(r), T.INKT, max(2, int(r / 4)), cv2.LINE_AA)
+    for i in toon:
+        R, u = plek[i][0], op[i]
+        if u > .05:
+            z = u if u >= 1 else u * (1 + .5 * (1 - u))                                    # veert een klein beetje na
+            T.plak(fr, beeld[i], x0 + (R[0] + R[2]) / 2, y0 + (R[1] + R[3]) / 2, z)
 
 
 # ---------- stijl "jaren50": oude kersttekenfilm. Onkel zelf wordt niet anders getekend.
