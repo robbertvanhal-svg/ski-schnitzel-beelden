@@ -75,7 +75,17 @@ Bron: schmitten.at en zellamsee-kaprun.com (officiële eventpagina's), die-drauf
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-12-vr-25dec-draufgaenger-schmittenhoehe.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1205-story-story-12-vr-25dec-draufgaenger-schmittenhoehe/01-story-12-vr-25dec-draufgaenger-schmittenhoehe.mp4)
+- Tags: @schmitten.at @zellamseekaprun @die_draufgaenger
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1400-reel-reel-11-vr-25dec-verblijf-katschberglodge/01-reel-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -97,7 +107,7 @@ Bron: katschberg-lodge.at, gelezen op 24 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1405-story-story-11-vr-25dec-verblijf-katschberglodge/01-story-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -108,7 +118,7 @@ Geen caption (story).
 
 ---
 
-## 7. 16:30 · reel (muziek zit al in het filmpje)
+## 8. 16:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1630-reel-reel-14-vr-25dec-sneeuwhoogtes/01-reel-14-vr-25dec-sneeuwhoogtes.mp4)
 - Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
@@ -138,7 +148,7 @@ Bron: skiresort.com, sneeuwberichten van 24 en 25 dec 2026.
 
 ---
 
-## 8. 16:35 · story (muziek zit al in het filmpje)
+## 9. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1635-story-story-14-vr-25dec-sneeuwhoogtes/01-story-14-vr-25dec-sneeuwhoogtes.mp4)
 - Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
@@ -148,7 +158,7 @@ Geen caption (story).
 
 ---
 
-## 9. 19:30 · reel (muziek zit al in het filmpje)
+## 10. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
