@@ -34,3 +34,24 @@ Bron: riesneralm-hotelberghof.at en riesneralm.at, gelezen op 25 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Onkel Wiener twijfelt… 🤔 A of B? Gondel of stoeltjeslift: waarmee ga jij het liefst de berg op in Oostenrijk? 🅰 De gondel: een gesloten cabine met twee tot vijftien plaatsen, die tot 21 kilometer per uur haalt. 🅱 De stoeltjeslift: je ski's blijven gewoon aan, wat tijd spaart, er passen tot acht personen op één stoel, en moderne stoelen hebben vaak een kap tegen wind, neerslag en kou en soms zelfs stoelverwarming. Onkel Wiener komt er niet uit. Help hem!
+
+Jij: gondel 🅰 of stoeltjeslift 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skilift · gondel of stoeltjeslift · skiën in Oostenrijk · wintersport · skivakantie
+
+Bron: de.wikipedia.org (artikelen Gondelbahn en Sesselbahn), gelezen op 25 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skilift #skien
+```
+

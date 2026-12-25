@@ -1,0 +1,660 @@
+{
+ "formaat": "reel",
+ "duur": 36.99,
+ "achtergrond": {
+  "naam": "bergdorp",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    36.99,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-16-za-26dec-onkel-wiener-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.055,
+       0.615,
+       "Servus"
+      ],
+      [
+       1.11,
+       0.2,
+       "Heute"
+      ],
+      [
+       1.3518,
+       0.1482,
+       "hab"
+      ],
+      [
+       1.5024,
+       0.0776,
+       "ich"
+      ],
+      [
+       1.5856,
+       0.1244,
+       "ein"
+      ],
+      [
+       1.77,
+       0.36,
+       "echtes"
+      ],
+      [
+       2.1572,
+       0.5428,
+       "Problem"
+      ],
+      [
+       2.79,
+       0.07,
+       "weil"
+      ],
+      [
+       2.8641,
+       0.0959,
+       "ich"
+      ],
+      [
+       2.9817,
+       0.1183,
+       "mich"
+      ],
+      [
+       3.124,
+       0.346,
+       "einfach"
+      ],
+      [
+       3.54,
+       0.18,
+       "nicht"
+      ],
+      [
+       3.72,
+       0.42,
+       "entscheiden"
+      ],
+      [
+       4.2356,
+       0.2244,
+       "kann"
+      ],
+      [
+       4.85,
+       0.34,
+       "Gondel"
+      ],
+      [
+       5.2,
+       0.13,
+       "oder"
+      ],
+      [
+       5.3804,
+       0.5696,
+       "Sessellift"
+      ]
+     ],
+     "tekst": "Servus! Heute hab ich ein echtes Problem, weil ich mich einfach nicht entscheiden kann … *Gondel* oder Sessellift?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-16-za-26dec-onkel-wiener-stem\\zin02.wav",
+     "van": 7.617,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "In"
+      ],
+      [
+       0.14,
+       0.04,
+       "der"
+      ],
+      [
+       0.2424,
+       0.1976,
+       "Gondel"
+      ],
+      [
+       0.44,
+       0.43,
+       "sitz"
+      ],
+      [
+       0.9,
+       0.15,
+       "ich"
+      ],
+      [
+       1.0569,
+       0.0731,
+       "in"
+      ],
+      [
+       1.1511,
+       0.1889,
+       "einer"
+      ],
+      [
+       1.3546,
+       0.5754,
+       "geschlossenen"
+      ],
+      [
+       2.0166,
+       0.4334,
+       "Kabine"
+      ],
+      [
+       2.455,
+       0.115,
+       "mit"
+      ],
+      [
+       2.5853,
+       0.1947,
+       "bis"
+      ],
+      [
+       2.781,
+       0.189,
+       "zu"
+      ],
+      [
+       2.999,
+       0.461,
+       "fünfzehn"
+      ],
+      [
+       3.5151,
+       0.4149,
+       "Plätzen"
+      ],
+      [
+       4.24,
+       0.06,
+       "und"
+      ],
+      [
+       4.3014,
+       0.1286,
+       "sie"
+      ],
+      [
+       4.46,
+       0.28,
+       "fährt"
+      ],
+      [
+       4.75,
+       0.19,
+       "bis"
+      ],
+      [
+       4.9408,
+       0.1692,
+       "zu"
+      ],
+      [
+       5.1904,
+       0.7396,
+       "einundzwanzig"
+      ],
+      [
+       6.0069,
+       0.5031,
+       "Kilometer"
+      ],
+      [
+       6.5515,
+       0.1385,
+       "pro"
+      ],
+      [
+       6.7109,
+       0.4191,
+       "Stunde"
+      ]
+     ],
+     "tekst": "In der Gondel sitz ich in einer geschlossenen Kabine mit bis zu fünfzehn Plätzen, und sie fährt bis zu einundzwanzig Kilometer pro Stunde.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-16-za-26dec-onkel-wiener-stem\\zin03.wav",
+     "van": 15.383,
+     "woorden": [
+      [
+       0.0,
+       0.29,
+       "Aber"
+      ],
+      [
+       0.29,
+       0.06,
+       "im"
+      ],
+      [
+       0.3694,
+       0.6306,
+       "Sessellift"
+      ],
+      [
+       1.54,
+       0.06,
+       "da"
+      ],
+      [
+       1.61,
+       0.31,
+       "bleiben"
+      ],
+      [
+       1.97,
+       0.06,
+       "die"
+      ],
+      [
+       2.0879,
+       0.1721,
+       "Ski"
+      ],
+      [
+       2.3146,
+       0.4154,
+       "einfach"
+      ],
+      [
+       2.74,
+       0.04,
+       "an"
+      ],
+      [
+       2.8197,
+       0.1003,
+       "den"
+      ],
+      [
+       2.9251,
+       0.4749,
+       "Füßen"
+      ],
+      [
+       3.85,
+       0.05,
+       "und"
+      ],
+      [
+       3.9125,
+       0.0575,
+       "das"
+      ],
+      [
+       4.012,
+       0.398,
+       "spart"
+      ],
+      [
+       4.4245,
+       0.2955,
+       "Zeit"
+      ]
+     ],
+     "tekst": "Aber im Sessellift … da bleiben die Ski einfach an den Füßen, und das spart Zeit!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-16-za-26dec-onkel-wiener-stem\\zin04.wav",
+     "van": 20.844,
+     "woorden": [
+      [
+       0.0,
+       0.19,
+       "Und"
+      ],
+      [
+       0.19,
+       0.16,
+       "viele"
+      ],
+      [
+       0.3867,
+       0.4433,
+       "Sessel"
+      ],
+      [
+       0.8478,
+       0.2322,
+       "haben"
+      ],
+      [
+       1.1401,
+       0.2999,
+       "heute"
+      ],
+      [
+       1.4424,
+       0.1976,
+       "eine"
+      ],
+      [
+       1.6932,
+       0.2868,
+       "Haube"
+      ],
+      [
+       2.03,
+       0.18,
+       "gegen"
+      ],
+      [
+       2.24,
+       0.24,
+       "Wind"
+      ],
+      [
+       2.54,
+       0.08,
+       "und"
+      ],
+      [
+       2.71,
+       0.39,
+       "Kälte"
+      ],
+      [
+       3.1608,
+       0.1492,
+       "und"
+      ],
+      [
+       3.3169,
+       0.2731,
+       "sogar"
+      ],
+      [
+       3.6095,
+       0.1405,
+       "eine"
+      ],
+      [
+       3.786,
+       0.714,
+       "Sitzheizung"
+      ],
+      [
+       4.8,
+       0.05,
+       "Da"
+      ],
+      [
+       4.8777,
+       0.2623,
+       "sagt"
+      ],
+      [
+       5.25,
+       0.08,
+       "mein"
+      ],
+      [
+       5.3388,
+       0.3212,
+       "Hintern"
+      ],
+      [
+       5.7,
+       0.45,
+       "danke"
+      ]
+     ],
+     "tekst": "Und viele Sessel haben heute eine Haube gegen Wind und Kälte und sogar eine Sitzheizung. (Da sagt mein Hintern danke.)",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-16-za-26dec-onkel-wiener-stem\\zin05.wav",
+     "van": 27.633,
+     "woorden": [
+      [
+       0.02,
+       0.28,
+       "Na"
+      ],
+      [
+       0.37,
+       0.14,
+       "was"
+      ],
+      [
+       0.5728,
+       0.2772,
+       "meint"
+      ],
+      [
+       0.8828,
+       0.2172,
+       "ihr"
+      ],
+      [
+       1.58,
+       0.24,
+       "Helft"
+      ],
+      [
+       1.93,
+       0.13,
+       "mir"
+      ],
+      [
+       2.54,
+       0.43,
+       "Gondel"
+      ],
+      [
+       2.99,
+       0.15,
+       "oder"
+      ],
+      [
+       3.1757,
+       0.6543,
+       "Sessellift"
+      ],
+      [
+       4.15,
+       0.32,
+       "Schreibt"
+      ],
+      [
+       4.56,
+       0.08,
+       "es"
+      ],
+      [
+       4.6403,
+       0.0697,
+       "in"
+      ],
+      [
+       4.7859,
+       0.0341,
+       "die"
+      ],
+      [
+       4.8814,
+       0.6986,
+       "Kommentare"
+      ],
+      [
+       5.81,
+       0.25,
+       "pfiat"
+      ],
+      [
+       6.1744,
+       0.2256,
+       "enk"
+      ],
+      [
+       6.4208,
+       0.1992,
+       "und"
+      ],
+      [
+       6.64,
+       0.39,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Na, was meint ihr? Helft mir: Gondel oder Sessellift? Schreibt es in die Kommentare, pfiat enk und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Onkel Wiener twijfelt",
+   "tekst": "Gondel of stoeltjeslift?",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 7.617
+  },
+  {
+   "soort": "bord",
+   "kop": "A · Gondel",
+   "tekst": "gesloten cabine · tot 15 plaatsen · tot 21 km/u",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.617,
+   "tot": 15.383
+  },
+  {
+   "soort": "bord",
+   "kop": "B · Stoeltjeslift",
+   "tekst": "ski's blijven aan · tot 8 personen per stoel",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.383,
+   "tot": 20.844
+  },
+  {
+   "soort": "bord",
+   "kop": "B · Stoeltjeslift",
+   "tekst": "kap tegen wind en kou · vaak stoelverwarming",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.844,
+   "tot": 27.633
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "de.wikipedia.org",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 27.633,
+   "tot": 36.991
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Ik heb een probleem, want ik kan niet kiezen: gondel of stoeltjeslift?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 7.617
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de gondel zit ik in een gesloten cabine, tot 15 plaatsen en tot 21 km per uur.",
+   "y": 0.975,
+   "van": 7.617,
+   "tot": 15.383
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar in de stoeltjeslift blijven je ski's gewoon aan je voeten, en dat spaart tijd!",
+   "y": 0.975,
+   "van": 15.383,
+   "tot": 20.844
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Veel stoelen hebben een kap tegen wind en kou, en zelfs stoelverwarming. (Fijn!)",
+   "y": 0.975,
+   "van": 20.844,
+   "tot": 27.633
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wat denken jullie? Help me: gondel of stoeltjeslift? Zet het in de reacties. Tschüss!",
+   "y": 0.975,
+   "van": 27.633,
+   "tot": 36.991
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\vierter-dezember.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
