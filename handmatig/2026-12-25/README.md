@@ -179,7 +179,17 @@ Bron: skiresort.com (sneeuwbericht van 24 dec 2026) en Open-Meteo (verwachting o
 
 ---
 
-## 11. 19:30 · reel (muziek zit al in het filmpje)
+## 11. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-15-vr-25dec-weekendtip-skiarlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1805-story-story-15-vr-25dec-weekendtip-skiarlberg/01-story-15-vr-25dec-weekendtip-skiarlberg.mp4)
+- Tags: @skiarlberg @stantonamarlberg @lechzuers
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 12. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
