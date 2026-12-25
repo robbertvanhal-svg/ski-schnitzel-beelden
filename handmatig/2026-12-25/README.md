@@ -166,7 +166,24 @@ Geen caption (story).
 
 ---
 
-## 11. 16:35 · story (muziek zit al in het filmpje)
+## 11. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Wahnsinn – Wolfgang Petry)
+
+- Filmpje: [apres-2026-12-25-wahnsinn-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1632-reel-apres-2026-12-25-wahnsinn-reel/01-apres-2026-12-25-wahnsinn-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Wahnsinn van Wolfgang Petry (1983) 🎶 Wist je dat? Haalde in 1983 maar plaats 38; pas als partyremix in 1996 werd het zijn grootste hit. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Wahnsinn_(Lied)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 12. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1635-story-story-14-vr-25dec-sneeuwhoogtes/01-story-14-vr-25dec-sneeuwhoogtes.mp4)
 - Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
@@ -176,7 +193,7 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-15-vr-25dec-weekendtip-skiarlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1800-reel-reel-15-vr-25dec-weekendtip-skiarlberg/01-reel-15-vr-25dec-weekendtip-skiarlberg.mp4)
 - Tags: @skiarlberg @stantonamarlberg @lechzuers
@@ -197,7 +214,7 @@ Bron: skiresort.com (sneeuwbericht van 24 dec 2026) en Open-Meteo (verwachting o
 
 ---
 
-## 13. 18:05 · story (muziek zit al in het filmpje)
+## 14. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-15-vr-25dec-weekendtip-skiarlberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1805-story-story-15-vr-25dec-weekendtip-skiarlberg/01-story-15-vr-25dec-weekendtip-skiarlberg.mp4)
 - Tags: @skiarlberg @stantonamarlberg @lechzuers
@@ -207,7 +224,7 @@ Geen caption (story).
 
 ---
 
-## 14. 19:30 · reel (muziek zit al in het filmpje)
+## 15. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
