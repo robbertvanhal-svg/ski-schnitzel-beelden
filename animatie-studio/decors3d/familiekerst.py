@@ -145,6 +145,169 @@ def cadeau_blauw(a):
     cadeau(a, '#2f6fa8', '#e8b23a')
 
 
+def cadeau_doos(a, kl, lint):
+    """Pakje zonder deksel; wat erin zit komt erachter vandaan omhoog."""
+    begin()
+    for x, y, b, d in ((0, -.38, 1.0, .05), (0, .38, 1.0, .05), (-.475, 0, .05, .8), (.475, 0, .05, .8)):
+        blok((x, y, .42), (b, d, .84), kl)
+    blok((0, 0, .06), (.9, .7, .05), '#f1e7d2')
+    blok((0, -.41, .42), (.18, .03, .85), lint)
+    for i in range(14):                                                                              # vloeipapier over de rand
+        x = -.42 + .84 * i / 13
+        bol((x, -.30 + .05 * (i % 2), .86 + .03 * (i % 3)), (.07, .07, .07), '#fbf6ea', n=8)
+    los(a, 640, 660, (0, -7, 1.9), (0, 0, .58), 11.5)
+
+
+def cadeau_deksel(a, kl, lint):
+    begin()
+    blok((0, 0, .90), (1.10, .90, .16), kl, rond=.02)
+    blok((0, 0, .90), (.18, .93, .18), lint)
+    blok((0, 0, .90), (1.13, .10, .175), lint)
+    for s in (-1, 1):
+        bol((s * .20, -.05, 1.10), (.22, .10, .13), lint, n=18)
+        buis((s * .05, -.30, 1.02), (s * .26, -.44, .99), .05, lint, .04, n=8)
+    bol((0, -.10, 1.08), .09, lint, n=14)
+    los(a, 640, 660, (0, -7, 1.9), (0, 0, .58), 11.5)
+
+
+KLEUREN = dict(rood=(ROOD, '#e8b23a'), groen=('#2f7a48', '#f6efe0'), blauw=('#2f6fa8', '#e8b23a'))
+for _k, _v in KLEUREN.items():
+    globals()[f'doos_{_k}'] = lambda a, v=_v: cadeau_doos(a, *v)
+    globals()[f'deksel_{_k}'] = lambda a, v=_v: cadeau_deksel(a, *v)
+
+
+def schnitzelkussen(a):
+    """Zacht kussen in de vorm van een schnitzel, met een citroenschijf erop geborduurd en stiksels."""
+    begin()
+    n, V, F = 48, [], []
+    straal = lambda t: 1 + .07 * math.sin(3 * t + 1) + .04 * math.sin(7 * t)
+    for j in range(17):
+        q = math.pi * j / 16
+        for i in range(n):
+            t = 6.283 * i / n
+            V.append((.98 * straal(t) * math.sin(q) ** .55 * math.cos(t), -.34 * math.cos(q) * (1 + .05 * math.sin(5 * t)), .72 * straal(t) * math.sin(q) ** .55 * math.sin(t)))
+    for j in range(16):
+        for i in range(n):
+            F.append((j * n + i, (j + 1) * n + i, (j + 1) * n + (i + 1) % n, j * n + (i + 1) % n))
+    mesh(V, F, '#dd9434', glad=True)
+    for i in range(40):
+        t = 6.283 * i / 40
+        bol((.90 * straal(t) * math.cos(t), -.17, .655 * straal(t) * math.sin(t)), (.030, .02, .030), '#fbf0cf', n=8)
+    buis((.26, -.30, .16), (.26, -.36, .16), .25, '#f3cf3a', n=30)
+    buis((.26, -.33, .16), (.26, -.375, .16), .21, '#fdf3b0', n=30)
+    for i in range(6):
+        t = 6.283 * i / 6 + .3
+        blok((.26 + .10 * math.cos(t), -.385, .16 + .10 * math.sin(t)), (.17, .012, .022), '#f3cf3a', (0, -math.degrees(t), 0))
+    for x, z in ((-.40, -.10), (-.12, -.22)):                                                        # slapende oogjes
+        for i in range(9):
+            t = math.pi * i / 8
+            bol((x + .085 * math.cos(t), -.345, z - .05 * math.sin(t)), .019, '#4a2a16', n=8)
+    for i in range(9):
+        t = math.pi * i / 8
+        bol((-.26 + .06 * math.cos(t), -.35, -.31 - .035 * math.sin(t)), .016, '#4a2a16', n=8)
+    los(a, 900, 720, (0, -8, .3), (0, 0, 0), 15.5)
+
+
+def mok(a):
+    begin()
+    beker(0, 0)
+    bol((0, 0, .15), (.055, .055, .03), '#fbf6ea', n=16)
+    los(a, 420, 420, (0, -4, .55), (.012, 0, .085), 3.6)
+
+
+def hapje(a):
+    """Vork met een stukje schnitzel."""
+    begin()
+    buis((0, 0, -.62), (0, 0, .12), .030, '#c9d0d6', .024, n=10)
+    blok((0, 0, .18), (.17, .03, .13), '#c9d0d6', rond=.02)
+    for x in (-.065, 0, .065):
+        buis((x, 0, .22), (x, 0, .46), .014, '#c9d0d6', n=8)
+    bol((0, -.03, .42), (.19, .09, .13), '#dd9434', n=16)
+    bol((.05, -.06, .46), (.09, .07, .07), '#c97f28', n=12)
+    los(a, 300, 700, (0, -7, .2), (0, 0, -.03), 4.6)
+
+
+def hartje(a):
+    begin()
+    n = 60
+    R = [(.55 * math.sin(t) ** 3, .55 * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 15) for t in (6.283 * i / n for i in range(n))]
+    mesh([(0, -.16, 0)] + [(k * x, y, k * z) for k, y in ((.7, -.14), (1, 0)) for x, z in R], [(0, 1 + i, 1 + (i + 1) % n) for i in range(n)] + [(1 + i, 61 + i, 61 + (i + 1) % n, 1 + (i + 1) % n) for i in range(n)], '#e2403c', glad=True)
+    los(a, 300, 300, (0, -7, .2), (0, 0, 0), 11)
+
+
+def snipper(a, kl):
+    begin()
+    blok((0, 0, 0), (.30, .05, .16), kl, (0, 25, 0))
+    los(a, 160, 160, (0, -7, .2), (0, 0, 0), 4)
+
+
+for _k, _v in dict(rood='#e2403c', geel='#f3c63f', groen='#4a9a5a', wit='#fbf6ea').items():
+    globals()[f'snipper_{_k}'] = lambda a, v=_v: snipper(a, v)
+
+
+def dorpsstraat(a):
+    """Lange strook met huizen, lantaarns en sparren om langs te lopen (doorzichtig, 5400 breed)."""
+    begin()
+    vlak(-22, 22, -9, 6, lambda x, y: .16 * ruis(x, y, 2.6) * min(1, max(0, (abs(y + 2.2) - 1.3) / 1.5)) + .05 * max(0, y), n=200, pad=lambda x, y: math.exp(-((y + 2.4) / 1.6) ** 4))
+    H = ((-17.6, 5.0, 2.6, 5.0, PLEISTER), (-10.2, 4.6, 2.5, 4.7, '#b57838'), (-2.4, 5.4, 2.8, 5.3, PLEISTER), (6.2, 4.6, 2.5, 4.7, '#a8682e'), (13.8, 5.2, 2.7, 5.1, PLEISTER))
+    for i, (x, b, w, n, m) in enumerate(H):
+        voor_ = set(bpy.data.objects)
+        huis(x, b, 3.2, w, n, muur=m, y=0, over=.6, voor=.8, dik=.42, zaad=i + 2)
+        for q in (-.30, .30):
+            raam(x + q * b, -.02, 1.35, .8, .85, luik=('#2f7a45', '#b23a2c')[i % 2])
+        raam(x, -.10, w + .55, .62, .62)
+        blok((x, -.05, .95), (.95, .12, 1.9), DONKER)
+        krans(x, -.18, 1.35, .26)
+        lichtjes(x - b / 2 - .45, x, -.95, w + .05, 0, n - .1)
+        lichtjes(x, x + b / 2 + .45, -.95, n - .1, 0, w + .05)
+        for o in set(bpy.data.objects) - voor_:
+            o.location.y += 2.4
+            o.location.z += .08
+        lamp((x, .6, 1.6), 60, (1, .72, .40), .5)
+    for i, x in enumerate((-20.9, -13.9, -6.2, 2.0, 9.9, 17.8, 20.6)):
+        spar(x + .3, 3.4 + .5 * (i % 2), 0, 4.7 + .6 * (i % 3), i)
+    for x in (-14.1, -6.3, 2.3, 10.1, 18.0):
+        lantaarnpaal(x, -.1, 0, 2.2)
+        lamp((x, -.7, 2.3), 45, (1, .68, .34), .3)
+    kerstboom(1.0, .9, 0, 2.6, 5)
+    for x in (-21, -9.0, 8.2):
+        hek(x, x + 2.6, .7, 0, .8)
+    for x, y, r in ((-12.2, .5, .5), (4.0, .4, .42), (16.4, .5, .5)):                                 # sneeuwpoppen
+        bol((x, y, r * .8), r, SNEEUW)
+        bol((x, y, r * 2.05), r * .72, SNEEUW)
+        bol((x, y, r * 3.0), r * .50, SNEEUW)
+        buis((x, y - r * .45, r * 3.0), (x + .1, y - r * 1.0, r * 2.95), .07 * r * 2, '#e8812a', .01, n=8)
+        for s in (-1, 1):
+            bol((x + s * r * .17, y - r * .46, r * 3.14), r * .07, '#2b2b33', n=8)
+            buis((x + s * r * .6, y, r * 2.2), (x + s * r * 1.45, y - .1, r * 2.65), .025, DONKER, n=6)
+        for k in range(3):
+            bol((x, y - r * .70, r * (1.8 + .24 * k)), r * .07, '#b3202a', n=8)
+        draaivorm((x, y, r * 3.42), [(0, 0), (r * .62, 0), (r * .62, .05), (r * .36, .06), (r * .34, .34), (0, .34)], '#2b2b33', 20)
+    camera((0, -60, 9.4), (0, 0, 2.05), 34)
+    zon((.45, .75, -.6), 2.0, (1, .86, .78), 4)
+    schilder_af(a.uit, 5400, 1500, False, a.deel, a.samples, ((.46, .52, .86), .85), bol=4, licht_wit=True, S=1.25 * a.deel, schaduw=(.46, .46, .74), warm=(1.08, .98, .92))
+
+
+def sneeuwstrook(a):
+    """Besneeuwde weg van dichtbij met voetstappen en sleesporen; schuift onder de lopende figuren door (doorzichtig, 5400 breed)."""
+    begin()
+    rng = np.random.default_rng(8)
+    V = lambda x, y: .10 * ruis(x, y, 1.1) + .05 * ruis(x, y, .4, 3) + .34 * math.exp(-((y - 3.1) / .8) ** 2) * (1 + .7 * ruis(x, 0, .9, 5))
+    vlak(-9, 9, -20, 3.4, V, n=260, pad=lambda x, y: .55 * math.exp(-((y + 1.6) / 2.6) ** 4) + .45 * sum(math.exp(-((y - q - .15 * math.sin(x * .7)) / .13) ** 2) for q in (-3.9, -5.0)))
+    for i in range(46):                                                                              # klompjes sneeuw
+        x, y, r = rng.uniform(-8.5, 8.5), rng.uniform(-9, 2.6), rng.uniform(.05, .16)
+        bol((x, y, V(x, y) + r * .3), (r * 1.3, r, r * .7), SNEEUW, n=12)
+    for i in range(60):                                                                              # voetstappen
+        x, y = -8.6 + .29 * i, -2.0 + .32 * (i % 2) + .2 * ruis(i, 0, 5)
+        bol((x, y, V(x, y) - .005), (.13, .085, .028), '#a9bbdc', n=14)
+    for x in (-7.4, -3.1, 1.7, 5.9):                                                                 # grassprieten en takjes
+        for k in range(5):
+            buis((x + .05 * k, 2.4, V(x, 2.4) - .05), (x + .05 * k + .16 * rng.normal(), 2.3, V(x, 2.4) + .28 + .1 * rng.random()), .012, '#8a6a3a', .004, n=5)
+    camera((0, -60, 15), (0, -4.0, 0), 14.2)
+    zon((.45, .75, -.42), 2.2, (1, .84, .76), 3)
+    schilder_af(a.uit, 5400, 1150, False, a.deel, a.samples, ((.46, .52, .86), .85), bol=4, licht_wit=True, S=1.25 * a.deel, schaduw=(.46, .46, .74), warm=(1.08, .98, .92))
+
+
 def beker(x, y, z=0):
     """Rode mok met dampende (kinder)punch."""
     draaivorm((x, y, z), [(0, 0), (.062, 0), (.070, .02), (.070, .15), (.058, .15), (.055, .125), (0, .125)], ROOD, 26)
@@ -197,7 +360,7 @@ def feesttafel(a):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
-    p.add_argument('wat', choices=['kerstpad', 'feesttafel', 'sneeuwbal', 'sneeuwkap', 'reuzenbreze', 'kersthart', 'cadeau_rood', 'cadeau_groen', 'cadeau_blauw'])
+    p.add_argument('wat', choices=['kerstpad', 'dorpsstraat', 'hartje', *(f'snipper_{k}' for k in ('rood', 'geel', 'groen', 'wit')), 'sneeuwstrook', 'schnitzelkussen', 'mok', 'hapje', *(f'{n}_{k}' for n in ('doos', 'deksel') for k in KLEUREN), 'feesttafel', 'sneeuwbal', 'sneeuwkap', 'reuzenbreze', 'kersthart', 'cadeau_rood', 'cadeau_groen', 'cadeau_blauw'])
     p.add_argument('uit')
     p.add_argument('--deel', type=float, default=1.)
     p.add_argument('--samples', type=int, default=20)

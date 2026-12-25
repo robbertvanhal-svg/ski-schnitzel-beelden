@@ -5,6 +5,7 @@ Elke opdracht: {uit, houding, uitrusting, maat, lijn, samples}. Resultaat: <uit>
 ankerpunten (voet, handen, hoed) in beeldpunten van die png.
 """
 import json
+import math
 import os
 import sys
 import tempfile
@@ -92,10 +93,13 @@ def teken(sc, ar, ob, o):
     voet = (M @ B['root'].head).xy.to_3d()
     info = dict(voet=los(punt(voet)), L=los(punt(M @ B['hand.L'].tail)), R=los(punt(M @ B['hand.R'].tail)),
                 hoed=los(punt(M @ B['hoed'].head)), sprong=figuur.P['root'].location.z)
+    a, b = punt(M @ B['hoofd'].head), punt(M @ B['hoed'].head)
+    info['kantel'] = math.degrees(math.atan2(a[0] - b[0], a[1] - b[1]))      # hoe schuin het hoofd staat, + = tegen de klok in
     with tempfile.TemporaryDirectory() as tmp:
         r.filepath = os.path.join(tmp, 'ruw.exr')
         bpy.ops.render.render(write_still=True)
-        schilder.rng = np.random.default_rng(zlib.crc32(os.path.basename(o['uit']).encode()))
+        # bij doorlopende beweging steeds dezelfde penseelstreken, anders gaat de verf krioelen
+        schilder.rng = np.random.default_rng(zlib.crc32((o['uitrusting'] if o.get('v') else os.path.basename(o['uit'])).encode()))
         im = schilder.verf('ruw', pad=tmp + os.sep, bol=0, ink=1.5, schaduw=(.70, .58, .60), warm=(1.10, 1.03, .90),
                            licht=.68, licht_wit=True, S=o['lijn'])
     cv2.imwrite(o['uit'] + '.png', cv2.cvtColor(im, cv2.COLOR_RGBA2BGRA))

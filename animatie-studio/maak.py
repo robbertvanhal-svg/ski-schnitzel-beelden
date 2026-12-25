@@ -22,6 +22,7 @@ import wave
 import cv2
 import numpy as np
 
+import beweging as Bw
 import houdingen as Hd
 import leefdecor as Ld
 import maatslag
@@ -38,7 +39,9 @@ KRAAI_VLUCHT = ('vl0', 'vl1', 'vl2', 'vl3', 'vl2', 'vl1')
 
 
 def nu(v, t):
-    """Vast getal, of [[seconde, waarde], ...] dat vloeiend verloopt."""
+    """Vast getal, of [[seconde, waarde], ...] dat vloeiend verloopt; {"lijn": [[t, waarde], ...]} loopt zonder te stoppen langs de punten."""
+    if isinstance(v, dict):
+        return Bw.lijn(v['lijn'], t)
     if not isinstance(v, list):
         return v
     for (a, x), (b, y) in zip(v, v[1:]):
@@ -48,6 +51,8 @@ def nu(v, t):
 
 
 def hoogste(v):
+    if isinstance(v, dict):
+        v = v['lijn']
     return max(x for _, x in v) if isinstance(v, list) else v
 
 
@@ -121,8 +126,38 @@ def veert_mee(spec, film):
     return film and spec.get('stijl') == 'jaren50' and 'duur' in spec
 
 
+def gesimuleerd(spec, laag):
+    """Alle houdingen van een laag met "beweging", een per beeld (zie beweging.py)."""
+    kern = {k: v for k, v in laag.items() if k not in ('van', 'tot', 'vast', 'y')}
+
+    def maak():
+        W, H = spec['_maat']
+        k = {**kern, 'x': kern['x']['lijn'] if isinstance(kern.get('x'), dict) else kern.get('x', .5)}
+        Z = stemmen(spec, laag)
+        W_ = [(z['van'], woordtijden(z) or []) for z in Z]
+        acc = sorted(a for v, w in W_ for a in accenten(w, v))
+        praat = [(v + w[0][0], v + w[-1][0] + w[-1][1]) for v, w in W_ if w]
+        return Bw.simuleer(k, spec['duur'], W / (hoogste(laag.get('hoogte', .62)) * H / LENGTE), acc, praat)
+    return T.onthoud(('beweging', json.dumps(kern, sort_keys=True), spec['duur']), maak)
+
+
+def met_mond(spec, laag, p, t):
+    for z in stemmen(spec, laag):
+        M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand'], woordtijden(z)))
+        i = int((t - z['van']) * FPS) + 1
+        if 0 < i < len(M):
+            lach = p['mond'][2]                                              # het gevoel van de houding blijft in de mond te zien
+            p['mond'] = (M[i][0], M[i][1], min(1., M[i][2] + .28 * lach)) if woordtijden(z) else M[i] if spec.get('vloeiend') else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
+    return p
+
+
 def _onkel_houding(spec, laag, t, film):
     h = laag.get('houding', 'sta')
+    if film and laag.get('beweging'):
+        S = gesimuleerd(spec, laag)
+        p = Hd.wuif(S[min(len(S) - 1, int(t * FPS + 1e-6))], t)
+        p.setdefault('golf', 0)
+        return met_mond(spec, laag, Hd.veilige_armen(p), t)
     if isinstance(h, list):
         p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))
     else:
@@ -134,13 +169,7 @@ def _onkel_houding(spec, laag, t, film):
         for z in stemmen(spec, laag):
             p = Hd.nadruk(p, t, T.onthoud(('accent', z['bestand'], z['van']), lambda: accenten(woordtijden(z), z['van'])))
     p = Hd.veilige_armen(Hd.wuif(p, t))      # nooit een gestrekte arm omhoog/opzij, ook niet in een overgang
-    for z in stemmen(spec, laag):
-        M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand'], woordtijden(z)))
-        i = int((t - z['van']) * FPS) + 1
-        if 0 < i < len(M):
-            lach = p['mond'][2]                                              # het gevoel van de houding blijft in de mond te zien
-            p['mond'] = (M[i][0], M[i][1], min(1., M[i][2] + .28 * lach)) if woordtijden(z) else M[i] if spec.get('vloeiend') else min(MONDEN, key=lambda m: sum((a - b) ** 2 for a, b in zip(m, M[i])))
-    return p
+    return met_mond(spec, laag, p, t)
 
 
 def onkel_tekening(spec, laag, t, film, kwaliteit):
@@ -151,6 +180,8 @@ def onkel_tekening(spec, laag, t, film, kwaliteit):
          if isinstance(v, (int, float)) else v for k, v in sorted(p.items())}
     o = dict(houding=p, uitrusting=laag.get('uitrusting', 'dracht'), maat=int(round(4 * per_meter * kwaliteit['schaal'])),
              lijn=round(kwaliteit['schaal'] * max(.7, min(1.2, per_meter / 480)), 3), samples=kwaliteit['samples'])
+    if film and laag.get('beweging'):
+        o['v'] = 2
     zs = tekenmaat(shot_basis(spec, t))
     if zs > 1:                     # dichterbij: groter tekenen, zodat de inktlijnen scherp blijven
         o['maat'], o['lijn'] = int(round(o['maat'] * zs)), round(o['lijn'] * zs, 3)
@@ -559,8 +590,19 @@ def ademwolkjes(fr, spec, laag, t, info, x, y, z, film):
                     Ld.adem(fr, *mond, na, .115 * hoofd)
 
 
+def in_beeld(spec, laag, t):
+    """Staat deze figuur in het lopende shot (ruim genomen)? Buiten beeld hoeft hij niet getekend te worden."""
+    if not laag.get('beweging'):
+        return True
+    (W, H), (z, cx, _) = spec['_maat'], shot_op(spec, t)
+    x, half = (nu(laag.get('x', .5), t) - cx) * z + .5, laag.get('ruimte', .85) * nu(laag.get('hoogte', .62), t) * H / LENGTE * z / W
+    return -half - .04 < x < 1.04 + half
+
+
 def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     W, H = spec['_maat']
+    if film and not in_beeld(spec, laag, t):
+        return
     o = onkel_opdracht(spec, laag, t, film, kwaliteit)
     l, info = lees_tekening(o)
     hoogte = nu(laag.get('hoogte', .62), t)
@@ -579,21 +621,27 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     lucht = min(1, max(0, info['sprong']))
     if laag.get('schaduw', True):
         T.schaduw(fr, x, y + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
+    def vast(achter):              # ding in de hand, bv. {"naam": "pint", "hand": "L", "breedte": .2}, of een lijst; "van"/"tot" en "achter" mogen
+        V = laag.get('vast') or []
+        for v in V if isinstance(V, list) else [V]:
+            if bool(v.get('achter')) != achter or t < v.get('van', 0) or t >= v.get('tot', 1e9):
+                continue
+            px, py = (np.array(info[v.get('hand', 'L')]) - info['voet']) * z + (x, y)
+            d = T.ding(v['naam'])
+            b = nu(v.get('breedte', .2), t) * hoogte * H
+            ax, ay = v.get('anker', (.5, .7))
+            if lichtspec(spec):
+                n = d.shape
+                d = ding_in_licht(d, px, py, b, spec, t)
+                f = min(1., b / n[1] * 1.15) if b / n[1] * 1.15 < .95 else 1.
+                b *= d.shape[1] / (n[1] * f)                       # de lichtrand kreeg wat lucht om het ding heen
+                ax, ay = (40 + ax * n[1] * f) / d.shape[1], (40 + ay * n[0] * f) / d.shape[0]
+            mee = info.get('kantel', 0) if v.get('hand') == 'hoed' and laag.get('beweging') else 0      # op het hoofd kantelt het mee
+            T.leg(fr, d, (ax * d.shape[1], ay * d.shape[0]), px, py, b / d.shape[1], nu(v.get('draai', 0), t) + mee, v.get('spiegel', False))
+    vast(True)
     T.leg(fr, l, info['voet'], x, y, z)
     ademwolkjes(fr, spec, laag, t, info, x, y, z, film)
-    if laag.get('vast'):           # ding in de hand, bv. {"naam": "pint", "hand": "L", "breedte": .2}
-        v = laag['vast']
-        px, py = (np.array(info[v.get('hand', 'L')]) - info['voet']) * z + (x, y)
-        d = T.ding(v['naam'])
-        b = v.get('breedte', .2) * hoogte * H
-        ax, ay = v.get('anker', (.5, .7))
-        if lichtspec(spec):
-            n = d.shape
-            d = ding_in_licht(d, px, py, b, spec, t)
-            f = min(1., b / n[1] * 1.15) if b / n[1] * 1.15 < .95 else 1.
-            b *= d.shape[1] / (n[1] * f)                       # de lichtrand kreeg wat lucht om het ding heen
-            ax, ay = (40 + ax * n[1] * f) / d.shape[1], (40 + ay * n[0] * f) / d.shape[0]
-        T.leg(fr, d, (ax * d.shape[1], ay * d.shape[0]), px, py, b / d.shape[1], v.get('draai', 0), v.get('spiegel', False))
+    vast(False)
 
 
 # ---------- andere lagen
@@ -1377,7 +1425,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     zin = lambda l, t: l.get('van', 0) <= t and (l.get('tot') is None or t < l['tot'])
     onkels = [l for l in spec.get('lagen', []) if l['soort'] == 'onkel']
     klok = [time.time()]
-    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS)], werkers)
+    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) and in_beeld(spec, l, i / FPS)], werkers)
     klok.append(time.time())
     geluid = [{**z, 'van': z['van'] + td} for l in onkels for z in stemmen(spec, l)]   # stemmen na de titel
     geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]   # alleen stemmen schuiven; muziek ('geluid') loopt vanaf de titel

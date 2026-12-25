@@ -100,6 +100,17 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Met `"regie": "auto"` ruimt de maker zelf op: een losse `@naam` (laag `tekst`) komt in het rood op de borden met ruimte in plaats van over Onkels hoed (zelf doen: `"tag": "@naam"` bij een `bord`), en een film die minstens twee keer over nachtskiën, een fakkeltocht of vuurwerk praat speelt 's nachts (uitzetten: `"nacht": false`).
 - Bij een nieuwe houding neemt hij eerst een kleine aanloop, knippert hij en deinen hoed en veer na.
 
+### Natuurlijk bewegen (`beweging`, sinds 25 december 2026)
+
+Zet `"beweging": {...}` in een `onkel`-laag. `beweging.py` rekent dan voor elk beeldje de houding uit, met veren in plaats van sprongen van houding naar houding: voeten blijven staan of zetten echte stappen, het gewicht verplaatst, hij ademt, maakt gebaren op de woorden en kijkt naar wie er praat. Je geeft alleen doelen op:
+
+- `houding`: tijdlijn `[[t, {...}], ...]` zoals altijd. Extra in een houding: `eigen_armen` (eigen armen houden tijdens het lopen) en `vaart` (sneller of trager van houding wisselen).
+- `zaad` (elk figuur een eigen getal, dan beweegt niemand gelijk), `pas` (seconden per stap), `aandacht` `[[t, x of null], ...]` (waar hij naar kijkt).
+- `acties` `[[t, naam, grootte], ...]`: `knik`, `schud`, `lach`, `hop`, `klap`, `kauw`, `buk`.
+- `wereld`: verschuiving van de grond, voor een camera die met wandelaars meeloopt (zie scene 1 in `extra/familie-kerst-2026/bouw.py`).
+
+Getallen op een tijdlijn mogen ook `{"lijn": [[t, waarde], ...]}` zijn: vloeiend, zonder doorschieten. `vast` mag een lijst zijn, met per ding `van`, `tot` en `achter`; dingen op het hoofd kantelen mee. Reken op bijna een nieuwe tekening per figuur per beeldje: het renderen duurt een stuk langer dan zonder `beweging`.
+
 ### Leesbaarheid en geluid (alle filmpjes)
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per
