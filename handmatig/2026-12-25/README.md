@@ -242,3 +242,12 @@ Wie is jouw favoriet: Onkel, Resi, Poldi of Wastl? Zet het in de reacties en stu
 #onkelwiener #deskischnitzel #oostenrijk #wintersport #skihumor
 ```
 
+---
+
+## 16. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Skiën in de kerstvakantie of de krokusvakantie? | Kerstvakantie / Krokusvakantie)
+
+- Filmpje: [poll-2026-12-25-ski-n-in-de-kerstvakantie-of-d.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/2000-story-poll-2026-12-25-ski-n-in-de-kerstvakantie-of-d/01-poll-2026-12-25-ski-n-in-de-kerstvakantie-of-d.mp4)
+- Tags: geen
+
+Geen caption (story).
+
