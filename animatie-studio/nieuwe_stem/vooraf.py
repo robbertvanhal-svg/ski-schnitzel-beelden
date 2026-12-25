@@ -3,7 +3,7 @@
     python nieuwe_stem/vooraf.py <tts-python> film1.json film2.json ...            (bewaart in ONKEL_STEM_MAP)
     python nieuwe_stem/vooraf.py <tts-python> zinnen.json --uit map [--rust 05=neunzehnhundert ...]      (mp3 en json per zin)
 
-Een json-bestand is een lijst of {"zinnen": [...]}, met per zin "de" (of "tekst") en eventueel "id".
+Een json-bestand is een lijst of {"zinnen": [...]}, met per zin "de" (of "tekst") en eventueel "id" en "wie" (onkel, resi, poldi of wastl).
 Per bestand komt er een regel GOED of MISLUKT. Bij MISLUKT gebruikt die hele film de oude stem: nooit twee stemmen in een film."""
 import array
 import json
@@ -31,7 +31,7 @@ def main(tts_python, bestanden, uit, rust):
                 map_ = uit or os.environ['ONKEL_STEM_MAP']
                 os.makedirs(map_, exist_ok=True)
                 wav = os.path.join(map_, f'{naam}-nu.wav')
-                W = stem.spreek(tts_python, z.get('de') or z['tekst'], wav)
+                W = stem.spreek(tts_python, z.get('de') or z['tekst'], wav, wie=z.get('wie', 'onkel'))
                 with wave.open(wav, 'rb') as w:
                     a = array.array('h', w.readframes(w.getnframes()))
                 for w in rust.get(naam, []):

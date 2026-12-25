@@ -20,9 +20,12 @@ from . import woordtijden
 HIER = os.path.dirname(os.path.abspath(__file__))
 HZ = 44100
 PAST = 3.1                                              # hoger = de woorden kloppen niet met de tekst (goede zinnen 2,6; verkeerde tekst 3,5)
-TOON = 208.                                             # middentoon van het voorbeeld in Hz
-BEURTEN = 3                                             # zo vaak mag hij een zin overdoen
-VERSIE = 'vrolijk-1'                                   # verandert als het voorbeeld of de bewerking verandert
+TOON = {'vrolijk': 208., 'resi': 207., 'poldi': 195., 'wastl': 247.}      # middentoon van elk voorbeeld in Hz; vrolijk is Onkel Wiener zelf
+SPEELT = .3                                             # bij de gezinsleden mag het passen iets losser: hun stem lijkt minder op die van edge-tts
+BEURTEN = 3                                             # zo vaak mag hij een zin inspreken als er iets niet klopt
+LEVENDIG = int(os.environ.get('ONKEL_LEVENDIG', '1'))   # zo veel beurten krijgt een zin die wel klopt maar vlak of gehaast klinkt; de levendigste wint
+MELODIE, HAAST = 3.6, 6.4                               # halve tonen op en neer, en lettergrepen per seconde (Planai-zinnen: 3,3 tot 5,9 en 5,3 tot 7,0)
+VERSIE = f'vrolijk-1-{LEVENDIG}'                                   # verandert als het voorbeeld of de bewerking verandert
 _loopt = None
 
 
@@ -54,8 +57,8 @@ class Spreker:
             raise RuntimeError('de stemmaker geeft geen antwoord')
         return json.loads(r.decode('utf-8'))
 
-    def maak(self, tekst, wav, zaad):
-        self.p.stdin.write((json.dumps({'tekst': tekst, 'wav': os.path.abspath(wav), 'zaad': zaad}) + '\n').encode('utf-8'))
+    def maak(self, tekst, wav, zaad, wie='vrolijk'):
+        self.p.stdin.write((json.dumps({'tekst': tekst, 'wav': os.path.abspath(wav), 'zaad': zaad, 'wie': wie}) + '\n').encode('utf-8'))
         self.p.stdin.flush()
         a = self._antwoord(40 + 6 * len(tekst.split()))
         if not a.get('goed'):
@@ -93,13 +96,13 @@ def gewone_tekst(tekst):
     return re.sub(r'\s+', ' ', re.sub(r'[{}*()„“"”]', '', tekst)).strip()
 
 
-def bewaard(tekst):
+def bewaard(tekst, wie='vrolijk'):
     """Waar deze zin bewaard wordt als ONKEL_STEM_MAP een map is, anders None."""
     map_ = os.environ.get('ONKEL_STEM_MAP')
     if not map_:
         return None
     os.makedirs(map_, exist_ok=True)
-    return os.path.join(map_, hashlib.sha256(f'{VERSIE}|{tekst}'.encode('utf-8')).hexdigest()[:20])
+    return os.path.join(map_, hashlib.sha256((f'{VERSIE}|{tekst}' + ('' if wie == 'vrolijk' else '|' + wie)).encode('utf-8')).hexdigest()[:20])
 
 
 def rust_voor(a, W, woord, minstens=.2):
@@ -127,20 +130,32 @@ def rust_voor(a, W, woord, minstens=.2):
     return a[:m] + array.array('h', [0] * n) + a[m:], [[t + (n / HZ if j >= i else 0), d, w] for j, (t, d, w) in enumerate(W)], f'{woord}: rust van {lang:.2f} naar {minstens:.2f} s'
 
 
-def spreek(jonas, tekst, wav, kortere_rust, even_luid):
+HAWIDERE = os.environ.get('ONKEL_HAWIDERE') or 'Hawidere'      # zo leest de stem dit woord voor; gekozen op 24 december
+
+
+def zoals_gezegd(tekst, vorm):
+    """Zet "Hawidere" (ook Habedere, Hawedere, Habediehre) om in de vorm die de stem moet voorlezen."""
+    def zet(m):
+        return vorm if m.group(0)[0].isupper() else vorm[0].lower() + vorm[1:]
+    return re.sub(r"\b(?:hawidere|habidere|habedere|hawedere|habediehre)\b", zet, tekst, flags=re.I)
+
+
+def spreek(jonas, tekst, wav, kortere_rust, even_luid, lettergrepen, wie='vrolijk'):
     """jonas(tekst, basis) geeft (geluid, woordtijden) van edge-tts: daarmee vinden we de woordtijden, en merken we het als er een woord mist."""
     tekst = gewone_tekst(tekst)
-    klaar = bewaard(tekst)
+    past_tot = PAST + (0 if wie == 'vrolijk' else SPEELT)
+    netjes, tekst = zoals_gezegd(tekst, 'Habe die Ehre'), zoals_gezegd(tekst, HAWIDERE)      # edge-tts leest altijd de nette vorm, voor de woordtijden
+    klaar = bewaard(tekst, wie)
     if klaar and os.path.exists(klaar + '.json'):       # al vooraf ingesproken, zie vooraf.py
         shutil.copyfile(klaar + '.wav', wav)
         with open(klaar + '.json', encoding='utf-8') as f:
             return json.load(f)
-    A, W = jonas(tekst, wav[:-4] + '-tijden')
+    A, W = jonas(netjes, wav[:-4] + '-tijden')
     A = np.array(A) / 32768
     beste = None
     for beurt in range(BEURTEN):
         ruw = f'{wav[:-4]}-ruw.wav'
-        _spreker().maak(tekst, ruw, 1 + beurt)
+        _spreker().maak(tekst, ruw, 1 + beurt, wie)
         try:
             a, _ = _knip(_lees_wav(ruw))
         except RuntimeError as e:
@@ -151,16 +166,19 @@ def spreek(jonas, tekst, wav, kortere_rust, even_luid):
                 os.remove(ruw)
         U, past = woordtijden.zet_over(A, HZ, W, np.array(a) / 32768, HZ)
         q = voordracht.toonhoogte(np.array(a) / 32768, HZ)
-        toon = 12 * float(np.log2(np.median(q[q > 0]) / TOON)) if (q > 0).any() else 99.
+        toon = 12 * float(np.log2(np.median(q[q > 0]) / TOON[wie])) if (q > 0).any() else 99.
         duur = len(a) / len(A)
         kort = min(d for _, d, _ in U)
-        fout = max(0, past - PAST) * 5 + max(0, abs(toon) - 3) + max(0, .6 - duur) * 10 + max(0, duur - 1.7) * 10
-        print(f'vrolijk: beurt {beurt + 1}, past {past:.2f}, toon {toon:+.1f}, duur {duur:.2f} keer, kortste woord {kort:.2f} s', flush=True)
-        if beste is None or fout < beste[0]:
-            beste = (fout, a, U, past)
-        if fout == 0:
+        fout = max(0, past - past_tot) * 5 + max(0, abs(toon) - 3) + max(0, .6 - duur) * 10 + max(0, duur - 1.7) * 10
+        st = 12 * np.log2(q[q > 0] / np.median(q[q > 0])) if (q > 0).any() else np.zeros(1)
+        melodie, tempo = float(st.std()), lettergrepen([w for *_, w in U]) / max(.1, sum(d for _, d, _ in U))
+        saai = max(0, MELODIE - melodie) + max(0, tempo - HAAST)
+        print(f'{wie}: beurt {beurt + 1}, melodie {melodie:.1f}, tempo {tempo:.1f}, past {past:.2f}, toon {toon:+.1f}, duur {duur:.2f} keer, kortste woord {kort:.2f} s', flush=True)
+        if beste is None or (fout, saai) < beste[0]:
+            beste = ((fout, saai), a, U, past)
+        if fout == 0 and (saai == 0 or beurt + 1 >= LEVENDIG) or beste[0][0] == 0 and beurt + 1 >= LEVENDIG:
             break
-    if beste is None or beste[3] > PAST + .25:
+    if beste is None or beste[3] > past_tot + .25:
         raise RuntimeError('de zin klopt niet met de tekst: ' + tekst)
     _, a, W, _ = beste
     a, W = kortere_rust(a, W, .9, .7, (0, 0, 0))        # alleen heel lange stiltes worden korter

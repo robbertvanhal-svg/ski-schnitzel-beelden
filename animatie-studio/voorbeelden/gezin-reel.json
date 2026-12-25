@@ -1,0 +1,13 @@
+{
+  "formaat": "reel",
+  "duur": 6,
+  "achtergrond": {"naam": "bergdorp", "zoom": 1.0, "x": 0.5, "y": 0.5},
+  "lagen": [
+    {"soort": "sneeuw"},
+    {"soort": "bord", "kop": "Familie Wiener", "tekst": "Onkel, Resi, Poldi en Wastl", "x": 0.5, "y": 0.17, "breedte": 0.84, "touw": true},
+    {"soort": "onkel", "x": 0.34, "y": 0.8, "hoogte": 0.42, "houding": [[0, "sta"], [1.0, "zwaai"], [3.2, "sta"]]},
+    {"soort": "onkel", "uitrusting": "resi", "x": 0.66, "y": 0.8, "hoogte": 0.42, "houding": [[0, "sta"], [1.8, "zwaai"], [4.2, "knipoog"]]},
+    {"soort": "onkel", "uitrusting": "wastl", "x": 0.2, "y": 0.9, "hoogte": 0.42, "houding": [[0, {"basis": "sta", "mond": [0, 0, 0]}], [2.6, "vertel"], [4.0, "sprong"], [4.8, "sta"]]},
+    {"soort": "onkel", "uitrusting": "poldi", "x": 0.79, "y": 0.9, "hoogte": 0.42, "houding": [[0, "sta"], [2.6, "sprong"], [3.4, "juich"], [4.8, "sta"]]}
+  ]
+}

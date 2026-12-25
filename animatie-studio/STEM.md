@@ -9,9 +9,23 @@ Gemaakt met Qwen3-TTS (Apache 2.0) op de eigen pc, uit een beschrijving; er word
 - Aan: `ONKEL_STEM=vrolijk` en `ONKEL_QWEN_PYTHON=<python van de stemmaker>`. Zonder `ONKEL_STEM` blijft alles zoals het was.
 - Vooraf inspreken: zet `ONKEL_STEM_MAP` op een map en draai `nieuwe_stem/vooraf.py`. Dan laadt de stemmaker maar een keer en kost de stem tijdens het maken van de film geen tijd.
 - De woordtijden komen van edge-tts: dezelfde zin wordt daar ook ingesproken en elastisch naast de nieuwe stem gelegd (`woordtijden.py`). Past dat slecht, dan is er een woord mis en spreekt hij de zin opnieuw in.
+- `ONKEL_LEVENDIG=2`: een zin die vlak of gehaast klinkt wordt nog een keer ingesproken, en de levendigste wint. Een derde beurt leverde in de proef weinig meer op. Kost extra rekentijd; standaard 1.
 - Nooit twee stemmen in een film: mislukt een zin, dan gebruikt de hele film de oude stem.
 - Hij spreekt gewoon Duits met woorden als "bisserl", net als in de gekozen opname. `ONKEL_STERKTE=1` zet de lichte steirische spelling aan; eerst laten horen.
 - Geen bewerking eroverheen: geen galm, geen andere toonhoogte. Schrijf getallen in woorden.
+
+## Het gezin
+
+Tante Resi, Poldi en Wastl hebben elk een eigen vaste stem in `nieuwe_stem/`, ook uit een beschrijving. Kies ze met `"wie": "resi"` (of poldi, wastl) bij een zin, en met `stem.spreek(..., wie='resi')`.
+- Resi is snel en droog, Poldi praat veel en enthousiast, Wastl zegt korte zinnen met een droog grapje. Houd het lief en gewoon.
+- Zij hebben geen oude stem. Mislukt hun zin, dan kan de film met die sprekers niet door.
+
+## Hawidere
+
+Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is het een uitroep van verbazing: "Na hawidere, so viel Schnee!"
+- Hooguit een keer per film, als groet of als uitroep, en niet in elke film. Nooit bij gevaar of een ongeluk.
+- Ondertitel: "Goeiedag" als groet, "Nou zeg" als uitroep.
+- Schrijf in het draaiboek altijd "Hawidere". Zo leest de vaste stem het ook voor (gekozen uit drie opnames). De oude stem zegt "Habe die Ehre".
 
 ## Klank (Obersteiermark en Ennstal)
 - a klinkt vaak als o: Wossa, Tog, kolt. ei wordt oa: kloan, dahoam, zwoa. ie wordt ia: liab. u wordt ua: guat, Ruah.
