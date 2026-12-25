@@ -1,0 +1,21 @@
+1 {'gevoel': 'groet', 'toon': 230, 'melodie': 3.67, 'doel': 5.0, 'kracht': 7.5, 'tempo': 5.2, 'doeltempo': 5.0, 'pauzes': 3, 'langste_pauze': 0.61}
+2 {'gevoel': 'feit', 'toon': 208, 'melodie': 3.46, 'doel': 4.0, 'kracht': 7.4, 'tempo': 6.1, 'doeltempo': 4.9, 'pauzes': 2, 'langste_pauze': 0.34}
+3 {'gevoel': 'blij', 'toon': 200, 'melodie': 3.48, 'doel': 5.2, 'kracht': 7.6, 'tempo': 6.2, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.27}
+4 {'gevoel': 'vraag', 'toon': 190, 'melodie': 3.62, 'doel': 4.8, 'kracht': 7.4, 'tempo': 6.0, 'doeltempo': 4.7, 'pauzes': 3, 'langste_pauze': 0.39}
+5 {'gevoel': 'feit', 'toon': 204, 'melodie': 2.79, 'doel': 4.0, 'kracht': 8.0, 'tempo': 6.3, 'doeltempo': 4.9, 'pauzes': 1, 'langste_pauze': 0.41}
+6 {'gevoel': 'feit', 'toon': 187, 'melodie': 2.72, 'doel': 4.0, 'kracht': 7.5, 'tempo': 6.0, 'doeltempo': 4.9, 'pauzes': 4, 'langste_pauze': 0.42}
+7 {'gevoel': 'vraag', 'toon': 235, 'melodie': 2.82, 'doel': 4.8, 'kracht': 7.6, 'tempo': 5.7, 'doeltempo': 4.7, 'pauzes': 3, 'langste_pauze': 0.55}
+8 {'gevoel': 'feit', 'toon': 200, 'melodie': 3.43, 'doel': 4.0, 'kracht': 8.6, 'tempo': 5.8, 'doeltempo': 4.9, 'pauzes': 2, 'langste_pauze': 0.26}
+9 {'gevoel': 'feit', 'toon': 208, 'melodie': 3.57, 'doel': 4.0, 'kracht': 7.5, 'tempo': 6.2, 'doeltempo': 4.9, 'pauzes': 2, 'langste_pauze': 0.36}
+10 {'gevoel': 'feit', 'toon': 197, 'melodie': 3.7, 'doel': 4.0, 'kracht': 7.6, 'tempo': 5.8, 'doeltempo': 4.9, 'pauzes': 3, 'langste_pauze': 0.39}
+mimiek {'houdingen': 8, 'langst_zelfde': 4.4, 'knippert': 54, 'blikken': 48, 'wenkbrauwen': 0.33, 'onveilige_armen': 0}
+- zin 1 (groet) klinkt vlak: melodie 3.67 waar 5.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 2 (feit) is te snel: 6.1 lettergrepen per seconde, 4.9 past beter
+- zin 3 (blij) klinkt vlak: melodie 3.48 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 4 (vraag) klinkt vlak: melodie 3.62 waar 4.8 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 4 (vraag) is te snel: 6.0 lettergrepen per seconde, 4.7 past beter
+- zin 5 (feit) klinkt vlak: melodie 2.79 waar 4.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 5 (feit) is te snel: 6.3 lettergrepen per seconde, 4.9 past beter
+- zin 6 (feit) klinkt vlak: melodie 2.72 waar 4.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 7 (vraag) klinkt vlak: melodie 2.82 waar 4.8 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 9 (feit) is te snel: 6.2 lettergrepen per seconde, 4.9 past beter
