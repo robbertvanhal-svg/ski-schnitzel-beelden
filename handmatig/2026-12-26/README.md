@@ -24,3 +24,13 @@ Bron: riesneralm-hotelberghof.at en riesneralm.at, gelezen op 25 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #riesneralm
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1405-story-story-13-za-26dec-skihotel-berghof-riesneralm/01-story-13-za-26dec-skihotel-berghof-riesneralm.mp4)
+- Tags: @riesneralm
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
