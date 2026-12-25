@@ -65,6 +65,9 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 | `kaart` | kaart van Oostenrijk (crème papier, inktrand) met weer-pins: `x`, `y`, `breedte`, `pins` = [{naam, lat, lon, icoon, temp}], `licht` = [[t, i]] (pin i licht op vanaf t; -1 = overzicht met alle namen). Ligt op het scherm, beweegt niet mee met de camera. |
 | `zon`, `wolk`, `wimpels`, `sneeuw`, `schaduw` | `x`, `y`, `straal`, `grootte`, `aantal`, `breedte` |
 
+Met `"sjaal": 1` in een houding draagt een figuur een gebreide sjaal (dracht, resi, poldi, wastl; `onkel3d_model/sjaal.py`). Iets op het hoofd zetten: `"vast"` met
+`"hand": "hoed"`. Meerdere scènes tot één film plakken: `plak.py`. Voorbeeld met alles: `../extra/familie-kerst-2026/bouw.py`.
+
 Een houding is een naam, of een naam met eigen aanpassingen: `{"basis": "zwaai", "mond": [0, 1, 0], "draai": 20}`.
 Alle knoppen staan bovenin `houdingen.py`. L is de hand die rechts in beeld staat.
 

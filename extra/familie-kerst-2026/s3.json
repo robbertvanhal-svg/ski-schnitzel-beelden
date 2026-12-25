@@ -1,0 +1,706 @@
+{
+ "formaat": "reel",
+ "duur": 22.06,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "kerststube",
+  "zoom": 1.0
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.625,
+   "y": 0.76,
+   "hoogte": 0.42,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     3.05,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     4.69,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     7.0,
+     {
+      "basis": "vertel"
+     }
+    ],
+    [
+     8.77,
+     {
+      "basis": "knipoog",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     10.66,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.71,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     14.4,
+     {
+      "basis": "sta",
+      "kijk": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     16.52,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     18.61,
+     {
+      "basis": "sta",
+      "kijk": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     19.76,
+     {
+      "basis": "zwaai"
+     }
+    ]
+   ],
+   "schaduw": false,
+   "uitrusting": "resi",
+   "stem": [
+    {
+     "bestand": "stem/13.mp3",
+     "van": 7.1,
+     "woorden": "stem/13.json"
+    },
+    {
+     "bestand": "stem/16-resi.mp3",
+     "van": 16.65,
+     "woorden": "stem/16-resi.json"
+    },
+    {
+     "bestand": "stem/17-resi.mp3",
+     "van": 20.09,
+     "woorden": "stem/17-resi.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": 0.375,
+   "y": 0.76,
+   "hoogte": 0.42,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "armen_wijd"
+     }
+    ],
+    [
+     1.34,
+     {
+      "basis": "vertel"
+     }
+    ],
+    [
+     3.05,
+     {
+      "basis": "armen_wijd"
+     }
+    ],
+    [
+     4.69,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     7.1,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     8.87,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     9.91,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     10.56,
+     {
+      "basis": "vertel"
+     }
+    ],
+    [
+     11.49,
+     {
+      "basis": "denk"
+     }
+    ],
+    [
+     12.61,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     14.3,
+     {
+      "basis": "armen_wijd"
+     }
+    ],
+    [
+     16.52,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     18.61,
+     {
+      "basis": "vertel"
+     }
+    ],
+    [
+     19.71,
+     {
+      "basis": "zwaai"
+     }
+    ]
+   ],
+   "schaduw": false,
+   "stem": [
+    {
+     "bestand": "stem/11.mp3",
+     "van": 0.45,
+     "woorden": "stem/11.json"
+    },
+    {
+     "bestand": "stem/14.mp3",
+     "van": 10.66,
+     "woorden": "stem/14.json"
+    },
+    {
+     "bestand": "stem/15.mp3",
+     "van": 14.4,
+     "woorden": "stem/15.json"
+    },
+    {
+     "bestand": "stem/16.mp3",
+     "van": 16.62,
+     "woorden": "stem/16.json"
+    },
+    {
+     "bestand": "stem/17.mp3",
+     "van": 18.71,
+     "woorden": "stem/17.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": 0.13,
+   "y": 0.748,
+   "hoogte": 0.42,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     3.1,
+     {
+      "basis": "schrik",
+      "mond": [
+       0,
+       0.6,
+       0.4
+      ]
+     }
+    ],
+    [
+     3.95,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     4.69,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     7.1,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     10.66,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     12.86,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     14.4,
+     {
+      "basis": "sta",
+      "kijk": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     16.52,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     18.61,
+     {
+      "basis": "knipoog"
+     }
+    ],
+    [
+     19.81,
+     {
+      "basis": "zwaai"
+     }
+    ]
+   ],
+   "schaduw": false,
+   "uitrusting": "wastl",
+   "stem": [
+    {
+     "bestand": "stem/16-wastl.mp3",
+     "van": 16.73,
+     "woorden": "stem/16-wastl.json"
+    },
+    {
+     "bestand": "stem/17-wastl.mp3",
+     "van": 20.17,
+     "woorden": "stem/17-wastl.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": 0.865,
+   "y": 0.748,
+   "hoogte": 0.42,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     3.1,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     4.59,
+     {
+      "basis": "vertel",
+      "kijk": [
+       -1,
+       -0.6
+      ]
+     }
+    ],
+    [
+     5.84,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     7.1,
+     {
+      "basis": "sta",
+      "mond": [
+       0,
+       0,
+       0
+      ],
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     8.87,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     10.66,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.81,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     14.4,
+     {
+      "basis": "sta",
+      "kijk": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     16.52,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     18.61,
+     {
+      "basis": "sta",
+      "kijk": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     19.86,
+     {
+      "basis": "zwaai"
+     }
+    ]
+   ],
+   "schaduw": false,
+   "uitrusting": "poldi",
+   "stem": [
+    {
+     "bestand": "stem/12.mp3",
+     "van": 4.69,
+     "woorden": "stem/12.json"
+    },
+    {
+     "bestand": "stem/16-poldi.mp3",
+     "van": 16.69,
+     "woorden": "stem/16-poldi.json"
+    },
+    {
+     "bestand": "stem/17-poldi.mp3",
+     "van": 20.13,
+     "woorden": "stem/17-poldi.json"
+    }
+   ]
+  },
+  {
+   "soort": "ding",
+   "naam": "feesttafel",
+   "x": 0.5,
+   "y": 0.72,
+   "breedte": 1.25,
+   "belicht": false
+  },
+  {
+   "soort": "ding",
+   "naam": "schnitzelberg",
+   "x": 0.5,
+   "y": [
+    [
+     2.75,
+     -0.15
+    ],
+    [
+     3.07,
+     0.54
+    ],
+    [
+     3.17,
+     0.522
+    ],
+    [
+     3.29,
+     0.538
+    ]
+   ],
+   "breedte": 0.25,
+   "van": 2.75
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.243,
+   "y": 0.518,
+   "straal": 0.04,
+   "sterkte": 0.3
+  },
+  {
+   "soort": "lantaarn",
+   "x": 0.748,
+   "y": 0.518,
+   "straal": 0.04,
+   "sterkte": 0.3
+  },
+  {
+   "soort": "bord",
+   "kop": "Feestmaal",
+   "tekst": "schnitzel voor iedereen",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.2,
+   "tot": 4.49
+  },
+  {
+   "soort": "bord",
+   "kop": "Zalig kerstfeest!",
+   "tekst": "van de familie Wiener",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 16.37,
+   "tot": 23.06,
+   "tag": "@de.ski.schnitzel"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo, lieverds, nu is het feest!",
+   "van": 0.4,
+   "tot": 2.55,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er is schnitzel voor iedereen!",
+   "van": 2.55,
+   "tot": 4.49,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar de grootste schnitzel is voor mij!",
+   "van": 4.64,
+   "tot": 7.05,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er is genoeg voor iedereen.",
+   "van": 7.05,
+   "tot": 8.82,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zelfs voor papa.",
+   "van": 8.82,
+   "tot": 10.36,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Weet je wat?",
+   "van": 10.61,
+   "tot": 11.54,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het mooiste cadeau zit hier bij mij aan tafel.",
+   "van": 11.54,
+   "tot": 14.3,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En daarom wensen we jullie van harte:",
+   "van": 14.35,
+   "tot": 16.57,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een zalig kerstfeest!",
+   "van": 16.57,
+   "tot": 18.31,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 18.66,
+   "tot": 21.51,
+   "y": 0.8
+  }
+ ],
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "van": 4.54,
+   "zoom": 1.75,
+   "x": 0.8,
+   "y": 0.49,
+   "naar": 1.85,
+   "tot": 6.7
+  },
+  {
+   "van": 6.95,
+   "zoom": 1.4,
+   "x": 0.52,
+   "y": 0.47,
+   "naar": 1.46,
+   "tot": 10.36
+  },
+  {
+   "van": 10.46,
+   "zoom": 1.42,
+   "x": 0.4,
+   "y": 0.46,
+   "naar": 1.0,
+   "tot": 14.25
+  },
+  {
+   "van": 16.5,
+   "zoom": 1.1,
+   "x": 0.5,
+   "y": 0.47,
+   "naar": 1.0,
+   "tot": 22.06
+  }
+ ]
+}

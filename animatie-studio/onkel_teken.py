@@ -22,6 +22,7 @@ import figuur2
 import figuur4
 import poldi
 import resi
+import sjaal
 import wastl
 import schilder
 
@@ -41,6 +42,8 @@ ALLEEN_PAK = ('helm', 'bril', 'want', 'dik', 'mist', 'gesp', 'pak', 'leder', 'la
 
 def scene(uitrusting):
     sc, ar, ob = UITRUSTING[uitrusting][0].scene(1, 8)
+    if uitrusting in sjaal.KLEUREN:
+        sjaal.maak(uitrusting, ar, ob)
     r = sc.render
     sc.cycles.use_denoising = False
     sc.cycles.use_auto_tile = sc.cycles.use_light_tree = False      # één klein beeld en twee lampen: scheelt zoekwerk
@@ -58,7 +61,11 @@ def teken(sc, ar, ob, o):
     p = {k: tuple(v) if isinstance(v, list) else v for k, v in o['houding'].items()}
     if model in (figuur2, resi, poldi, wastl):
         p = {k: v for k, v in p.items() if k not in ALLEEN_PAK or (k == 'bril' and model is poldi)}
+    om = p.pop('sjaal', 0)
     model.zet({**vast, **p})
+    for n in ob:
+        if n.startswith('Z sjaal'):
+            ob[n].hide_render = not om
     maat = o['maat']
     sc.render.resolution_x = sc.render.resolution_y = maat
     sc.render.resolution_percentage = 100

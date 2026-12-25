@@ -1,0 +1,1480 @@
+{
+ "formaat": "reel",
+ "duur": 18.99,
+ "stijl": "jaren50",
+ "vloeiend": "licht",
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "kerststube",
+  "zoom": 1.0
+ },
+ "lagen": [
+  {
+   "soort": "ding",
+   "naam": "hoed",
+   "x": [
+    [
+     4.2,
+     0.835
+    ],
+    [
+     4.5,
+     0.87
+    ],
+    [
+     4.82,
+     0.905
+    ]
+   ],
+   "y": [
+    [
+     4.2,
+     0.44
+    ],
+    [
+     4.5,
+     0.3
+    ],
+    [
+     4.82,
+     0.378
+    ]
+   ],
+   "breedte": 0.185,
+   "draai": [
+    [
+     4.2,
+     0
+    ],
+    [
+     4.5,
+     200
+    ],
+    [
+     4.82,
+     346
+    ]
+   ],
+   "van": 4.2
+  },
+  {
+   "soort": "onkel",
+   "x": 0.635,
+   "y": 0.73,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     2.33,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     5.05,
+     {
+      "basis": "schouders"
+     }
+    ],
+    [
+     5.91,
+     {
+      "basis": "vertel"
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.49,
+     {
+      "basis": "sta",
+      "verr": 1,
+      "kijk": [
+       -1,
+       0
+      ],
+      "mond": [
+       0.3,
+       0,
+       0.3
+      ]
+     }
+    ],
+    [
+     14.64,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     15.72,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     16.27,
+     {
+      "basis": "armen_wijd",
+      "hoofd": [
+       0,
+       4,
+       -12
+      ]
+     }
+    ],
+    [
+     17.37,
+     {
+      "basis": "sta",
+      "hoofd": [
+       0,
+       10,
+       -14
+      ],
+      "knip": 1
+     }
+    ]
+   ],
+   "uitrusting": "resi",
+   "stem": [
+    {
+     "bestand": "stem/07.mp3",
+     "van": 5.15,
+     "woorden": "stem/07.json"
+    },
+    {
+     "bestand": "stem/10.mp3",
+     "van": 16.32,
+     "woorden": "stem/10.json"
+    }
+   ],
+   "van": 0,
+   "tot": 15.77
+  },
+  {
+   "soort": "onkel",
+   "x": 0.635,
+   "y": 0.73,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     2.33,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     5.05,
+     {
+      "basis": "schouders"
+     }
+    ],
+    [
+     5.91,
+     {
+      "basis": "vertel"
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.49,
+     {
+      "basis": "sta",
+      "verr": 1,
+      "kijk": [
+       -1,
+       0
+      ],
+      "mond": [
+       0.3,
+       0,
+       0.3
+      ]
+     }
+    ],
+    [
+     14.64,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     15.72,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     16.27,
+     {
+      "basis": "armen_wijd",
+      "hoofd": [
+       0,
+       4,
+       -12
+      ]
+     }
+    ],
+    [
+     17.37,
+     {
+      "basis": "sta",
+      "hoofd": [
+       0,
+       10,
+       -14
+      ],
+      "knip": 1
+     }
+    ]
+   ],
+   "uitrusting": "resi",
+   "stem": [
+    {
+     "bestand": "stem/07.mp3",
+     "van": 5.15,
+     "woorden": "stem/07.json"
+    },
+    {
+     "bestand": "stem/10.mp3",
+     "van": 16.32,
+     "woorden": "stem/10.json"
+    }
+   ],
+   "van": 15.77,
+   "vast": {
+    "naam": "kersthart",
+    "hand": "hoed",
+    "breedte": 0.2,
+    "anker": [
+     0.5,
+     -0.52
+    ]
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.375,
+   "y": 0.73,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     2.33,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     11.99,
+     {
+      "L": [
+       0.17,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.1
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "kijk": [
+       1,
+       0
+      ],
+      "hoofd": [
+       0,
+       5,
+       14
+      ]
+     }
+    ],
+    [
+     14.54,
+     {
+      "L": [
+       0.17,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.1
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "hoofd": [
+       -3,
+       8,
+       12
+      ],
+      "knip": 0.4
+     }
+    ],
+    [
+     15.77,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     17.07,
+     {
+      "basis": "verliefd"
+     }
+    ]
+   ],
+   "stem": [
+    {
+     "bestand": "stem/09.mp3",
+     "van": 12.39,
+     "woorden": "stem/09.json"
+    }
+   ],
+   "van": 0,
+   "tot": 12.09
+  },
+  {
+   "soort": "onkel",
+   "x": 0.375,
+   "y": 0.73,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     2.33,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     11.99,
+     {
+      "L": [
+       0.17,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.1
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "kijk": [
+       1,
+       0
+      ],
+      "hoofd": [
+       0,
+       5,
+       14
+      ]
+     }
+    ],
+    [
+     14.54,
+     {
+      "L": [
+       0.17,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.1
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "hoofd": [
+       -3,
+       8,
+       12
+      ],
+      "knip": 0.4
+     }
+    ],
+    [
+     15.77,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     17.07,
+     {
+      "basis": "verliefd"
+     }
+    ]
+   ],
+   "stem": [
+    {
+     "bestand": "stem/09.mp3",
+     "van": 12.39,
+     "woorden": "stem/09.json"
+    }
+   ],
+   "van": 12.09,
+   "tot": 15.77,
+   "vast": {
+    "naam": "kersthart_los",
+    "hand": "L",
+    "breedte": 0.23,
+    "anker": [
+     0.78,
+     0.55
+    ]
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.375,
+   "y": 0.73,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     2.33,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik",
+      "kijk": [
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     11.99,
+     {
+      "L": [
+       0.17,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.1
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "kijk": [
+       1,
+       0
+      ],
+      "hoofd": [
+       0,
+       5,
+       14
+      ]
+     }
+    ],
+    [
+     14.54,
+     {
+      "L": [
+       0.17,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.1
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "hoofd": [
+       -3,
+       8,
+       12
+      ],
+      "knip": 0.4
+     }
+    ],
+    [
+     15.77,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     17.07,
+     {
+      "basis": "verliefd"
+     }
+    ]
+   ],
+   "stem": [
+    {
+     "bestand": "stem/09.mp3",
+     "van": 12.39,
+     "woorden": "stem/09.json"
+    }
+   ],
+   "van": 15.77
+  },
+  {
+   "soort": "onkel",
+   "x": 0.14,
+   "y": 0.78,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     2.45,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik"
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     7.89,
+     {
+      "L": [
+       0.26,
+       -0.37,
+       1.06
+      ],
+      "R": [
+       -0.26,
+       -0.37,
+       1.06
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     9.67,
+     {
+      "L": [
+       0.26,
+       -0.37,
+       1.06
+      ],
+      "R": [
+       -0.26,
+       -0.37,
+       1.06
+      ],
+      "mond": [
+       0,
+       0,
+       0.6
+      ],
+      "knip": 0.5,
+      "hoofd": [
+       -4,
+       6,
+       0
+      ]
+     }
+    ],
+    [
+     12.39,
+     {
+      "L": [
+       0.26,
+       -0.37,
+       1.06
+      ],
+      "R": [
+       -0.26,
+       -0.37,
+       1.06
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "uitrusting": "wastl",
+   "stem": [
+    {
+     "bestand": "stem/08.mp3",
+     "van": 8.19,
+     "woorden": "stem/08.json"
+    }
+   ],
+   "van": 0,
+   "tot": 7.9399999999999995
+  },
+  {
+   "soort": "onkel",
+   "x": 0.14,
+   "y": 0.78,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     2.45,
+     {
+      "basis": "sta",
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     4.3,
+     {
+      "basis": "schrik"
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     7.89,
+     {
+      "L": [
+       0.26,
+       -0.37,
+       1.06
+      ],
+      "R": [
+       -0.26,
+       -0.37,
+       1.06
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     9.67,
+     {
+      "L": [
+       0.26,
+       -0.37,
+       1.06
+      ],
+      "R": [
+       -0.26,
+       -0.37,
+       1.06
+      ],
+      "mond": [
+       0,
+       0,
+       0.6
+      ],
+      "knip": 0.5,
+      "hoofd": [
+       -4,
+       6,
+       0
+      ]
+     }
+    ],
+    [
+     12.39,
+     {
+      "L": [
+       0.26,
+       -0.37,
+       1.06
+      ],
+      "R": [
+       -0.26,
+       -0.37,
+       1.06
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "uitrusting": "wastl",
+   "stem": [
+    {
+     "bestand": "stem/08.mp3",
+     "van": 8.19,
+     "woorden": "stem/08.json"
+    }
+   ],
+   "van": 7.9399999999999995,
+   "vast": {
+    "naam": "reuzenbreze",
+    "hand": "L",
+    "breedte": 0.47,
+    "anker": [
+     0.76,
+     0.55
+    ]
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.835,
+   "y": 0.78,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     2.35,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     3.14,
+     {
+      "basis": "armen_wijd"
+     }
+    ],
+    [
+     3.95,
+     {
+      "basis": "sta",
+      "rek": 0.93,
+      "mond": [
+       0.4,
+       0,
+       0.2
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.2,
+     {
+      "basis": "schrik",
+      "rek": 1.08,
+      "kijk": [
+       0.3,
+       1
+      ]
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     7.69,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.39,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     15.77,
+     {
+      "basis": "verliefd"
+     }
+    ]
+   ],
+   "uitrusting": "poldi",
+   "stem": [
+    {
+     "bestand": "stem/06.mp3",
+     "van": 0.55,
+     "woorden": "stem/06.json"
+    }
+   ],
+   "van": 0,
+   "tot": 2.33
+  },
+  {
+   "soort": "onkel",
+   "x": 0.835,
+   "y": 0.78,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     2.35,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     3.14,
+     {
+      "basis": "armen_wijd"
+     }
+    ],
+    [
+     3.95,
+     {
+      "basis": "sta",
+      "rek": 0.93,
+      "mond": [
+       0.4,
+       0,
+       0.2
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.2,
+     {
+      "basis": "schrik",
+      "rek": 1.08,
+      "kijk": [
+       0.3,
+       1
+      ]
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     7.69,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.39,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     15.77,
+     {
+      "basis": "verliefd"
+     }
+    ]
+   ],
+   "uitrusting": "poldi",
+   "stem": [
+    {
+     "bestand": "stem/06.mp3",
+     "van": 0.55,
+     "woorden": "stem/06.json"
+    }
+   ],
+   "van": 2.33,
+   "tot": 4.2,
+   "vast": {
+    "naam": "hoed",
+    "hand": "hoed",
+    "breedte": 0.24,
+    "anker": [
+     0.55,
+     1.28
+    ]
+   }
+  },
+  {
+   "soort": "onkel",
+   "x": 0.835,
+   "y": 0.78,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "juich"
+     }
+    ],
+    [
+     2.35,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     3.14,
+     {
+      "basis": "armen_wijd"
+     }
+    ],
+    [
+     3.95,
+     {
+      "basis": "sta",
+      "rek": 0.93,
+      "mond": [
+       0.4,
+       0,
+       0.2
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.2,
+     {
+      "basis": "schrik",
+      "rek": 1.08,
+      "kijk": [
+       0.3,
+       1
+      ]
+     }
+    ],
+    [
+     5.15,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     7.69,
+     {
+      "basis": "verliefd"
+     }
+    ],
+    [
+     8.19,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     12.39,
+     {
+      "basis": "sta",
+      "kijk": [
+       -1,
+       0
+      ]
+     }
+    ],
+    [
+     15.77,
+     {
+      "basis": "verliefd"
+     }
+    ]
+   ],
+   "uitrusting": "poldi",
+   "stem": [
+    {
+     "bestand": "stem/06.mp3",
+     "van": 0.55,
+     "woorden": "stem/06.json"
+    }
+   ],
+   "van": 4.2
+  },
+  {
+   "soort": "ding",
+   "naam": "cadeau_rood",
+   "x": 0.69,
+   "y": 0.845,
+   "breedte": 0.17,
+   "tot": 2.33
+  },
+  {
+   "soort": "ding",
+   "naam": "cadeau_groen",
+   "x": 0.275,
+   "y": 0.85,
+   "breedte": 0.19,
+   "tot": 7.94
+  },
+  {
+   "soort": "ding",
+   "naam": "cadeau_blauw",
+   "x": 0.5,
+   "y": 0.835,
+   "breedte": 0.15,
+   "tot": 12.09
+  },
+  {
+   "soort": "bord",
+   "kop": "Cadeautjes!",
+   "tekst": "eerst een hoed voor Poldi",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.15,
+   "tot": 4.0
+  },
+  {
+   "soort": "bord",
+   "kop": "Een reuzenbreze",
+   "tekst": "voor hele grote noodgevallen",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 8.19,
+   "tot": 11.89
+  },
+  {
+   "soort": "bord",
+   "kop": "Voor Resi",
+   "tekst": "met heel zijn hart",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 12.44,
+   "tot": 18.69
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eindelijk cadeautjes!",
+   "van": 0.82,
+   "tot": 2.4,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kijk, ik heb een hoed gekregen!",
+   "van": 2.4,
+   "tot": 4.3,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Tja. Jouw krullen zijn gewoon sterker.",
+   "van": 5.1,
+   "tot": 8.14,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En ik heb een reuzenbreze!",
+   "van": 8.14,
+   "tot": 9.72,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Voor hele grote noodgevallen.",
+   "van": 9.72,
+   "tot": 12.24,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En dit is voor jou, mijn Resi.",
+   "van": 12.34,
+   "tot": 14.59,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met heel mijn hart!",
+   "van": 14.59,
+   "tot": 16.17,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ach, je bent ook mijn schat!",
+   "van": 16.27,
+   "tot": 18.99,
+   "y": 0.8
+  }
+ ],
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "van": 2.31,
+   "zoom": 1.5,
+   "x": 0.74,
+   "y": 0.53,
+   "naar": 1.6,
+   "tot": 4.1
+  },
+  {
+   "van": 4.14,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5
+  },
+  {
+   "van": 5.0,
+   "zoom": 1.42,
+   "x": 0.7,
+   "y": 0.47,
+   "naar": 1.5,
+   "tot": 7.69
+  },
+  {
+   "van": 7.9,
+   "zoom": 1.62,
+   "x": 0.24,
+   "y": 0.515,
+   "naar": 1.7,
+   "tot": 11.99
+  },
+  {
+   "van": 12.05,
+   "zoom": 1.38,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.46,
+   "tot": 15.67
+  },
+  {
+   "van": 15.74,
+   "zoom": 1.46,
+   "x": 0.53,
+   "y": 0.5,
+   "naar": 1.6,
+   "tot": 18.99
+  }
+ ]
+}

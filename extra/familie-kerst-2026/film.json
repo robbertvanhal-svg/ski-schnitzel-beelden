@@ -1,0 +1,22 @@
+{
+ "scenes": [
+  {
+   "bestand": "s1.json",
+   "stem": "stem/s1.wav"
+  },
+  {
+   "bestand": "s2.json",
+   "stem": "stem/s2.wav"
+  },
+  {
+   "bestand": "s3.json",
+   "stem": "stem/s3.wav"
+  }
+ ],
+ "overgang": 0.45,
+ "muziek": {
+  "bestand": "../../muziek-kerst/kerst-in-de-alpen.mp3",
+  "volume": 0.17,
+  "uitvloeien": 2.2
+ }
+}
