@@ -45,7 +45,16 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 3. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-25-33.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/0915-story-pisteregel-2026-12-25-33/01-pisteregel-2026-12-25-33.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1400-reel-reel-11-vr-25dec-verblijf-katschberglodge/01-reel-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -67,7 +76,7 @@ Bron: katschberg-lodge.at, gelezen op 24 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-11-vr-25dec-verblijf-katschberglodge.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1405-story-story-11-vr-25dec-verblijf-katschberglodge/01-story-11-vr-25dec-verblijf-katschberglodge.mp4)
 - Tags: @katschberglodge
@@ -78,7 +87,7 @@ Geen caption (story).
 
 ---
 
-## 5. 19:30 · reel (muziek zit al in het filmpje)
+## 6. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
