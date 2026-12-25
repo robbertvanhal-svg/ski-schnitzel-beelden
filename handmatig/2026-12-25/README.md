@@ -117,7 +117,17 @@ Bron: skiresort.com, sneeuwberichten van 24 en 25 dec 2026.
 
 ---
 
-## 7. 19:30 · reel (muziek zit al in het filmpje)
+## 7. 16:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-14-vr-25dec-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1635-story-story-14-vr-25dec-sneeuwhoogtes/01-story-14-vr-25dec-sneeuwhoogtes.mp4)
+- Tags: @skiarlberg @soelden.official @ischgl_com @kitzski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [familie-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-25/1930-reel-familie-wiener/01-familie-wiener.mp4)
 - Tags: geen
