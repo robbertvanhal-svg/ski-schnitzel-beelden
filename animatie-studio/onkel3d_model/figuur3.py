@@ -75,7 +75,7 @@ def scene(q,sp):
         A=[lp(S-d*.05,El,i/12) for i in range(13)]+[lp(El,Po,i/10) for i in range(1,11)];m=len(A)
         obj('o arm.'+s,*buis(A,[.062,.082,.090]+[.090-.022*i/(m-4) for i in range(m-3)]),ROOD,ga);q=(Po-El).normalized()
         obj('o boord.'+s,*buis([Po-q*.045,Po-q*.04,Po-q*.005,Po],[.066,.074,.074,.064]),ROODD,'onderarm.'+s)
-        A=[lp(S-d*.05,El,i/22) for i in range(23)]+[lp(El,Po,i/20) for i in range(1,20)];m=len(A);r=[.068,.095]+[(.112-.018*i/m)+.012*abs(math.sin(i*pi/6)) for i in range(2,m)];obj('j arm.'+s,*buis(A,r),JAS,ga,mi=None)
+        A=[lp(S-d*.05,El,i/22) for i in range(23)]+[lp(El,Po,i/20) for i in range(1,20)];m=len(A);r=[.050,.066]+[((.112-.018*i/m)+.012*abs(math.sin(i*pi/6)))*(.68+.32*min(1,i/9)) for i in range(2,m)];obj('j arm.'+s,*buis(A,r),JAS,ga,mi=None)
         obj('j boord.'+s,*buis([Po-q*.06,Po-q*.055,Po-q*.012,Po-q*.006],[.080,.096,.096,.08]),GEEL,'onderarm.'+s)
         # want: opgeblazen hand + kap
         vo=Vector((0,-1,0));vo=(vo-q*vo.dot(q)).normalized();QQ=Matrix((vo,q.cross(vo),q)).transposed();obj('want.'+s,*join(bol(Po+q*.105,(.082,.056,.100),20,14,None,QQ),bol(Po+q*.080+vo*.075,(.034,.034,.060),14,10,None,QQ@Matrix.Rotation(.45,3,'Y'))),WANT,'hand.'+s);obj('want kap.'+s,*buis([Po-q*.075,Po-q*.07,Po+q*.01,Po+q*.02],[.088,.108,.092,.07]),BROEK,'hand.'+s)
@@ -90,23 +90,26 @@ def scene(q,sp):
         T=[bol((x+sg*(-.052+.030*i),-.235+.012*i*i*.8,.060),((.034 if i==0 else .024),.034,.030),12,8) for i in range(5)];obj('voet.'+s,*join(voet(.96),*T),HUID,'voet.'+s)
         for i,(k,mm) in enumerate(((1.06,SOK),(1.24,SOKK[0]),(1.44,SOKK[1]),(1.66,SOKK[2]))):
             v,f=voet(k);zz=min(q.z for q in v);v=[q-Vector((0,0,zz-.004)) for q in v];obj(f'sok{i+1}.'+s,v,f,mm,'voet.'+s);t=.30+.02*(i>0);v,f=ring([((x,.01,z),(r,0,0),(0,r*1.08,0)) for z,r in((t-.05,.086*k),(t-.045,.096*k),(t,.098*k),(t+.004,.082*k))],22);obj(f'sokb{i+1}.'+s,v,f,(WIT if i else GESP),'voet.'+s)
-        # skischoen
+        # skischoen: de schacht kantelt met het scheenbeen mee, anders steekt de broek erdoor zodra hij door de knieën gaat
+        gs=lambda x,i,s=s:(lambda u:{'voet.'+s:1-u,'onderbeen.'+s:u})(max(0,min(1,(x.z-.20)/.14)))
         kz=.0;R=[((x,-.02-.10*u,.10+.34*u),(.112+.010*u,0,0),(0,.128+.006*u,0)) for u in(0,.2,.45,.7,.92,1)]
-        sch=ring(R,26);neus=bol((x,-.105,.085),(.118,.215,.105),26,16,lambda q:Vector((q.x,q.y*(1 if q.y<0 else .9),max(q.z,-.055))));obj('laars.'+s,*join(sch,neus),SCHAAL,'voet.'+s)
-        R=[((x,-.125-.0*u,.43+.05*u),(.112-.01*u,0,0),(0,.125-.01*u,0)) for u in(0,.5,1)];obj('laars manchet.'+s,*ring(R,26),ZOOL,'voet.'+s)
+        sch=ring(R,26);neus=bol((x,-.105,.085),(.118,.215,.105),26,16,lambda q:Vector((q.x,q.y*(1 if q.y<0 else .9),max(q.z,-.055))));obj('laars.'+s,*join(sch,neus),SCHAAL,gs)
+        R=[((x,-.125-.0*u,.43+.05*u),(.112-.01*u,0,0),(0,.125-.01*u,0)) for u in(0,.5,1)];obj('laars manchet.'+s,*ring(R,26),ZOOL,gs)
         def zl(z,k):return((x,-.10,z),(.122*k,0,0),(0,.25*k,0))
         obj('laars zool.'+s,*ring([zl(0,.95),zl(.006,1),zl(.04,1),zl(.046,.96)],30),ZOOL,'voet.'+s)
-        obj('laars band.'+s,*join(ring([((x,-.02-.10*u,.10+.34*u),(.128+.010*u,0,0),(0,.144+.006*u,0)) for u in(.80,.82,.93,.95)],26),bol((x,-.316,.045),(.06,.03,.022),12,8)),GESP,'voet.'+s)
+        obj('laars band.'+s,*join(ring([((x,-.02-.10*u,.10+.34*u),(.128+.010*u,0,0),(0,.144+.006*u,0)) for u in(.80,.82,.93,.95)],26),bol((x,-.316,.045),(.06,.03,.022),12,8)),GESP,gs)
         for i,(y,z,w) in enumerate(((-.262,.150,.105),(-.205,.215,.112),(-.196,.300,.126),(-.224,.372,.128))):
-            pts=[(x+w*math.sin(a),y+.10*(1-math.cos(a))+(-.012),z) for a in[-1.35+2.7*j/12 for j in range(13)]];dicht=join(buis(pts,.013,8),bol((x+sg*.03,y-.022,z),(.036,.014,.021),12,8));obj(f'gesp{i} dicht.'+s,*dicht,GESP,'voet.'+s)
-            pp=[(x+sg*(.105+.10*u),y+.06-.05*u,z+.055*math.sin(u*2.2)) for u in[j/8 for j in range(9)]];obj(f'gesp{i} open.'+s,*join(buis(pp,.012,8),bol(pp[-1],(.030,.014,.022),12,8)),GESP,'voet.'+s)
+            pts=[(x+w*math.sin(a),y+.10*(1-math.cos(a))+(-.012),z) for a in[-1.35+2.7*j/12 for j in range(13)]];dicht=join(buis(pts,.013,8),bol((x+sg*.03,y-.022,z),(.036,.014,.021),12,8));obj(f'gesp{i} dicht.'+s,*dicht,GESP,gs)
+            pp=[(x+sg*(.105+.10*u),y+.06-.05*u,z+.055*math.sin(u*2.2)) for u in[j/8 for j in range(9)]];obj(f'gesp{i} open.'+s,*join(buis(pp,.012,8),bol(pp[-1],(.030,.014,.022),12,8)),GESP,gs)
     # bretels over de dikke jas
     for n,o in OB.items():
         if n.startswith(('bretel.','gespen.','borststuk')) or n in('edelweiss borst','edelweisshart borst'):
             for w in o.data.vertices:
                 r=math.hypot(w.co.x,w.co.y)
-                if r>.05:e=.024*min(1,max(0,(1.31-w.co.z)/.06));w.co.x*=1+e/r;w.co.y*=1+e/r
-                w.co.z+=.022*max(0,min(1,(w.co.z-1.22)/.06))
+                if r>.05:e=.032*min(1,max(0,(1.31-w.co.z)/.06));w.co.x*=1+e/r;w.co.y*=1+e/r
+                w.co.z+=.034*max(0,min(1,(w.co.z-1.22)/.06))
+                if n.startswith('bretel.') and w.co.y<-.02:      # iets naar binnen, vrij van de mouwen, en weer buitenop de ronding van de jas
+                    R0=math.hypot(w.co.x,w.co.y/.86);x=w.co.x*(1-.24*max(0,min(1,(w.co.z-1.06)/.08))*max(0,min(1,(1.31-w.co.z)/.06)));w.co.y=-.86*math.sqrt(max(0,R0*R0-x*x));w.co.x=x
     # --- helm
     v,f=bol((0,.012,1.735),(.285,.292,.225),44,24);z0=lambda y:1.735-.012 if y<-.05 else 1.735-.012-.12*min(1,(y+.05)/.12)
     v=[Vector((q.x,q.y,max(q.z,z0(q.y)))) for q in v];obj('helm',v,f,HELM,'hoofd')
