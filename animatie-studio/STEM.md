@@ -23,7 +23,8 @@ Tante Resi, Poldi en Wastl hebben elk een eigen vaste stem in `nieuwe_stem/`, oo
 ## Hawidere
 
 Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is het een uitroep van verbazing: "Na hawidere, so viel Schnee!"
-- Hooguit een keer per film, als groet of als uitroep, en niet in elke film. Nooit bij gevaar of een ongeluk.
+- Elke dag gebruiken: altijd in het weerbericht ("Hawidere, Skifreunde!") en in minstens twee andere films van die dag.
+- Een keer per film, afwisselend als groet of als uitroep. Nooit bij gevaar of een ongeluk.
 - Ondertitel: "Goeiedag" als groet, "Nou zeg" als uitroep.
 - Schrijf in het draaiboek altijd "Hawidere". Zo leest de vaste stem het ook voor (gekozen uit drie opnames). De oude stem zegt "Habe die Ehre".
 
