@@ -230,48 +230,21 @@ t = zin(0, '01', .70)
 halt = zin(t, '02', .55) and V['02']
 snij = T('02', 'Da', -.12)
 duur = E('02') + 1.1
-stop = halt + .55
-Y0 = -13.
-
-
-def rit(t0, y1, x1, zwier, k):
-    """Slalom naar beneden: plek en houding, tot hij bij "Halt!" remt."""
-    X, Y, HH = [], [], []
-    n = 16
-    for i in range(n + 1):
-        u = i / n
-        q = t0 + (stop - t0) * u
-        s = 1 - (1 - u) ** 1.35
-        X.append((q, x1 + zwier * math.sin(2.6 * math.pi * (1 - u) * k) * (1 - u * .55)))
-        Y.append((q, Y0 + (y1 - Y0) * s))
-    for i in range(0, n + 1, 1):
-        q = X[i][0]
-        if q > halt - .15:
-            break
-        d = (X[min(n, i + 1)][1] - X[max(0, i - 1)][1]) / max(.01, X[min(n, i + 1)][0] - X[max(0, i - 1)][0])
-        HH.append([q - .10, dict(SKIET, draai=max(-34, min(34, 30 * d)), kantel=max(-9, min(9, 8 * d)), mond=LACH, **{'in': .5})])
-    HH.append([halt - .12, dict(SKIET, draai=64, kantel=-9, romp=[8, 0, 0], hoofd=[-4, 0, -34], L=[.34, -.30, .90], R=[-.34, -.30, .90], mond=[.5, .3, 0], verr=1, **{'in': .4})])
-    return lijn(*X, (stop + 9, x1)), lijn(*Y, (stop + 9, y1)), HH
-
-
-def hoogtes(Yl):
-    return lijn(*((q, grond(y)) for q, y in Yl['lijn']))
-
-
-x, y, hh = rit(-1.2, -.35, -.38, .95, 1.0)
-o1 = onkel(hh, x, y, ids, sim=False, z=hoogtes(y), grond=hoogtes(y))
-xr, yr, hr = rit(-1.02, -1.5, .62, .85, 1.0)
-r1 = resi([[q, {k: v for k, v in h.items() if k != 'ski'}] for q, h in hr], xr, yr, ids, sim=False, z=hoogtes(yr), grond=hoogtes(yr))
-rs = lambda m, h=None: dict(uitrusting='ski', alleen=['P ski.L', 'P ski.R'], houding=m['houding'] if h is None else h, met=dict(lid='resi'), grond=m.get('grond', 0))
-rski = dict(rs(r1), houding=[[q, {**h, 'ski': 1}] for q, h in r1['houding']])
-g1 = groep(dict(onkel=o1, resi=r1, rski=rski), None, snij)
+# de afdaling: echt skiën op de nieuwe piste (piste.py en skien.py); bij "Halt!" zet hij zijn ski's dwars
+SCHREEUW = dict(mond=[.5, .3, 0], verr=1)
+op_piste = lambda wie, wanneer, **k: dict(uitrusting=dict(onkel='ski').get(wie, wie), stem=stemrij(wie, ids), skien=dict(dict(snelheid=6.4, bocht=1.5, stop=round(wanneer, 2), gezicht=[[0, dict(mond=LACH)], [round(halt - .05, 2), SCHREEUW]]), **k))
+g1 = groep(dict(resi=op_piste('resi', halt + .02, van=[-1.0, -3.3], hoek=41, fase=.45, wolk=.8, diep=.7, stopkant='R',
+                             gezicht=[[0, dict(mond=[0, .2, .8], sjaal=1)], [round(halt + .1, 2), dict(SCHREEUW, sjaal=1)]]),
+                onkel=op_piste('onkel', halt - .08, van=[.25, 0], hoek=43, fase=.55, stopkant='R')),
+           None, snij, dict(volg='onkel', kant='voor', afstand=lijn((0, 8.6), (3.4, 6.0), (snij, 5.4)), hoog=2.2, hoogte=5.9, kijk=.58))
+g1['piste'] = dict(zaad=1)
 SCHRIKT = dict(ski=1, heup=[0, .02, -.10], romp=[20, 0, 0], hoofd=[-4, 0, 0], L=[.34, -.42, 1.06], R=[-.36, -.24, .98], mond=[.5, .3, 0], verr=1, kijk=[0, -.6])
 yo, yre = -4.4, -5.0
 o2 = onkel([[0, SCHRIKT], [E('02', -.5), dict(SCHRIKT, frons=-1, mond=ERNST)]], -.50, yo, ids, z=grond(yo), grond=grond(yo), kijk=[(snij, None)])
 r2 = dict(resi([[0, dict(L=[.13, -.36, 1.30], R=[-.13, -.36, 1.30], mond=[.6, 0, 0], verr=1, romp=[10, 0, 0], kijk=[0, -.6])]], .52, yre, ids), z=grond(yre), grond=grond(yre))
 g2 = groep(dict(onkel=o2, resi=r2, rski=dict(uitrusting='ski', alleen=['P ski.L', 'P ski.R'], houding=[[0, dict(ski=1)]], met=dict(lid='resi'), grond=grond(yre)),
                 skier=gewonde([[0, BEWUSTELOOS]], .95, -.45, helm=1), los1=ski('L', x=-.55, y=.05, z=.03, rz=62), los2=ski('R', x=1.05, y=-1.3, z=.40, rx=-62, ry=16)), snij, None)
-schrijf('s01', ids, duur, achtergrond=PISTE, licht=LICHT, lagen=[g1, *spat(halt + .12, -.30, -.3, .02, 1, 20), g2, *ondertitels(ids, duur)],
+schrijf('s01', ids, duur, achtergrond=PISTE, licht=LICHT, lagen=[g1, g2, *ondertitels(ids, duur)],
          shots=[shot(0), shot(snij, duur, 1.0, .5, .56, 1.12)])
 
 # ================================================================ 2. stoppen, kijken, helpen is een plicht

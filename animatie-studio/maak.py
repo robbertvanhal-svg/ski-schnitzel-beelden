@@ -690,8 +690,9 @@ def teken_groep(fr, spec, laag, t, film, kwaliteit):
         piste_voor(fr, spec, laag, G, t, cv2.warpAffine(diep, M, (W // 2, H // 2), flags=cv2.INTER_NEAREST, borderValue=1e6))
 
 
-def piste_laag(spec):
-    return next((l for l in spec.get('lagen', []) if l['soort'] == 'groep' and 'piste' in l), None)
+def piste_laag(spec, t):
+    """De groep die op tijd t op een echte piste skiet; daarbuiten geldt gewoon het decor van de scène."""
+    return next((l for l in spec.get('lagen', []) if l['soort'] == 'groep' and 'piste' in l and l.get('van', 0) <= t + 1e-6 < l.get('tot', 1e9)), None)
 
 
 def piste_vlak(spec, laag, G, t):
@@ -1225,15 +1226,15 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
             teken_laag(fr, spec, l, t, film, kwaliteit)
     dx, dy, z = kamera(t, spec.get('duur', 10))
     sz, cx, cy = spec['_shot'] = shot_op(spec, t)
-    if sz > 1 and not piste_laag(spec):            # dichterbij: het decor zoomt mee
+    if sz > 1 and not piste_laag(spec, t):            # dichterbij: het decor zoomt mee
         H, W = fr.shape[:2]
         fr = cv2.warpAffine(fr, np.array([[sz, 0, W * (.5 - cx * sz)], [0, sz, H * (.5 - cy * sz)]]), (W, H), flags=cv2.INTER_CUBIC,
                             borderMode=cv2.BORDER_REPLICATE)
-    if piste_laag(spec):                           # de camera rijdt zelf al
+    if piste_laag(spec, t):                           # de camera rijdt zelf al
         dx, dy, z = dx * .4, dy * .4, 1.03
     else:
         fr = schuif(fr, -.55 * dx, -.55 * dy, 1.0)    # het decor beweegt minder dan de voorgrond (multiplane)
-    gloed, geschilderd = None, not lichtspec(spec)
+    gloed, geschilderd = None, not lichtspec(spec) or bool(piste_laag(spec, t))      # op een echte piste schijnt de zon van piste.py al
     for l in lagen:
         if not geschilderd and l['soort'] in ('lichtjes', 'onkel', 'groep'):
             fr, geschilderd = lichtplas(fr, spec, t), True         # lampjes en Onkel komen in het geschilderde licht
@@ -1394,8 +1395,8 @@ def beeld(spec, t, film, kwaliteit):
         return fr
     a = spec.get('achtergrond', 'berghut_buiten')
     a = {'naam': a} if isinstance(a, str) else a
-    if piste_laag(spec):
-        fr = piste_achter(spec, piste_laag(spec), t)
+    if piste_laag(spec, t):
+        fr = piste_achter(spec, piste_laag(spec, t), t)
     elif a['naam'] == 'stralen':
         fr = T.stralen(W, H, t)
     else:
