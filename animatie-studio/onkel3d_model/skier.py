@@ -33,10 +33,9 @@ def scene(q, sp, kleur=KLEUR):
     for n in list(OB):
         if n in ('X j romp', 'X j broek', 'X j streep', 'X j rits'):
             K.schuif(n, smal)
-    if kleur is KLEUR:                                                       # broek over de schoen: de schacht eindigt laag, anders steekt hij door een gebogen knie
-        for s in 'LR':
-            x = sum(w.co.x for w in OB['X laars.' + s].data.vertices) / len(OB['X laars.' + s].data.vertices)
-            K.schuif('X laars.' + s, lambda q: q if q.z < LAAG else Vector((x + (q.x - x) * .86, .86 * q.y, LAAG + (q.z - LAAG) * .08)))
+    for s in 'LR':                                                           # broek over de schoen: de schacht eindigt laag, anders steekt hij door een gebogen knie
+        x = sum(w.co.x for w in OB['X laars.' + s].data.vertices) / len(OB['X laars.' + s].data.vertices)
+        K.schuif('X laars.' + s, lambda q: q if q.z < LAAG else Vector((x + (q.x - x) * .86, .86 * q.y, LAAG + (q.z - LAAG) * .08)))
     nc = Vector((0, -.235, 1.575))
     K.schuif('neus', lambda q: nc + (q - nc) * .72 + Vector((0, .012, -.008)))
     for s in 'LR':
@@ -68,7 +67,7 @@ def zet(p, maat=MAAT, hoofd=HOOFD):
         G4.zet(p)
     finally:
         F.zet = echt
-    for n in WEG + (tuple(SCHACHT) if maat == MAAT else ()):
+    for n in WEG + tuple(SCHACHT):
         F.OB[n].hide_render = True
     for n, o in F.OB.items():                                                # onder de helm past geen haar
         if n.startswith(('Z lok', 'Z haar')):

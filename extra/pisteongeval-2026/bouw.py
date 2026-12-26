@@ -453,7 +453,7 @@ weg = V['22'] - .1
 c2 = cam(5.6, 1.12)
 sx = lijn((-1, .12), (weg, .12), (weg + 2.6, -4.6), (weg + 30, -9))
 slee2 = ding3('akja', x=sx, y=.30)
-WARM = dict(L=[.16, -.24, .95], R=[-.16, -.24, .95], mond=[0, 0, .8])
+WARM = dict(L=[.22, -.03, .67], R=[-.22, -.03, .67], mond=[0, 0, .8])
 sk2 = dict(uitrusting='skier', x=.80, y=0, z=.27, houding=H([[0, WARM]]), lig=dict(rol=0, op=5), adem=.6, met=dict(lid='slee'))
 dk2 = ding3('deken', vloer=False, vorm=dict(over=.97, dik=.10, rand=.20), x=.10, y=0, z=.09, voor=.34, met=dict(lid='slee'))
 loop = lambda x0: dict(lijn=[[a, round(b + x0, 3)] for a, b in sx['lijn']])
