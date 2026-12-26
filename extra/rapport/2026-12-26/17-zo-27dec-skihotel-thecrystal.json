@@ -1,0 +1,615 @@
+{
+ "formaat": "reel",
+ "duur": 34.66,
+ "achtergrond": {
+  "naam": "skihut_buiten_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    34.66,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-17-zo-27dec-skihotel-thecrystal-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.005,
+       0.535,
+       "Servus"
+      ],
+      [
+       0.97,
+       0.12,
+       "Habt"
+      ],
+      [
+       1.19,
+       0.04,
+       "ihr"
+      ],
+      [
+       1.24,
+       0.16,
+       "schon"
+      ],
+      [
+       1.4037,
+       0.3963,
+       "einmal"
+      ],
+      [
+       1.8195,
+       0.1305,
+       "ein"
+      ],
+      [
+       1.9516,
+       0.3184,
+       "Hotel"
+      ],
+      [
+       2.29,
+       0.46,
+       "gesehen"
+      ],
+      [
+       2.8,
+       0.08,
+       "in"
+      ],
+      [
+       2.8923,
+       0.1777,
+       "dem"
+      ],
+      [
+       3.1243,
+       0.0757,
+       "ihr"
+      ],
+      [
+       3.2175,
+       0.1225,
+       "mit"
+      ],
+      [
+       3.3651,
+       0.0349,
+       "der"
+      ],
+      [
+       3.4996,
+       0.4704,
+       "Rolltreppe"
+      ],
+      [
+       4.0573,
+       0.1627,
+       "zum"
+      ],
+      [
+       4.2758,
+       0.4242,
+       "Skilift"
+      ],
+      [
+       4.7,
+       0.32,
+       "fahrt"
+      ]
+     ],
+     "tekst": "Servus! Habt ihr schon einmal ein Hotel gesehen, in dem ihr mit der *Rolltreppe* zum Skilift fahrt …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-17-zo-27dec-skihotel-thecrystal-stem\\zin02.wav",
+     "van": 6.693,
+     "woorden": [
+      [
+       0.0,
+       0.16,
+       "Das"
+      ],
+      [
+       0.16,
+       0.15,
+       "gibt"
+      ],
+      [
+       0.318,
+       0.142,
+       "es"
+      ],
+      [
+       0.4822,
+       0.0878,
+       "im"
+      ],
+      [
+       0.599,
+       0.071,
+       "The"
+      ],
+      [
+       0.72,
+       0.36,
+       "Crystal"
+      ],
+      [
+       1.129,
+       0.141,
+       "in"
+      ],
+      [
+       1.3333,
+       0.5767,
+       "Obergurgl"
+      ],
+      [
+       2.27,
+       0.11,
+       "weil"
+      ],
+      [
+       2.4147,
+       0.1953,
+       "dort"
+      ],
+      [
+       2.6484,
+       0.1516,
+       "eine"
+      ],
+      [
+       2.8549,
+       0.5351,
+       "Rolltreppe"
+      ],
+      [
+       3.4624,
+       0.3576,
+       "direkt"
+      ],
+      [
+       3.83,
+       0.15,
+       "zur"
+      ],
+      [
+       4.0084,
+       0.7816,
+       "Festkoglbahn"
+      ],
+      [
+       4.8148,
+       0.3052,
+       "führt"
+      ]
+     ],
+     "tekst": "Das gibt es im {The Crystal} in Obergurgl, weil dort eine Rolltreppe direkt zur Festkoglbahn führt.",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-17-zo-27dec-skihotel-thecrystal-stem\\zin03.wav",
+     "van": 12.504,
+     "woorden": [
+      [
+       0.01,
+       0.16,
+       "Das"
+      ],
+      [
+       0.17,
+       0.32,
+       "Hotel"
+      ],
+      [
+       0.49,
+       0.19,
+       "liegt"
+      ],
+      [
+       0.77,
+       0.26,
+       "direkt"
+      ],
+      [
+       1.09,
+       0.06,
+       "an"
+      ],
+      [
+       1.17,
+       0.05,
+       "der"
+      ],
+      [
+       1.3158,
+       0.4042,
+       "Piste"
+      ],
+      [
+       1.9,
+       0.04,
+       "im"
+      ],
+      [
+       1.972,
+       0.548,
+       "Skigebiet"
+      ],
+      [
+       2.98,
+       1.05,
+       "Obergurgl-Hochgurgl"
+      ],
+      [
+       4.03,
+       0.19,
+       "mit"
+      ],
+      [
+       4.2378,
+       0.6322,
+       "hundertzwölf"
+      ],
+      [
+       4.8941,
+       0.9759,
+       "Pistenkilometern"
+      ]
+     ],
+     "tekst": "Das Hotel liegt direkt an der Piste, im Skigebiet Obergurgl-Hochgurgl mit hundertzwölf Pistenkilometern.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-17-zo-27dec-skihotel-thecrystal-stem\\zin04.wav",
+     "van": 18.979,
+     "woorden": [
+      [
+       0.0,
+       0.13,
+       "Und"
+      ],
+      [
+       0.14,
+       0.33,
+       "danach"
+      ],
+      [
+       0.48,
+       0.37,
+       "wartet"
+      ],
+      [
+       0.8674,
+       0.1426,
+       "ein"
+      ],
+      [
+       1.0364,
+       0.7936,
+       "Wellnessbereich"
+      ],
+      [
+       1.8704,
+       0.1096,
+       "mit"
+      ],
+      [
+       2.006,
+       0.574,
+       "zweitausend"
+      ],
+      [
+       2.6231,
+       0.7969,
+       "Quadratmetern"
+      ],
+      [
+       3.71,
+       0.06,
+       "mit"
+      ],
+      [
+       3.7782,
+       0.4318,
+       "Sauna"
+      ],
+      [
+       4.25,
+       0.07,
+       "und"
+      ],
+      [
+       4.3371,
+       0.6029,
+       "Hallenbad"
+      ]
+     ],
+     "tekst": "Und danach wartet ein Wellnessbereich mit zweitausend Quadratmetern, mit Sauna und Hallenbad,",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-17-zo-27dec-skihotel-thecrystal-stem\\zin05.wav",
+     "van": 24.526,
+     "woorden": [
+      [
+       0.0,
+       0.15,
+       "und"
+      ],
+      [
+       0.17,
+       0.29,
+       "draußen"
+      ],
+      [
+       0.5814,
+       0.1886,
+       "gibt"
+      ],
+      [
+       0.7701,
+       0.1099,
+       "es"
+      ],
+      [
+       0.9071,
+       0.1729,
+       "noch"
+      ],
+      [
+       1.1001,
+       0.2599,
+       "einen"
+      ],
+      [
+       1.3795,
+       0.5605,
+       "beheizten"
+      ],
+      [
+       2.0511,
+       0.3089,
+       "Pool"
+      ],
+      [
+       2.87,
+       0.4,
+       "Herrlich"
+      ]
+     ],
+     "tekst": "und draußen gibt es noch einen beheizten Pool … Herrlich!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-17-zo-27dec-skihotel-thecrystal-stem\\zin06.wav",
+     "van": 28.406,
+     "woorden": [
+      [
+       0.0,
+       0.33,
+       "Also"
+      ],
+      [
+       0.48,
+       0.52,
+       "Hallenbad"
+      ],
+      [
+       1.08,
+       0.11,
+       "oder"
+      ],
+      [
+       1.2866,
+       0.1834,
+       "Pool"
+      ],
+      [
+       1.4708,
+       0.1192,
+       "im"
+      ],
+      [
+       1.6154,
+       0.4446,
+       "Freien"
+      ],
+      [
+       2.6,
+       0.24,
+       "Pfiat"
+      ],
+      [
+       2.92,
+       0.19,
+       "enk"
+      ],
+      [
+       3.46,
+       0.08,
+       "und"
+      ],
+      [
+       3.5732,
+       0.3968,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, Hallenbad oder Pool im Freien? Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "The Crystal VAYA Unique · Obergurgl · Tirol",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.693
+  },
+  {
+   "soort": "bord",
+   "kop": "Lift",
+   "tekst": "roltrap naar de Festkoglbahn",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.693,
+   "tot": 12.504
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging",
+   "tekst": "direct aan de piste · 112 km piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.504,
+   "tot": 18.979
+  },
+  {
+   "soort": "bord",
+   "kop": "Wellness",
+   "tekst": "2.000 m² · sauna · stoombad",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.979,
+   "tot": 24.526
+  },
+  {
+   "soort": "bord",
+   "kop": "Buiten",
+   "tekst": "verwarmd buitenbad",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 24.526,
+   "tot": 28.406
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "vayaresorts.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 28.406,
+   "tot": 34.664
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@gurgl.official",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Ooit een hotel gezien waar je met de roltrap naar de skilift gaat?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.693
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat bestaat echt: in The Crystal in Obergurgl, met een roltrap naar de Festkoglbahn.",
+   "y": 0.975,
+   "van": 6.693,
+   "tot": 12.504
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ligt direct aan de piste, in Obergurgl-Hochgurgl met 112 km piste.",
+   "y": 0.975,
+   "van": 12.504,
+   "tot": 18.979
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daarna: 2.000 m² wellness met sauna en een binnenbad,",
+   "y": 0.975,
+   "van": 18.979,
+   "tot": 24.526
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "en buiten is er nog een verwarmd zwembad. Heerlijk!",
+   "y": 0.975,
+   "van": 24.526,
+   "tot": 28.406
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: binnenbad of buitenbad? Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 28.406,
+   "tot": 34.664
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\abendrot-zirland.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

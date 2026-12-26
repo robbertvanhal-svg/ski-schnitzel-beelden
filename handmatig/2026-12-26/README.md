@@ -54,7 +54,28 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-19-za-26dec-lawinegevaar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1200-reel-reel-19-za-26dec-lawinegevaar/01-reel-19-za-26dec-lawinegevaar.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: in grote delen van Tirol, Salzburgerland, Stiermarken en Karinthië geldt vandaag lawinegevaar niveau 4 van 5 ⚠️ Niveau 4 betekent groot gevaar. De oorzaak is de zware sneeuwval van donderdag en vrijdag: volgens de lawinewaarschuwingsdienst van Tirol viel er van donderdagochtend tot vrijdagavond 40 tot 60 cm sneeuw, en in onder meer de noordelijke Zillertaler Alpen 60 tot 100 cm, bij harde tot stormachtige wind. In grote delen van Tirol is het gevaar boven ongeveer 2.000 meter groot (niveau 4) en daaronder aanzienlijk (niveau 3). In Salzburgerland, onder meer rond de Hochkönig, de Tauern en het Glemmtal, en in het noorden van Stiermarken, onder meer rond de Dachstein, geldt niveau 4 boven 1.800 meter. In de Karinthische Tauern is dat boven 2.000 meter. In Vorarlberg geldt niveau 3 boven 1.800 meter. De dienst in Tirol schrijft dat terughoudendheid op deze eerste zonnige dag op zijn plaats is: buiten de beveiligde pistes is de situatie gevaarlijk en lawines kunnen ook vanzelf losgaan. Het gevaar neemt volgens de dienst geleidelijk af. Blijf vandaag dus op de geopende pistes en lees het lawinebericht van jouw regio voor je vertrekt.
+
+Jij vandaag: op de geprepareerde piste 🅰 of een dagje sauna en Kaiserschmarrn 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+lawinegevaar Oostenrijk · lawinebericht · sneeuwbericht · Tirol · Salzburgerland · veilig skiën
+
+Bron: de lawineberichten van Tirol (lawinen.report), Salzburg, Stiermarken, Karinthië en Vorarlberg, uitgegeven op 25 dec 2026 om 17 uur en geldig tot 26 dec 2026 17 uur.
+
+#wintersport #sneeuw #oostenrijk #skien #tirol
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1400-reel-reel-13-za-26dec-skihotel-berghof-riesneralm/01-reel-13-za-26dec-skihotel-berghof-riesneralm.mp4)
 - Tags: @riesneralm
@@ -75,7 +96,7 @@ Bron: riesneralm-hotelberghof.at en riesneralm.at, gelezen op 25 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1405-story-story-13-za-26dec-skihotel-berghof-riesneralm/01-story-13-za-26dec-skihotel-berghof-riesneralm.mp4)
 - Tags: @riesneralm
@@ -85,7 +106,7 @@ Geen caption (story).
 
 ---
 
-## 6. 15:00 · reel (muziek zit al in het filmpje)
+## 7. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-18-za-26dec-huettenmenu-wienerschnitzel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1500-reel-reel-18-za-26dec-huettenmenu-wienerschnitzel/01-reel-18-za-26dec-huettenmenu-wienerschnitzel.mp4)
 - Tags: @ischgl_com
@@ -106,7 +127,7 @@ Bron: de.wikipedia.org (artikel Wiener Schnitzel), ischgl.com en de kaart van he
 
 ---
 
-## 7. 15:05 · story (muziek zit al in het filmpje)
+## 8. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-18-za-26dec-huettenmenu-wienerschnitzel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1505-story-story-18-za-26dec-huettenmenu-wienerschnitzel/01-story-18-za-26dec-huettenmenu-wienerschnitzel.mp4)
 - Tags: @ischgl_com
@@ -116,7 +137,7 @@ Geen caption (story).
 
 ---
 
-## 8. 18:00 · reel (muziek zit al in het filmpje)
+## 9. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
@@ -137,7 +158,7 @@ Bron: de.wikipedia.org (artikelen Gondelbahn en Sesselbahn), gelezen op 25 dec 2
 
 ---
 
-## 9. 19:30 · reel (muziek zit al in het filmpje)
+## 10. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [ongeval-piste.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1930-reel-ongeval-piste/01-ongeval-piste.mp4)
 - Tags: geen

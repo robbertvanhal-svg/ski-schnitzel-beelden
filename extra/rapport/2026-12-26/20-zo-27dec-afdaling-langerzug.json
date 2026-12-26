@@ -1,0 +1,680 @@
+{
+ "formaat": "reel",
+ "duur": 37.12,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    37.12,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-20-zo-27dec-afdaling-langerzug-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.31,
+       "Grüß"
+      ],
+      [
+       0.31,
+       0.26,
+       "euch"
+      ],
+      [
+       1.03,
+       0.12,
+       "Wisst"
+      ],
+      [
+       1.1909,
+       0.0891,
+       "ihr"
+      ],
+      [
+       1.63,
+       0.17,
+       "welche"
+      ],
+      [
+       1.8628,
+       0.3772,
+       "Abfahrt"
+      ],
+      [
+       2.2699,
+       0.1501,
+       "am"
+      ],
+      [
+       2.4815,
+       0.4485,
+       "Arlberg"
+      ],
+      [
+       3.05,
+       0.04,
+       "zu"
+      ],
+      [
+       3.0907,
+       0.0993,
+       "den"
+      ],
+      [
+       3.2051,
+       0.4649,
+       "steilsten"
+      ],
+      [
+       3.7368,
+       0.3032,
+       "Pisten"
+      ],
+      [
+       4.0946,
+       0.0654,
+       "der"
+      ],
+      [
+       4.2516,
+       0.2984,
+       "ganzen"
+      ],
+      [
+       4.5563,
+       0.2337,
+       "Welt"
+      ],
+      [
+       4.86,
+       0.29,
+       "gehört"
+      ]
+     ],
+     "tekst": "Grüß euch! Wisst ihr, welche Abfahrt am Arlberg zu den steilsten Pisten der ganzen Welt gehört …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-20-zo-27dec-afdaling-langerzug-stem\\zin02.wav",
+     "van": 6.806,
+     "woorden": [
+      [
+       0.0,
+       0.3,
+       "Das"
+      ],
+      [
+       0.3,
+       0.04,
+       "ist"
+      ],
+      [
+       0.34,
+       0.04,
+       "der"
+      ],
+      [
+       0.473,
+       0.247,
+       "Langer"
+      ],
+      [
+       0.7977,
+       0.2323,
+       "Zug"
+      ],
+      [
+       1.0334,
+       0.1166,
+       "in"
+      ],
+      [
+       1.19,
+       0.32,
+       "Lech"
+      ],
+      [
+       1.76,
+       0.04,
+       "die"
+      ],
+      [
+       1.8545,
+       0.2055,
+       "Nummer"
+      ],
+      [
+       2.1068,
+       1.0532,
+       "zweihundertfünfzehn"
+      ],
+      [
+       3.43,
+       0.04,
+       "und"
+      ],
+      [
+       3.474,
+       0.096,
+       "an"
+      ],
+      [
+       3.6431,
+       0.0469,
+       "der"
+      ],
+      [
+       3.7176,
+       0.5124,
+       "steilsten"
+      ],
+      [
+       4.2484,
+       0.3216,
+       "Stelle"
+      ],
+      [
+       4.6071,
+       0.2129,
+       "hat"
+      ],
+      [
+       4.82,
+       0.04,
+       "er"
+      ],
+      [
+       5.13,
+       0.29,
+       "achtzig"
+      ],
+      [
+       5.4568,
+       0.3432,
+       "Prozent"
+      ],
+      [
+       5.86,
+       0.43,
+       "Gefälle"
+      ],
+      [
+       7.03,
+       0.39,
+       "Achtzig"
+      ]
+     ],
+     "tekst": "Das ist der {Langer Zug} in Lech, die Nummer zweihundertfünfzehn, und an der steilsten Stelle hat er achtzig Prozent Gefälle. *Achtzig!*",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-20-zo-27dec-afdaling-langerzug-stem\\zin03.wav",
+     "van": 14.851,
+     "woorden": [
+      [
+       0.0,
+       0.04,
+       "Die"
+      ],
+      [
+       0.04,
+       0.35,
+       "ganze"
+      ],
+      [
+       0.41,
+       0.46,
+       "Abfahrt"
+      ],
+      [
+       0.94,
+       0.1,
+       "ist"
+      ],
+      [
+       1.05,
+       0.33,
+       "vier"
+      ],
+      [
+       1.4307,
+       0.2693,
+       "Komma"
+      ],
+      [
+       1.7502,
+       0.2898,
+       "sieben"
+      ],
+      [
+       2.0941,
+       0.4759,
+       "Kilometer"
+      ],
+      [
+       2.6313,
+       0.2287,
+       "lang"
+      ],
+      [
+       3.16,
+       0.07,
+       "mit"
+      ],
+      [
+       3.4,
+       0.85,
+       "achthundertneunzig"
+      ],
+      [
+       4.2813,
+       0.6087,
+       "Höhenmetern"
+      ]
+     ],
+     "tekst": "Die ganze Abfahrt ist vier Komma sieben Kilometer lang, mit achthundertneunzig Höhenmetern.",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-20-zo-27dec-afdaling-langerzug-stem\\zin04.wav",
+     "van": 20.349,
+     "woorden": [
+      [
+       0.01,
+       0.21,
+       "Mein"
+      ],
+      [
+       0.22,
+       0.19,
+       "Nachbar"
+      ],
+      [
+       0.5396,
+       0.3304,
+       "sagt"
+      ],
+      [
+       1.25,
+       0.04,
+       "Die"
+      ],
+      [
+       1.3221,
+       0.2079,
+       "fahr"
+      ],
+      [
+       1.5356,
+       0.1644,
+       "ich"
+      ],
+      [
+       1.7317,
+       0.1383,
+       "mit"
+      ],
+      [
+       1.8879,
+       0.4321,
+       "links"
+      ],
+      [
+       2.74,
+       0.04,
+       "Der"
+      ],
+      [
+       2.7955,
+       0.2945,
+       "fährt"
+      ],
+      [
+       3.0945,
+       0.3255,
+       "sonst"
+      ],
+      [
+       3.426,
+       0.164,
+       "nur"
+      ],
+      [
+       3.6224,
+       0.0876,
+       "am"
+      ],
+      [
+       3.783,
+       0.597,
+       "Übungshang"
+      ]
+     ],
+     "tekst": "Mein Nachbar sagt: „Die fahr ich mit links!“ (Der fährt sonst nur am Übungshang.)",
+     "gevoel": "citaat"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-20-zo-27dec-afdaling-langerzug-stem\\zin05.wav",
+     "van": 25.366,
+     "woorden": [
+      [
+       0.0,
+       0.16,
+       "Am"
+      ],
+      [
+       0.16,
+       0.87,
+       "sechsundzwanzigsten"
+      ],
+      [
+       1.1245,
+       0.4655,
+       "Dezember"
+      ],
+      [
+       1.6088,
+       0.1212,
+       "war"
+      ],
+      [
+       1.7479,
+       0.1121,
+       "sie"
+      ],
+      [
+       1.9141,
+       0.1859,
+       "noch"
+      ],
+      [
+       2.1276,
+       0.5324,
+       "geschlossen"
+      ],
+      [
+       3.09,
+       0.2,
+       "also"
+      ],
+      [
+       3.295,
+       0.265,
+       "schaut"
+      ],
+      [
+       3.5781,
+       0.3619,
+       "vorher"
+      ],
+      [
+       3.9516,
+       0.3584,
+       "nach"
+      ],
+      [
+       4.4,
+       0.06,
+       "ob"
+      ],
+      [
+       4.4847,
+       0.1153,
+       "sie"
+      ],
+      [
+       4.6485,
+       0.2015,
+       "offen"
+      ],
+      [
+       4.91,
+       0.25,
+       "ist"
+      ]
+     ],
+     "tekst": "Am sechsundzwanzigsten Dezember war sie noch geschlossen, also schaut vorher nach, ob sie offen ist.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-20-zo-27dec-afdaling-langerzug-stem\\zin06.wav",
+     "van": 31.165,
+     "woorden": [
+      [
+       0.0,
+       0.25,
+       "Traut"
+      ],
+      [
+       0.27,
+       0.04,
+       "ihr"
+      ],
+      [
+       0.4111,
+       0.2189,
+       "euch"
+      ],
+      [
+       0.94,
+       0.1,
+       "oder"
+      ],
+      [
+       1.0742,
+       0.2858,
+       "schaut"
+      ],
+      [
+       1.43,
+       0.04,
+       "ihr"
+      ],
+      [
+       1.5129,
+       0.2271,
+       "lieber"
+      ],
+      [
+       1.8011,
+       0.2189,
+       "zu"
+      ],
+      [
+       2.36,
+       0.26,
+       "Pfiat"
+      ],
+      [
+       2.7095,
+       0.2005,
+       "enk"
+      ],
+      [
+       3.25,
+       0.07,
+       "und"
+      ],
+      [
+       3.3568,
+       0.3632,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Traut ihr euch, oder schaut ihr lieber zu? Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Moeilijkste afdaling",
+   "tekst": "Langer Zug · Lech am Arlberg",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.806
+  },
+  {
+   "soort": "bord",
+   "kop": "Helling",
+   "tekst": "tot 80% · nummer 215",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.806,
+   "tot": 14.851
+  },
+  {
+   "soort": "bord",
+   "kop": "De cijfers",
+   "tekst": "4,7 km · 890 hoogtemeters",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.851,
+   "tot": 20.349
+  },
+  {
+   "soort": "bord",
+   "kop": "Let op",
+   "tekst": "Alleen voor ervaren skiërs",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.349,
+   "tot": 25.366
+  },
+  {
+   "soort": "bord",
+   "kop": "Status 26 dec",
+   "tekst": "gesloten · check de live-status",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.366,
+   "tot": 31.165
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "skiarlberg.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 31.165,
+   "tot": 37.117
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@lechzuers",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Welke afdaling op de Arlberg hoort bij de steilste pistes ter wereld?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.806
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De Langer Zug in Lech, nummer 215: op het steilste stuk 80 procent helling. Tachtig!",
+   "y": 0.975,
+   "van": 6.806,
+   "tot": 14.851
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De hele afdaling: 4,7 km lang, 890 hoogtemeters.",
+   "y": 0.975,
+   "van": 14.851,
+   "tot": 20.349
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mijn buurman: \"Die doe ik op één been!\" (Hij skiet alleen op de oefenweide.)",
+   "y": 0.975,
+   "van": 20.349,
+   "tot": 25.366
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op 26 december was de afdaling nog gesloten: kijk dus eerst of hij open is.",
+   "y": 0.975,
+   "van": 25.366,
+   "tot": 31.165
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Durf jij, of kijk je liever? Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 31.165,
+   "tot": 37.117
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\apres-ski-jawoi.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
