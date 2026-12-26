@@ -1,0 +1,316 @@
+{
+ "formaat": "reel",
+ "duur": 10.66,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_hof",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    10.66,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      0.8
+     ],
+     [
+      0.0,
+      0.8
+     ],
+     [
+      1.0,
+      0.76
+     ],
+     [
+      61.0,
+      0.76
+     ]
+    ]
+   },
+   "y": 0.722,
+   "hoogte": 0.37,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.3
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     1.16,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     2.32,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     4.87,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     6.34,
+     {
+      "L": [
+       0.36,
+       -0.34,
+       1.26
+      ],
+      "wL": 1,
+      "tL": -60,
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.2
+      ]
+     }
+    ],
+    [
+     8.64,
+     {
+      "L": [
+       0.13,
+       -0.36,
+       1.3
+      ],
+      "wL": 1,
+      "R": [
+       -0.34,
+       -0.1,
+       0.96
+      ],
+      "mond": [
+       0.4,
+       0.1,
+       0.2
+      ],
+      "frons": 0.2
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 9,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.3,
+      0.35
+     ],
+     [
+      2.32,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      8.14,
+      "knik",
+      1
+     ],
+     [
+      8.84,
+      "knik",
+      0.7
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/10.mp3",
+     "van": 0.3,
+     "woorden": "stem/10.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Emilies Hof",
+   "tekst": "de boerderij uit de serie",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.7,
+   "tot": 2.32
+  },
+  {
+   "soort": "bord",
+   "kop": "Pernerhof",
+   "tekst": "meer dan 400 jaar oud",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.37,
+   "tot": 6.34
+  },
+  {
+   "soort": "bord",
+   "kop": "Alleen van buiten kijken",
+   "tekst": "privéterrein, auto beneden laten",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 6.39,
+   "tot": 11.66
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar is hij: de boerderij van Emilie!",
+   "van": 0.25,
+   "tot": 2.37,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In het echt heet hij Pernerhof, en hij is meer dan 400 jaar oud.",
+   "van": 2.37,
+   "tot": 6.39,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de winter kijken we alleen van buiten, hè?",
+   "van": 6.39,
+   "tot": 8.69,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het is privéterrein.",
+   "van": 8.69,
+   "tot": 10.51,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.05,
+   "tot": 6.29
+  },
+  {
+   "van": 6.34,
+   "zoom": 1.5,
+   "x": 0.7,
+   "y": 0.51,
+   "naar": 1.6,
+   "tot": 10.66
+  }
+ ]
+}

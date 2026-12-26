@@ -1,0 +1,547 @@
+{
+ "formaat": "reel",
+ "duur": 12.07,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_dorp",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    12.07,
+    1.05
+   ]
+  ],
+  "x": 0.55,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.55,
+  "y": 0.42,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   196,
+   120
+  ],
+  "diepte": 0.24,
+  "sterkte": 0.36
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 40
+  },
+  {
+   "soort": "onkel",
+   "x": 0.85,
+   "y": 0.705,
+   "hoogte": 0.34,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.34,
+       -0.1,
+       0.93
+      ],
+      "R": [
+       -0.34,
+       -0.1,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       0.35
+      ],
+      "draai": -10
+     }
+    ],
+    [
+     10.1,
+     {
+      "L": [
+       0.34,
+       -0.1,
+       0.93
+      ],
+      "R": [
+       -0.34,
+       -0.1,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       0.9
+      ],
+      "draai": -10
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 30,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.51,
+      0.25
+     ],
+     [
+      7.51,
+      null
+     ],
+     [
+      9.6,
+      0.25
+     ]
+    ],
+    "acties": [
+     [
+      10.4,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "redder"
+  },
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.705,
+   "hoogte": 0.34,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.34,
+       -0.1,
+       0.93
+      ],
+      "R": [
+       -0.34,
+       -0.1,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       0.35
+      ],
+      "draai": -10
+     }
+    ],
+    [
+     10.25,
+     {
+      "L": [
+       0.34,
+       -0.1,
+       0.93
+      ],
+      "R": [
+       -0.34,
+       -0.1,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       0.9
+      ],
+      "draai": -10
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 31,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.71,
+      0.25
+     ],
+     [
+      7.51,
+      null
+     ],
+     [
+      9.6,
+      0.25
+     ]
+    ],
+    "acties": [
+     [
+      10.6,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "redder"
+  },
+  {
+   "soort": "onkel",
+   "x": 0.675,
+   "y": 0.728,
+   "hoogte": 0.36,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.34,
+       -0.1,
+       0.93
+      ],
+      "R": [
+       -0.34,
+       -0.1,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       0.35
+      ],
+      "draai": -10
+     }
+    ],
+    [
+     10.4,
+     {
+      "L": [
+       0.34,
+       -0.1,
+       0.93
+      ],
+      "R": [
+       -0.34,
+       -0.1,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       0.9
+      ],
+      "draai": -10
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 32,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.91,
+      0.25
+     ],
+     [
+      7.51,
+      null
+     ],
+     [
+      9.6,
+      0.25
+     ]
+    ],
+    "acties": [
+     [
+      10.8,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "redder"
+  },
+  {
+   "soort": "onkel",
+   "x": 0.215,
+   "y": 0.722,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.13,
+       -0.4,
+       1.13
+      ],
+      "R": [
+       -0.32,
+       -0.12,
+       0.95
+      ],
+      "hoedaan": 0,
+      "mond": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     2.51,
+     {
+      "L": [
+       0.13,
+       -0.4,
+       1.13
+      ],
+      "R": [
+       -0.36,
+       -0.32,
+       1.02
+      ],
+      "hoedaan": 0,
+      "mond": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     5.05,
+     {
+      "L": [
+       0.13,
+       -0.4,
+       1.13
+      ],
+      "R": [
+       -0.44,
+       -0.28,
+       1.04
+      ],
+      "hoedaan": 0,
+      "mond": [
+       0,
+       0,
+       0.4
+      ],
+      "draai": 14
+     }
+    ],
+    [
+     7.51,
+     {
+      "L": [
+       0.13,
+       -0.4,
+       1.13
+      ],
+      "R": [
+       -0.32,
+       -0.12,
+       0.95
+      ],
+      "hoedaan": 0,
+      "mond": [
+       0,
+       0,
+       0.4
+      ]
+     }
+    ],
+    [
+     9.6,
+     {
+      "L": [
+       0.13,
+       -0.4,
+       1.13
+      ],
+      "R": [
+       -0.32,
+       -0.12,
+       0.95
+      ],
+      "hoedaan": 0,
+      "mond": [
+       0,
+       0.3,
+       0.7
+      ],
+      "romp": [
+       14,
+       0,
+       0
+      ],
+      "hoofd": [
+       10,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     11.07,
+     {
+      "L": [
+       0.13,
+       -0.4,
+       1.13
+      ],
+      "R": [
+       -0.32,
+       -0.12,
+       0.95
+      ],
+      "hoedaan": 0,
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 18,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      5.05,
+      0.7
+     ],
+     [
+      7.51,
+      null
+     ],
+     [
+      9.6,
+      0.7
+     ]
+    ],
+    "acties": []
+   },
+   "vast": [
+    {
+     "naam": "hoed",
+     "hand": "L",
+     "breedte": 0.23,
+     "anker": [
+      0.5,
+      0.62
+     ]
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/17.mp3",
+     "van": 0.55,
+     "woorden": "stem/17.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "De echte helden",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.51,
+   "tot": 5.05
+  },
+  {
+   "soort": "bord",
+   "kop": "62 bergredders",
+   "tekst": "vrijwillig, in hun vrije tijd",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 5.1,
+   "tot": 9.6,
+   "tag": "@bergrettung_ramsaudachstein"
+  },
+  {
+   "soort": "bord",
+   "kop": "Noodnummer 140",
+   "tekst": "in de bergen van Oostenrijk",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 9.65,
+   "tot": 13.07
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu even heel eerlijk.",
+   "van": 0.5,
+   "tot": 2.56,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De echte helden staan in geen enkel script.",
+   "van": 2.56,
+   "tot": 5.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ramsau heeft 62 bergredders.",
+   "van": 5.1,
+   "tot": 7.56,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Allemaal vrijwillig, in hun vrije tijd.",
+   "van": 7.56,
+   "tot": 9.7,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dank jullie wel dat jullie er zijn!",
+   "van": 9.7,
+   "tot": 11.92,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.05,
+   "tot": 12.07
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "formaat": "reel",
+ "duur": 11.22,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_dorp",
+  "zoom": [
+   [
+    0,
+    1.05
+   ],
+   [
+    11.22,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "nacht": {
+  "ramen_vanaf": 0
+ },
+ "licht": {
+  "x": 0.62,
+  "y": 0.52,
+  "straal": 0.85,
+  "kleur": [
+   255,
+   205,
+   140
+  ],
+  "sterkte": 0.35,
+  "diepte": 0.34,
+  "flakker": false
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      0.4
+     ],
+     [
+      9.05,
+      0.4
+     ],
+     [
+      9.95,
+      0.05
+     ],
+     [
+      10.65,
+      -0.35
+     ],
+     [
+      60,
+      -0.6
+     ]
+    ]
+   },
+   "y": 0.722,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     2.56,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     4.34,
+     {
+      "L": [
+       0.36,
+       -0.36,
+       1.16
+      ],
+      "R": [
+       -0.34,
+       -0.12,
+       0.95
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     5.77,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0.2,
+       0,
+       0
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     7.64,
+     {
+      "basis": "schrik",
+      "L": [
+       0.42,
+       -0.3,
+       1.3
+      ],
+      "R": [
+       -0.42,
+       -0.3,
+       1.3
+      ],
+      "mond": [
+       0.8,
+       0,
+       0
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     9.05,
+     {
+      "L": [
+       0.36,
+       -0.36,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.1
+      ],
+      "mond": [
+       0,
+       0.6,
+       0.2
+      ],
+      "romp": [
+       8,
+       0,
+       0
+      ],
+      "eigen_armen": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 19,
+    "pas": 0.24,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      5.72,
+      0.85
+     ],
+     [
+      10.05,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      4.64,
+      "knik",
+      0.8
+     ],
+     [
+      7.64,
+      "hop",
+      0.1
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/18.mp3",
+     "van": 0.4,
+     "woorden": "stem/18.json"
+    },
+    {
+     "bestand": "stem/20.mp3",
+     "van": 7.74,
+     "woorden": "stem/20.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      1.4
+     ],
+     [
+      4.22,
+      1.35
+     ],
+     [
+      5.72,
+      0.8
+     ],
+     [
+      60,
+      0.8
+     ]
+    ]
+   },
+   "y": 0.722,
+   "hoogte": 0.36574999999999996,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "sjaal": 1
+     }
+    ],
+    [
+     5.67,
+     {
+      "L": [
+       0.33,
+       -0.08,
+       0.98
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.1
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.1
+      ],
+      "frons": 0.5,
+      "verr": 0.4,
+      "sjaal": 1
+     }
+    ],
+    [
+     7.84,
+     {
+      "L": [
+       0.33,
+       -0.08,
+       0.98
+      ],
+      "R": [
+       -0.33,
+       -0.08,
+       0.98
+      ],
+      "mond": [
+       0,
+       0,
+       0.3
+      ],
+      "frons": 0.4,
+      "sjaal": 1
+     }
+    ],
+    [
+     9.75,
+     {
+      "L": [
+       0.33,
+       -0.08,
+       0.98
+      ],
+      "R": [
+       -0.33,
+       -0.08,
+       0.98
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "sjaal": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 20,
+    "pas": 0.36,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0,
+      0.4
+     ],
+     [
+      9.85,
+      0.1
+     ]
+    ],
+    "acties": [
+     [
+      9.75,
+      "schud",
+      0.9
+     ]
+    ]
+   },
+   "uitrusting": "resi",
+   "stem": [
+    {
+     "bestand": "stem/19.mp3",
+     "van": 5.77,
+     "woorden": "stem/19.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Welke plek eerst?",
+   "tekst": "Schrijf het in de reacties",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.66,
+   "tot": 5.52
+  },
+  {
+   "soort": "bord",
+   "kop": "Tot de volgende keer!",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 9.8,
+   "tot": 12.22
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo, dat was mijn rondje door Ramsau.",
+   "van": 0.35,
+   "tot": 2.61,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Welke plek willen jullie het eerst zien?",
+   "van": 2.61,
+   "tot": 4.39,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Schrijf het me!",
+   "van": 4.39,
+   "tot": 5.57,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En?",
+   "van": 5.72,
+   "tot": 6.24,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Waar is het brood?",
+   "van": 6.24,
+   "tot": 7.69,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "O jee, het brood!",
+   "van": 7.69,
+   "tot": 9.05,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik ben al weg!",
+   "van": 9.05,
+   "tot": 10.05,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Tschüss!",
+   "van": 10.05,
+   "tot": 11.22,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.06,
+   "tot": 5.57
+  }
+ ]
+}

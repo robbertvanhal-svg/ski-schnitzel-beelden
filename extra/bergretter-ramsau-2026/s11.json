@@ -1,0 +1,252 @@
+{
+ "formaat": "reel",
+ "duur": 9.9,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_petershof",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    9.9,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.165,
+   "y": 0.722,
+   "hoogte": 0.345,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "denk",
+      "wL": 1,
+      "mond": [
+       0,
+       0.4,
+       0.2
+      ]
+     }
+    ],
+    [
+     2.83,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     5.38,
+     {
+      "basis": "schrik",
+      "L": [
+       0.42,
+       -0.32,
+       1.24
+      ],
+      "R": [
+       -0.42,
+       -0.32,
+       1.24
+      ],
+      "mond": [
+       0,
+       0.7,
+       0.2
+      ]
+     }
+    ],
+    [
+     7.52,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.14
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     9.05,
+     {
+      "basis": "trots",
+      "knip": 0
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 10,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.83,
+      0.7
+     ],
+     [
+      5.38,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      5.48,
+      "hop",
+      0.05
+     ],
+     [
+      7.82,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/11.mp3",
+     "van": 0.3,
+     "woorden": "stem/11.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Hotel Petershof",
+   "tekst": "zo heet het in de serie",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.3,
+   "tot": 2.83
+  },
+  {
+   "soort": "bord",
+   "kop": "Hotel Lindenhof",
+   "tekst": "zo heet het echt",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.88,
+   "tot": 5.38,
+   "tag": "@lindenhof_ramsau"
+  },
+  {
+   "soort": "bord",
+   "kop": "De baas is bergredder",
+   "tekst": "en adviseur van de serie",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 5.48,
+   "tot": 10.9
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kennen jullie Hotel Petershof uit de serie?",
+   "van": 0.25,
+   "tot": 2.99,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat is in werkelijkheid Hotel Lindenhof.",
+   "van": 2.99,
+   "tot": 5.43,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En de hotelbaas is zelf bergredder!",
+   "van": 5.43,
+   "tot": 7.57,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hij adviseert zelfs de filmploeg.",
+   "van": 7.57,
+   "tot": 9.9,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.05,
+   "tot": 5.33
+  },
+  {
+   "van": 5.38,
+   "zoom": 1.6,
+   "x": 0.3,
+   "y": 0.51,
+   "naar": 1.6,
+   "tot": 9.9
+  }
+ ]
+}

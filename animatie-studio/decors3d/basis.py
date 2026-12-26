@@ -195,7 +195,7 @@ def massief(y, x0, x1, kam, voet, diep=26, n=110, m=34, zaad=0., rots=('#8f939c'
                 p, q, s = (Vector(V[k]) for k in t)
                 N = (q - p).cross(s - p).normalized()
                 F.append(t)
-                K.append(0 if abs(N.z) > .56 + .16 * ruis(p.x, p.z, 5, 9) or j < m * .16 else 1 + int(rng.integers(3)))
+                K.append(0 if abs(N.z) > .56 + .16 * ruis(p.x, p.z, 5, 9) or j < m * .16 else 1 + int(rng.integers(len(rots))))
     return mesh(V, F, [SNEEUW, *rots], K)
 
 

@@ -1,0 +1,192 @@
+{
+ "formaat": "reel",
+ "duur": 5.82,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_brugzij",
+  "zoom": 1.0
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -1,
+      0.16
+     ],
+     [
+      0.4,
+      0.2
+     ],
+     [
+      6.82,
+      0.52
+     ]
+    ]
+   },
+   "y": {
+    "lijn": [
+     [
+      -1,
+      0.404
+     ],
+     [
+      0.4,
+      0.407
+     ],
+     [
+      6.82,
+      0.428
+     ]
+    ]
+   },
+   "hoogte": 0.125,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.3,
+       -0.24,
+       1.0
+      ],
+      "R": [
+       -0.3,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.3
+      ]
+     }
+    ],
+    [
+     2.83,
+     {
+      "L": [
+       0.34,
+       -0.3,
+       1.08
+      ],
+      "R": [
+       -0.34,
+       -0.3,
+       1.08
+      ],
+      "mond": [
+       0.3,
+       0.3,
+       0
+      ],
+      "verr": 1,
+      "eigen_armen": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 14,
+    "pas": 0.5,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": []
+   },
+   "schaduw": false,
+   "stem": [
+    {
+     "bestand": "stem/14a.mp3",
+     "van": 0.35,
+     "woorden": "stem/14a.json"
+    }
+   ]
+  },
+  {
+   "soort": "ding",
+   "naam": "ramsau_brughek",
+   "x": 0.5,
+   "y": 0.5,
+   "breedte": 1.0,
+   "belicht": false
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "bord",
+   "kop": "Hängebrücke",
+   "tekst": "100 meter lang, 1 meter breed",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.3,
+   "tot": 2.93
+  },
+  {
+   "soort": "bord",
+   "kop": "400 meter diep",
+   "tekst": "de hoogste hangbrug van Oostenrijk",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 3.03,
+   "tot": 6.82,
+   "tag": "@dachstein_gletscher"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Boven wacht de hangbrug.",
+   "van": 0.3,
+   "tot": 1.96,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Honderd meter lang!",
+   "van": 1.96,
+   "tot": 2.88,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En onder mij gaat het 400 meter naar beneden.",
+   "van": 2.88,
+   "tot": 5.82,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.35,
+   "x": 0.4,
+   "y": 0.48,
+   "naar": 1.0,
+   "tot": 5.82
+  }
+ ]
+}

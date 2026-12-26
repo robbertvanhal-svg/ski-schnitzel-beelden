@@ -1,0 +1,258 @@
+{
+ "formaat": "reel",
+ "duur": 7.57,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    7.57,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.34,
+   "y": 0.722,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     2.29,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.31,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     5.35,
+     {
+      "basis": "denk",
+      "wL": 1,
+      "kijk": [
+       0.6,
+       0.8
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.3
+      ]
+     }
+    ],
+    [
+     6.72,
+     {
+      "basis": "knipoog"
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 2,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      3.31,
+      0.75
+     ],
+     [
+      5.85,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      2.39,
+      "knik",
+      1
+     ],
+     [
+      6.72,
+      "lach",
+      0.6
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/02.mp3",
+     "van": 0.25,
+     "woorden": "stem/02.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Sinds 2009",
+   "tekst": "opgenomen in en rond Ramsau",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.25,
+   "tot": 2.29
+  },
+  {
+   "soort": "bord",
+   "kop": "18 seizoenen",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.34,
+   "tot": 3.31
+  },
+  {
+   "soort": "bord",
+   "kop": "Dachstein",
+   "tekst": "2995 meter, gegarandeerd echt",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 3.41,
+   "tot": 8.57
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Sinds 2009 wordt hier gefilmd.",
+   "van": 0.2,
+   "tot": 2.34,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Achttien seizoenen!",
+   "van": 2.34,
+   "tot": 3.36,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En die berg daarachter is echt.",
+   "van": 3.36,
+   "tot": 5.4,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik heb het speciaal gecontroleerd.",
+   "van": 5.4,
+   "tot": 7.57,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.06,
+   "tot": 5.3
+  },
+  {
+   "van": 5.35,
+   "zoom": 1.5,
+   "x": 0.4,
+   "y": 0.51,
+   "naar": 1.58,
+   "tot": 7.57
+  }
+ ]
+}

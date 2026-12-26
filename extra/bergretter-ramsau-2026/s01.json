@@ -1,0 +1,310 @@
+{
+ "formaat": "reel",
+ "duur": 10.95,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_dorp",
+  "zoom": [
+   [
+    0,
+    1.12
+   ],
+   [
+    10.95,
+    1.0
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      1.55
+     ],
+     [
+      -0.4,
+      1.1
+     ],
+     [
+      1.5,
+      0.6
+     ],
+     [
+      60,
+      0.6
+     ]
+    ]
+   },
+   "y": 0.722,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "eigen_armen": 1
+     }
+    ],
+    [
+     1.1,
+     {
+      "basis": "zwaai",
+      "eigen_armen": 1
+     }
+    ],
+    [
+     2.98,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     3.58,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     5.06,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     7.7,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.3
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     8.86,
+     {
+      "L": [
+       0.34,
+       -0.36,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.12,
+       0.95
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 0.6
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 1,
+    "pas": 0.4,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      3.58,
+      0.25
+     ],
+     [
+      5.06,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      7.8,
+      "hop",
+      0.05
+     ],
+     [
+      9.16,
+      "knik",
+      0.9
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/01.mp3",
+     "van": 1.2,
+     "woorden": "stem/01.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Op stap in Ramsau",
+   "tekst": "waar Die Bergretter wordt opgenomen",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.15,
+   "tot": 5.06
+  },
+  {
+   "soort": "bord",
+   "kop": "Die Bergretter",
+   "tekst": "de serie over de bergredders",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 7.7,
+   "tot": 11.95,
+   "tag": "@schladmingdachstein"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag, skivrienden!",
+   "van": 1.15,
+   "tot": 3.03,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik ben in Ramsau am Dachstein.",
+   "van": 3.03,
+   "tot": 5.11,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hier wordt een serie opgenomen die miljoenen mensen kennen: Die Bergretter, de bergredders!",
+   "van": 5.11,
+   "tot": 8.91,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kom mee, ik laat jullie alles zien.",
+   "van": 8.91,
+   "tot": 10.95,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.06,
+   "tot": 7.6
+  },
+  {
+   "van": 7.65,
+   "zoom": 1.45,
+   "x": 0.58,
+   "y": 0.51,
+   "naar": 1.55,
+   "tot": 10.95
+  }
+ ]
+}

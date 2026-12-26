@@ -1,0 +1,310 @@
+{
+ "formaat": "reel",
+ "duur": 10.47,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_welt",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    10.47,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      -0.25
+     ],
+     [
+      -0.5,
+      -0.05
+     ],
+     [
+      1.0,
+      0.155
+     ],
+     [
+      60,
+      0.155
+     ]
+    ]
+   },
+   "y": 0.722,
+   "hoogte": 0.345,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     0.25,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     2.55,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.92,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     6.83,
+     {
+      "L": [
+       0.34,
+       -0.36,
+       1.12
+      ],
+      "R": [
+       -0.34,
+       -0.36,
+       1.12
+      ],
+      "frons": -1,
+      "mond": [
+       0.2,
+       0.2,
+       0
+      ]
+     }
+    ],
+    [
+     7.89,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0.3,
+       0.4
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 3,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.55,
+      0.5
+     ],
+     [
+      6.83,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      8.13,
+      "schud",
+      0.8
+     ],
+     [
+      8.19,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/03.mp3",
+     "van": 0.35,
+     "woorden": "stem/03.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Bergretter-Welt",
+   "tekst": "dag en nacht open, hele jaar door",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.55,
+   "tot": 4.92
+  },
+  {
+   "soort": "bord",
+   "kop": "Fotoplek",
+   "tekst": "met gele helikopter",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 5.02,
+   "tot": 11.47,
+   "tag": "@schladmingdachstein"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "We beginnen bij de Bergretter-Welt.",
+   "van": 0.3,
+   "tot": 2.6,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een grote houten poort, en daarachter een gele helikopter, voor foto's.",
+   "van": 2.6,
+   "tot": 6.88,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zelf vliegen mag ik helaas niet.",
+   "van": 6.88,
+   "tot": 9.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik heb het gevraagd.",
+   "van": 9.1,
+   "tot": 10.47,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.05,
+   "tot": 4.87
+  },
+  {
+   "van": 4.92,
+   "zoom": 1.5,
+   "x": 0.34,
+   "y": 0.52,
+   "naar": 1.6,
+   "tot": 6.78
+  },
+  {
+   "van": 6.83,
+   "zoom": 1.65,
+   "x": 0.3,
+   "y": 0.52,
+   "naar": 1.75,
+   "tot": 10.47
+  }
+ ]
+}

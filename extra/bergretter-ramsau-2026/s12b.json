@@ -1,0 +1,254 @@
+{
+ "formaat": "reel",
+ "duur": 5.75,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "brandalm_binnen",
+  "zoom": [
+   [
+    0,
+    1.25
+   ],
+   [
+    5.75,
+    1.32
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.3,
+  "y": 0.62,
+  "straal": 0.85,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.8,
+   "hoogte": 0.5,
+   "houding": [
+    [
+     0,
+     {
+      "R": [
+       -0.3,
+       -0.34,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.5
+      ],
+      "L": [
+       0.32,
+       -0.38,
+       1.04
+      ]
+     }
+    ],
+    [
+     0.99,
+     {
+      "R": [
+       -0.3,
+       -0.34,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.5
+      ],
+      "L": [
+       0.16,
+       -0.46,
+       1.06
+      ]
+     }
+    ],
+    [
+     1.49,
+     {
+      "R": [
+       -0.3,
+       -0.34,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.9,
+       0
+      ],
+      "L": [
+       0.1,
+       -0.44,
+       1.36
+      ],
+      "verr": 0.4
+     }
+    ],
+    [
+     1.92,
+     {
+      "R": [
+       -0.3,
+       -0.34,
+       1.0
+      ],
+      "mond": [
+       0,
+       0,
+       0.8
+      ],
+      "L": [
+       0.34,
+       -0.38,
+       1.1
+      ],
+      "knip": 1,
+      "hoofd": [
+       -6,
+       6,
+       0
+      ]
+     }
+    ],
+    [
+     2.79,
+     {
+      "R": [
+       -0.3,
+       -0.34,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.5
+      ],
+      "L": [
+       0.36,
+       -0.36,
+       1.16
+      ],
+      "verr": 0.6
+     }
+    ],
+    [
+     4.85,
+     {
+      "R": [
+       -0.3,
+       -0.34,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.2,
+       0.9
+      ],
+      "L": [
+       0.16,
+       -0.46,
+       1.06
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 12,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      1.94,
+      "kauw",
+      0.7500000000000001
+     ],
+     [
+      3.09,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "vast": [
+    {
+     "naam": "planai_kasnockerl",
+     "hand": "R",
+     "breedte": 0.4,
+     "anker": [
+      0.12,
+      0.5
+     ]
+    },
+    {
+     "naam": "lepel",
+     "hand": "L",
+     "breedte": 0.06,
+     "anker": [
+      0.5,
+      0.1
+     ]
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/12b.mp3",
+     "van": 0.55,
+     "woorden": "stem/12b.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Kasnocken",
+   "tekst": "deegknoedeltjes met Stiermarkse kaas",
+   "x": 0.5,
+   "y": 0.14,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.2,
+   "tot": 2.79
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En er zijn Kasnocken: deegknoedeltjes met kaas.",
+   "van": 0.62,
+   "tot": 1.94,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mmm!",
+   "van": 1.94,
+   "tot": 2.84,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Deze scène speel ik graag nog een keer.",
+   "van": 2.84,
+   "tot": 5.7,
+   "y": 0.8
+  }
+ ]
+}
