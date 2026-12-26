@@ -90,16 +90,17 @@ def scene(q,sp):
         T=[bol((x+sg*(-.052+.030*i),-.235+.012*i*i*.8,.060),((.034 if i==0 else .024),.034,.030),12,8) for i in range(5)];obj('voet.'+s,*join(voet(.96),*T),HUID,'voet.'+s)
         for i,(k,mm) in enumerate(((1.06,SOK),(1.24,SOKK[0]),(1.44,SOKK[1]),(1.66,SOKK[2]))):
             v,f=voet(k);zz=min(q.z for q in v);v=[q-Vector((0,0,zz-.004)) for q in v];obj(f'sok{i+1}.'+s,v,f,mm,'voet.'+s);t=.30+.02*(i>0);v,f=ring([((x,.01,z),(r,0,0),(0,r*1.08,0)) for z,r in((t-.05,.086*k),(t-.045,.096*k),(t,.098*k),(t+.004,.082*k))],22);obj(f'sokb{i+1}.'+s,v,f,(WIT if i else GESP),'voet.'+s)
-        # skischoen
+        # skischoen: de schacht kantelt met het scheenbeen mee, anders steekt de broek erdoor zodra hij door de knieën gaat
+        gs=lambda x,i,s=s:(lambda u:{'voet.'+s:1-u,'onderbeen.'+s:u})(max(0,min(1,(x.z-.20)/.14)))
         kz=.0;R=[((x,-.02-.10*u,.10+.34*u),(.112+.010*u,0,0),(0,.128+.006*u,0)) for u in(0,.2,.45,.7,.92,1)]
-        sch=ring(R,26);neus=bol((x,-.105,.085),(.118,.215,.105),26,16,lambda q:Vector((q.x,q.y*(1 if q.y<0 else .9),max(q.z,-.055))));obj('laars.'+s,*join(sch,neus),SCHAAL,'voet.'+s)
-        R=[((x,-.125-.0*u,.43+.05*u),(.112-.01*u,0,0),(0,.125-.01*u,0)) for u in(0,.5,1)];obj('laars manchet.'+s,*ring(R,26),ZOOL,'voet.'+s)
+        sch=ring(R,26);neus=bol((x,-.105,.085),(.118,.215,.105),26,16,lambda q:Vector((q.x,q.y*(1 if q.y<0 else .9),max(q.z,-.055))));obj('laars.'+s,*join(sch,neus),SCHAAL,gs)
+        R=[((x,-.125-.0*u,.43+.05*u),(.112-.01*u,0,0),(0,.125-.01*u,0)) for u in(0,.5,1)];obj('laars manchet.'+s,*ring(R,26),ZOOL,gs)
         def zl(z,k):return((x,-.10,z),(.122*k,0,0),(0,.25*k,0))
         obj('laars zool.'+s,*ring([zl(0,.95),zl(.006,1),zl(.04,1),zl(.046,.96)],30),ZOOL,'voet.'+s)
-        obj('laars band.'+s,*join(ring([((x,-.02-.10*u,.10+.34*u),(.128+.010*u,0,0),(0,.144+.006*u,0)) for u in(.80,.82,.93,.95)],26),bol((x,-.316,.045),(.06,.03,.022),12,8)),GESP,'voet.'+s)
+        obj('laars band.'+s,*join(ring([((x,-.02-.10*u,.10+.34*u),(.128+.010*u,0,0),(0,.144+.006*u,0)) for u in(.80,.82,.93,.95)],26),bol((x,-.316,.045),(.06,.03,.022),12,8)),GESP,gs)
         for i,(y,z,w) in enumerate(((-.262,.150,.105),(-.205,.215,.112),(-.196,.300,.126),(-.224,.372,.128))):
-            pts=[(x+w*math.sin(a),y+.10*(1-math.cos(a))+(-.012),z) for a in[-1.35+2.7*j/12 for j in range(13)]];dicht=join(buis(pts,.013,8),bol((x+sg*.03,y-.022,z),(.036,.014,.021),12,8));obj(f'gesp{i} dicht.'+s,*dicht,GESP,'voet.'+s)
-            pp=[(x+sg*(.105+.10*u),y+.06-.05*u,z+.055*math.sin(u*2.2)) for u in[j/8 for j in range(9)]];obj(f'gesp{i} open.'+s,*join(buis(pp,.012,8),bol(pp[-1],(.030,.014,.022),12,8)),GESP,'voet.'+s)
+            pts=[(x+w*math.sin(a),y+.10*(1-math.cos(a))+(-.012),z) for a in[-1.35+2.7*j/12 for j in range(13)]];dicht=join(buis(pts,.013,8),bol((x+sg*.03,y-.022,z),(.036,.014,.021),12,8));obj(f'gesp{i} dicht.'+s,*dicht,GESP,gs)
+            pp=[(x+sg*(.105+.10*u),y+.06-.05*u,z+.055*math.sin(u*2.2)) for u in[j/8 for j in range(9)]];obj(f'gesp{i} open.'+s,*join(buis(pp,.012,8),bol(pp[-1],(.030,.014,.022),12,8)),GESP,gs)
     # bretels over de dikke jas
     for n,o in OB.items():
         if n.startswith(('bretel.','gespen.','borststuk')) or n in('edelweiss borst','edelweisshart borst'):

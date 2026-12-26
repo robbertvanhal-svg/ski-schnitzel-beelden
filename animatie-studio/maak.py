@@ -184,7 +184,7 @@ def onkel_tekening(spec, laag, t, film, kwaliteit):
     if film and laag.get('beweging'):
         o['v'] = 2
     if o['uitrusting'] in ('ski', 'pak'):
-        o['model'] = 2             # ophogen als het pak verandert, dan tekent hij opnieuw
+        o['model'] = 3             # ophogen als het pak verandert, dan tekent hij opnieuw
     zs = tekenmaat(shot_basis(spec, t))
     if zs > 1:                     # dichterbij: groter tekenen, zodat de inktlijnen scherp blijven
         o['maat'], o['lijn'] = int(round(o['maat'] * zs)), round(o['lijn'] * zs, 3)
