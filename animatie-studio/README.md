@@ -121,6 +121,25 @@ De laag `"soort": "groep"` zet een paar figuren en dingen samen in één echte 3
 - Figuren: `skier` (helm af te zetten), `redder` en alle bekende. Dingen (`"uitrusting": "ding"`): `deken`, `telefoon`, `akja` (reddingsslee), `kruk`.
 - Reken op ongeveer 45 tekeningen per minuut per kern. Render scènes naast elkaar met `--werkers 1`.
 
+### Skiën op een echte piste (`skien` en `piste`, sinds 26 december 2026)
+
+Gebruik dit voor elke scène waarin iemand skiet. Schuif geen figuur meer met `"x": {"lijn": ...}` over een plaatje van een piste.
+
+```json
+{"formaat": "reel", "duur": 6, "stijl": "jaren50", "vloeiend": true, "maat": false, "lagen": [
+  {"soort": "groep", "piste": {"zaad": 1},
+   "camera": {"volg": "onkel", "kant": "voor", "afstand": 6, "hoog": 2.2, "hoogte": 5.6},
+   "leden": {"onkel": {"uitrusting": "ski", "skien": {"van": [0, 0], "snelheid": 6.4, "bocht": 1.5, "hoek": 43, "stop": 4}}}}]}
+```
+
+- `skien` (`skien.py`) rekent de bochten na: leunen, kanten, door de knieën, stokinzet, een sneeuwwolk in elke bocht en sporen in de sneeuw. `stop` = remmen met een grote wolk.
+- `piste` (`piste.py`) maakt de besneeuwde helling met ribbels, bos, palen, borden en een stoeltjeslift. Een ander `zaad` geeft een andere piste; `helling`, `breedte`, `kronkel` en `bos` veranderen het karakter.
+- `camera`: `"kant": "voor"` skiet hij naar de kijker toe, `"achter"` kijkt mee het dal in. Kies per scène een andere kant.
+- Laat een tweede skiër ongeveer 4,5 meter hoger beginnen met een andere `fase`, zodat ze niet door elkaar skiën.
+- Standaard staan er geen pisteborden. `"bord": "blauw"`, `"rood"` of `"zwart"` zet borden met een vast nummer (3, 7 en 9) neer: gebruik dat alleen als het bij de echte piste klopt, of maak een ander nummer met `decors3d/skipiste.py`.
+- Voorbeeld met drie shots: `../extra/ski-proef-2026/bouw.py`. Nieuwe dingen langs de piste: `decors3d/skipiste.py`.
+- Bekijk per scène minstens zes beelden: gezicht vrij, armen gebogen, geen boom vlak voor de camera.
+
 ### Leesbaarheid en geluid (alle filmpjes)
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per

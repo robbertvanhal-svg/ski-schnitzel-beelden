@@ -1,0 +1,268 @@
+"""Echt skiën voor een lid van een laag "groep": het lid krijgt "skien": {...} in plaats van een houding, x, y en z.
+
+De baan wordt 96 keer per seconde nagerekend, zoals een skiër echt beweegt:
+  - bochten zijn bogen: het lijf leunt naar binnen, hoe harder en krapper hoe verder, en de ski's kantelen mee op hun kant;
+  - het buitenbeen strekt, het binnenbeen buigt; in de bocht zakt hij diep, tussen twee bochten komt hij omhoog;
+  - de romp en het hoofd blijven naar het dal kijken terwijl de benen draaien; bij elke nieuwe bocht prikt de binnenste stok;
+  - hoofd, romp, armen en veer hangen aan veren en komen dus iets later.
+De ski's laten sporen achter en in elke bocht spuit er een wolk sneeuw weg (tekent piste.py).
+
+"skien":
+  van        [x, y]: x = hoe ver zijn slalom naast het midden van de piste ligt, y = waar hij is op tijd 0, naar het dal toe (zie piste.py)
+  snelheid   meter per seconde, getal of {"lijn": [[t, v], ...]} (standaard 6)
+  bocht      seconden per bocht (standaard 1.5), hoek = hoe ver hij uit de vallijn draait in graden (standaard 44)
+  eerste     "L" of "R": de eerste bocht gaat naar links of rechts in beeld
+  fase       deel van een bocht waarmee hij begint (0..1)
+  volgt      hoe ver het midden van zijn slalom de pistelijn volgt (0..1, standaard 1)
+  stop       tijd waarop hij dwars gaat staan en remt met een grote sneeuwwolk; "stopkant": "L" of "R"
+  diep       hoe diep hij door de knieën gaat (standaard 1)
+  wolk       hoeveel sneeuw er opspat (standaard 1)
+  gezicht    houding-sleutels voor het gezicht of de armen, bv. {"mond": [0, 0, 1]}, of [[t, {...}], ...]
+Na het remmen veert hij overeind en blijft staan; "gezicht" mag dan ook "L" en "R" geven.
+"""
+import math
+
+import numpy as np
+
+import beweging as Bw
+import houdingen as Hd
+
+FPS, SUB, VOOR = 24, 4, 2.5                 # beelden per seconde, rekenstappen per beeld, seconden aanloop voor tijd 0
+G = 9.8
+BREED = .135                                # halve afstand tussen de ski's (m)
+
+
+def _v(x, t):
+    return Bw.lijn(x['lijn'], t) if isinstance(x, dict) else x
+
+
+def _veer(x, v, doel, hz, demp, dt):
+    w = 2 * math.pi * hz
+    v = v + dt * (w * w * (doel - x) - 2 * demp * w * v)
+    return x + dt * v, v
+
+
+def _norm(a):
+    return a / np.linalg.norm(a)
+
+
+class Baan:
+    """De hele rit van een skiër: per rekenstap plek, richting, kanteling; daaruit houdingen, sporen en sneeuw."""
+
+    def __init__(self, s, duur, piste, maat=1., zaad=1):
+        self.s, self.piste, self.maat = s, piste, maat
+        n = int((duur + VOOR + .6) * FPS * SUB)
+        dt = self.dt = 1 / FPS / SUB
+        T, hoekmax = s.get('bocht', 1.5), math.radians(s.get('hoek', 44))
+        teken = 1 if s.get('eerste', 'R') == 'R' else -1
+        fase = s.get('fase', 0.)
+        stop = s.get('stop')
+        kant = {'L': -1, 'R': 1}.get(s.get('stopkant'))
+        K = {k: np.zeros(n) for k in ('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem')}
+        x = y = 0.
+        v, leun, lv, hef, hv, ski, sv, rem = _v(s.get('snelheid', 6.), -VOOR), 0., 0., 0., 0., 0., 0., 0.
+        i0 = int(VOOR * FPS * SUB)
+        rit = 0.
+        for i in range(n):
+            t = i * dt - VOOR
+            p = math.pi * (t / T + fase)
+            if stop is None or t < stop:
+                v = _v(s.get('snelheid', 6.), t)
+                rit = teken * hoekmax * math.sin(p)
+                drit = teken * hoekmax * math.cos(p) * math.pi / T
+                doel_leun = 1.02 * math.atan(1.15 * v * drit / G)
+                doel_leun = math.radians(37) * math.tanh(doel_leun / math.radians(37))
+                doel_ski = rit + .13 * math.tanh(drit)                      # het achterste stuk van de ski glijdt een beetje weg
+                doel_hef = abs(leun) / math.radians(34)
+            else:                                                          # dwars zetten en remmen
+                if kant is None:
+                    kant = 1 if teken * math.cos(p) >= 0 else -1
+                u = t - stop
+                if not rem:
+                    v0, rit0, rem = v, rit, 1.
+                druk = Hd.zacht(u / .30)
+                v = max(0., v - dt * 7.6 * druk)
+                rit += dt * (0. - rit) * 3
+                doel_ski = kant * math.radians(82) * Hd.zacht(u / .38)
+                rust = Hd.zacht((1.2 - v) / 1.2) if v < 1.2 else 0.
+                doel_leun = kant * math.radians(27) * druk * (1 - rust)
+                doel_hef = 1.05 * druk * (1 - rust)
+                rem = 1. + druk
+            leun, lv = _veer(leun, lv, doel_leun, 2.6, .85, dt)
+            hef, hv = _veer(hef, hv, doel_hef, 2.2, .62, dt)
+            ski, sv = _veer(ski, sv, doel_ski, 4.2, .9, dt)
+            x += dt * v * math.sin(rit)
+            y += dt * v * math.cos(rit)
+            slip = abs(ski - rit)
+            for k, w in zip(('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem'), (t, x, y, v, rit, ski, leun, hef, slip, max(0, rem - 1))):
+                K[k][i] = w
+        vx, vy = s.get('van', (0, 0))
+        K['y'] += vy - K['y'][i0]
+        mee = s.get('volgt', 1.)
+        mid = np.array([piste.midden(q) for q in K['y']]) * mee
+        voor = max(2, n if stop is None else i0 + int(stop * FPS * SUB))
+        K['x'] += mid - (K['x'][:voor].max() + K['x'][:voor].min()) / 2 + vx
+        self.K, self.n, self.i0 = K, n, i0
+        self._houdingen()
+        self._sneeuw(zaad)
+
+    # ---- waar staat hij in de ruimte (assen van het model: x = zijn linkerhand, y = achteruit, z = omhoog)
+    def frame(self, i):
+        K = self.K
+        y = K['y'][i]
+        n = _norm(np.array([0., self.piste.schuin(y), 1.]))                # haaks op de helling
+        r = K['ski'][i]
+        f = np.array([math.sin(r), -math.cos(r), 0.])
+        f = _norm(f - n * (f @ n))
+        X = np.cross(-f, n)
+        c, s = math.cos(K['leun'][i]), math.sin(K['leun'][i])
+        return f, X, n, X * c - n * s, n * c + X * s
+
+    def matrix(self, i, k=None):
+        """4x4 van figuur naar wereld; de buitenste ski draagt."""
+        f, X, n, X2, n2 = self.frame(i)
+        M = np.eye(4)
+        uit_ = -1 if self.K['leun'][i] > 0 else 1
+        b = BREED * self.maat * uit_
+        P = np.array([self.K['x'][i], -self.K['y'][i], self.piste.hoogte(self.K['y'][i])])
+        M[:3, 0], M[:3, 1], M[:3, 2] = X2, -f, n2
+        M[:3, 3] = P + X * b - X2 * b
+        return M
+
+    def plek(self, i):
+        return self.K['x'][i], self.K['y'][i], self.piste.hoogte(self.K['y'][i])
+
+    def _i(self, beeld):
+        return max(0, min(self.n - 1, self.i0 + beeld * SUB))
+
+    # ---- houding per beeld
+    def _houdingen(self):
+        K, s, dt = self.K, self.s, self.dt
+        diep = s.get('diep', 1.)
+        G_ = s.get('gezicht', {'mond': [0, .1, .9]})
+        G_ = G_ if isinstance(G_, list) else [[0, G_]]
+        st = dict(rompv=[20., 0], rompz=[0., 0], rompd=[0., 0], hv=[-12., 0], hz=[0., 0], hd=[0., 0], Lx=[.42, 0], Ly=[-.36, 0], Lz=[.95, 0], Rx=[-.42, 0], Ry=[-.36, 0], Rz=[.95, 0], sL=[48., 0], sR=[48., 0], veer=[14., 0], hx=[0., 0], hzak=[-.1, 0])
+        HZ = dict(rompv=(2., .7), rompz=(2.1, .7), rompd=(2.2, .75), hv=(2.4, .6), hz=(2.4, .6), hd=(2.2, .7), veer=(2.6, .22), sL=(3., .7), sR=(3., .7), hx=(2.4, .8), hzak=(3., .8))
+        self.P = []
+        T = s.get('bocht', 1.5)
+        for i in range(self.n):
+            t = K['t'][i]
+            L, H, v = K['leun'][i], K['hef'][i], K['v'][i]
+            druk = min(1.15, max(0., H))
+            staat = K['rem'][i] * max(0., 1 - v / 1.2)                     # staat stil na het remmen
+            gang = min(1., v / 4.)
+            binnen = 1 if L > 0 else -1                                    # +1: zijn linkerkant is de binnenkant
+            g = math.degrees(L)
+            twist = -math.degrees(K['ski'][i]) * (.62 if K['rem'][i] else .50)
+            # stokinzet: kort voor de lichamen naar de andere kant vallen
+            prik = {'L': 0., 'R': 0.}
+            if not K['rem'][i]:
+                j = min(self.n - 1, i + int(.16 * FPS * SUB))
+                nieuw = 'L' if K['leun'][min(self.n - 1, j + int(.12 * FPS * SUB))] > 0 else 'R'
+                if K['leun'][i] * K['leun'][j] < 0 or abs(K['leun'][i]) < .10:
+                    prik[nieuw] = min(1., v / 3.)
+            d = dict(rompv=9 + 17 * gang + 9 * druk * diep, rompz=.50 * g, rompd=twist,
+                     hv=-6 - 12 * gang - 5 * druk, hz=.38 * g, hd=twist * .35, veer=10 + 2.6 * v ,
+                     hx=-.055 * L / .6, hzak=-(.055 + .185 * druk * diep) * (1 - .75 * staat))
+            for k, sg in (('L', 1), ('R', -1)):
+                in_ = binnen == sg
+                d[k + 'x'] = sg * (.43 + .05 * druk * (0 if in_ else 1))
+                d[k + 'y'] = -.30 - .10 * gang - .13 * prik[k]
+                d[k + 'z'] = .97 - .10 * druk * diep + (.035 if in_ else -.03) * druk - .03 * prik[k]
+                d['s' + k] = 20 + 38 * gang - 46 * prik[k] + 6 * druk
+            if staat:
+                for k, sg in (('L', 1), ('R', -1)):
+                    d[k + 'x'], d[k + 'y'], d[k + 'z'] = (a + (b - a) * staat for a, b in zip((d[k + 'x'], d[k + 'y'], d[k + 'z']), (sg * .44, -.22, .98)))
+                    d['s' + k] = d['s' + k] * (1 - staat) + 12 * staat
+            for k, doel in d.items():
+                hz, demp = HZ.get(k, (2.6, .62))
+                st[k][0], st[k][1] = _veer(st[k][0], st[k][1], doel, hz, demp, dt)
+            if (i - self.i0) % SUB:
+                continue
+            q = {k: w[0] for k, w in st.items()}
+            hobbel = .010 * gang * math.sin(2 * math.pi * 3.1 * t) + .006 * gang * math.sin(2 * math.pi * 5.3 * t + 1)
+            tan = math.tan(abs(L))
+            p = {**Hd.RUST, 'ski': 1, 'draai': 0., 'kantel': 0.}
+            for k, sg in (('L', 1), ('R', -1)):
+                op = 2 * BREED * tan if (binnen == sg) else 0.             # binnenste ski ligt hoger in het schuine lijf
+                p['v' + k] = (sg * BREED, -.05 * min(1, abs(L) * 2.5) * (1 if binnen == sg else -.4), .2 + op)
+                p['r' + k] = (0, 0, 0)
+                p[k] = (q[k + 'x'] + .7 * q['hx'], q[k + 'y'], q[k + 'z'] + .75 * q['hzak'] + hobbel)
+                p['s' + k] = (q['s' + k], 0, 0)
+            p['heup'] = (q['hx'], .03 + .05 * druk, q['hzak'] + hobbel)
+            p['romp'], p['hoofd'] = (q['rompv'], q['rompz'], q['rompd']), (q['hv'], q['hz'], q['hd'])
+            p['veer'] = q['veer'] + 5 * gang * math.sin(2 * math.pi * 3.7 * t) + 3 * gang * math.sin(2 * math.pi * 6.1 * t + .7)
+            p['rek'] = 1 + .025 * (1 - druk) * gang - .02 * druk
+            for ts, h in reversed(G_):
+                if t >= ts:
+                    p.update({k: tuple(w) if isinstance(w, list) else w for k, w in h.items() if k not in ('L', 'R') or staat > .6})
+                    break
+            if abs(t % 3.3 - 1.1) < .05:
+                p['knip'] = 1
+            self.P.append(p)
+        self.eerste = -(self.i0 // SUB)
+
+    def houding(self, beeld):
+        return dict(self.P[max(0, min(len(self.P) - 1, beeld - self.eerste))])
+
+    # ---- sporen: [(x, y, diepte van de afdruk, breedte), ...] per ski
+    def sporen(self, tot):
+        """Lijnen die de ski's tot tijd `tot` in de sneeuw hebben gezet."""
+        K, uit = self.K, []
+        e = max(2, min(self.n, self.i0 + int(tot * FPS * SUB)))
+        k = slice(0, e, 3)
+        for sg in (1, -1):
+            r = K['ski'][k]
+            px, py = K['x'][k] + np.cos(r) * BREED * self.maat * sg, K['y'][k] - np.sin(r) * BREED * self.maat * sg
+            buiten = (K['leun'][k] * sg) < 0
+            uit.append((px, py, (.35 + .65 * np.minimum(1, np.abs(K['leun'][k]) * 2.2)) * np.where(buiten, 1., .6), .035 + 1.15 * np.minimum(.5, K['slip'][k]) * np.where(buiten, 1, .8), r))
+        return uit
+
+    # ---- opspattende sneeuw
+    def _sneeuw(self, zaad):
+        """Alle sneeuwvlokken en wolkjes van de hele rit; piste.py vraagt per tijd waar ze zijn."""
+        rng, K = np.random.default_rng(zaad), self.K
+        W = self.s.get('wolk', 1.)
+        R = []
+        for i in range(0, self.n, 2):
+            v, L = K['v'][i], K['leun'][i]
+            kr = max(0., abs(L) - .16) / .45 * min(1.4, v / 6)
+            rem = K['rem'][i] * min(1., v / 2.5)
+            kracht = W * (2.0 * kr * (1 - rem) + 1.25 * rem)
+            if kracht < .03:
+                continue
+            f, X, n, _, _ = self.frame(i)
+            naar = -X * (1 if L > 0 else -1)                               # van de bocht af
+            uit_ = -1 if L > 0 else 1
+            rijd = np.array([math.sin(K['rit'][i]), -math.cos(K['rit'][i]), self.piste.schuin(K['y'][i])])
+            basis = np.array(self.plek(i)) * (1, -1, 1) + X * BREED * uit_
+            for soort, aantal in ((0, 1.5), (1, 2.2)):                     # 0 = wolkje, 1 = vlok
+                for _ in range(rng.poisson(aantal * kracht)):
+                    langs = rng.uniform(-.75, .55 if rem > .2 else .15)
+                    p = basis + f * langs + n * .03
+                    sn = rijd * v * rng.uniform(.40, .85) + naar * rng.gamma(4 if rem < .2 else 2.2, .46 + .20 * min(1.6, kracht)) + n * rng.gamma(3., .50 + .12 * min(1.6, kracht)) * (.55 if rem > .2 else 1)
+                    if soort:
+                        sn = sn * 1.25 + rng.normal(0, .35, 3)
+                    R.append((K['t'][i], *p, *sn, soort, rng.uniform(.75, 1.45) if soort == 0 else rng.uniform(.5, .95),
+                              rng.uniform(.10, .19) * (1 + .35 * rem) if soort == 0 else rng.uniform(.010, .028), float(rem > .2 and rng.random() > .5)))
+        self.D = np.array(R, np.float32).reshape(-1, 11)
+
+    def sneeuw(self, t):
+        """[(x, y, z, straal, dekking, soort), ...] op tijd t, in de assen van het model."""
+        D = self.D
+        a = t - D[:, 0]
+        D, a = D[(a >= 0) & (a < D[:, 8])], a[(a >= 0) & (a < D[:, 8])]
+        if not len(D):
+            return np.zeros((0, 6), np.float32)
+        wolk = D[:, 7] == 0
+        rem = np.where(wolk, 2.7, 1.1)                                      # poeder wordt snel door de lucht geremd
+        w = (1 - np.exp(-rem * a)) / rem
+        P = D[:, 1:4] + D[:, 4:7] * w[:, None]
+        P[:, 2] -= np.where(wolk, .55, 3.6) * a * a
+        grond = np.array([self.piste.hoogte(-q) for q in P[:, 1]], np.float32)
+        P[:, 2] = np.maximum(P[:, 2], grond + .01)
+        u = a / D[:, 8]
+        r = np.where(wolk, D[:, 9] * (.45 + 1.9 * np.sqrt(u)), D[:, 9])
+        # een deel van de remwolk (kolom 10) waait sneller uit, zodat hij geen dicht blok wordt
+        dek = np.where(wolk, np.minimum(1, u * 9) * (1 - u) ** 1.25 * np.where(D[:, 10] > 0, 1 - u, 1), np.minimum(1, (1 - u) * 4))
+        return np.column_stack([P, r, dek, D[:, 7]])

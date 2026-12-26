@@ -1,0 +1,26 @@
+{
+ "scenes": [
+  {
+   "bestand": "s1.json"
+  },
+  {
+   "bestand": "s2.json"
+  },
+  {
+   "bestand": "s3.json"
+  }
+ ],
+ "overgang": 0.2,
+ "muziek": {
+  "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
+  "volume": 0.5,
+  "uitvloeien": 1.5
+ },
+ "wind": [
+  [
+   0,
+   15.6,
+   0.8
+  ]
+ ]
+}

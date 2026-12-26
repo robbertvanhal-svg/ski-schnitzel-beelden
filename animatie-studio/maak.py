@@ -666,14 +666,14 @@ def groep_stemmen(spec, laag):
 
 def teken_groep(fr, spec, laag, t, film, kwaliteit):
     W, H = spec['_maat']
-    O = groep_opdrachten(spec, laag, t, kwaliteit)
+    G, O = groep_van(spec, laag), groep_opdrachten(spec, laag, t, kwaliteit)
     sleutel = tuple(o['uit'] for _, o in O)
     if T._cache.get('groepbeeld', (None,))[0] != sleutel:
-        T._cache['groepbeeld'] = sleutel, Gr.beeld([(laag['leden'][n], o) for n, o in O], t, laag.get('zon', (-.55, -.18)))
+        T._cache['groepbeeld'] = sleutel, Gr.beeld([(laag['leden'][n], o) for n, o in O], t, laag.get('zon', Gr.Pi.ZON if G.piste else (-.55, -.18)), G.piste)
     B = T._cache['groepbeeld'][1]
     if B is None:
-        return
-    k, schaduw, (x0, y0, x1, y1) = B
+        return piste_voor(fr, spec, laag, G, t, None) if G.piste else None
+    k, schaduw, (x0, y0, x1, y1), diep = B
     zs, cx, cy = spec.get('_shot', (1., .5, .5))
     f = zs * W / k.shape[1]
     M = np.array([[f, 0, W * (.5 - cx * zs)], [0, f, H * (.5 - cy * zs)]], np.float32)
@@ -685,6 +685,47 @@ def teken_groep(fr, spec, laag, t, film, kwaliteit):
     M[:, 2] += (x0 * f, y0 * f)
     k = cv2.warpAffine(k, M, (W, H), flags=cv2.INTER_AREA if f < 1 else cv2.INTER_LINEAR).astype(np.float32)
     fr[:] = np.clip(k[..., :3] + fr * (1 - k[..., 3:] / 255), 0, 255).astype(np.uint8)
+    if G.piste:
+        M = np.array([[f / 2, 0, W / 2 * (.5 - cx * zs)], [0, f / 2, H / 2 * (.5 - cy * zs)]], np.float32)
+        piste_voor(fr, spec, laag, G, t, cv2.warpAffine(diep, M, (W // 2, H // 2), flags=cv2.INTER_NEAREST, borderValue=1e6))
+
+
+def piste_laag(spec):
+    return next((l for l in spec.get('lagen', []) if l['soort'] == 'groep' and 'piste' in l), None)
+
+
+def piste_vlak(spec, laag, G, t):
+    return Gr.Pi.Beeldvlak(G.camera(laag, t), *spec['_maat'], shot_op(spec, t))
+
+
+def piste_skiers(laag, G, t):
+    return [(n, b) for n, b in G.baan.items() if laag['leden'][n].get('van', 0) <= t < laag['leden'][n].get('tot', 1e9)]
+
+
+def piste_afstand(laag, G, V, t):
+    """Hoe ver het dichtstbijzijnde lid van de camera staat: wat dichterbij is, komt voor de figuren."""
+    D = [V.punt(M[0, 3], -M[1, 3], M[2, 3])[2] for n, m in laag['leden'].items() if m.get('van', 0) <= t < m.get('tot', 1e9) for M in [G.plek(n, int(t * FPS + 1e-6))]]
+    return min([float(d) for d in D if d > 1.] or [6.])
+
+
+def piste_achter(spec, laag, t):
+    """Lucht, bergen, sneeuw met sporen en alles wat achter de figuren staat."""
+    G = groep_van(spec, laag)
+    V = piste_vlak(spec, laag, G, t)
+    fr = G.piste.lucht(V)
+    G.piste.bergen(fr, V)
+    G.piste.sneeuw(fr, V, [s for _, b in piste_skiers(laag, G, t) for s in b.sporen(t)], t)
+    G.piste.zet_dingen(fr, V, t, 1e9, piste_afstand(laag, G, V, t))
+    return fr
+
+
+def piste_voor(fr, spec, laag, G, t, diep):
+    """De sneeuw die van de ski's spat, en wat voor de figuren langs komt."""
+    V = piste_vlak(spec, laag, G, t)
+    D = [b.sneeuw(t) for _, b in piste_skiers(laag, G, t)]
+    if D:
+        G.piste.stuif(fr, V, np.concatenate(D), diep)
+    G.piste.zet_dingen(fr, V, t, piste_afstand(laag, G, V, t), 0.)
 
 
 # ---------- andere lagen
@@ -1184,11 +1225,14 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
             teken_laag(fr, spec, l, t, film, kwaliteit)
     dx, dy, z = kamera(t, spec.get('duur', 10))
     sz, cx, cy = spec['_shot'] = shot_op(spec, t)
-    if sz > 1:                                     # dichterbij: het decor zoomt mee
+    if sz > 1 and not piste_laag(spec):            # dichterbij: het decor zoomt mee
         H, W = fr.shape[:2]
         fr = cv2.warpAffine(fr, np.array([[sz, 0, W * (.5 - cx * sz)], [0, sz, H * (.5 - cy * sz)]]), (W, H), flags=cv2.INTER_CUBIC,
                             borderMode=cv2.BORDER_REPLICATE)
-    fr = schuif(fr, -.55 * dx, -.55 * dy, 1.0)    # het decor beweegt minder dan de voorgrond (multiplane)
+    if piste_laag(spec):                           # de camera rijdt zelf al
+        dx, dy, z = dx * .4, dy * .4, 1.03
+    else:
+        fr = schuif(fr, -.55 * dx, -.55 * dy, 1.0)    # het decor beweegt minder dan de voorgrond (multiplane)
     gloed, geschilderd = None, not lichtspec(spec)
     for l in lagen:
         if not geschilderd and l['soort'] in ('lichtjes', 'onkel', 'groep'):
@@ -1350,7 +1394,9 @@ def beeld(spec, t, film, kwaliteit):
         return fr
     a = spec.get('achtergrond', 'berghut_buiten')
     a = {'naam': a} if isinstance(a, str) else a
-    if a['naam'] == 'stralen':
+    if piste_laag(spec):
+        fr = piste_achter(spec, piste_laag(spec), t)
+    elif a['naam'] == 'stralen':
         fr = T.stralen(W, H, t)
     else:
         naam = a['naam'] if os.path.exists(os.path.join(T.BEELDEN, 'achtergronden', a['naam'] + '.jpg')) else pad_van(spec, a['naam'])

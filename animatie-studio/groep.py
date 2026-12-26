@@ -16,6 +16,8 @@ lid:
   grond        hoogte van de sneeuw onder dit lid (getal of lijn), voor de schaduw en het afsnijden; standaard 0
   voor         zoveel meter eerder tekenen dan de echte plek, bijvoorbeeld een deken die overal over de armen moet liggen
   vloer        false = niet afsnijden onder de sneeuw
+  skien        echt skiën over de piste, zie skien.py; dan zijn houding, x, y en z niet nodig
+piste:         {...} maakt van de achtergrond een echte skipiste waar de camera doorheen kan rijden, zie piste.py
 """
 import hashlib
 import json
@@ -27,6 +29,8 @@ import numpy as np
 
 import beweging as Bw
 import houdingen as Hd
+import piste as Pi
+import skien as Sk
 
 FPS = 24
 MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
@@ -69,7 +73,11 @@ class Groep:
 
     def __init__(self, laag, duur, accent, mond):
         self.l, self.duur, self.mond, self.C = laag['leden'], duur, mond, {}
-        self.sim = {}
+        self.sim, self.baan = {}, {}
+        self.piste = Pi.Piste(laag['piste']) if 'piste' in laag else None
+        for k, (n, m) in enumerate(self.l.items()):
+            if m.get('skien'):
+                self.baan[n] = Sk.Baan(m['skien'], duur, self.piste, MAAT.get(m.get('uitrusting'), 1.), zaad=k + 1)
         for n, m in self.l.items():
             if m.get('beweging'):
                 x = m.get('x', 0)
@@ -79,6 +87,8 @@ class Groep:
 
     def ruw(self, n, i):
         m, t = self.l[n], i / FPS
+        if n in self.baan:
+            return self.baan[n].houding(i)
         if n in self.sim:
             S = self.sim[n]
             return dict(S[min(len(S) - 1, i)])
@@ -94,7 +104,11 @@ class Groep:
         k = ('plek', n, i)
         if k not in self.C:
             m, t = self.l[n], i / FPS
-            M = zet(wrd(m.get('x', 0), t), -wrd(m.get('y', 0), t), wrd(m.get('z', 0), t))
+            if n in self.baan:
+                self.C[k] = self.baan[n].matrix(self.baan[n]._i(i))
+                return self.C[k]
+            y = wrd(m.get('y', 0), t)
+            M = zet(wrd(m.get('x', 0), t), -y, wrd(m.get('z', 0), t) + (self.piste.hoogte(y) if self.piste and 'met' not in m else 0))
             if 'lig' in m:
                 g = {k_: wrd(v, t) for k_, v in m['lig'].items()}
                 M = M @ rot('z', g.get('richting', 0)) @ rot('z', 90) @ rot('x', -90 + g.get('op', 0)) @ zet(0, 0, g.get('schuif', 0)) @ rot('z', g.get('rol', 0))
@@ -140,6 +154,15 @@ class Groep:
         self.C[k] = p
         return p
 
+    def camera(self, laag, t):
+        c = laag['camera']
+        if not self.piste:
+            return c
+        k = ('camera', round(t * FPS))
+        if k not in self.C:
+            self.C[k] = {a: _rond(b) for a, b in self.piste.camera(c, self, t).items()}
+        return self.C[k]
+
 
 def _rond(v):
     if isinstance(v, (tuple, list)):
@@ -150,7 +173,7 @@ def _rond(v):
 def opdrachten(G, laag, t, schaal, W, H, cache, samples):
     """Welke tekeningen er op tijd t nodig zijn: [(naam, opdracht), ...]."""
     i, uit = int(t * FPS + 1e-6), []
-    c = laag['camera']
+    c = G.camera(laag, t)
     for n, m in laag['leden'].items():
         if t < m.get('van', 0) or t >= m.get('tot', 1e9):
             continue
@@ -175,7 +198,7 @@ def camera(o):
     return np.stack([x, np.cross(z, x), z]), oog, o['H'] * d / o['hoogte']
 
 
-def beeld(leden, t=0., zon=(-.55, -.18)):
+def beeld(leden, t=0., zon=(-.55, -.18), piste=None):
     """Alle leden in één plaatje (voorvermenigvuldigd BGRA, float32) met de schaduw op de grond (0..1) en de linkerbovenhoek."""
     L = []
     for m, o in leden:
@@ -200,7 +223,7 @@ def beeld(leden, t=0., zon=(-.55, -.18)):
         yy, xx = np.mgrid[y:y + h, x:x + w].astype(np.float32)
         P = oog[:, None, None] + zz * ((xx - W / 2) / f * B[0][:, None, None] + (yy - H / 2) / f * B[1][:, None, None] + B[2][:, None, None])
         al = a[..., 3:] / 255
-        grond = wrd(m.get('grond', 0), t)
+        grond = wrd(m.get('grond', 0), t) if piste is None else piste.hoogte(-P[1])      # op de piste volgt de grond de helling
         if m.get('vloer', True):                                               # wat onder de sneeuw zit, zie je niet
             weg = echt & (P[2] < grond + .004)
             if weg.any():
@@ -210,8 +233,9 @@ def beeld(leden, t=0., zon=(-.55, -.18)):
             q = echt & (P[2] > grond - .02)
             s = 3
             gx, gy, gz = (P[k][::s, ::s][q[::s, ::s]] for k in range(3))
-            gx, gy = gx - zon[0] * (gz - grond), gy - zon[1] * (gz - grond)                        # langs de zonnestraal naar de grond
-            v = np.stack([gx, gy, np.full_like(gx, grond)]) - oog[:, None]
+            g_ = grond if piste is None else grond[::s, ::s][q[::s, ::s]]
+            gx, gy = gx - zon[0] * (gz - g_), gy - zon[1] * (gz - g_)                              # langs de zonnestraal naar de grond
+            v = np.stack([gx, gy, np.full_like(gx, grond) if piste is None else piste.hoogte(-gy)]) - oog[:, None]
             c = B @ v
             u_, v_ = ((c[0] / c[2] * f + W / 2) / 4).astype(int), ((c[1] / c[2] * f + H / 2) / 4).astype(int)
             g = (u_ >= 0) & (v_ >= 0) & (u_ < schaduw.shape[1]) & (v_ < schaduw.shape[0])
@@ -228,4 +252,4 @@ def beeld(leden, t=0., zon=(-.55, -.18)):
         diep[s_] = np.where((al[..., 0] > .5) & (rand < d), rand, d)
         x0, y0, x1, y1 = min(x0, x), min(y0, y), max(x1, x + w), max(y1, y + h)
     schaduw = cv2.GaussianBlur(cv2.morphologyEx(schaduw, cv2.MORPH_CLOSE, np.ones((5, 5))), (0, 0), 3.2 * W / 1080)
-    return kleur, cv2.resize(schaduw, (W, H)), (x0, y0, x1, y1)
+    return kleur, cv2.resize(schaduw, (W, H)), (x0, y0, x1, y1), diep

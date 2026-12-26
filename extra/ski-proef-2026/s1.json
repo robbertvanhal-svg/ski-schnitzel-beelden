@@ -1,0 +1,101 @@
+{
+ "formaat": "reel",
+ "duur": 6.2,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "zaad": 1,
+    "bord": "blauw",
+    "dingen": [
+     [
+      "kanon",
+      27,
+      "links"
+     ],
+     [
+      "hooihut",
+      58,
+      "links"
+     ],
+     [
+      "kanon",
+      74,
+      "rechts"
+     ]
+    ]
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "voor",
+    "afstand": {
+     "lijn": [
+      [
+       0,
+       8.2
+      ],
+      [
+       4,
+       5.6
+      ],
+      [
+       6.2,
+       5.2
+      ]
+     ]
+    },
+    "hoog": 2.2,
+    "hoogte": 5.6
+   },
+   "leden": {
+    "resi": {
+     "uitrusting": "resi",
+     "skien": {
+      "gezicht": {
+       "mond": [
+        0,
+        0.2,
+        0.8
+       ],
+       "sjaal": 1
+      },
+      "wolk": 0.8,
+      "diep": 0.7,
+      "van": [
+       -0.35,
+       -4.6
+      ],
+      "snelheid": 6.4,
+      "bocht": 1.55,
+      "hoek": 40,
+      "fase": 0.3
+     }
+    },
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "gezicht": {
+       "mond": [
+        0,
+        0.1,
+        0.9
+       ]
+      },
+      "van": [
+       0.2,
+       0
+      ],
+      "snelheid": 6.4,
+      "bocht": 1.55,
+      "hoek": 43,
+      "fase": 0.55
+     }
+    }
+   }
+  }
+ ]
+}
