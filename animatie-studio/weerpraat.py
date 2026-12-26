@@ -5,6 +5,7 @@
     # [{'de': ..., 'nl': ..., 'gevoel': [een naam per stuk zin]}, ...] in de volgorde van gebieden
 
 Een gebied is een dict met naam, sneeuw_cm, zon_uur en berg (graden), en als dat nodig is vol (de volledige naam voor de stem).
+Geef ook icoon mee (het icoon van de kaart): staat daar een wolk, dan zegt Onkel "af en toe zon" in plaats van "vaak zon".
 Getallen gaan voluit de stem in. De sneeuw is de verwachting voor vandaag, dus nergens staat dat hij al gevallen is. Elke dag begint de afwisseling ergens anders; dezelfde dag geeft altijd dezelfde zinnen."""
 import datetime
 
@@ -68,6 +69,8 @@ KOUDST = (' Und {g}, am kältesten!', ' En {g}, het koudst van allemaal!', 'trot
 
 def soort(g):
     s = g['sneeuw_cm']
+    if s < 1 and g['zon_uur'] >= 3 and g.get('icoon') in ('wolk', 'zonwolk'):      # het bord toont wolken: dan niet "vaak zon" zeggen
+        return 'beetje'
     return 'veel' if s >= 10 else 'wat' if s >= 1 else 'zon' if g['zon_uur'] >= 3 else 'beetje' if g['zon_uur'] >= 1 else 'grijs'
 
 
