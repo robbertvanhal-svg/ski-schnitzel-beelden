@@ -86,7 +86,7 @@ def shot(van, tot=None, zoom=1., x=.5, y=.5, naar=None):
     return s
 
 
-def laag(van, tot=None, zoom=1.1, x=.5, naar=None, bodem=.74):
+def laag(van, tot=None, zoom=1.1, x=.5, naar=None, bodem=.73):
     """Shot van iemand in de sneeuw: de onderkant van de gewonde blijft net boven de ondertitel."""
     return shot(van, tot, zoom, x, round(.735 - (bodem - .5) / max(zoom, naar or 0), 3), naar)
 
@@ -250,7 +250,7 @@ def rit(t0, y1, x1, zwier, k):
             break
         d = (X[min(n, i + 1)][1] - X[max(0, i - 1)][1]) / max(.01, X[min(n, i + 1)][0] - X[max(0, i - 1)][0])
         HH.append([q - .10, dict(SKIET, draai=max(-34, min(34, 30 * d)), kantel=max(-9, min(9, 8 * d)), mond=LACH, **{'in': .5})])
-    HH.append([halt - .12, dict(SKIET, draai=64, kantel=-9, romp=[8, 0, 0], hoofd=[-4, 0, -34], L=[.42, -.30, 1.02], R=[-.42, -.30, 1.02], mond=[.5, .3, 0], verr=1, **{'in': .4})])
+    HH.append([halt - .12, dict(SKIET, draai=64, kantel=-9, romp=[8, 0, 0], hoofd=[-4, 0, -34], L=[.34, -.30, .90], R=[-.34, -.30, .90], mond=[.5, .3, 0], verr=1, **{'in': .4})])
     return lijn(*X, (stop + 9, x1)), lijn(*Y, (stop + 9, y1)), HH
 
 
@@ -260,7 +260,7 @@ def hoogtes(Yl):
 
 x, y, hh = rit(-1.2, -.35, -.38, .95, 1.0)
 o1 = onkel(hh, x, y, ids, sim=False, z=hoogtes(y), grond=hoogtes(y))
-xr, yr, hr = rit(-.2, -1.6, .55, .80, 1.05)
+xr, yr, hr = rit(-1.02, -1.5, .62, .85, 1.0)
 r1 = resi([[q, {k: v for k, v in h.items() if k != 'ski'}] for q, h in hr], xr, yr, ids, sim=False, z=hoogtes(yr), grond=hoogtes(yr))
 rs = lambda m, h=None: dict(uitrusting='ski', alleen=['P ski.L', 'P ski.R'], houding=m['houding'] if h is None else h, met=dict(lid='resi'), grond=m.get('grond', 0))
 rski = dict(rs(r1), houding=[[q, {**h, 'ski': 1}] for q, h in r1['houding']])
