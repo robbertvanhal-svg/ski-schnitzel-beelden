@@ -424,8 +424,8 @@ while pomp + i * TEL < duur + .5:                                      # hard na
     K_ += [[q, dict(hurk(57, -36 if not praat_ else -44, kijk=[0, 0] if praat_ else [0, -1]), heup=[0, .02, -.44], **{'in': .24})], [q + TEL / 2, dict(hurk(52, -34 if not praat_ else -42, kijk=[0, 0] if praat_ else [0, -1]), heup=[0, .02, -.38], **{'in': .26})]]
     i += 1
 diepte = lijn((-1, -.235), (pomp - .02, -.235), *((pomp + k * TEL + d, v) for k in range(i) for d, v in ((.20, -.175), (.46, -.235))), (duur + 20, -.235))
-BX = -.24
-on = onkel(K_, BX, -.50, ids, sim=False, raak=[(pomp - .3, duur + 9, 'R', dict(lid='skier', punt=[-.01, diepte, 1.13])), (pomp - .3, duur + 9, 'L', dict(lid='skier', punt=[.03, dict(lijn=[[a, b - .045] for a, b in diepte['lijn']]), 1.11]))])
+BX = -.13
+on = onkel(K_, BX, -.50, ids, sim=False, raak=[(pomp - .3, duur + 9, 'R', dict(lid='skier', punt=[-.01, diepte, 1.03])), (pomp - .3, duur + 9, 'L', dict(lid='skier', punt=[.03, dict(lijn=[[a, b - .045] for a, b in diepte['lijn']]), 1.01]))])
 schrijf('s09', ids, duur, achtergrond=PISTE, licht=LICHT, lagen=[groep(dict(**boven(duur), onkel=on, skier=gewonde([[0, dict(BEWUSTELOOS, hoofd=[-8, 0, 0])]], adem=0))),
          bord('En als hij niet ademt?', 'Dan meteen drukken', V['15'], T('15', 'In')), bord('100 tot 120 per minuut', 'midden op de borstkas', T('15', 'In', .1), V['16'] - .1), bord('Niet stoppen', 'tot de hulpdiensten het overnemen', V['16'], T('16', 'Und', -.1)), bord('Defibrillator (AED)', 'laat iemand hem halen', T('16', 'Und', .05), duur + 1), *ondertitels(ids, duur)],
         shots=[laag(0, pomp - .3, 1.35, .42), laag(pomp - .25, V['16'] - .15, 1.62, .42, naar=1.75), laag(V['16'] - .1, duur, 1.3, .45, naar=1.42)])
