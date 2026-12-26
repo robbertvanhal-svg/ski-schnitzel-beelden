@@ -75,7 +75,16 @@ Bron: de lawineberichten van Tirol (lawinen.report), Salzburg, Stiermarken, Kari
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-19-za-26dec-lawinegevaar.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1205-story-story-19-za-26dec-lawinegevaar/01-story-19-za-26dec-lawinegevaar.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1400-reel-reel-13-za-26dec-skihotel-berghof-riesneralm/01-reel-13-za-26dec-skihotel-berghof-riesneralm.mp4)
 - Tags: @riesneralm
@@ -96,7 +105,7 @@ Bron: riesneralm-hotelberghof.at en riesneralm.at, gelezen op 25 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1405-story-story-13-za-26dec-skihotel-berghof-riesneralm/01-story-13-za-26dec-skihotel-berghof-riesneralm.mp4)
 - Tags: @riesneralm
@@ -106,7 +115,7 @@ Geen caption (story).
 
 ---
 
-## 7. 15:00 · reel (muziek zit al in het filmpje)
+## 8. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-18-za-26dec-huettenmenu-wienerschnitzel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1500-reel-reel-18-za-26dec-huettenmenu-wienerschnitzel/01-reel-18-za-26dec-huettenmenu-wienerschnitzel.mp4)
 - Tags: @ischgl_com
@@ -127,7 +136,7 @@ Bron: de.wikipedia.org (artikel Wiener Schnitzel), ischgl.com en de kaart van he
 
 ---
 
-## 8. 15:05 · story (muziek zit al in het filmpje)
+## 9. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-18-za-26dec-huettenmenu-wienerschnitzel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1505-story-story-18-za-26dec-huettenmenu-wienerschnitzel/01-story-18-za-26dec-huettenmenu-wienerschnitzel.mp4)
 - Tags: @ischgl_com
@@ -137,7 +146,7 @@ Geen caption (story).
 
 ---
 
-## 9. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
@@ -158,7 +167,7 @@ Bron: de.wikipedia.org (artikelen Gondelbahn en Sesselbahn), gelezen op 25 dec 2
 
 ---
 
-## 10. 19:30 · reel (muziek zit al in het filmpje)
+## 11. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [ongeval-piste.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1930-reel-ongeval-piste/01-ongeval-piste.mp4)
 - Tags: geen
