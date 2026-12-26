@@ -24,3 +24,13 @@ Bron: vayaresorts.com, gelezen op 26 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #obergurgl
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1405-story-story-17-zo-27dec-skihotel-thecrystal/01-story-17-zo-27dec-skihotel-thecrystal.mp4)
+- Tags: @vayaresorts @gurgl.official
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
