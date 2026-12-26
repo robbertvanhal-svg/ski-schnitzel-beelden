@@ -55,3 +55,13 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 dec 2026.
 #wintersport #skivakantie #oostenrijk #zwartepiste #lech
 ```
 
+---
+
+## 4. 17:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1705-story-story-20-zo-27dec-afdaling-langerzug/01-story-20-zo-27dec-afdaling-langerzug.mp4)
+- Tags: @lechzuers
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
