@@ -113,6 +113,9 @@ def teken(sc, ar, ob, o):
         json.dump(info, f)
 
 
+VERSTOPT = {}
+
+
 def teken_groep(sc, ar, ob, o):
     """Een lid van een laag "groep" (groep.py): vrije plek in de ruimte, vaste camera, met de diepte erbij in <uit>.z.png (halve millimeters)."""
     from mathutils import Matrix
@@ -121,7 +124,11 @@ def teken_groep(sc, ar, ob, o):
     om = p.pop('sjaal', 0)
     if model in (figuur2, resi, poldi, wastl):
         p = {k: v for k, v in p.items() if k not in ALLEEN_PAK or (k == 'bril' and model is poldi)}
+    for x, h in VERSTOPT.pop(o['uitrusting'], []):
+        x.hide_render = h
     model.zet({**vast, **p})
+    if o.get('alleen'):                                  # de volgende tekening begint weer met alles erop
+        VERSTOPT[o['uitrusting']] = [(x, x.hide_render) for x in ob.values()]
     for n in ob:
         if n.startswith('Z sjaal'):
             ob[n].hide_render = not om

@@ -69,14 +69,16 @@ def deken(p):
             u = 1.02 - (1.02 - s) * over if over > .02 else 1.02 - .06 * (1 - s)
             b, h = lijf(u)
             if zij:                                                            # op de zij: smaller en hoger
-                b, h = b * (1 - .28 * zij), h + .07 * zij
-            y = w * HALF
+                b, h = b * (1 - .12 * zij), h + zij * (.17 + .06 * math.exp(-((u - .50) / .20) ** 2))
+            h += p.get('dik', 0)
+            y = w * (HALF if not p.get('rand') else .43)
             a = abs(y) / b
             top = h * math.sqrt(max(0, 1 - min(1, a * .90) ** 2.6)) if a < 1.1 else 0
             z = max(.015 + .012 * math.sin(9 * u + 5 * w), top + .02)
             y *= .96 - .20 * (a > .6) * (1 - min(1, abs(w)))
             z += .013 * math.sin(31 * s * over + 7 * w) + .010 * math.sin(17 * w + 13 * s * over + 2) + .008 * math.sin(47 * s * over - 23 * w)
             z += hoog * math.exp(-s * 5.5) * (1 - .35 * w * w)
+            z = max(z, p.get('rand', 0))                                       # over de rand van de slee
             rol = math.exp(-(s / .035) ** 2)                                   # dikke omgeslagen rand
             U += [lang * (u - .5), y, z + .03 * rol + (1 - over) * .16 * (1 - abs(w) ** 3) * (1 - over) ** 2]
     me.vertices.foreach_set('co', U)

@@ -1,0 +1,74 @@
+{
+ "scenes": [
+  {
+   "bestand": "s01.json"
+  },
+  {
+   "bestand": "s02.json"
+  },
+  {
+   "bestand": "s03.json"
+  },
+  {
+   "bestand": "s04.json"
+  },
+  {
+   "bestand": "s05.json"
+  },
+  {
+   "bestand": "s06.json"
+  },
+  {
+   "bestand": "s07.json"
+  },
+  {
+   "bestand": "s08.json"
+  },
+  {
+   "bestand": "s09.json"
+  },
+  {
+   "bestand": "s10.json"
+  },
+  {
+   "bestand": "s11.json"
+  },
+  {
+   "bestand": "s12.json"
+  }
+ ],
+ "overgang": 0.3,
+ "muziek": [
+  {
+   "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.24,
+   "van": 0,
+   "tot": 4.94,
+   "invloeien": 0.4,
+   "uitvloeien": 0.25
+  },
+  {
+   "bestand": "../../muziek/almhuettn-liacht.mp3",
+   "volume": 0.075,
+   "van": 24.98,
+   "tot": 187.02,
+   "invloeien": 2.5,
+   "uitvloeien": 2.0
+  },
+  {
+   "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.19,
+   "van": 185.92,
+   "tot": 207.79,
+   "invloeien": 1.0,
+   "uitvloeien": 2.4
+  }
+ ],
+ "wind": [
+  [
+   0,
+   186.22,
+   0.05
+  ]
+ ]
+}

@@ -82,7 +82,7 @@ class Groep:
         if n in self.sim:
             S = self.sim[n]
             return dict(S[min(len(S) - 1, i)])
-        if m.get('uitrusting') == 'ding' or 'alleen' in m:
+        if m.get('uitrusting') == 'ding' or 'houding' not in m:
             p = {k: wrd(v, t) for k, v in m.get('vorm', {}).items()}
             return {**({} if m.get('uitrusting') == 'ding' else Hd.RUST), **p}
         p = glij(m['houding'], t)
@@ -156,7 +156,7 @@ def opdrachten(G, laag, t, schaal, W, H, cache, samples):
             continue
         p = {k: _rond(v) for k, v in sorted(G.houding(n, i).items())}
         o = dict(houding=p, uitrusting=m['uitrusting'], M=[[round(float(x), 4) for x in r] for r in G.plek(n, i)], oog=c['oog'], doel=c['doel'], hoogte=c['hoogte'],
-                 W=int(round(W * schaal)), H=int(round(H * schaal)), lijn=round(schaal * c.get('lijn', .95), 3), samples=samples, v=3)
+                 W=int(round(W * schaal)), H=int(round(H * schaal)), lijn=round(schaal * c.get('lijn', .95), 3), samples=samples, v=6)
         if m.get('alleen'):
             o['alleen'] = m['alleen']
         o['uit'] = os.path.join(cache, 'g' + hashlib.sha1(json.dumps(o, sort_keys=True).encode()).hexdigest()[:20])
@@ -204,6 +204,7 @@ def beeld(leden, t=0., zon=(-.55, -.18)):
         if m.get('vloer', True):                                               # wat onder de sneeuw zit, zie je niet
             weg = echt & (P[2] < grond + .004)
             if weg.any():
+                weg |= (cv2.dilate(weg.astype(np.uint8), np.ones((11, 11), np.uint8)) > 0) & ~echt
                 al = al * (1 - cv2.GaussianBlur(cv2.dilate(weg.astype(np.float32), np.ones((3, 3))), (0, 0), .8))[..., None]
         if m.get('schaduw', True):
             q = echt & (P[2] > grond - .02)
