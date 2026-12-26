@@ -22,8 +22,11 @@ import figuur
 import figuur2
 import figuur4
 import poldi
+import redder
 import resi
 import sjaal
+import skier
+import dingen3d
 import wastl
 import schilder
 
@@ -36,6 +39,9 @@ UITRUSTING = {      # welk model, en wat hij standaard draagt
     'resi': (resi, {}),          # het gezin van Onkel: zelfde houdingen, eigen figuur
     'poldi': (poldi, {}),
     'wastl': (wastl, {}),
+    'skier': (skier, {}),        # de onbekende skier en de bergredding (film over een pisteongeval)
+    'redder': (redder, {}),
+    'ding': (dingen3d, {}),
     'ski': (figuur4, {**PAK, 'helm': 1, 'bril': 1, 'want': 1, 'hoedaan': 0}),
 }
 ALLEEN_PAK = ('helm', 'bril', 'want', 'dik', 'mist', 'gesp', 'pak', 'leder', 'laars', 'sok', 'flap')
@@ -107,6 +113,51 @@ def teken(sc, ar, ob, o):
         json.dump(info, f)
 
 
+def teken_groep(sc, ar, ob, o):
+    """Een lid van een laag "groep" (groep.py): vrije plek in de ruimte, vaste camera, met de diepte erbij in <uit>.z.png (halve millimeters)."""
+    from mathutils import Matrix
+    model, vast = UITRUSTING[o['uitrusting']]
+    p = {k: tuple(v) if isinstance(v, list) else v for k, v in o['houding'].items()}
+    om = p.pop('sjaal', 0)
+    if model in (figuur2, resi, poldi, wastl):
+        p = {k: v for k, v in p.items() if k not in ALLEEN_PAK or (k == 'bril' and model is poldi)}
+    model.zet({**vast, **p})
+    for n in ob:
+        if n.startswith('Z sjaal'):
+            ob[n].hide_render = not om
+        if o.get('alleen') and not n.startswith(tuple(o['alleen'])):
+            ob[n].hide_render = True
+    ar.matrix_world = Matrix(o['M'])
+    W, H = o['W'], o['H']
+    r = sc.render
+    r.resolution_x, r.resolution_y, r.resolution_percentage, sc.cycles.samples = W, H, 100, o['samples']
+    figuur.kijk(o['oog'], o['doel'], 36 * math.dist(o['oog'], o['doel']) / o['hoogte'])
+    bpy.context.view_layer.update()
+    dg, H_ = bpy.context.evaluated_depsgraph_get(), []
+    for x in ob.values():
+        if not x.hide_render:
+            e = x.evaluated_get(dg)
+            H_ += [world_to_camera_view(sc, figuur.cam, e.matrix_world @ Vector(c)) for c in e.bound_box]
+    h, rand = np.array([(q.x * W, (1 - q.y) * H) for q in H_]), .012 * H
+    (x0, y0), (x1, y1) = (int(max(0, v)) for v in h.min(0) - rand), (min(m, int(v)) for v, m in zip(h.max(0) + rand, (W, H)))
+    if x1 - x0 < 8 or y1 - y0 < 8:                       # helemaal buiten beeld
+        with open(o['uit'] + '.json', 'w') as f:
+            json.dump({}, f)
+        return
+    r.border_min_x, r.border_max_x = (x0 + .01) / W, (x1 + .01) / W
+    r.border_min_y, r.border_max_y = 1 - (y1 - .01) / H, 1 - (y0 - .01) / H
+    with tempfile.TemporaryDirectory() as tmp:
+        r.filepath = os.path.join(tmp, 'ruw.exr')
+        bpy.ops.render.render(write_still=True)
+        schilder.rng = np.random.default_rng(zlib.crc32(o['uitrusting'].encode()))
+        im = schilder.verf('ruw', pad=tmp + os.sep, bol=0, ink=1.5, schaduw=(.70, .58, .60), warm=(1.10, 1.03, .90), licht=.68, licht_wit=True, S=o['lijn'])
+        z = schilder.lees('ruw', tmp + os.sep)['Depth.Z']
+    cv2.imwrite(o['uit'] + '.z.png', np.where(z < 30, z * 2000, 0).astype(np.uint16), [cv2.IMWRITE_PNG_COMPRESSION, 1])
+    cv2.imwrite(o['uit'] + '.png', cv2.cvtColor(im, cv2.COLOR_RGBA2BGRA), [cv2.IMWRITE_PNG_COMPRESSION, 1])
+    with open(o['uit'] + '.json', 'w') as f:
+        json.dump(dict(x0=x0, y0=y0), f)
+
+
 def main():
     with open(sys.argv[1]) as f:
         werk = json.load(f)
@@ -115,7 +166,7 @@ def main():
     for o in sorted(werk, key=lambda o: o['uitrusting']):
         if o['uitrusting'] != nu:
             nu, s = o['uitrusting'], scene(o['uitrusting'])
-        teken(*s, o)
+        (teken_groep if 'M' in o else teken)(*s, o)
         print('getekend', os.path.basename(o['uit']), flush=True)
 
 

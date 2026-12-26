@@ -1,0 +1,94 @@
+"""Losse dingen in 3D voor een laag "groep" (groep.py): reddingsdeken, telefoon, reddingsslee (akja), krukken en een ski.
+zet({"toon": naam, ...}) laat er een zien; de plek komt van de groep."""
+import math
+import bpy
+from mathutils import Vector, Matrix
+import figuur as F, figuur2 as G
+import kind
+pi = math.pi
+NX, NY = 46, 26
+HALF = .62                                                                    # halve breedte van de deken
+
+
+def lijf(u):
+    """(halve breedte, hoogte) van een liggend lichaam onder de deken; u = 0 schouders, 1 voeten."""
+    b = .34 - .12 * max(0, min(1, (u - .30) / .25)) + .03 * math.sin(pi * u)
+    h = .43 - .06 * u + .05 * math.exp(-((u - .97) / .06) ** 2) - .05 * math.exp(-((u - .55) / .16) ** 2)
+    return b, h
+
+
+def scene(q, sp):
+    global D
+    sc, ar, OB = G.scene(q, sp)
+    K = kind.gereedschap(ar, OB)
+    mat, obj, ring, buis, bol, samen = K.mat, K.obj, K.ring, K.buis, K.bol, K.samen
+    for n in list(OB):
+        OB[n].hide_render = True
+    GOUD, ZW, SCHERM, ROOD, DONKER, WIT, STAAL = (mat(n, k) for n, k in (('foliedeken', '#e6b340'), ('telefoon', '#2a2833'), ('scherm', '#8fd0e0'), ('akja', '#c9302f'), ('akja binnen', '#7c1f24'),
+                                                                             ('ding wit', '#fbf3e0'), ('ding staal', '#c9ced6')))
+    D = {}
+
+    def maak(naam, delen):
+        D[naam] = [obj(f'{naam} {i}', v, f, m, 'root') for i, (v, f, m) in enumerate(delen)]
+    v = [(0., 0., 0.)] * ((NX + 1) * (NY + 1))
+    f = [(j * (NX + 1) + i, j * (NX + 1) + i + 1, (j + 1) * (NX + 1) + i + 1, (j + 1) * (NX + 1) + i) for j in range(NY) for i in range(NX)]
+    maak('deken', [(v, f, GOUD)])
+    doos = lambda x, y, z, p=(0, 0, 0): ([(p[0] + a * x, p[1] + b * y, p[2] + c * z) for a in (-1, 1) for b in (-1, 1) for c in (-1, 1)],
+                                         [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)])
+    maak('telefoon', [(*doos(.080, .018, .148), ZW), (*doos(.066, .006, .122, (0, -.0185, .006)), SCHERM)])
+    # akja: ondiepe rode bak met opstaande neus en vier stangen
+    L, bin_ = [], []
+    for i in range(25):
+        x = -1.15 + 2.30 * i / 24
+        neus = max(0, abs(x) - .90) / .25
+        b, z0 = .36 * (1 - .45 * neus ** 2), .03 + .20 * neus ** 2
+        P = [(-b, z0 + .27), (-b * .93, z0 + .10), (-b * .72, z0 + .01), (0, z0), (b * .72, z0 + .01), (b * .93, z0 + .10), (b, z0 + .27)]
+        L.append([(x, y, z) for y, z in P])
+        bin_.append([(x, y * .94, z + .022) for y, z in P])
+    net = lambda R: ([p for r in R for p in r], [(i * 7 + j, i * 7 + j + 1, (i + 1) * 7 + j + 1, (i + 1) * 7 + j) for i in range(24) for j in range(6)])
+    rand = [buis([L[i][k] for i in range(25)], .022, 10) for k in (0, 6)] + [buis([L[i][k] for k in range(7)], .022, 10) for i in (0, 24)]
+    stang = [buis([(s * 1.12, y, .36), (s * 1.45, y, .62), (s * 1.80, y, .86)], .017, 10) for s in (1, -1) for y in (.20, -.20)]
+    greep = [bol((s * 1.80, y, .86), (.05, .032, .032), 12, 8) for s in (1, -1) for y in (.20, -.20)]
+    maak('akja', [(*net(L), ROOD), (*net(bin_), DONKER), (*samen(*rand), WIT), (*samen(*stang), STAAL), (*samen(*greep), ZW)])
+    # onderarmkruk, handgreep op 0
+    maak('kruk', [(*samen(buis([(0, 0, -.88), (0, 0, .02)], .016, 10), buis([(0, 0, .02), (0, .05, .26)], .016, 10)), STAAL), (*samen(buis([(0, .03, 0), (0, -.11, 0)], .020, 10), bol((0, 0, -.89), (.028, .028, .03), 12, 8)), ZW),
+                  (*buis([(.055 * math.cos(a), .045 - .055 * math.sin(a), .25) for a in [pi * i / 10 for i in range(11)]], .017, 8), ZW)])
+    K.klaar()
+    return sc, ar, OB
+
+
+def deken(p):
+    """over: 0 = opgevouwen bij de voeten, 1 = tot de schouders. De rand bij de schouders is een rol waar handen aan trekken. hoog: hoe ver die rand nog optilt."""
+    over, hoog, zij, lang = p.get('over', 1.), p.get('hoog', 0.), p.get('zij', 0.), 1.42
+    me = D['deken'][0].data
+    U = []
+    for j in range(NY + 1):
+        w = (j / NY - .5) * 2                                                  # -1 .. 1 over het lichaam
+        for i in range(NX + 1):
+            s = i / NX                                                         # 0 = voorste rand, 1 = voeten
+            u = 1.02 - (1.02 - s) * over if over > .02 else 1.02 - .06 * (1 - s)
+            b, h = lijf(u)
+            if zij:                                                            # op de zij: smaller en hoger
+                b, h = b * (1 - .28 * zij), h + .07 * zij
+            y = w * HALF
+            a = abs(y) / b
+            top = h * math.sqrt(max(0, 1 - min(1, a * .90) ** 2.6)) if a < 1.1 else 0
+            z = max(.015 + .012 * math.sin(9 * u + 5 * w), top + .02)
+            y *= .96 - .20 * (a > .6) * (1 - min(1, abs(w)))
+            z += .013 * math.sin(31 * s * over + 7 * w) + .010 * math.sin(17 * w + 13 * s * over + 2) + .008 * math.sin(47 * s * over - 23 * w)
+            z += hoog * math.exp(-s * 5.5) * (1 - .35 * w * w)
+            rol = math.exp(-(s / .035) ** 2)                                   # dikke omgeslagen rand
+            U += [lang * (u - .5), y, z + .03 * rol + (1 - over) * .16 * (1 - abs(w) ** 3) * (1 - over) ** 2]
+    me.vertices.foreach_set('co', U)
+    me.update()
+
+
+def zet(p):
+    F.zet({})
+    for n, o in F.OB.items():
+        o.hide_render = True
+    for n, L in D.items():
+        for o in L:
+            o.hide_render = n != p.get('toon')
+    if p.get('toon') == 'deken':
+        deken(p)

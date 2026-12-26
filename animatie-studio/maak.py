@@ -23,6 +23,7 @@ import cv2
 import numpy as np
 
 import beweging as Bw
+import groep as Gr
 import houdingen as Hd
 import leefdecor as Ld
 import maatslag
@@ -644,6 +645,48 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     vast(False)
 
 
+# ---------- groep: figuren die elkaar echt aanraken, samen in een 3D-ruimte (groep.py)
+def groep_van(spec, laag):
+    def maak():
+        def accent(m):
+            W_ = [(z['van'], woordtijden(z) or []) for z in stemmen(spec, m)]
+            return sorted(a for v, w in W_ for a in accenten(w, v)), [(v + w[0][0], v + w[-1][0] + w[-1][1]) for v, w in W_ if w]
+        return Gr.Groep(laag, spec['duur'], accent, lambda m, p, t: met_mond(spec, m, Hd.wuif(p, t), t))
+    return T.onthoud(('groep', id(laag)), maak)
+
+
+def groep_opdrachten(spec, laag, t, kwaliteit):
+    W, H = spec['_maat']
+    return Gr.opdrachten(groep_van(spec, laag), laag, t, kwaliteit['schaal'] * tekenmaat(shot_basis(spec, t)), W, H, CACHE, kwaliteit['samples'])
+
+
+def groep_stemmen(spec, laag):
+    return [z for m in laag['leden'].values() for z in stemmen(spec, m)]
+
+
+def teken_groep(fr, spec, laag, t, film, kwaliteit):
+    W, H = spec['_maat']
+    O = groep_opdrachten(spec, laag, t, kwaliteit)
+    sleutel = tuple(o['uit'] for _, o in O)
+    if T._cache.get('groepbeeld', (None,))[0] != sleutel:
+        T._cache['groepbeeld'] = sleutel, Gr.beeld([(laag['leden'][n], o) for n, o in O], t, laag.get('zon', (-.55, -.18)))
+    B = T._cache['groepbeeld'][1]
+    if B is None:
+        return
+    k, schaduw, (x0, y0, x1, y1) = B
+    zs, cx, cy = spec.get('_shot', (1., .5, .5))
+    f = zs * W / k.shape[1]
+    M = np.array([[f, 0, W * (.5 - cx * zs)], [0, f, H * (.5 - cy * zs)]], np.float32)
+    sch = cv2.warpAffine(schaduw, M, (W, H), flags=cv2.INTER_LINEAR)[..., None] * laag.get('schaduwkracht', .55)
+    fr[:] = (fr * (1 - sch * np.array((.30, .52, .58), np.float32))).astype(np.uint8)
+    k = k[y0:y1, x0:x1].clip(0, 255).astype(np.uint8)
+    if lichtspec(spec):
+        k = belicht(k, None, (x0 + x1) / 2 * f + M[0, 2], y1 * f + M[1, 2], spec, t, W, H, breder=min(1.6, .36 * H * zs / (k.shape[0] * f)))
+    M[:, 2] += (x0 * f, y0 * f)
+    k = cv2.warpAffine(k, M, (W, H), flags=cv2.INTER_AREA if f < 1 else cv2.INTER_LINEAR).astype(np.float32)
+    fr[:] = np.clip(k[..., :3] + fr * (1 - k[..., 3:] / 255), 0, 255).astype(np.uint8)
+
+
 # ---------- andere lagen
 LICHTKLEUR = [(60, 60, 235), (60, 215, 255), (90, 200, 90), (235, 160, 70), (200, 120, 235)]   # BGR
 
@@ -777,6 +820,8 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
             return
         if van > 0 and l['soort'] not in ('onkel', 'sneeuw', 'schaduw'):      # springt in beeld
             pop = .72 + .28 * Hd.terug((t - van) / .3)      # begint al bijna op maat, dus geen piepklein bordje
+    if l['soort'] == 'groep':
+        return teken_groep(fr, spec, l, t, film, kwaliteit)
     if s_in_decor(l):
         l = in_shot(l, spec, t)
     x, y, r = nu(l.get('x', .5), t) * W, nu(l.get('y', .5), t) * H, nu(l.get('draai', 0), t)
@@ -1146,13 +1191,13 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     fr = schuif(fr, -.55 * dx, -.55 * dy, 1.0)    # het decor beweegt minder dan de voorgrond (multiplane)
     gloed, geschilderd = None, not lichtspec(spec)
     for l in lagen:
-        if not geschilderd and l['soort'] in ('lichtjes', 'onkel'):
+        if not geschilderd and l['soort'] in ('lichtjes', 'onkel', 'groep'):
             fr, geschilderd = lichtplas(fr, spec, t), True         # lampjes en Onkel komen in het geschilderde licht
         if l['soort'] == 'wimpels' and sz > 1.15 or l['soort'] == 'voorgrond':
             continue
         if l['soort'] in SCHERM or l['soort'] in ACHTER or (spec.get('nacht') and l['soort'] in LICHT):
             continue
-        if l['soort'] == 'onkel' and gloed is None:
+        if l['soort'] in ('onkel', 'groep') and gloed is None:
             fr, gloed = technicolor(fr)            # kleuren van het decor, Onkel zelf blijft zoals hij is
             fr = cv2.add(fr, gloed)                # gloed achter Onkel, niet over hem
             gloed = False
@@ -1379,7 +1424,8 @@ def lees_spec(pad):
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
     spec['_moment'] = moment
     t = moment or 0.
-    render_onkel([onkel_opdracht(spec, l, t, False, kwaliteit) for l in spec.get('lagen', []) if l['soort'] == 'onkel'], werkers)
+    render_onkel([onkel_opdracht(spec, l, t, False, kwaliteit) for l in spec.get('lagen', []) if l['soort'] == 'onkel'] +
+                 [o for l in spec.get('lagen', []) if l['soort'] == 'groep' for _, o in groep_opdrachten(spec, l, t, kwaliteit)], werkers)
     opties = [cv2.IMWRITE_JPEG_QUALITY, 94] if uit.lower().endswith(('.jpg', '.jpeg')) else []
     if not cv2.imwrite(uit, beeld(spec, t, False, kwaliteit), opties):
         raise SystemExit('Kon niet schrijven: ' + uit)
@@ -1424,10 +1470,12 @@ def maak_film(spec, uit, kwaliteit, werkers):
     n, (W, H) = int(round((spec['duur'] + td) * FPS)), spec['_maat']
     zin = lambda l, t: l.get('van', 0) <= t and (l.get('tot') is None or t < l['tot'])
     onkels = [l for l in spec.get('lagen', []) if l['soort'] == 'onkel']
+    groepen = [l for l in spec.get('lagen', []) if l['soort'] == 'groep']
     klok = [time.time()]
-    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) and in_beeld(spec, l, i / FPS)], werkers)
+    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) and in_beeld(spec, l, i / FPS)] +
+                 [o for l in groepen for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) for _, o in groep_opdrachten(spec, l, i / FPS, kwaliteit)], werkers)
     klok.append(time.time())
-    geluid = [{**z, 'van': z['van'] + td} for l in onkels for z in stemmen(spec, l)]   # stemmen na de titel
+    geluid = [{**z, 'van': z['van'] + td} for l in onkels + [m for g in groepen for m in g['leden'].values()] for z in stemmen(spec, l)]   # stemmen na de titel
     geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]   # alleen stemmen schuiven; muziek ('geluid') loopt vanaf de titel
     omgeving = None
     if spec.get('geluiden'):

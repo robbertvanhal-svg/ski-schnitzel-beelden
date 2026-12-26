@@ -1,0 +1,230 @@
+"""Laag "groep": een paar figuren en dingen samen in één 3D-ruimte, zodat ze elkaar echt kunnen aanraken (knielen naast iemand,
+een helm afnemen, iemand omdraaien, een deken over iemand trekken). Elk lid wordt apart getekend met dezelfde camera; per beeldpunt
+staat voorop wat het dichtst bij de camera is, en de schaduwen op de sneeuw volgen de echte vormen.
+
+laag:  {"soort": "groep", "camera": {"oog": [0, 9, 3], "doel": [0, 0, 1], "hoogte": 5.1}, "leden": {naam: lid, ...}}
+  camera   in meters: x naar rechts, y naar de kijker toe, z omhoog; hoogte = hoeveel meter er op de plek van het doel in beeld past
+lid:
+  uitrusting   ski, pak, dracht, resi, poldi, wastl, skier, redder of ding (losse dingen, zie onkel3d_model/dingen3d.py)
+  x, y, z      plek in meters (y naar de kijker toe), getal of {"lijn": [[t, v], ...]}
+  houding      [[t, houding], ...]; met "beweging" gaat het via beweging.py, anders glijdt hij zacht over ("in": seconden, standaard .7)
+  lig          plat op de rug, hoofd naar links: {"rol": graden (- = naar de kijker), "op": bovenkant optillen, "richting": graden}, elk ook een lijn
+  matrix       alleen voor dingen: "rx", "ry", "rz" in graden (lijn mag), eerst rx, dan ry, dan rz
+  met          {"lid": naam}: zit vast aan dat lid (zelfde ruimte)
+  raak         [[van, tot, "L" of "R", {"lid": naam, "punt": [x, y, z] of "L"/"R"} of [x, y, z]], ...]: de hand volgt dat punt, in- en uitglijdend
+  maat         vergroting van een ding
+  grond        hoogte van de sneeuw onder dit lid (getal of lijn), voor de schaduw en het afsnijden; standaard 0
+  voor         zoveel meter eerder tekenen dan de echte plek, bijvoorbeeld een deken die overal over de armen moet liggen
+  vloer        false = niet afsnijden onder de sneeuw
+"""
+import hashlib
+import json
+import math
+import os
+
+import cv2
+import numpy as np
+
+import beweging as Bw
+import houdingen as Hd
+
+FPS = 24
+MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
+BREED = 3.2                                                                    # beweging.py rekent in delen van het beeld; hier 3,2 m
+
+
+def wrd(v, t):
+    return Bw.lijn(v['lijn'], t) if isinstance(v, dict) and 'lijn' in v else v
+
+
+def rot(as_, graden):
+    c, s = math.cos(math.radians(graden)), math.sin(math.radians(graden))
+    M = np.eye(4)
+    i, j = {'x': (1, 2), 'y': (2, 0), 'z': (0, 1)}[as_]
+    M[i, i], M[i, j], M[j, i], M[j, j] = c, -s, s, c
+    return M
+
+
+def zet(x, y, z):
+    M = np.eye(4)
+    M[:3, 3] = x, y, z
+    return M
+
+
+def glij(K, t):
+    """Houding op tijd t: van sleutel naar sleutel, zacht op gang en zacht tot stilstand."""
+    p = {**Hd.RUST, **Hd.houding({k: v for k, v in K[0][1].items() if k != 'in'} if isinstance(K[0][1], dict) else K[0][1])}
+    for s, h in K[1:]:
+        if t < s:
+            break
+        h = dict(basis=h) if isinstance(h, str) else dict(h)
+        u = Hd.zacht((t - s) / h.pop('in', .7))
+        q = {**Hd.RUST, **Hd.houding(h)}
+        p = {k: Hd._meng(p.get(k, q[k]), q[k], u) if not isinstance(q[k], (str, type(None))) and not isinstance(p.get(k), (str, type(None))) else q[k] for k in q}
+    return p
+
+
+class Groep:
+    """Rekent per beeld uit waar iedereen is. Tijd in stappen van 1/24 s."""
+
+    def __init__(self, laag, duur, accent, mond):
+        self.l, self.duur, self.mond, self.C = laag['leden'], duur, mond, {}
+        self.sim = {}
+        for n, m in self.l.items():
+            if m.get('beweging'):
+                x = m.get('x', 0)
+                x = [[t, v / BREED] for t, v in x['lijn']] if isinstance(x, dict) else x / BREED
+                acc, praat = accent(m)
+                self.sim[n] = Bw.simuleer({**m, 'x': x}, duur, BREED, acc, praat)
+
+    def ruw(self, n, i):
+        m, t = self.l[n], i / FPS
+        if n in self.sim:
+            S = self.sim[n]
+            return dict(S[min(len(S) - 1, i)])
+        if m.get('uitrusting') == 'ding' or 'alleen' in m:
+            p = {k: wrd(v, t) for k, v in m.get('vorm', {}).items()}
+            return {**({} if m.get('uitrusting') == 'ding' else Hd.RUST), **p}
+        p = glij(m['houding'], t)
+        if m.get('adem'):                                                      # de borst gaat rustig op en neer
+            p['buik'] = round(wrd(m['adem'], t) * .5 * (1 - math.cos(2 * math.pi * t / 3.4)) * 8) / 8 * .10
+        return p
+
+    def plek(self, n, i):
+        k = ('plek', n, i)
+        if k not in self.C:
+            m, t = self.l[n], i / FPS
+            M = zet(wrd(m.get('x', 0), t), -wrd(m.get('y', 0), t), wrd(m.get('z', 0), t))
+            if 'lig' in m:
+                g = {k_: wrd(v, t) for k_, v in m['lig'].items()}
+                M = M @ rot('z', g.get('richting', 0)) @ rot('z', 90) @ rot('x', -90 + g.get('op', 0)) @ zet(0, 0, g.get('schuif', 0)) @ rot('z', g.get('rol', 0))
+            for a in 'zyx':
+                if 'r' + a in m:
+                    M = M @ rot(a, wrd(m['r' + a], t))
+            if 'maat' in m:
+                M = M @ np.diag([m['maat']] * 3 + [1.])
+            if 'met' in m:
+                M = self.plek(m['met']['lid'], i) @ M
+            self.C[k] = M
+        return self.C[k]
+
+    def wereldpunt(self, doel, i):
+        if isinstance(doel, (list, tuple)):
+            return np.array([doel[0], -doel[1], doel[2]], float)
+        n, q = doel['lid'], doel['punt']
+        if isinstance(q, str):
+            p = self.houding(n, i)
+            q, k = np.array(p[q], float) + np.array(doel.get('bij', (0, 0, 0)), float), MAAT.get(self.l[n].get('uitrusting'), 1.)
+            q = (rot('z', p['draai']) @ np.array([*(q * k), 1]))[:3] + np.array(p['pos'])
+        else:
+            q = [wrd(v, i / FPS) for v in q]
+        return (self.plek(n, i) @ np.array([*q, 1.]))[:3]
+
+    def houding(self, n, i):
+        k = ('houding', n, i)
+        if k in self.C:
+            return self.C[k]
+        m, t = self.l[n], i / FPS
+        p = self.ruw(n, i)
+        if 'L' in p:
+            for van, tot, hand, doel in m.get('raak', []):
+                rand = .32
+                w = Hd.zacht((t - van + rand) / rand) * Hd.zacht((tot + rand - t) / rand)
+                if w > 0:
+                    k_ = MAAT.get(m.get('uitrusting'), 1.)
+                    q = np.linalg.inv(self.plek(n, i) @ zet(*p['pos']) @ rot('z', p['draai'])) @ np.array([*self.wereldpunt(doel, i), 1.])
+                    q = q[:3] / k_ / np.array([p['rek'] ** -.5, p['rek'] ** -.5, p['rek']])
+                    p[hand] = tuple(a + (b - a) * w for a, b in zip(p[hand], q))
+            p = self.mond(m, Hd.veilige_armen(p) if not m.get('lig') else p, t)
+            p.pop('golf', None)
+        self.C[k] = p
+        return p
+
+
+def _rond(v):
+    if isinstance(v, (tuple, list)):
+        return [_rond(x) for x in v]
+    return round(float(v), 3) if isinstance(v, (int, float, np.floating)) and not isinstance(v, bool) else v
+
+
+def opdrachten(G, laag, t, schaal, W, H, cache, samples):
+    """Welke tekeningen er op tijd t nodig zijn: [(naam, opdracht), ...]."""
+    i, uit = int(t * FPS + 1e-6), []
+    c = laag['camera']
+    for n, m in laag['leden'].items():
+        if t < m.get('van', 0) or t >= m.get('tot', 1e9):
+            continue
+        p = {k: _rond(v) for k, v in sorted(G.houding(n, i).items())}
+        o = dict(houding=p, uitrusting=m['uitrusting'], M=[[round(float(x), 4) for x in r] for r in G.plek(n, i)], oog=c['oog'], doel=c['doel'], hoogte=c['hoogte'],
+                 W=int(round(W * schaal)), H=int(round(H * schaal)), lijn=round(schaal * c.get('lijn', .95), 3), samples=samples, v=3)
+        if m.get('alleen'):
+            o['alleen'] = m['alleen']
+        o['uit'] = os.path.join(cache, 'g' + hashlib.sha1(json.dumps(o, sort_keys=True).encode()).hexdigest()[:20])
+        uit.append((n, o))
+    return uit
+
+
+def camera(o):
+    """Wereld naar beeldpunten: (basis 3x3, oog, brandpunt in beeldpunten)."""
+    oog, doel = np.array([o['oog'][0], -o['oog'][1], o['oog'][2]], float), np.array([o['doel'][0], -o['doel'][1], o['doel'][2]], float)
+    z = doel - oog
+    d = np.linalg.norm(z)
+    z /= d
+    x = np.cross(z, (0, 0, 1.))
+    x /= np.linalg.norm(x)
+    return np.stack([x, np.cross(z, x), z]), oog, o['H'] * d / o['hoogte']
+
+
+def beeld(leden, t=0., zon=(-.55, -.18)):
+    """Alle leden in één plaatje (voorvermenigvuldigd BGRA, float32) met de schaduw op de grond (0..1) en de linkerbovenhoek."""
+    L = []
+    for m, o in leden:
+        with open(o['uit'] + '.json') as f:
+            info = json.load(f)
+        if not info:
+            continue
+        a = cv2.imread(o['uit'] + '.png', cv2.IMREAD_UNCHANGED).astype(np.float32)
+        z = cv2.imread(o['uit'] + '.z.png', cv2.IMREAD_UNCHANGED).astype(np.float32) / 2000.
+        z[z == 0] = 1e6
+        L.append((m, o, info['x0'], info['y0'], a, z))
+    if not L:
+        return None
+    W, H = L[0][1]['W'], L[0][1]['H']
+    kleur, diep, schaduw = np.zeros((H, W, 4), np.float32), np.full((H, W), 1e6, np.float32), np.zeros((H // 4 + 1, W // 4 + 1), np.float32)
+    B, oog, f = camera(L[0][1])
+    x0, y0, x1, y1 = W, H, 0, 0
+    for m, o, x, y, a, z in L:
+        h, w = z.shape
+        echt = z < 1e5
+        zz = np.where(echt, z, 0)
+        yy, xx = np.mgrid[y:y + h, x:x + w].astype(np.float32)
+        P = oog[:, None, None] + zz * ((xx - W / 2) / f * B[0][:, None, None] + (yy - H / 2) / f * B[1][:, None, None] + B[2][:, None, None])
+        al = a[..., 3:] / 255
+        grond = wrd(m.get('grond', 0), t)
+        if m.get('vloer', True):                                               # wat onder de sneeuw zit, zie je niet
+            weg = echt & (P[2] < grond + .004)
+            if weg.any():
+                al = al * (1 - cv2.GaussianBlur(cv2.dilate(weg.astype(np.float32), np.ones((3, 3))), (0, 0), .8))[..., None]
+        if m.get('schaduw', True):
+            q = echt & (P[2] > grond - .02)
+            s = 3
+            gx, gy, gz = (P[k][::s, ::s][q[::s, ::s]] for k in range(3))
+            gx, gy = gx - zon[0] * (gz - grond), gy - zon[1] * (gz - grond)                        # langs de zonnestraal naar de grond
+            v = np.stack([gx, gy, np.full_like(gx, grond)]) - oog[:, None]
+            c = B @ v
+            u_, v_ = ((c[0] / c[2] * f + W / 2) / 4).astype(int), ((c[1] / c[2] * f + H / 2) / 4).astype(int)
+            g = (u_ >= 0) & (v_ >= 0) & (u_ < schaduw.shape[1]) & (v_ < schaduw.shape[0])
+            schaduw[v_[g], u_[g]] = 1
+        z = z - m.get('voor', 0)
+        rand = np.where(echt, z, 1e6)
+        rand = np.where(echt, z, cv2.erode(rand, np.ones((9, 9), np.uint8)))   # de inktrand hoort bij de figuur
+        s_ = np.s_[y:y + h, x:x + w]
+        k, d = kleur[s_], diep[s_]
+        v = np.concatenate([a[..., :3] * al, al * 255], 2)
+        voor = (rand <= d)[..., None]
+        ka = k[..., 3:] / 255
+        kleur[s_] = np.where(voor, v + k * (1 - al), k + v * (1 - ka))
+        diep[s_] = np.where((al[..., 0] > .5) & (rand < d), rand, d)
+        x0, y0, x1, y1 = min(x0, x), min(y0, y), max(x1, x + w), max(y1, y + h)
+    schaduw = cv2.GaussianBlur(cv2.morphologyEx(schaduw, cv2.MORPH_CLOSE, np.ones((5, 5))), (0, 0), 3.2 * W / 1080)
+    return kleur, cv2.resize(schaduw, (W, H)), (x0, y0, x1, y1)
