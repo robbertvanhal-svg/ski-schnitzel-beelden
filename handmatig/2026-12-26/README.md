@@ -155,7 +155,16 @@ Geen caption (story).
 
 ---
 
-## 11. 18:00 · reel (muziek zit al in het filmpje)
+## 11. 16:30 · story · **MELDING: zelf muziek toevoegen** (Ein Bett im Kornfeld – Jürgen Drews)
+
+- Filmpje: [apres-2026-12-26-ein-bett-im-kornfeld.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1630-story-apres-2026-12-26-ein-bett-im-kornfeld/01-apres-2026-12-26-ein-bett-im-kornfeld.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 12. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
