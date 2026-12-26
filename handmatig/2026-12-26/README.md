@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (26 dec 2026).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-26.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/0831-story-weerbericht-2026-12-26/01-weerbericht-2026-12-26.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1400-reel-reel-13-za-26dec-skihotel-berghof-riesneralm/01-reel-13-za-26dec-skihotel-berghof-riesneralm.mp4)
 - Tags: @riesneralm
@@ -55,7 +66,7 @@ Bron: riesneralm-hotelberghof.at en riesneralm.at, gelezen op 25 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-13-za-26dec-skihotel-berghof-riesneralm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1405-story-story-13-za-26dec-skihotel-berghof-riesneralm/01-story-13-za-26dec-skihotel-berghof-riesneralm.mp4)
 - Tags: @riesneralm
@@ -65,7 +76,7 @@ Geen caption (story).
 
 ---
 
-## 4. 18:00 · reel (muziek zit al in het filmpje)
+## 5. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
@@ -86,7 +97,7 @@ Bron: de.wikipedia.org (artikelen Gondelbahn en Sesselbahn), gelezen op 25 dec 2
 
 ---
 
-## 5. 19:30 · reel (muziek zit al in het filmpje)
+## 6. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [ongeval-piste.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1930-reel-ongeval-piste/01-ongeval-piste.mp4)
 - Tags: geen
