@@ -520,6 +520,6 @@ D_ = [json.load(open(f"{M}/{s['bestand']}"))['duur'] for s in scenes]
 B = [round(sum(D_[:i]) - OV * i, 2) for i in range(len(D_) + 1)]
 lied = lambda naam, van, tot, v, uit, in_=.4: dict(bestand=os.path.relpath(f'{M}/../../muziek/{naam}.mp3', M), volume=v, van=round(van, 2), tot=round(tot, 2), invloeien=in_, uitvloeien=uit)
 muziek = [lied('oesterreich-ausm-bilderbuch', 0, KF.get('halt', halt) + .25, .24, .25), lied('stubenlichtlied', B[2], B[11] + .8, .075, 2., 2.5), lied('oesterreich-ausm-bilderbuch', B[11] - .3, B[12] + OV, .19, 2.4, 1.)]
-json.dump(dict(scenes=scenes, overgang=OV, muziek=muziek, wind=[[0, B[11], .05]]), open(f'{M}/film.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+json.dump(dict(scenes=scenes, overgang=OV, muziek=muziek, wind=[[4.2, 21.5, 3.2], [19.5, B[11], 1.1]]), open(f'{M}/film.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print('zonder opname:', [n for n in Z if not heeft(n)], dict(zip([s['bestand'][:-5] for s in scenes], D_)), 'samen', round(B[-1] + OV, 1))
 json.dump(dict(V=V, B=B), open('/tmp/kf.json', 'w'))
