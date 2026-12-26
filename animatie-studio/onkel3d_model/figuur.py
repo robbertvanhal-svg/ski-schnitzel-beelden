@@ -30,3 +30,10 @@ def zet(p):
         k=OB['pupil.'+s].data.shape_keys.key_blocks;x,z=p['kijk']
         for n,w in(('KijkL',x),('KijkR',-x),('KijkO',z),('KijkB',-z)):k[n].value=max(0,min(1,w))
     stel(ar,OB,p['mond'],p['knip'],p['verr'],p['frons'])
+    # hL/hR = (x,y,z,kracht): waar de hand heen wijst, los van de onderarm; zo ligt een hand plat op wat hij aanraakt
+    r=[s for s in'LR' if p.get('h'+s) and p['h'+s][3]>.01]
+    if r:
+        from mathutils import Matrix,Quaternion
+        bpy.context.view_layer.update();W=(P['root'].matrix@P['root'].bone.matrix_local.inverted()).to_3x3().normalized()
+        for s in r:
+            b=P['hand.'+s];x,y,z,k=p['h'+s];B=b.matrix.copy();nu=B.to_3x3().col[1].normalized();d=Quaternion().slerp(nu.rotation_difference((W@Vector((x,y,z))).normalized()),min(1,k)).to_matrix().to_4x4();T=Matrix.Translation(B.translation);b.matrix=T@d@T.inverted()@B

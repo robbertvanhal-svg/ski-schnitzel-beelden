@@ -5,7 +5,7 @@ import figuur as F
 from figuur import kijk,R_
 from onkel3d import hexc
 HOED=('hoedrand','hoedbol','hoedkoord','veer','veerschacht','hulst','besjes');ZAK=('schnitzel','citroen')
-EXTRA=dict(buik=0,ijs=0,ski=0,sL=None,sR=None,schn=None,soort='heel',srot=(0,0,0),zak=1,hoedaan=1,L_=None)
+EXTRA=dict(buik=0,ijs=0,ski=0,sL=None,sR=None,schn=None,soort='heel',gsm=None,grot=(0,0,0),srot=(0,0,0),zak=1,hoedaan=1,L_=None)
 def scene(q,sp):
     sc,ar,OB=F.scene(q,sp);c=bpy.data.collections['Onkel']
     def mat(n,k):m=bpy.data.materials.new('OW '+n);m.use_nodes=True;m.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=hexc(k);m.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.7;return m
@@ -36,6 +36,11 @@ def scene(q,sp):
                 v.append((x,y,z))
         ob(n,v,[(j*a+i,(j+1)*a+i,(j+1)*a+(i+1)%a,j*a+(i+1)%a) for j in range(k) for i in range(a)],KORST)
     schijf('heel',0);schijf('half',1)
+    # telefoon: hoort bij de hand (gsm='L' of 'R'), dus hij kan nooit los gaan zweven; grot = draaiing, scherm naar voren bij 0
+    v=[];f=[];mi=[]
+    def doosje(x,y,z,c,m):o=len(v);v.extend((c[0]+a*x,c[1]+b*y,c[2]+d*z) for a in(-1,1) for b in(-1,1) for d in(-1,1));f.extend(tuple(i+o for i in q) for q in((0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)));mi.extend([m]*6)
+    doosje(.072,.015,.132,(0,0,0),0);doosje(.060,.005,.112,(0,-.0155,.004),1);doosje(.026,.008,.026,(.036,.016,.092),2)
+    ob('gsm',v,f,[mat('telefoon','#39374a'),mat('scherm','#8fd0e0'),mat('lens','#c9ced6')],mi,False)
     # ijspegels aan de snor
     v=[];f=[]
     for x,z,l in((-.145,1.51,.055),(-.105,1.50,.085),(-.06,1.495,.07),(-.02,1.50,.045),(.025,1.50,.06),(.065,1.495,.09),(.11,1.50,.065),(.148,1.51,.05)):
@@ -51,7 +56,7 @@ def scene(q,sp):
     for i,o in enumerate(bpy.data.objects):o.pass_index=i+1
     OB.update({'P '+k:o for k,o in PR.items()});return sc,ar,OB
 def zet(p):
-    q={**F.RUST,**EXTRA,**p};F.zet({k:v for k,v in q.items() if k in F.RUST});P=F.P;OB=F.OB
+    q={**F.RUST,**EXTRA,**p};F.zet({k:v for k,v in q.items() if k in F.RUST or k in('hL','hR')});P=F.P;OB=F.OB
     b=q['buik'];P['romp'].scale=(1+.30*b,1+.06*b,1+.34*b)
     bs=SN.node_tree.nodes['Principled BSDF'].inputs['Base Color'];a,z=hexc('#5a2f17'),hexc('#bfe2f0');t=q['ijs'];bs.default_value=tuple(a[i]+(z[i]-a[i])*t for i in range(4))
     PR['pegels'].data.shape_keys.key_blocks['aan'].value=t;PR['pegels'].hide_render=t<.05
@@ -64,6 +69,8 @@ def zet(p):
         o=PR['stok.'+s];r=q['s'+s];o.hide_render=r is None
         h=P['hand.'+s];hm=h.matrix@Vector((0,.07,0))
         if r is not None:o.matrix_local=Matrix.Translation(hm)@M.to_3x3().normalized().to_4x4()@rot(r)
+    o=PR['gsm'];o.hide_render=not q['gsm']
+    if q['gsm']:h=P['hand.'+q['gsm']];o.matrix_local=Matrix.Translation(h.matrix@Vector((0,.105,0)))@M.to_3x3().normalized().to_4x4()@rot(q['grot'])@Matrix.Translation(Vector((0,0,.075)))
     for n in('heel','half'):
         o=PR[n];o.hide_render=not(q['schn'] and q['soort']==n)
         if q['schn']:h=P['hand.'+q['schn']];o.matrix_local=Matrix.Translation(h.matrix@Vector((0,.13,0)))@M.to_3x3().normalized().to_4x4()@Matrix.Translation(Vector((0,-.03,.03)))@rot(q['srot'])

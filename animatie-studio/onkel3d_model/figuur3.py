@@ -75,7 +75,7 @@ def scene(q,sp):
         A=[lp(S-d*.05,El,i/12) for i in range(13)]+[lp(El,Po,i/10) for i in range(1,11)];m=len(A)
         obj('o arm.'+s,*buis(A,[.062,.082,.090]+[.090-.022*i/(m-4) for i in range(m-3)]),ROOD,ga);q=(Po-El).normalized()
         obj('o boord.'+s,*buis([Po-q*.045,Po-q*.04,Po-q*.005,Po],[.066,.074,.074,.064]),ROODD,'onderarm.'+s)
-        A=[lp(S-d*.05,El,i/22) for i in range(23)]+[lp(El,Po,i/20) for i in range(1,20)];m=len(A);r=[.068,.095]+[(.112-.018*i/m)+.012*abs(math.sin(i*pi/6)) for i in range(2,m)];obj('j arm.'+s,*buis(A,r),JAS,ga,mi=None)
+        A=[lp(S-d*.05,El,i/22) for i in range(23)]+[lp(El,Po,i/20) for i in range(1,20)];m=len(A);r=[.050,.066]+[((.112-.018*i/m)+.012*abs(math.sin(i*pi/6)))*(.68+.32*min(1,i/9)) for i in range(2,m)];obj('j arm.'+s,*buis(A,r),JAS,ga,mi=None)
         obj('j boord.'+s,*buis([Po-q*.06,Po-q*.055,Po-q*.012,Po-q*.006],[.080,.096,.096,.08]),GEEL,'onderarm.'+s)
         # want: opgeblazen hand + kap
         vo=Vector((0,-1,0));vo=(vo-q*vo.dot(q)).normalized();QQ=Matrix((vo,q.cross(vo),q)).transposed();obj('want.'+s,*join(bol(Po+q*.105,(.082,.056,.100),20,14,None,QQ),bol(Po+q*.080+vo*.075,(.034,.034,.060),14,10,None,QQ@Matrix.Rotation(.45,3,'Y'))),WANT,'hand.'+s);obj('want kap.'+s,*buis([Po-q*.075,Po-q*.07,Po+q*.01,Po+q*.02],[.088,.108,.092,.07]),BROEK,'hand.'+s)
@@ -105,8 +105,10 @@ def scene(q,sp):
         if n.startswith(('bretel.','gespen.','borststuk')) or n in('edelweiss borst','edelweisshart borst'):
             for w in o.data.vertices:
                 r=math.hypot(w.co.x,w.co.y)
-                if r>.05:e=.024*min(1,max(0,(1.31-w.co.z)/.06));w.co.x*=1+e/r;w.co.y*=1+e/r
-                w.co.z+=.022*max(0,min(1,(w.co.z-1.22)/.06))
+                if r>.05:e=.032*min(1,max(0,(1.31-w.co.z)/.06));w.co.x*=1+e/r;w.co.y*=1+e/r
+                w.co.z+=.034*max(0,min(1,(w.co.z-1.22)/.06))
+                if n.startswith('bretel.') and w.co.y<-.02:      # iets naar binnen, vrij van de mouwen, en weer buitenop de ronding van de jas
+                    R0=math.hypot(w.co.x,w.co.y/.86);x=w.co.x*(1-.24*max(0,min(1,(w.co.z-1.06)/.08))*max(0,min(1,(1.31-w.co.z)/.06)));w.co.y=-.86*math.sqrt(max(0,R0*R0-x*x));w.co.x=x
     # --- helm
     v,f=bol((0,.012,1.735),(.285,.292,.225),44,24);z0=lambda y:1.735-.012 if y<-.05 else 1.735-.012-.12*min(1,(y+.05)/.12)
     v=[Vector((q.x,q.y,max(q.z,z0(q.y)))) for q in v];obj('helm',v,f,HELM,'hoofd')

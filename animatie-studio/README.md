@@ -116,6 +116,10 @@ Getallen op een tijdlijn mogen ook `{"lijn": [[t, waarde], ...]}` zijn: vloeiend
 De laag `"soort": "groep"` zet een paar figuren en dingen samen in één echte 3D-ruimte (meters: x naar rechts, y naar de kijker, z omhoog) met één camera. Ze kunnen dan naast iemand knielen, een helm afnemen, iemand omdraaien of een deken over iemand trekken: per beeldpunt staat voorop wat het dichtst bij de camera is. Alle velden staan bovenaan `groep.py`; een volledig voorbeeld is `extra/pisteongeval-2026/bouw.py`.
 
 - `raak`: `[[van, tot, "L", {"lid": "skier", "punt": [x, y, z]}], ...]` laat een hand een punt op een ander lid volgen, ook als dat beweegt.
+  Op een liggend lid legt de hand zich vanzelf plat bovenop. `"wijst": [x, y, z]` zegt welke kant de hand op wijst (bijvoorbeeld om een ski heen); `{"plek": [x, y, z], "wijst": [...]}` zet de pols gewoon ergens in de ruimte. L en R zijn altijd de **pols**; het midden van de want zit ongeveer 0,1 m verder.
+- `draagt`: `[[van, tot, "L", {"rx": -12, "rz": 158}], ...]`: hij heeft zijn telefoon in die hand. De telefoon zit dan vast aan de want en kan er nooit naast zweven. Leg hem pas als los ding (`telefoon`) neer op het moment dat de hand op die plek is.
+- Waar iets vlak voor iets anders komt, valt vanzelf een zachte schaduw. Zo zie je dat een hand of een ding ergens op rust.
+- Kijk elk beeld waarin hij iets aanraakt van dichtbij na: hand niet in een lichaam, geen vinger door een ding, bretellen heel, en geen voorwerp dat meebeweegt zonder hand.
 - `lig`: iemand ligt op zijn rug; `rol` draait hem op zijn zij.
 - `alleen`: teken maar een deel van een figuur, bijvoorbeeld alleen de helm of een losse ski.
 - Figuren: `skier` (helm af te zetten), `redder` en alle bekende. Dingen (`"uitrusting": "ding"`): `deken`, `telefoon`, `akja` (reddingsslee), `kruk`.

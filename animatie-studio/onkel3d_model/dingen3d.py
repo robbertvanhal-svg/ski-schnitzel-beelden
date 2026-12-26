@@ -24,7 +24,7 @@ def scene(q, sp):
     mat, obj, ring, buis, bol, samen = K.mat, K.obj, K.ring, K.buis, K.bol, K.samen
     for n in list(OB):
         OB[n].hide_render = True
-    GOUD, ZW, SCHERM, ROOD, DONKER, WIT, STAAL = (mat(n, k) for n, k in (('foliedeken', '#e6b340'), ('telefoon', '#2a2833'), ('scherm', '#8fd0e0'), ('akja', '#c9302f'), ('akja binnen', '#7c1f24'),
+    GOUD, ZW, SCHERM, ROOD, DONKER, WIT, STAAL = (mat(n, k) for n, k in (('foliedeken', '#e6b340'), ('telefoon', '#39374a'), ('scherm', '#8fd0e0'), ('akja', '#c9302f'), ('akja binnen', '#7c1f24'),
                                                                              ('ding wit', '#fbf3e0'), ('ding staal', '#c9ced6')))
     D = {}
 
@@ -35,7 +35,7 @@ def scene(q, sp):
     maak('deken', [(v, f, GOUD)])
     doos = lambda x, y, z, p=(0, 0, 0): ([(p[0] + a * x, p[1] + b * y, p[2] + c * z) for a in (-1, 1) for b in (-1, 1) for c in (-1, 1)],
                                          [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)])
-    maak('telefoon', [(*doos(.080, .018, .148), ZW), (*doos(.066, .006, .122, (0, -.0185, .006)), SCHERM)])
+    maak('telefoon', [(*doos(.072, .015, .132), ZW), (*doos(.060, .005, .112, (0, -.0155, .004)), SCHERM), (*doos(.026, .008, .026, (.036, .016, .092)), STAAL)])      # zelfde maat als in zijn hand (figuur2.py, gsm)
     # akja: ondiepe rode bak met opstaande neus en vier stangen
     L, bin_ = [], []
     for i in range(25):

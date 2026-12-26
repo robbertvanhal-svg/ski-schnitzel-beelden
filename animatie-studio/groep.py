@@ -12,6 +12,10 @@ lid:
   matrix       alleen voor dingen: "rx", "ry", "rz" in graden (lijn mag), eerst rx, dan ry, dan rz
   met          {"lid": naam}: zit vast aan dat lid (zelfde ruimte)
   raak         [[van, tot, "L" of "R", {"lid": naam, "punt": [x, y, z] of "L"/"R"} of [x, y, z]], ...]: de hand volgt dat punt, in- en uitglijdend
+               op een liggend lid komt de hand vanzelf plat bovenop ("plat": false zet dat uit); {"plek": [x, y, z], "wijst": [x, y, z]} zet de pols
+               op een plek in de ruimte met de hand in die richting. Een punt mag een lijn per getal zijn
+  draagt       [[van, tot, "L" of "R", {"rx", "ry", "rz"}], ...]: hij heeft de telefoon in die hand, rechtop en vast aan de want. Laat een hand nooit
+               achter een los ding aan lopen; leg het pas als los ding neer als de hand het op die plek heeft gebracht
   maat         vergroting van een ding
   grond        hoogte van de sneeuw onder dit lid (getal of lijn), voor de schaduw en het afsnijden; standaard 0
   voor         zoveel meter eerder tekenen dan de echte plek, bijvoorbeeld een deken die overal over de armen moet liggen
@@ -34,6 +38,7 @@ import skien as Sk
 
 FPS = 24
 MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
+VERSIE = dict(ski=9, pak=9, skier=7, redder=7, telefoon=7)                                  # ophogen als het model verandert, dan tekent hij opnieuw
 BREED = 3.2                                                                    # beweging.py rekent in delen van het beeld; hier 3,2 m
 
 
@@ -123,6 +128,8 @@ class Groep:
         return self.C[k]
 
     def wereldpunt(self, doel, i):
+        if isinstance(doel, dict) and 'plek' in doel:
+            doel = [wrd(v, i / FPS) for v in doel['plek']]
         if isinstance(doel, (list, tuple)):
             return np.array([doel[0], -doel[1], doel[2]], float)
         n, q = doel['lid'], doel['punt']
@@ -146,9 +153,22 @@ class Groep:
                 w = Hd.zacht((t - van + rand) / rand) * Hd.zacht((tot + rand - t) / rand)
                 if w > 0:
                     k_ = MAAT.get(m.get('uitrusting'), 1.)
-                    q = np.linalg.inv(self.plek(n, i) @ zet(*p['pos']) @ rot('z', p['draai'])) @ np.array([*self.wereldpunt(doel, i), 1.])
+                    P, wijst = self.wereldpunt(doel, i), None
+                    if isinstance(doel, dict):
+                        wijst = doel.get('wijst')
+                        if 'lid' in doel and 'lig' in self.l[doel['lid']] and not isinstance(doel['punt'], str) and doel.get('plat', True):
+                            wijst = wijst or (0, 1, -.22)                      # plat erop: de pols iets hoger en verder terug dan het punt zelf
+                            P = P + np.array([0, .10, .035])
+                    eigen = np.linalg.inv(self.plek(n, i) @ zet(*p['pos']) @ rot('z', p['draai']))
+                    q = eigen @ np.array([*P, 1.])
+                    if wijst:
+                        d = eigen[:3, :3] @ np.array([wijst[0], -wijst[1], wijst[2]], float)
+                        p['h' + hand] = (*(d / np.linalg.norm(d)), w)
                     q = q[:3] / k_ / np.array([p['rek'] ** -.5, p['rek'] ** -.5, p['rek']])
                     p[hand] = tuple(a + (b - a) * w for a, b in zip(p[hand], q))
+            for van, tot, hand, r in m.get('draagt', []):
+                if van <= t < tot:
+                    p['gsm'], p['grot'] = hand, tuple(wrd(r.get('r' + a, 0), t) for a in 'xyz')
             p = self.mond(m, Hd.veilige_armen(p) if not m.get('lig') else p, t)
             p.pop('golf', None)
         self.C[k] = p
@@ -179,7 +199,7 @@ def opdrachten(G, laag, t, schaal, W, H, cache, samples):
             continue
         p = {k: _rond(v) for k, v in sorted(G.houding(n, i).items())}
         o = dict(houding=p, uitrusting=m['uitrusting'], M=[[round(float(x), 4) for x in r] for r in G.plek(n, i)], oog=c['oog'], doel=c['doel'], hoogte=c['hoogte'],
-                 W=int(round(W * schaal)), H=int(round(H * schaal)), lijn=round(schaal * c.get('lijn', .95), 3), samples=samples, v=6)
+                 W=int(round(W * schaal)), H=int(round(H * schaal)), lijn=round(schaal * c.get('lijn', .95), 3), samples=samples, v=VERSIE.get((m.get('vorm') or {}).get('toon') or m['uitrusting'], 6))
         if m.get('alleen'):
             o['alleen'] = m['alleen']
         o['uit'] = os.path.join(cache, 'g' + hashlib.sha1(json.dumps(o, sort_keys=True).encode()).hexdigest()[:20])
@@ -196,6 +216,20 @@ def camera(o):
     x = np.cross(z, (0, 0, 1.))
     x /= np.linalg.norm(x)
     return np.stack([x, np.cross(z, x), z]), oog, o['H'] * d / o['hoogte']
+
+
+def raakschaduw(al, z, achter, sch):
+    """Zachte schaduw van een figuur op wat vlak erachter ligt (0..1): zo rust een hand of een ding echt op iets. sch = beeldhoogte."""
+    h, w = al.shape
+    k = 4
+    a = cv2.resize(al, (max(1, w // k), max(1, h // k)), interpolation=cv2.INTER_AREA)
+    zz = cv2.resize(np.where(z < 1e5, z, 0) * al, (a.shape[1], a.shape[0]), interpolation=cv2.INTER_AREA)
+    s, d = .0085 * sch / k, .006 * sch / k
+    M = np.float32([[1, 0, .6 * d], [0, 1, d]])
+    a, zz = (cv2.warpAffine(cv2.GaussianBlur(q, (0, 0), s), M, (q.shape[1], q.shape[0])) for q in (a, zz))
+    a, zz = (cv2.resize(q, (w, h)) for q in (a, zz))
+    gat = achter - zz / np.maximum(a, 1e-3)
+    return np.clip(a * 1.5, 0, 1) * np.clip(1 - (gat - .06) / .24, 0, 1) * (gat > -.12) * (achter < 1e5)
 
 
 def beeld(leden, t=0., zon=(-.55, -.18), piste=None):
@@ -248,6 +282,11 @@ def beeld(leden, t=0., zon=(-.55, -.18), piste=None):
         v = np.concatenate([a[..., :3] * al, al * 255], 2)
         voor = (rand <= d)[..., None]
         ka = k[..., 3:] / 255
+        if (d < 1e5).any():                                                    # schaduw op elkaar, waar ze elkaar bijna raken
+            kleurtje = np.array((.62, .74, .78), np.float32)                   # sterkte per kleur (BGR): donkerder en iets blauwer
+            k = k.copy()
+            k[..., :3] *= 1 - .52 * kleurtje * raakschaduw(np.where(voor[..., 0], al[..., 0], 0), rand, d, H)[..., None]
+            v[..., :3] *= 1 - .52 * kleurtje * raakschaduw(np.where(voor[..., 0], 0, ka[..., 0]), d, rand, H)[..., None]
         kleur[s_] = np.where(voor, v + k * (1 - al), k + v * (1 - ka))
         diep[s_] = np.where((al[..., 0] > .5) & (rand < d), rand, d)
         x0, y0, x1, y1 = min(x0, x), min(y0, y), max(x1, x + w), max(y1, y + h)
