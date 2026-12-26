@@ -106,7 +106,17 @@ Bron: de.wikipedia.org (artikel Wiener Schnitzel), ischgl.com en de kaart van he
 
 ---
 
-## 7. 18:00 · reel (muziek zit al in het filmpje)
+## 7. 15:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-18-za-26dec-huettenmenu-wienerschnitzel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1505-story-story-18-za-26dec-huettenmenu-wienerschnitzel/01-story-18-za-26dec-huettenmenu-wienerschnitzel.mp4)
+- Tags: @ischgl_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
@@ -127,7 +137,7 @@ Bron: de.wikipedia.org (artikelen Gondelbahn en Sesselbahn), gelezen op 25 dec 2
 
 ---
 
-## 8. 19:30 · reel (muziek zit al in het filmpje)
+## 9. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [ongeval-piste.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1930-reel-ongeval-piste/01-ongeval-piste.mp4)
 - Tags: geen
