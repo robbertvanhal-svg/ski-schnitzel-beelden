@@ -34,3 +34,24 @@ Bron: vayaresorts.com, gelezen op 26 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 17:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1700-reel-reel-20-zo-27dec-afdaling-langerzug/01-reel-20-zo-27dec-afdaling-langerzug.mp4)
+- Tags: @lechzuers
+
+Caption:
+
+```text
+Moeilijkste afdaling Oostenrijk: de Langer Zug in Lech am Arlberg, Vorarlberg (@lechzuers) ⛷️ Ski Arlberg noemt hem een van de steilste pistes ter wereld: op het steilste stuk heeft de Langer Zug, nummer 215, een helling van 80 procent. De hele afdaling begint bij het bergstation van de Rüfikopfbahn en eindigt bij het dalstation van de Schlosskopflift. Ze is 4,7 kilometer lang en overbrugt 890 hoogtemeters. Volgens het gebied is het een avontuur voor iedereen met techniek, moed en uithoudingsvermogen. Alleen voor ervaren skiërs. Let op: op 26 december stond de Langer Zug in het live-overzicht van Ski Arlberg op gesloten, en na de zware sneeuwval van deze week is het lawinegevaar verhoogd. Kijk dus eerst in het live-overzicht of hij open is.
+
+Jij: de Langer Zug zelf af 🅰 of liever kijken vanaf het terras 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Langer Zug · Lech am Arlberg · steile pistes Oostenrijk · zwarte piste · Ski Arlberg
+
+Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #zwartepiste #lech
+```
+
