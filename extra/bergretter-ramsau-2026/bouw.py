@@ -290,19 +290,19 @@ def knip(naam, n, i, j, V0, staart):
 w12 = W['12']
 ik = next(i for i, x in enumerate(w12) if x[2].startswith('Und'))      # de zin loopt over twee beelden: buiten en aan tafel
 EET = dict(R=[-.30, -.34, 1.00], mond=[0, .3, .5])
-MOND_, KOM = dict(EET, L=[.10, -.44, 1.36], mond=[0, .9, 0], verr=.4), dict(EET, L=[.16, -.46, 1.06])
+MOND_, KOM = dict(EET, L=[.24, -.44, 1.235], mond=[0, .9, 0], verr=.4), dict(EET, L=[.16, -.46, 1.06])
 d12, n12 = Z['12']['de'].split(), Z['12']['nl']
 duur = knip('12a', '12', 0, ik, .30, .30)
 Z['12a'].update(de=' '.join(d12[:ik]), nl=n12[:2])
 ids, alm = ['12a'], T('12a', 'Auf', -.1)
-on = figuur('onkel', lijn((-2, 1.2), (-.6, 1.08), (.9, .85), (60, .85)), Y, .345, [[0, los()], [V['12a'] - .1, dict(L=[.13, -.36, .98], R=[-.13, -.36, .96], mond=[0, .4, 0], frons=-1, romp=[6, 0, 0])], [alm, toonR()]], ids, kijk=[(alm, .4)], zaad=11)
+on = figuur('onkel', lijn((-2, 1.2), (-.6, 1.02), (.9, .775), (60, .775)), Y, .345, [[0, los()], [V['12a'] - .1, dict(L=[.13, -.36, .98], R=[-.13, -.36, .96], mond=[0, .4, 0], frons=-1, romp=[6, 0, 0])], [alm, toonR()]], ids, kijk=[(alm, .4)], zaad=11)
 schrijf('s12a', ids, duur, achtergrond=decor('brandalm', duur), **DAG, lagen=[SNEEUW, on, bord('Brandalm', '1600 meter, ook een filmplek', alm, duur + 1, tag='@brandalm_am_dachstein'), *ondertitels(ids, duur)], shots=[shot(0, duur, 1., .5, .5, 1.06)])
 duur = knip('12b', '12', ik, len(w12), .55, .75)
 Z['12b'].update(de=' '.join(d12[ik:]), nl=n12[2:])
 ids, mm, nog = ['12b'], T('12b', 'M', -.05), T('12b', 'Diese', -.1)
 K = [[0, dict(EET, L=[.32, -.38, 1.04])], [mm - .95, KOM], [mm - .45, MOND_], [mm - .02, dict(EET, L=[.34, -.38, 1.10], knip=1, mond=[0, 0, .8], hoofd=[-6, 6, 0])], [nog, dict(EET, L=[.36, -.36, 1.16], mond=[0, .5, .5], verr=.6)], [E('12b', .1), dict(KOM, mond=[0, .2, .9])]]
 on = figuur('onkel', .5, .80, .50, K, ids, acties=[(mm, 'kauw', max(.7, nog - mm - .1)), (nog + .3, 'knik', .8)], zaad=12,
-            vast=[dict(naam='planai_kasnockerl', hand='R', breedte=.40, anker=[.12, .50]), dict(naam='lepel', hand='L', breedte=.06, anker=[.5, .10])])
+            vast=[dict(naam='planai_kasnockerl', hand='R', breedte=.40, anker=[.12, .50]), dict(naam='lepel', hand='L', breedte=.052, anker=[.5, .30], draai=[[0, -15], [mm - .80, -15], [mm - .35, -138], [mm + .02, -138], [mm + .45, -15], [E('12b', -.2), -15]])])
 schrijf('s12b', ids, duur, achtergrond=dict(naam='brandalm_binnen', zoom=[[0, 1.25], [duur, 1.32]], x=.5, y=.50), **BINNEN, lagen=[on, bord('Kasnocken', 'deegknoedeltjes met Stiermarkse kaas', .2, nog), *ondertitels(ids, duur)])
 
 # ================================================================ 13. Gletscherbahn: Onkel op het dakbalkon van de cabine
