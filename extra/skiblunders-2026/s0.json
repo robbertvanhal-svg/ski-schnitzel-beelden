@@ -1,0 +1,130 @@
+{
+ "formaat": "reel",
+ "duur": 2.9,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "zaad": 4,
+    "helling": 0.2,
+    "lift": true,
+    "bos": 1.0,
+    "spoor": 0.6
+   },
+   "camera": {
+    "oog": [
+     0,
+     12.5,
+     -0.493
+    ],
+    "doel": [
+     0,
+     6,
+     0.182
+    ],
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       3.7
+      ],
+      [
+       2.9,
+       3.3
+      ]
+     ]
+    },
+    "tril": 0.7
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "x": 0,
+     "y": 6,
+     "z": 0,
+     "houding": [
+      [
+       0,
+       {
+        "ski": 1,
+        "L": [
+         0.4,
+         -0.26,
+         1.02
+        ],
+        "R": [
+         -0.4,
+         -0.26,
+         1.02
+        ],
+        "mond": [
+         0,
+         0.3,
+         0.9
+        ],
+        "bril": 1
+       }
+      ],
+      [
+       1.2,
+       {
+        "ski": 1,
+        "L": [
+         0.46,
+         -0.32,
+         1.14
+        ],
+        "R": [
+         -0.4,
+         -0.26,
+         1.0
+        ],
+        "mond": [
+         0,
+         0.3,
+         0.9
+        ],
+        "bril": 1,
+        "hoofd": [
+         0,
+         6,
+         0
+        ]
+       }
+      ]
+     ],
+     "stem": [
+      {
+       "bestand": "stem/03.mp3",
+       "van": 0.35,
+       "woorden": "stem/03.json"
+      }
+     ],
+     "wit": 0.42
+    }
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Skiblunders",
+   "tekst": "met Onkel Wiener\ngefilmd door Resi",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.84,
+   "touw": true,
+   "van": -1,
+   "tot": 3.9
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mijn mooiste blunders op de piste!",
+   "van": 0.3,
+   "tot": 2.71,
+   "y": 0.8
+  }
+ ]
+}

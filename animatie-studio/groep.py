@@ -21,6 +21,12 @@ lid:
   voor         zoveel meter eerder tekenen dan de echte plek, bijvoorbeeld een deken die overal over de armen moet liggen
   vloer        false = niet afsnijden onder de sneeuw
   skien        echt skiën over de piste, zie skien.py; dan zijn houding, x, y en z niet nodig
+  dan          vallen, vliegen en rollen na "skien": {"van": t, "x", "y", "z", "rz", "rx", "ry", "spil": .9, "houding": [[t, h], ...]}. x en y op de
+               piste, z boven de sneeuw ("zvast": hoogte in de wereld in plaats van z); rx = voorover, ry = opzij, rz = draaien, om een punt op
+               heuphoogte (spil). Alles mag een lijn zijn; geef "skien" dezelfde tijd als "los"
+  wit          0..1 hoeveel sneeuw er op hem plakt (getal of lijn); 1 = een sneeuwpop
+stuif:         in de laag: [{"t": 1.2, "duur": .3, "plek": [x, y, z], "v": [vx, vy, vz], "sprei": 1, "maat": 1, "n": 40, "volg": naam}, ...] sneeuw die opspat;
+               "wolk_over": true laat de wolk ook over het gezicht gaan
 piste:         {...} maakt van de achtergrond een echte skipiste waar de camera doorheen kan rijden, zie piste.py
 """
 import hashlib
@@ -83,6 +89,7 @@ class Groep:
         for k, (n, m) in enumerate(self.l.items()):
             if m.get('skien'):
                 self.baan[n] = Sk.Baan(m['skien'], duur, self.piste, MAAT.get(m.get('uitrusting'), 1.), zaad=k + 1)
+        self.stuif = Stuif(laag['stuif'], self) if laag.get('stuif') and self.piste else None
         for n, m in self.l.items():
             if m.get('beweging'):
                 x = m.get('x', 0)
@@ -92,6 +99,13 @@ class Groep:
 
     def ruw(self, n, i):
         m, t = self.l[n], i / FPS
+        if 'dan' in m and t >= m['dan'].get('van', 0) and 'houding' in m['dan']:
+            u = Hd.zacht((t - m['dan'].get('van', 0)) / .22) if n in self.baan else 1.
+            p = glij(m['dan']['houding'], t)
+            if u < 1:
+                b = self.baan[n].houding(i)
+                p = {k: Hd._meng(b.get(k, v), v, u) if not isinstance(v, (str, type(None))) and not isinstance(b.get(k), (str, type(None))) else v for k, v in p.items()}
+            return p
         if n in self.baan:
             return self.baan[n].houding(i)
         if n in self.sim:
@@ -109,6 +123,15 @@ class Groep:
         k = ('plek', n, i)
         if k not in self.C:
             m, t = self.l[n], i / FPS
+            if 'dan' in m and t >= m['dan'].get('van', 0):
+                d = m['dan']
+                g = lambda a, s=0: wrd(d.get(a, s), t)
+                y, sp = g('y'), d.get('spil', .9)
+                z = g('zvast') if 'zvast' in d else self.piste.hoogte(y) + g('z')
+                self.C[k] = zet(g('x'), -y, z + sp) @ rot('z', g('rz')) @ rot('x', g('rx')) @ rot('y', g('ry')) @ zet(0, 0, -sp)
+                if 'maat' in m:
+                    self.C[k] = self.C[k] @ np.diag([wrd(m['maat'], t)] * 3 + [1.])
+                return self.C[k]
             if n in self.baan:
                 self.C[k] = self.baan[n].matrix(self.baan[n]._i(i))
                 return self.C[k]
@@ -121,7 +144,7 @@ class Groep:
                 if 'r' + a in m:
                     M = M @ rot(a, wrd(m['r' + a], t))
             if 'maat' in m:
-                M = M @ np.diag([m['maat']] * 3 + [1.])
+                M = M @ np.diag([wrd(m['maat'], t)] * 3 + [1.])
             if 'met' in m:
                 M = self.plek(m['met']['lid'], i) @ M
             self.C[k] = M
@@ -185,6 +208,50 @@ class Groep:
         return self.C[k]
 
 
+class Stuif:
+    """Losse sneeuw die op afgesproken momenten opspat; vliegt net als de sneeuw van de ski's (skien.py)."""
+    sneeuw = Sk.Baan.sneeuw
+
+    def __init__(self, L, G):
+        self.piste, R = G.piste, []
+        for k, s in enumerate(L):
+            g = np.random.default_rng(700 + k)
+            sp, mt, n = s.get('sprei', 1.), s.get('maat', 1.), int(s.get('n', 40))
+            for j in range(n):
+                t = s['t'] + s.get('duur', 0.) * (j + g.random()) / n
+                p = [wrd(q, t) for q in s.get('plek', (0, 0, 0))]
+                if 'volg' in s:
+                    M = G.plek(s['volg'], int(t * FPS))
+                    b = M @ np.array([0, 0, s.get('punt', .9), 1.])
+                    p = [p[0] + b[0], p[1] - b[1], max(p[2] + b[2], G.piste.hoogte(-b[1])) - G.piste.hoogte(p[1] - b[1])]
+                v = np.array([wrd(q, t) for q in s.get('v', (0, 0, 2.))], float) * (1, -1, 1) * g.uniform(.5, 1.15) + g.normal(0, .9 * sp, 3)
+                p = np.array([p[0], -p[1], p[2] + G.piste.hoogte(p[1])]) + g.normal(0, .10 * sp, 3)
+                for soort in ((0, 1) if s.get('vlok', True) else (0,)):
+                    w = v * (1.3 if soort else 1.) + (g.normal(0, .5 * sp, 3) if soort else 0)
+                    R.append((t, *p, *w, soort, g.uniform(.8, 1.7) * s.get('leven', 1.), g.uniform(.12, .24) * mt if soort == 0 else g.uniform(.012, .034), float(g.random() > .6)))
+        self.D = np.array(R, np.float32).reshape(-1, 11)
+
+
+def besneeuw(a, w, zaad=3):
+    """Plakt sneeuw op een getekende figuur (BGRA): bij een kleine w vlekken, bij 1 bijna alles; ogen, mond en inktlijnen blijven te zien."""
+    if w <= .01:
+        return a
+    h, b = a.shape[:2]
+    g = np.random.default_rng(zaad)
+    r = cv2.resize(g.standard_normal((26, 26)).astype(np.float32), (b, h), interpolation=cv2.INTER_CUBIC)
+    r2 = cv2.resize(g.standard_normal((90, 90)).astype(np.float32), (b, h), interpolation=cv2.INTER_CUBIC)
+    m = np.clip((r * .5 + r2 * .22 - (1.15 - 2.6 * w)) * 5, 0, 1) * min(1, w * 1.6)
+    c = a[..., :3]
+    L = c @ np.array((.114, .587, .299), np.float32) / 255
+    m = m * np.clip((L - .10) / .10, 0, 1) * np.clip((.93 - L) / .06, .55, 1) * .95                 # inkt en oogwit blijven staan
+    zacht_ = cv2.GaussianBlur(L, (0, 0), max(1., .004 * h))
+    u = np.clip(.50 + .75 * zacht_, 0, 1)[..., None]
+    sn = np.array((222, 186, 158), np.float32) * (1 - u) + np.array((252, 252, 252), np.float32) * u
+    uit = a.copy()
+    uit[..., :3] = c * (1 - m[..., None]) + sn * m[..., None]
+    return uit
+
+
 def _rond(v):
     if isinstance(v, (tuple, list)):
         return [_rond(x) for x in v]
@@ -243,7 +310,13 @@ def beeld(leden, t=0., zon=(-.55, -.18), piste=None):
             continue
         a = cv2.imread(o['uit'] + '.png', cv2.IMREAD_UNCHANGED).astype(np.float32)
         z = cv2.imread(o['uit'] + '.z.png', cv2.IMREAD_UNCHANGED).astype(np.float32) / 2000.
+        B_, oog_, _ = camera(o)
+        ver = float(B_[2] @ (np.array(o['M'], float)[:3, 3] - oog_))
+        if ver > 28:                                                                            # het dieptebeeld loopt tot 30 m: verder weg telt de plek van de figuur zelf
+            z[(z == 0) & (a[..., 3] > 128)] = ver
         z[z == 0] = 1e6
+        if 'wit' in m:
+            a = besneeuw(a, wrd(m['wit'], t))
         L.append((m, o, info['x0'], info['y0'], a, z))
     if not L:
         return None
@@ -261,6 +334,10 @@ def beeld(leden, t=0., zon=(-.55, -.18), piste=None):
         grond = wrd(m.get('grond', 0), t) if piste is None else piste.hoogte(-P[1])      # op de piste volgt de grond de helling
         if m.get('vloer', True):                                               # wat onder de sneeuw zit, zie je niet
             weg = echt & (P[2] < grond + .004)
+            for y0, _, _ in (piste.s.get('schans', ()) if piste is not None else ()):         # wie nog achter de schans zit, verdwijnt achter de rand
+                if -oog[1] > y0:
+                    q = (y0 + oog[1]) / np.minimum(-P[1] + oog[1], -1e-3)
+                    weg |= echt & (-P[1] < y0 - .05) & (oog[2] + q * (P[2] - oog[2]) < piste.hoogte(y0))
             if weg.any():
                 weg |= (cv2.dilate(weg.astype(np.uint8), np.ones((11, 11), np.uint8)) > 0) & ~echt
                 al = al * (1 - cv2.GaussianBlur(cv2.dilate(weg.astype(np.float32), np.ones((3, 3))), (0, 0), .8))[..., None]

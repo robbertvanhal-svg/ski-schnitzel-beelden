@@ -725,9 +725,9 @@ def piste_achter(spec, laag, t):
 def piste_voor(fr, spec, laag, G, t, diep):
     """De sneeuw die van de ski's spat, en wat voor de figuren langs komt."""
     V = piste_vlak(spec, laag, G, t)
-    D = [b.sneeuw(t) for _, b in piste_skiers(laag, G, t)]
+    D = [b.sneeuw(t) for _, b in piste_skiers(laag, G, t)] + ([G.stuif.sneeuw(t)] if G.stuif else [])
     if D:
-        G.piste.stuif(fr, V, np.concatenate(D), diep)
+        G.piste.stuif(fr, V, np.concatenate(D), diep, over=laag.get('wolk_over', False))
     G.piste.zet_dingen(fr, V, t, piste_afstand(laag, G, V, t), 0.)
 
 

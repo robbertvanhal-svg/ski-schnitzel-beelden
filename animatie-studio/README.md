@@ -144,6 +144,18 @@ Gebruik dit voor elke scène waarin iemand skiet. Schuif geen figuur meer met `"
 - Voorbeeld met drie shots: `../extra/ski-proef-2026/bouw.py`. Nieuwe dingen langs de piste: `decors3d/skipiste.py`.
 - Bekijk per scène minstens zes beelden: gezicht vrij, armen gebogen, geen boom vlak voor de camera.
 
+### Vallen, vliegen en rollen (`dan`, `stuif`, `wit`)
+
+Voor grappige valpartijen, zonder verwondingen. Voorbeeld met zeven scènes: `../extra/skiblunders-2026/bouw.py`.
+
+- `skien.los` = tijd waarop hij de controle verliest. Vanaf daar bepaalt `dan` waar hij is: `{"van": t, "x", "y", "z" (boven de sneeuw) of "zvast" (vaste hoogte), "rx", "ry", "rz", "spil", "houding": [[t, {...}], ...]}`. Positieve `rx` = voorover. Laat de eerste waarden precies aansluiten op de rit; `Rit.op(t)` in het voorbeeld geeft ze.
+- `stuif` in de laag: sneeuw die op een moment opspat, los op een `plek` of met `volg` achter iemand aan. `"wolk_over": true` laat de wolk ook voor de figuur langs gaan.
+- `wit` bij een lid (0..1) plakt sneeuw op hem, tot hij een sneeuwpop is.
+- `piste.schans` maakt een springschans (wie erachter zit, is niet te zien), `piste.plas` smeltwater met kringen.
+- Losse dingen (`"uitrusting": "ding"`): `ski` en `bal` (sneeuwbal met straal 1, groeit met `maat`).
+- Camera: `tril` = uit de hand gefilmd, `schok` = klap op een moment.
+- De armen zwaaien bij een val: controleer extra dat geen enkel beeld een gestrekte arm schuin omhoog heeft.
+
 ### Leesbaarheid en geluid (alle filmpjes)
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per

@@ -10,10 +10,12 @@ x naar rechts; de hoogte van de sneeuw hoort bij y, dus een lid op de piste hoef
   dingen      [[naam, y, kant of x], ...] losse dingen uit beelden/piste: bord_blauw, bord_rood, bord_zwart, kanon, hooihut
   bord        borden langs de rand: blauw (nummer 3), rood (7) of zwart (9); standaard geen        zaad      ander bos, andere glooiing
   spoor       oude sporen van andere skiërs (0..1, standaard .5)
+  schans      [[y, hoog, lang], ...] een sneeuwschans dwars over de piste     plas      [[x, y, rx, ry, [t, x, y]], ...] smeltwater (kringen vanaf t)
 "camera" bij een piste mag ook meerijden:
   {"volg": naam, "kant": "voor" of "achter", "afstand": 6, "hoog": 2.3, "hoogte": 5.4, "mee": .8, "kijk": 1.05, "rust": .5}
   afstand meters van de skiër, hoog = boven de sneeuw, hoogte = meters die in beeld passen, mee = hoeveel hij zijwaarts volgt,
   kijk = hoe hoog hij kijkt (1.05, van achteren 1.75), rust = hoe traag hij reageert (seconden); "stil_vanaf": tijd waarop de camera stopt. Alles behalve volg/kant mag een lijn zijn.
+  tril = uit de hand gefilmd (0..1), schok = [[t, kracht], ...] een klap
 """
 import json
 import math
@@ -118,11 +120,25 @@ class Piste:
         self.Kr = [(a * s.get('kronkel', 1.), 2 * math.pi / L, g.uniform(0, 6.28)) for a, L in ((1.7, 74.), (.8, 39.))]
 
     def hoogte(self, y):
-        return -self.helling * y + sum(a * np.sin(w * y + p) for a, w, p in self.F)
+        h = -self.helling * y + sum(a * np.sin(w * y + p) for a, w, p in self.F)
+        for q in self.s.get('schans', ()):
+            h = h + self._schans(y, *q)
+        return h
+
+    @staticmethod
+    def _schans(y, y0, hoog, lang):
+        """Schans dwars over de piste: loopt `lang` meter op tot `hoog` bij y0 en valt daarna steil af."""
+        u = np.clip((np.asarray(y, float) - (y0 - lang)) / lang, 0, 1)
+        v = np.clip((np.asarray(y, float) - y0) / .9, 0, 1)
+        r = hoog * np.where(np.asarray(y) <= y0, u * u * (1.6 - .6 * u), 1 - v * v * (3 - 2 * v))
+        return r if np.ndim(y) else float(r)
 
     def schuin(self, y):
         """Hoeveel de sneeuw daalt per meter naar het dal (negatief = omlaag)."""
-        return -self.helling + sum(a * w * np.cos(w * y + p) for a, w, p in self.F)
+        s = -self.helling + sum(a * w * np.cos(w * y + p) for a, w, p in self.F)
+        for q in self.s.get('schans', ()):
+            s = s + (self._schans(y + .02, *q) - self._schans(y - .02, *q)) / .04
+        return s
 
     def midden(self, y):
         return sum(a * np.sin(w * y + p) for a, w, p in self.Kr)
@@ -131,8 +147,8 @@ class Piste:
     def camera(self, c, G, t):
         """Maakt van een meerijdende camera een vaste stand op tijd t."""
         if 'volg' not in c:
-            return {k: ([lijn(q, t) for q in v] if isinstance(v, list) else lijn(v, t)) for k, v in c.items()}
-        t = min(t, c.get('stil_vanaf', 1e9))
+            return self._tril(c, t, {k: ([lijn(q, t) for q in v] if isinstance(v, list) else lijn(v, t)) for k, v in c.items() if k not in ('tril', 'schok')})
+        t0, t = t, min(t, c.get('stil_vanaf', 1e9))
         rust = c.get('rust', .5)
         naam = c['volg']
         Q, w = np.zeros(2), 0.
@@ -151,7 +167,15 @@ class Piste:
         kijk = l('kijk', 1.05 if kant > 0 else 1.75)
         zg = sum(self.hoogte(oy + q) for q in (-2., -1., 0, 1., 2.)) / 5     # de camera hobbelt niet met elk bultje mee
         zs = sum(self.hoogte(y + q) for q in (-1.5, 0, 1.5)) / 3
-        return dict(oog=[cx, oy, max(zg + l('hoog', 2.3), self.hoogte(oy) + .5)], doel=[cx, y, zs + kijk], hoogte=l('hoogte', 5.4))
+        return self._tril(c, t0, dict(oog=[cx, oy, max(zg + l('hoog', 2.3), self.hoogte(oy) + .5)], doel=[cx, y, zs + kijk], hoogte=l('hoogte', 5.4)))
+
+    @staticmethod
+    def _tril(c, t, uit):
+        """Uit de hand gefilmd: het doel zwaait een beetje, bij een schok (\"schok\": [[t, kracht], ...]) meer."""
+        k = c.get('tril', 0.) + sum(s * math.exp(-(t - q) * 4.) for q, s in c.get('schok', ()) if t >= q)
+        if k:
+            uit['doel'] = [a + k * sum(b * math.sin(2 * math.pi * f * t + p) for b, f, p in S) for a, S in zip(uit['doel'], (((.050, .43, 0), (.030, 1.1, 2), (.016, 3.3, 1)), (), ((.035, .57, 1), (.028, 1.4, 0), (.018, 4.1, 3))))]
+        return uit
 
     # ---- achtergrond
     def lucht(self, V):
@@ -266,6 +290,28 @@ class Piste:
         kl += (L - .74) * np.array((-60, -8, 14), np.float32)                      # warmer in de zon, koeler in de schaduw
         nevel = (.62 * (1 - np.exp(-np.maximum(0, Z - 14) / 62)))[:, None, None].astype(np.float32)
         kl = kl * (1 - nevel) + NEVEL * nevel
+        for x_, y_, rx, ry, *wanneer in self.s.get('plas', ()):                              # smeltwater: turquoise met een donkere rand en rimpels
+            a = 1 - np.sqrt(((X - x_) / rx) ** 2 + ((YY - y_) / ry) ** 2) + .10 * groot + .05 * fijn
+            m = stap(a, .0, .05)[..., None]
+            rimpel = np.sin(YY * 7. + 1.6 * np.sin(X * 1.3 + t * 1.1) + t * 2.2) * .5 + np.sin(YY * 15. - X * 2.1 - t * 3.) * .3
+            for tr, xr, yr in wanneer:                                             # kringen rond wie erin staat, vanaf tijd tr
+                rd = np.sqrt((X - xr) ** 2 + (YY - yr) ** 2)
+                rimpel = rimpel + 1.5 * np.sin(rd * 15. - t * 7.) * np.exp(-np.abs(rd - .75) / .5) * min(1, max(0, t - tr) * 1.5)
+            w = np.array((196, 168, 74), np.float32) + (np.array((232, 220, 150), np.float32) - np.array((196, 168, 74), np.float32)) * np.clip(.45 + .32 * rimpel + .5 * stap(-a, -.35, .0), 0, 1)[..., None]
+            zoom = np.exp(-((a - .02) / .035) ** 2)[..., None] * .55
+            kl = kl * (1 - m) + w * m
+            kl = kl * (1 - zoom) + np.array((150, 112, 60), np.float32) * zoom
+        for y0, hoog, lang in self.s.get('schans', ()):                            # voorkant van de schans: gestapelde sneeuwblokken met een rode rand
+            h = self._schans(Y, y0, hoog, lang)[:, None]
+            m = (stap(YY, y0 - .02, y0 + .02) * stap(-YY, -y0 - .88, -y0 - .80))[..., None]
+            r = np.floor(h / .27)
+            u, v = np.abs(((X + .33 * (r % 2) + .05 * groot) / .66) % 1 - .5), np.abs((h / .27) % 1 - .5)
+            voeg = np.maximum(stap(u, .455, .49), stap(np.broadcast_to(v, u.shape), .40, .48))
+            blok = np.sin(np.floor((X + .33 * (r % 2)) / .66) * 12.9 + r * 78.2)
+            w = np.array((246, 226, 204), np.float32) + (7 * blok + 9 * groot + 5 * fijn)[..., None] - voeg[..., None] * np.array((34, 44, 60), np.float32)
+            rood = np.broadcast_to(stap(h, hoog - .20, hoog - .17), u.shape)[..., None]
+            strook = np.where((np.floor(X / .5) % 2 == 0)[..., None], np.array((62, 58, 208), np.float32), np.array((238, 246, 250), np.float32))
+            kl = kl * (1 - m) + (w * (1 - rood) + strook * rood) * m
         q = self.kam_lijn(V, Y)                                                   # zachte inktlijn waar een bult de rest afdekt
         kl *= (1 - .26 * q[:, None, None])
         g = np.zeros((n, 1, 1), np.float32) + 1
@@ -472,7 +518,7 @@ class Piste:
             vrij[sl] = np.where(lab[sl] == i, deel, vrij[sl])
         return cv2.GaussianBlur(vrij, (0, 0), 3.)
 
-    def stuif(self, fr, V, D, diep, zaad=0):
+    def stuif(self, fr, V, D, diep, zaad=0, over=False):
         """D = [(x, y, z, straal, dekking, soort)] in de assen van het model; diep = diepte van de figuren per beeldpunt (halve maat)."""
         if not len(D):
             return
@@ -506,7 +552,7 @@ class Piste:
             kl = np.array((226, 190, 160), np.float32) * (1 - u) + np.array((250, 253, 255), np.float32) * u
             zoom = np.exp(-((B - .30) / .10) ** 2)[..., None] * .70                     # dunne blauwe schilderrand om de wolk
             kl = kl * (1 - zoom) + np.array((214, 170, 134), np.float32) * zoom
-            if diep is not None:
+            if diep is not None and not over:
                 vorm = vorm * self.lijf_vrij(diep)
             al = cv2.resize(vorm, (V.W, V.H))[..., None] * .96
             kl = cv2.resize(kl, (V.W, V.H))

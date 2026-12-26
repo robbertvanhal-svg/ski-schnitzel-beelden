@@ -53,6 +53,22 @@ def scene(q, sp):
     # onderarmkruk, handgreep op 0
     maak('kruk', [(*samen(buis([(0, 0, -.88), (0, 0, .02)], .016, 10), buis([(0, 0, .02), (0, .05, .26)], .016, 10)), STAAL), (*samen(buis([(0, .03, 0), (0, -.11, 0)], .020, 10), bol((0, 0, -.89), (.028, .028, .03), 12, 8)), ZW),
                   (*buis([(.055 * math.cos(a), .045 - .055 * math.sin(a), .25) for a in [pi * i / 10 for i in range(11)]], .017, 8), ZW)])
+    # losse ski, punt naar voren (-y), midden op 0
+    S_ = []
+    for i in range(31):
+        y = .80 - 1.60 * i / 30
+        punt, hiel = max(0, -y - .58) / .22, max(0, y - .70) / .10
+        b, z0 = .052 * (1 - .80 * punt ** 2.5) * (1 - .35 * hiel ** 2) * (1 - .10 * math.cos(y * 2.2)), .012 + .15 * punt ** 2 + .015 * hiel ** 2
+        S_.append([(-b, y, z0), (b, y, z0), (b, y, z0 + .024), (-b, y, z0 + .024)])
+    f_ = [(i * 4 + k, i * 4 + (k + 1) % 4, (i + 1) * 4 + (k + 1) % 4, (i + 1) * 4 + k) for i in range(30) for k in range(4)] + [(3, 2, 1, 0), (120, 121, 122, 123)]
+    SKI, PUNT = mat('losse ski', '#cf2f2a'), mat('losse skipunt', '#f2c14a')
+    maak('ski', [([p for r in S_ for p in r], f_, [SKI, PUNT]), (*samen(doos(.036, .10, .022, (0, .02, .058)), doos(.030, .03, .040, (0, -.16, .066)), doos(.030, .03, .044, (0, .19, .070))), ZW)])
+    pl = D['ski'][0].data.polygons
+    pl.foreach_set('material_index', [1 if 23 <= i // 4 < 30 and i < 120 else 0 for i in range(len(pl))])
+    # sneeuwbal met straal 1: hobbelig, maar rond genoeg om te rollen
+    v, f = bol((0, 0, 0), (1, 1, 1), 56, 34)
+    v = [q * (1 + .035 * math.sin(5 * q[0] + 2) * math.cos(4 * q[1]) + .025 * math.sin(9 * q[2] + 4 * q[0]) + .018 * math.sin(13 * q[1] - 7 * q[2])) for q in v]
+    maak('bal', [(v, f, mat('sneeuwbal', '#f4f6fb'))])
     K.klaar()
     return sc, ar, OB
 

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "01",
+  "wie": "onkel",
+  "de": "Resi, filmst du? Schau, wie elegant!",
+  "nl": [
+   "Resi, film je?",
+   "Kijk, hoe elegant!"
+  ]
+ },
+ {
+  "id": "02",
+  "wie": "resi",
+  "de": "Wiener, bremsen! Bremsen!",
+  "nl": [
+   "Wiener, remmen!",
+   "Remmen!"
+  ]
+ },
+ {
+  "id": "03",
+  "wie": "onkel",
+  "de": "Meine schönsten Pannen auf der Piste!",
+  "nl": [
+   "Mijn mooiste blunders op de piste!"
+  ]
+ },
+ {
+  "id": "04",
+  "wie": "onkel",
+  "de": "Juhu! Ich fliege!",
+  "nl": [
+   "Joehoe!",
+   "Ik vlieg!"
+  ]
+ },
+ {
+  "id": "05",
+  "wie": "onkel",
+  "de": "Alles gut! Nichts passiert!",
+  "nl": [
+   "Alles goed!",
+   "Niks gebeurd!"
+  ]
+ },
+ {
+  "id": "06",
+  "wie": "onkel",
+  "de": "Eine Schneekanone? Die macht mir gar nichts.",
+  "nl": [
+   "Een sneeuwkanon?",
+   "Dat doet me helemaal niks."
+  ]
+ },
+ {
+  "id": "07",
+  "wie": "onkel",
+  "de": "Hm. Frisch ist es geworden.",
+  "nl": [
+   "Hm.",
+   "Het is fris geworden."
+  ]
+ },
+ {
+  "id": "08",
+  "wie": "onkel",
+  "de": "Mit genug Schwung komm ich da drüber!",
+  "nl": [
+   "Met genoeg vaart kom ik daar overheen!"
+  ]
+ },
+ {
+  "id": "09",
+  "wie": "onkel",
+  "de": "Na ja. Fast.",
+  "nl": [
+   "Nou ja.",
+   "Bijna."
+  ]
+ },
+ {
+  "id": "10",
+  "wie": "onkel",
+  "de": "Und so bremst ein Profi!",
+  "nl": [
+   "En zo remt een prof!"
+  ]
+ },
+ {
+  "id": "11",
+  "wie": "onkel",
+  "de": "He! Wartet auf mich!",
+  "nl": [
+   "Hé!",
+   "Wacht op mij!"
+  ]
+ },
+ {
+  "id": "12",
+  "wie": "resi",
+  "de": "Wiener! Du rollst ja!",
+  "nl": [
+   "Wiener!",
+   "Je rolt!"
+  ]
+ },
+ {
+  "id": "13",
+  "wie": "onkel",
+  "de": "Ich weiß! Mir ist schon ganz schwindelig!",
+  "nl": [
+   "Weet ik!",
+   "Ik ben al helemaal duizelig!"
+  ]
+ },
+ {
+  "id": "14",
+  "wie": "resi",
+  "de": "Schau, Wiener! So geht das!",
+  "nl": [
+   "Kijk, Wiener!",
+   "Zo doe je dat!"
+  ]
+ },
+ {
+  "id": "15",
+  "wie": "onkel",
+  "de": "Ha! Aber ich steh wenigstens noch. Tschüss!",
+  "nl": [
+   "Ha!",
+   "Maar ik sta tenminste nog.",
+   "Tschüss!"
+  ]
+ }
+]

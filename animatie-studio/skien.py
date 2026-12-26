@@ -17,6 +17,7 @@ De ski's laten sporen achter en in elke bocht spuit er een wolk sneeuw weg (teke
   stop       tijd waarop hij dwars gaat staan en remt met een grote sneeuwwolk; "stopkant": "L" of "R"
   diep       hoe diep hij door de knieën gaat (standaard 1)
   wolk       hoeveel sneeuw er opspat (standaard 1)
+  los        tijd waarop hij de controle verliest: daarna geldt "dan" van het lid (groep.py), geen sporen en stuif meer
   gezicht    houding-sleutels voor het gezicht of de armen, bv. {"mond": [0, 0, 1]}, of [[t, {...}], ...]
 Na het remmen veert hij overeind en blijft staan; "gezicht" mag dan ook "L" en "R" geven.
 """
@@ -105,6 +106,9 @@ class Baan:
         self.K, self.n, self.i0 = K, n, i0
         self._houdingen()
         self._sneeuw(zaad)
+        self.los = s.get('los')                                             # vanaf hier skiet hij niet meer (zie "dan" in groep.py)
+        if self.los is not None:
+            self.D = self.D[self.D[:, 0] <= self.los]
 
     # ---- waar staat hij in de ruimte (assen van het model: x = zijn linkerhand, y = achteruit, z = omhoog)
     def frame(self, i):
@@ -209,6 +213,7 @@ class Baan:
     def sporen(self, tot):
         """Lijnen die de ski's tot tijd `tot` in de sneeuw hebben gezet."""
         K, uit = self.K, []
+        tot = tot if self.los is None else min(tot, self.los)
         e = max(2, min(self.n, self.i0 + int(tot * FPS * SUB)))
         k = slice(0, e, 3)
         for sg in (1, -1):
