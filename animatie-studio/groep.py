@@ -38,7 +38,7 @@ import skien as Sk
 
 FPS = 24
 MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
-VERSIE = dict(ski=9, pak=9, skier=7, redder=7, telefoon=7)                                  # ophogen als het model verandert, dan tekent hij opnieuw
+VERSIE = dict(ski=9, pak=9, skier=8, redder=7, telefoon=7)                                  # ophogen als het model verandert, dan tekent hij opnieuw
 BREED = 3.2                                                                    # beweging.py rekent in delen van het beeld; hier 3,2 m
 
 

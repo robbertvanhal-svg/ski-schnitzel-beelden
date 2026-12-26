@@ -8,6 +8,8 @@ from onkel3d import hexc
 import kind
 pi = math.pi
 MAAT, HOOFD = .95, 1.0
+LAAG = .24                                                                   # hoogte van zijn schoen onder de broek
+SCHACHT = ['X ' + n + '.' + s for s in 'LR' for n in ('laars manchet', 'laars band', 'gesp1 dicht', 'gesp2 dicht', 'gesp3 dicht')]
 WEG = G.HOED + G.ZAK + ('snor.L', 'snor.R', 'krullen')
 KLEUR = dict(skijas='#e2852b', skigeel='#fbf3e0', skibroek='#4b3a5c', helm='#f4efe2', haar='#5a3a22', haar2='#76502f')
 
@@ -31,6 +33,10 @@ def scene(q, sp, kleur=KLEUR):
     for n in list(OB):
         if n in ('X j romp', 'X j broek', 'X j streep', 'X j rits'):
             K.schuif(n, smal)
+    if kleur is KLEUR:                                                       # broek over de schoen: de schacht eindigt laag, anders steekt hij door een gebogen knie
+        for s in 'LR':
+            x = sum(w.co.x for w in OB['X laars.' + s].data.vertices) / len(OB['X laars.' + s].data.vertices)
+            K.schuif('X laars.' + s, lambda q: q if q.z < LAAG else Vector((x + (q.x - x) * .86, .86 * q.y, LAAG + (q.z - LAAG) * .08)))
     nc = Vector((0, -.235, 1.575))
     K.schuif('neus', lambda q: nc + (q - nc) * .72 + Vector((0, .012, -.008)))
     for s in 'LR':
@@ -62,7 +68,7 @@ def zet(p, maat=MAAT, hoofd=HOOFD):
         G4.zet(p)
     finally:
         F.zet = echt
-    for n in WEG:
+    for n in WEG + (tuple(SCHACHT) if maat == MAAT else ()):
         F.OB[n].hide_render = True
     for n, o in F.OB.items():                                                # onder de helm past geen haar
         if n.startswith(('Z lok', 'Z haar')):
