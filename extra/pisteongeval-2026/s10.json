@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 26.91,
+ "duur": 20.35,
  "stijl": "jaren50",
  "vloeiend": true,
  "crf": 14,
@@ -144,7 +144,7 @@
        }
       ],
       [
-       4.08,
+       3.61,
        {
         "heup": [
          0,
@@ -193,7 +193,7 @@
        }
       ],
       [
-       12.19,
+       9.83,
        {
         "heup": [
          0,
@@ -242,7 +242,7 @@
        }
       ],
       [
-       18.09,
+       13.74,
        {
         "heup": [
          0,
@@ -292,7 +292,7 @@
        }
       ],
       [
-       20.93,
+       15.75,
        {
         "heup": [
          0,
@@ -342,7 +342,7 @@
        }
       ],
       [
-       22.37,
+       16.91,
        {
         "heup": [
          0,
@@ -391,7 +391,7 @@
        }
       ],
       [
-       24.46,
+       18.44,
        {
         "heup": [
          0,
@@ -452,17 +452,17 @@
       ],
       "acties": [
        [
-        6.68,
+        5.88,
         "knik",
         0.7
        ],
        [
-        20.98,
+        15.8,
         "schud",
         0.9
        ],
        [
-        25.29,
+        18.75,
         "schud",
         1.0
        ]
@@ -471,7 +471,7 @@
      "raak": [
       [
        -1,
-       12.09,
+       9.73,
        "L",
        [
         0.44,
@@ -480,8 +480,8 @@
        ]
       ],
       [
-       4.08,
-       12.09,
+       3.61,
+       9.73,
        "R",
        [
         0.12,
@@ -489,6 +489,18 @@
         0.56
        ]
       ]
+     ],
+     "stem": [
+      {
+       "bestand": "stem/18.mp3",
+       "van": 3.71,
+       "woorden": "stem/18.json"
+      },
+      {
+       "bestand": "stem/19.mp3",
+       "van": 9.93,
+       "woorden": "stem/19.json"
+      }
      ]
     },
     "skier": {
@@ -598,7 +610,7 @@
        }
       ],
       [
-       2.65,
+       2.42,
        {
         "L": [
          0.6,
@@ -635,7 +647,7 @@
        }
       ],
       [
-       4.38,
+       3.91,
        {
         "L": [
          0.6,
@@ -671,7 +683,7 @@
        }
       ],
       [
-       6.68,
+       5.88,
        {
         "L": [
          0.6,
@@ -710,7 +722,14 @@
       "rol": 78,
       "richting": 180
      },
-     "adem": 1
+     "adem": 1,
+     "stem": [
+      {
+       "bestand": "stem/17.mp3",
+       "van": 1.05,
+       "woorden": "stem/17.json"
+      }
+     ]
     },
     "deken": {
      "uitrusting": "ding",
@@ -719,6 +738,7 @@
       "over": 0.92,
       "zij": 1
      },
+     "vloer": false,
      "x": -0.1,
      "y": 0.1,
      "rz": 180,
@@ -734,8 +754,8 @@
    "y": 0.125,
    "breedte": 0.76,
    "touw": true,
-   "van": 2.9,
-   "tot": 12.14
+   "van": 2.67,
+   "tot": 9.78
   },
   {
    "soort": "bord",
@@ -745,8 +765,8 @@
    "y": 0.125,
    "breedte": 0.76,
    "touw": true,
-   "van": 18.19,
-   "tot": 22.37
+   "van": 13.84,
+   "tot": 16.91
   },
   {
    "soort": "bord",
@@ -756,63 +776,63 @@
    "y": 0.125,
    "breedte": 0.76,
    "touw": true,
-   "van": 22.52,
-   "tot": 27.91
+   "van": 17.06,
+   "tot": 21.35
   },
   {
    "soort": "ondertitel",
    "tekst": "Waar ben ik?",
-   "van": 1.0,
-   "tot": 2.65,
+   "van": 1.01,
+   "tot": 2.42,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Au, mijn knie!",
-   "van": 2.65,
-   "tot": 4.13,
+   "van": 2.42,
+   "tot": 3.66,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Rustig maar, je bent gevallen.",
-   "van": 4.13,
-   "tot": 6.63,
+   "van": 3.66,
+   "tot": 5.83,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Er is al hulp onderweg.",
-   "van": 6.63,
-   "tot": 8.88,
+   "van": 5.83,
+   "tot": 7.6,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Blijf maar liggen, ik blijf bij je.",
-   "van": 8.88,
-   "tot": 12.24,
+   "van": 7.6,
+   "tot": 9.88,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Is iemand wakker? Laat hem dan liggen zoals het het minst pijn doet.",
-   "van": 12.24,
-   "tot": 18.14,
+   "van": 9.88,
+   "tot": 13.79,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Bij pijn in de rug of nek: niet bewegen!",
-   "van": 18.14,
-   "tot": 22.42,
+   "van": 13.79,
+   "tot": 16.96,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "En geef niets te drinken, zeker geen alcohol.",
-   "van": 22.42,
-   "tot": 26.91,
+   "van": 16.96,
+   "tot": 20.35,
    "y": 0.8
   }
  ],
@@ -823,23 +843,23 @@
    "x": 0.66,
    "y": 0.607,
    "naar": 1.8,
-   "tot": 2.85
+   "tot": 2.62
   },
   {
-   "van": 2.87,
+   "van": 2.64,
    "zoom": 1.45,
    "x": 0.58,
    "y": 0.591,
    "naar": 1.6,
-   "tot": 12.14
+   "tot": 9.78
   },
   {
-   "van": 12.17,
+   "van": 9.81,
    "zoom": 1.25,
    "x": 0.55,
    "y": 0.571,
    "naar": 1.4,
-   "tot": 26.91
+   "tot": 20.35
   }
  ]
 }

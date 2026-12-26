@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 12.87,
+ "duur": 10.37,
  "stijl": "jaren50",
  "vloeiend": true,
  "crf": 14,
@@ -162,7 +162,7 @@
        }
       ],
       [
-       4.77,
+       3.91,
        {
         "heup": [
          0,
@@ -211,7 +211,7 @@
        }
       ],
       [
-       7.28,
+       6.02,
        {
         "heup": [
          0,
@@ -260,7 +260,7 @@
        }
       ],
       [
-       8.86,
+       7.44,
        {
         "heup": [
          0,
@@ -309,7 +309,7 @@
        }
       ],
       [
-       11.87,
+       9.37,
        {
         "heup": [
          0,
@@ -369,7 +369,7 @@
       ],
       "acties": [
        [
-        11.87,
+        9.37,
         "knik",
         0.8
        ]
@@ -488,7 +488,7 @@
       ],
       [
        3.45,
-       4.67,
+       3.81,
        "L",
        [
         0.42,
@@ -497,8 +497,8 @@
        ]
       ],
       [
-       8.86,
-       11.77,
+       7.44,
+       9.27,
        "L",
        [
         0.52,
@@ -506,6 +506,13 @@
         0.58
        ]
       ]
+     ],
+     "stem": [
+      {
+       "bestand": "stem/14.mp3",
+       "van": 0.3,
+       "woorden": "stem/14.json"
+      }
      ]
     },
     "skier": {
@@ -602,6 +609,7 @@
        ]
       }
      },
+     "vloer": false,
      "x": -0.1,
      "y": 0.1,
      "z": 0,
@@ -619,7 +627,7 @@
    "breedte": 0.76,
    "touw": true,
    "van": 0.3,
-   "tot": 8.76
+   "tot": 7.34
   },
   {
    "soort": "bord",
@@ -629,35 +637,35 @@
    "y": 0.125,
    "breedte": 0.76,
    "touw": true,
-   "van": 8.96,
-   "tot": 13.87
+   "van": 7.54,
+   "tot": 11.37
   },
   {
    "soort": "ondertitel",
    "tekst": "En meteen toedekken!",
    "van": 0.25,
-   "tot": 2.07,
+   "tot": 1.8,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "In de sneeuw koel je snel af.",
-   "van": 2.07,
-   "tot": 4.82,
+   "van": 1.8,
+   "tot": 3.96,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "Een reddingsdeken of een jas, alles helpt.",
-   "van": 4.82,
-   "tot": 8.6,
+   "van": 3.96,
+   "tot": 7.3,
    "y": 0.8
   },
   {
    "soort": "ondertitel",
    "tekst": "En blijf kijken of hij nog ademt.",
-   "van": 8.6,
-   "tot": 12.72,
+   "van": 7.3,
+   "tot": 10.22,
    "y": 0.8
   }
  ],
@@ -668,23 +676,23 @@
    "x": 0.5,
    "y": 0.571,
    "naar": 1.4,
-   "tot": 4.72
+   "tot": 3.86
   },
   {
-   "van": 4.77,
+   "van": 3.91,
    "zoom": 1.42,
    "x": 0.56,
    "y": 0.58,
    "naar": 1.48,
-   "tot": 8.76
+   "tot": 7.34
   },
   {
-   "van": 8.81,
+   "van": 7.39,
    "zoom": 1.55,
    "x": 0.6,
    "y": 0.6,
    "naar": 1.7,
-   "tot": 12.87
+   "tot": 10.37
   }
  ]
 }

@@ -1,40 +1,52 @@
 {
  "scenes": [
   {
-   "bestand": "s01.json"
+   "bestand": "s01.json",
+   "stem": "stem/s01.wav"
   },
   {
-   "bestand": "s02.json"
+   "bestand": "s02.json",
+   "stem": "stem/s02.wav"
   },
   {
-   "bestand": "s03.json"
+   "bestand": "s03.json",
+   "stem": "stem/s03.wav"
   },
   {
-   "bestand": "s04.json"
+   "bestand": "s04.json",
+   "stem": "stem/s04.wav"
   },
   {
-   "bestand": "s05.json"
+   "bestand": "s05.json",
+   "stem": "stem/s05.wav"
   },
   {
-   "bestand": "s06.json"
+   "bestand": "s06.json",
+   "stem": "stem/s06.wav"
   },
   {
-   "bestand": "s07.json"
+   "bestand": "s07.json",
+   "stem": "stem/s07.wav"
   },
   {
-   "bestand": "s08.json"
+   "bestand": "s08.json",
+   "stem": "stem/s08.wav"
   },
   {
-   "bestand": "s09.json"
+   "bestand": "s09.json",
+   "stem": "stem/s09.wav"
   },
   {
-   "bestand": "s10.json"
+   "bestand": "s10.json",
+   "stem": "stem/s10.wav"
   },
   {
-   "bestand": "s11.json"
+   "bestand": "s11.json",
+   "stem": "stem/s11.wav"
   },
   {
-   "bestand": "s12.json"
+   "bestand": "s12.json",
+   "stem": "stem/s12.wav"
   }
  ],
  "overgang": 0.3,
@@ -43,23 +55,23 @@
    "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
    "volume": 0.24,
    "van": 0,
-   "tot": 4.94,
+   "tot": 4.31,
    "invloeien": 0.4,
    "uitvloeien": 0.25
   },
   {
-   "bestand": "../../muziek/almhuettn-liacht.mp3",
+   "bestand": "../../muziek/stubenlichtlied.mp3",
    "volume": 0.075,
-   "van": 24.98,
-   "tot": 187.02,
+   "van": 19.75,
+   "tot": 146.88,
    "invloeien": 2.5,
    "uitvloeien": 2.0
   },
   {
    "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
    "volume": 0.19,
-   "van": 185.92,
-   "tot": 207.79,
+   "van": 145.78,
+   "tot": 164.55,
    "invloeien": 1.0,
    "uitvloeien": 2.4
   }
@@ -67,7 +79,7 @@
  "wind": [
   [
    0,
-   186.22,
+   146.08,
    0.05
   ]
  ]

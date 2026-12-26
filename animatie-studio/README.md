@@ -111,6 +111,16 @@ Zet `"beweging": {...}` in een `onkel`-laag. `beweging.py` rekent dan voor elk b
 
 Getallen op een tijdlijn mogen ook `{"lijn": [[t, waarde], ...]}` zijn: vloeiend, zonder doorschieten. `vast` mag een lijst zijn, met per ding `van`, `tot` en `achter`; dingen op het hoofd kantelen mee. Reken op bijna een nieuwe tekening per figuur per beeldje: het renderen duurt een stuk langer dan zonder `beweging`.
 
+### Figuren die elkaar aanraken (`groep`, sinds 26 december 2026)
+
+De laag `"soort": "groep"` zet een paar figuren en dingen samen in één echte 3D-ruimte (meters: x naar rechts, y naar de kijker, z omhoog) met één camera. Ze kunnen dan naast iemand knielen, een helm afnemen, iemand omdraaien of een deken over iemand trekken: per beeldpunt staat voorop wat het dichtst bij de camera is. Alle velden staan bovenaan `groep.py`; een volledig voorbeeld is `extra/pisteongeval-2026/bouw.py`.
+
+- `raak`: `[[van, tot, "L", {"lid": "skier", "punt": [x, y, z]}], ...]` laat een hand een punt op een ander lid volgen, ook als dat beweegt.
+- `lig`: iemand ligt op zijn rug; `rol` draait hem op zijn zij.
+- `alleen`: teken maar een deel van een figuur, bijvoorbeeld alleen de helm of een losse ski.
+- Figuren: `skier` (helm af te zetten), `redder` en alle bekende. Dingen (`"uitrusting": "ding"`): `deken`, `telefoon`, `akja` (reddingsslee), `kruk`.
+- Reken op ongeveer 45 tekeningen per minuut per kern. Render scènes naast elkaar met `--werkers 1`.
+
 ### Leesbaarheid en geluid (alle filmpjes)
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per

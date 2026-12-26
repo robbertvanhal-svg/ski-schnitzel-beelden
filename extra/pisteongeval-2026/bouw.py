@@ -401,7 +401,7 @@ RX, RY, RZ = -.85, .12, .27                                            # zelfde 
 omgekeerd = lambda houding, **k: gewonde(houding, RX, RY, RZ, rol=78, richting=180, **k)
 over = lijn((-1, 0), (dek, 0), (klaar, .92), (klaar + 60, .92))
 rand = lambda y: dict(lid='deken', punt=[lijn((-1, .71), (dek, .71), (klaar, .71 - 1.42 * .90), (klaar + 60, -.57)), y, lijn((-1, .26), (dek, .26), (dek + 1.1, .60), (klaar, .47), (klaar + 60, .47))])
-deken = ding3('deken', dict(over=over, zij=1, hoog=lijn((-1, 0), (dek + .1, 0), (dek + 1.1, .16), (klaar, 0), (klaar + 60, 0))), x=-.10, y=.10, z=0, rz=180, voor=.24)
+deken = ding3('deken', vloer=False, vorm=dict(over=over, zij=1, hoog=lijn((-1, 0), (dek + .1, 0), (dek + 1.1, .16), (klaar, 0), (klaar + 60, 0))), x=-.10, y=.10, z=0, rz=180, voor=.24)
 XD = lijn((-1, -.72), (dek, -.72), (klaar, .25), (klaar + 60, .25))
 kijkt = T('14', 'immer', -.1)
 on = onkel([[0, hurk(34, -18)], [klaar - .2, hurk(28, -14)], [T('14', 'Eine', -.1), naarvoor(L=[.36, -.42, 1.02], R=[-.36, -.42, 1.02])], [T('14', 'alles', -.1), naarvoor(L=[.38, -.40, 0.98], R=[-.38, -.40, 0.98], mond=[0, .4, .5])], [kijkt, hurk(50, -14, -10, kijk=[.6, -1])], [E('14', .1), naarvoor(mond=[0, .1, .4])]],
@@ -442,7 +442,7 @@ sk = dict(omgekeerd([[0, ZIJ], [oog, dict(ZIJ, knip=.5, **{'in': .3})], [V['17']
 s17 = stemrij('skier', ids)
 if s17:
     sk['stem'] = s17
-dk = lambda **k: ding3('deken', dict(over=.92, zij=1), x=-.10, y=.10, rz=180, voor=.24, **k)
+dk = lambda **k: ding3('deken', vloer=False, vorm=dict(over=.92, zij=1), x=-.10, y=.10, rz=180, voor=.24, **k)
 rust_ = T('19', 'nicht', -.15)
 on = onkel([[0, hurk(28, -14, kijk=[.5, -1])], [oog + .3, hurk(34, -20, verr=1, kijk=[.5, -1])], [V['18'] - .1, hurk(40, -24, mond=[0, .3, .6], kijk=[.5, -1])], [V['19'] - .1, naarvoor(L=[.34, -.42, 1.0], R=[-.36, -.42, 1.02])], [T('19', 'Bei', -.1), naarvoor(L=[.34, -.42, 1.04], R=[-.36, -.30, 0.96], frons=-.6)],
             [rust_, naarvoor(L=[.34, -.46, 1.08], R=[-.34, -.46, 1.08], frons=.7)], [T('19', 'Und', -.1), naarvoor(L=[.27, -.38, 1.16], R=[-.36, -.42, 0.96])], [T('19', 'schon', -.1), naarvoor(L=[.36, -.42, 1.04], R=[-.36, -.42, 1.04], frons=.5)]],
@@ -473,7 +473,7 @@ sx = lijn((-1, .12), (weg, .12), (weg + 2.6, -4.6), (weg + 30, -9))
 slee2 = ding3('akja', x=sx, y=.30)
 WARM = dict(L=[.16, -.24, .95], R=[-.16, -.24, .95], mond=[0, 0, .8])
 sk2 = dict(uitrusting='skier', x=.80, y=0, z=.27, houding=H([[0, WARM]]), lig=dict(rol=0, op=5), adem=.6, met=dict(lid='slee'))
-dk2 = ding3('deken', dict(over=.97, dik=.10, rand=.20), x=.10, y=0, z=.09, voor=.34, met=dict(lid='slee'))
+dk2 = ding3('deken', vloer=False, vorm=dict(over=.97, dik=.10, rand=.20), x=.10, y=0, z=.09, voor=.34, met=dict(lid='slee'))
 loop = lambda x0: dict(lijn=[[a, round(b + x0, 3)] for a, b in sx['lijn']])
 VAST = dict(L=[.24, -.36, .90], R=[-.24, -.36, .90], mond=ERNST, eigen_armen=1)
 r_a = lid('redder', [[0, dict(VAST, draai=48)], [weg, dict(VAST)]], loop(-1.42), .22, zaad=5, pas=.30, raak=[(-1, 99, 'L', aan('slee', -1.62, .20, .78)), (-1, 99, 'R', aan('slee', -1.62, -.20, .78))])
@@ -519,7 +519,7 @@ OV = .30
 D_ = [json.load(open(f"{M}/{s['bestand']}"))['duur'] for s in scenes]
 B = [round(sum(D_[:i]) - OV * i, 2) for i in range(len(D_) + 1)]
 lied = lambda naam, van, tot, v, uit, in_=.4: dict(bestand=os.path.relpath(f'{M}/../../muziek/{naam}.mp3', M), volume=v, van=round(van, 2), tot=round(tot, 2), invloeien=in_, uitvloeien=uit)
-muziek = [lied('oesterreich-ausm-bilderbuch', 0, KF.get('halt', halt) + .25, .24, .25), lied('almhuettn-liacht', B[2], B[11] + .8, .075, 2., 2.5), lied('oesterreich-ausm-bilderbuch', B[11] - .3, B[12] + OV, .19, 2.4, 1.)]
+muziek = [lied('oesterreich-ausm-bilderbuch', 0, KF.get('halt', halt) + .25, .24, .25), lied('stubenlichtlied', B[2], B[11] + .8, .075, 2., 2.5), lied('oesterreich-ausm-bilderbuch', B[11] - .3, B[12] + OV, .19, 2.4, 1.)]
 json.dump(dict(scenes=scenes, overgang=OV, muziek=muziek, wind=[[0, B[11], .05]]), open(f'{M}/film.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print('zonder opname:', [n for n in Z if not heeft(n)], dict(zip([s['bestand'][:-5] for s in scenes], D_)), 'samen', round(B[-1] + OV, 1))
 json.dump(dict(V=V, B=B), open('/tmp/kf.json', 'w'))
