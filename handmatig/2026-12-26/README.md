@@ -85,7 +85,28 @@ Geen caption (story).
 
 ---
 
-## 6. 18:00 · reel (muziek zit al in het filmpje)
+## 6. 15:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-18-za-26dec-huettenmenu-wienerschnitzel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1500-reel-reel-18-za-26dec-huettenmenu-wienerschnitzel/01-reel-18-za-26dec-huettenmenu-wienerschnitzel.mp4)
+- Tags: @ischgl_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: het Hüttenmenü van de week is het Wiener Schnitzel 🍋 Een echt Wiener Schnitzel is een dun, gepaneerd schnitzel van kalfsvlees. Dat ligt zelfs vast: volgens de Oostenrijkse en Duitse levensmiddelenrichtlijnen moet wat Wiener Schnitzel heet van kalf zijn. De versie van varkensvlees heet Schnitzel Wiener Art of Wiener Schnitzel vom Schwein. Het vlees wordt ongeveer vier millimeter dun geklopt, door bloem, ei en vers paneermeel gehaald en in ruim reuzel of geklaarde boter goudgeel gebakken. Traditioneel komt er sla, aardappelsalade, komkommersalade of peterselie-aardappelen bij, en een schijfje citroen. En het verhaal dat veldmaarschalk Radetzky het recept in 1857 uit Italië meebracht? Volgens taalkundige Heinz-Dieter Pohl is dat verzonnen. De naam staat voor het eerst in een kookboek uit 1831. Waar proef je het op de piste? In het à-la-carterestaurant van bergrestaurant Pardorama in Ischgl, Tirol (@ischgl_com), staat Wiener Schnitzel vom Kalb op de kaart, met friet en Preiselbeeren (vossenbessen). Het Pardorama is volgens ischgl.com deze winter elke dag open van 8.30 tot 16 uur. Tip: let op de kaart op de woorden "vom Kalb", dan weet je dat je het echte krijgt.
+
+Jij: schnitzel met friet 🅰 of met aardappelsalade 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Wiener Schnitzel · eten op de skihut · berghut Oostenrijk · Ischgl · Oostenrijkse keuken
+
+Bron: de.wikipedia.org (artikel Wiener Schnitzel), ischgl.com en de kaart van het Pardorama, gelezen op 26 dec 2026.
+
+#apresski #berghut #wintersport #oostenrijk #wienerschnitzel
+```
+
+---
+
+## 7. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
@@ -106,7 +127,7 @@ Bron: de.wikipedia.org (artikelen Gondelbahn en Sesselbahn), gelezen op 25 dec 2
 
 ---
 
-## 7. 19:30 · reel (muziek zit al in het filmpje)
+## 8. 19:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [ongeval-piste.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1930-reel-ongeval-piste/01-ongeval-piste.mp4)
 - Tags: geen
