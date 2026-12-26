@@ -162,6 +162,7 @@ class Groep:
                     eigen = np.linalg.inv(self.plek(n, i) @ zet(*p['pos']) @ rot('z', p['draai']))
                     q = eigen @ np.array([*P, 1.])
                     if wijst:
+                        wijst = [wrd(x, i / FPS) for x in wijst]
                         d = eigen[:3, :3] @ np.array([wijst[0], -wijst[1], wijst[2]], float)
                         p['h' + hand] = (*(d / np.linalg.norm(d)), w)
                     q = q[:3] / k_ / np.array([p['rek'] ** -.5, p['rek'] ** -.5, p['rek']])

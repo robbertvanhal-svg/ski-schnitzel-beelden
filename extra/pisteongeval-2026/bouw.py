@@ -306,7 +306,8 @@ tik = [T('08', 'eins'), T('08', 'vier'), T('08', 'null')]
 # de telefoon hoort bij zijn linkerhand ("draagt"): uit zijn zak, rechtop voor zijn borst; de rechterhand tikt tegen het scherm aan zijn kant
 HOUDT = [XO + .20, -.18, .64]
 pak = dict(plek=[lijn((-1, XO + .36), (uit_, XO + .36), (vast_, HOUDT[0]), (duur + 9, HOUDT[0])), lijn((-1, -.50), (uit_, -.50), (vast_, HOUDT[1]), (duur + 9, HOUDT[1])),
-                 lijn((-1, .46), (uit_, .46), (vast_, HOUDT[2]), (duur + 9, HOUDT[2]))], wijst=[-.45, .10, .9])
+                 lijn((-1, .46), (uit_, .46), (vast_, HOUDT[2]), (duur + 9, HOUDT[2]))],
+           wijst=[lijn((-1, -.1), (uit_ + .1, -.1), (vast_, -.45), (99, -.45)), lijn((-1, .05), (uit_ + .1, .05), ((uit_ + vast_) / 2, .7), (vast_, .10), (99, .10)), lijn((-1, -.95), (uit_ + .1, -.95), (vast_, .9), (99, .9))])      # hand naar beneden in zijn zak, dan omhoog
 VAST = dict(rz=158, rx=-12)
 tikp = dict(plek=[lijn((-1, XO - .06), (tik[0], XO - .04), (tik[1], XO - .08), (tik[2], XO - .06), (duur + 5, XO - .06)), lijn((-1, -.40), *((q + d, y) for q in tik for d, y in ((-.12, -.40), (0, -.33), (.12, -.40))), (duur + 5, -.40)), .78], wijst=[.86, .42, .1])
 on = onkel([[0, los(frons=-1)], [bij - .25, hurk()], [h1 - .1, hurk(42, -26, mond=[0, .8, 0], frons=-1, kijk=[0, -1])], [h2 + .15, hurk(24, -10, frons=-1)], [V['08'] + .3, naarvoor(frons=-1)], [bel, naarvoor()], [vast_ - .1, hurk(16, -2, kijk=[0, -.8])], [T('08', 'Das', -.1), naarvoor(mond=[0, .5, 0])]],
@@ -323,7 +324,7 @@ duur = t + .6
 leg = T('09', 'laut', .10)
 neer = leg + .75                                                       # hij zet hem op de jas van de gewonde, schuin tegen zijn eigen knie, en laat dan pas los
 PX, PY, PZ, SCHUIN = -.06, .02, .550, -24
-zet_neer = dict(plek=[lijn((-1, HOUDT[0]), (leg - .1, HOUDT[0]), (neer - .05, PX), (duur + 9, PX)), lijn((-1, HOUDT[1]), (leg - .1, HOUDT[1]), (neer - .05, PY - .075), (duur + 9, PY - .075)),
+zet_neer = dict(plek=[lijn((-1, HOUDT[0]), (leg - .1, HOUDT[0]), (neer - .05, PX), (neer + .02, PX), (neer + .2, PX + .26), (duur + 9, PX + .26)), lijn((-1, HOUDT[1]), (leg - .1, HOUDT[1]), (neer - .05, PY - .075), (duur + 9, PY - .075)),
                       lijn((-1, HOUDT[2]), (leg - .1, HOUDT[2]), (leg + .35, .70), (neer - .05, PZ - .069), (duur + 9, PZ - .069))], wijst=[-.45, .10, .9])
 plat_neer = dict(zet_neer, wijst=[0, 1, 0])
 tel = dict(ding3('telefoon', x=PX, y=PY, z=PZ, rx=SCHUIN), van=round(neer, 2))
@@ -331,7 +332,7 @@ draagt = [[-1, round(neer, 2), 'L', dict(rz=lijn((-1, 158), (leg, 158), (neer - 
 on = onkel([[0, hurk(16, -2)], [T('09', 'Ich', .25), naarvoor(mond=[0, .5, 0])], [leg - .15, hurk(34, -14)], [leg + .9, naarvoor(L=[.36, -.42, 0.98], R=[-.36, -.42, 0.98])], [T('09', 'Skiunfall', -.1), hurk(36, -20, mond=[0, .6, 0])], [T('09', 'Mittel', -.2), hurk(30, -16, mond=[0, .6, 0], L=[.36, -.40, .92])],
             [T('09', 'Ein', -.1), hurk(38, -22, mond=[0, .6, 0], frons=-1)], [V['10'] - .1, naarvoor(L=[.34, -.42, 1.04])], [T('10', 'zur', -.1), naarvoor(L=[.27, -.38, 1.14], R=[-.30, -.42, 0.92])], [T('10', 'was', -.1), naarvoor(L=[.36, -.42, 1.02], R=[-.36, -.42, 0.98])],
             [T('10', 'Und', -.1, 1), naarvoor(L=[.36, -.40, 1.06], R=[-.36, -.40, 1.06], verr=.7)]], XO, -.60, ids,
-           draagt=draagt, raak=[(-1, leg + .05, 'L', zet_neer), (leg + .15, neer + .05, 'L', plat_neer), (T('09', 'Skiunfall', -.2), V['10'] - .2, 'R', aan('skier', .10, -.20, 1.22)), (T('09', 'Ein', -.1), V['10'] - .3, 'L', aan('skier', .10, -.22, .92))], acties=[(T('09', 'Mann'), 'knik', .6), (T('10', 'probier'), 'knik', .8)])
+           draagt=draagt, raak=[(-1, leg + .05, 'L', zet_neer), (leg + .15, neer + .3, 'L', plat_neer), (T('09', 'Skiunfall', -.2), V['10'] - .2, 'R', aan('skier', .10, -.20, 1.22)), (T('09', 'Ein', -.1), V['10'] - .3, 'L', aan('skier', .06, -.13, .60))], acties=[(T('09', 'Mann'), 'knik', .6), (T('10', 'probier'), 'knik', .8)])
 schrijf('s05', ids, duur, achtergrond=PISTE, licht=LICHT, lagen=[groep(dict(**boven(duur), onkel=on, skier=gewonde([[0, BEWUSTELOOS]], helm=1), tel=tel)),
          bord('Telefoon op luidspreker', 'dan heb je twee handen vrij', V['09'], T('09', 'Skiunfall', -.1)), bord('Zeg altijd', 'waar je bent, je nummer en wat er gebeurd is', V['10'], T('10', 'Und', -.1, 1)), bord('Geen bereik?', 'Probeer 112', T('10', 'Und', .05, 1), duur + 1), *ondertitels(ids, duur)],
         shots=[laag(0, T('09', 'Skiunfall', -.2), 1.45, .42, naar=1.55), laag(T('09', 'Skiunfall', -.15), V['10'] - .15, 1.7, .40, naar=1.95), laag(V['10'] - .1, duur, 1.2, .46, naar=1.32)])
