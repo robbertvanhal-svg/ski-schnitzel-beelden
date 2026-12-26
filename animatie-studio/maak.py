@@ -27,6 +27,7 @@ import leefdecor as Ld
 import maatslag
 import stem
 import klanken
+import prent as Pr
 import teken as T
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -316,7 +317,7 @@ def regie(spec):
     x, y, h = o.get('x', .5), o.get('y', .95), o.get('hoogte', .62)
     if isinstance(x, list) or isinstance(y, list) or isinstance(h, list) or o.get('van') or o.get('vast'):
         return spec                                    # Onkel loopt of houdt iets vast: één vast standpunt
-    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart')]
+    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart', 'prent')]
     hd = o.get('houding', 'sta')
     H_ = [[0, hd]] if not isinstance(hd, list) else hd
     naam = lambda p: p if isinstance(p, str) else p.get('basis', 'eigen')
@@ -328,7 +329,7 @@ def regie(spec):
     for i, (t0, t1) in enumerate(zip(grenzen, grenzen[1:] + [spec['duur']])):
         P = {naam(p) for j, (t, p) in enumerate(H_) if t < t1 - .05 and (H_[j + 1][0] if j + 1 < len(H_) else 1e9) > t0 + .05}
         bord = any(l.get('van', 0) < t1 - .05 and (l.get('tot') or 1e9) > t0 + .05 for l in borden)
-        kaart_ = any(l['soort'] == 'kaart' and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
+        kaart_ = any(l['soort'] in ('kaart', 'prent') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
         z = min(1.36 if bord else 1.5, .80 / h)
         kan = z >= 1.12 and not kaart_ and not P & set(BREED) and 'eigen' not in P
         if dicht and kan:                              # hoed net onder het bord, Onkel blijft op zijn plek in beeld
@@ -729,6 +730,8 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
             return
         if van > 0 and l['soort'] not in ('onkel', 'sneeuw', 'schaduw'):      # springt in beeld
             pop = .72 + .28 * Hd.terug((t - van) / .3)      # begint al bijna op maat, dus geen piepklein bordje
+    if l['soort'] == 'prent':     # standaard rechts naast Onkel, tussen bord en ondertitel
+        l = {'x': .755, 'y': .455, **l}
     if s_in_decor(l):
         l = in_shot(l, spec, t)
     x, y, r = nu(l.get('x', .5), t) * W, nu(l.get('y', .5), t) * H, nu(l.get('draai', 0), t)
@@ -810,6 +813,9 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         cv2.circle(fr, (int(x), int(y)), max(3, int(l.get('straal', .05) * W * .18)), (200, 245, 255), -1, cv2.LINE_AA)
     elif s == 'kaart':            # kaart van Oostenrijk met weer-pins: x, y (midden), breedte, pins, licht
         kaart(fr, l, t, x, y, nu(l.get('breedte', .86), t) * W * pop)
+    elif s == 'prent':            # getekend kaartje bij de zin: prent, waarde, bij (zie prent.py)
+        u = (t - van - .15) / 1.1 if film else 1.
+        T.plak(fr, Pr.kaartje(l, u), x, y, nu(l.get('breedte', .42), t) * W / Pr.B * pop, r - 1.5)
     else:
         raise SystemExit(f"Onbekende soort laag '{s}'")
 
@@ -989,7 +995,7 @@ def kaart(fr, l, t, x, y, bw):
 
 
 # ---------- stijl "jaren50": oude kersttekenfilm. Onkel zelf wordt niet anders getekend.
-SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart')          # liggen op het filmbeeld, bewegen niet mee met de camera
+SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart', 'prent')          # liggen op het filmbeeld, bewegen niet mee met de camera
 
 
 def raam(fr, x, y, w, h, t):
