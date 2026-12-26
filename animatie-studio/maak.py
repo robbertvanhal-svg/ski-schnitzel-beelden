@@ -152,6 +152,8 @@ def onkel_tekening(spec, laag, t, film, kwaliteit):
          if isinstance(v, (int, float)) else v for k, v in sorted(p.items())}
     o = dict(houding=p, uitrusting=laag.get('uitrusting', 'dracht'), maat=int(round(4 * per_meter * kwaliteit['schaal'])),
              lijn=round(kwaliteit['schaal'] * max(.7, min(1.2, per_meter / 480)), 3), samples=kwaliteit['samples'])
+    if o['uitrusting'] in ('ski', 'pak'):
+        o['model'] = 3             # ophogen als het pak verandert, dan tekent hij opnieuw
     zs = tekenmaat(shot_basis(spec, t))
     if zs > 1:                     # dichterbij: groter tekenen, zodat de inktlijnen scherp blijven
         o['maat'], o['lijn'] = int(round(o['maat'] * zs)), round(o['lijn'] * zs, 3)
@@ -813,6 +815,8 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         cv2.circle(fr, (int(x), int(y)), max(3, int(l.get('straal', .05) * W * .18)), (200, 245, 255), -1, cv2.LINE_AA)
     elif s == 'kaart':            # kaart van Oostenrijk met weer-pins: x, y (midden), breedte, pins, licht
         kaart(fr, l, t, x, y, nu(l.get('breedte', .86), t) * W * pop)
+    elif s == 'clip':             # vult het hele beeld, zie clip_op
+        pass
     elif s == 'prent':            # getekend kaartje bij de zin: prent, waarde, bij (zie prent.py)
         u = (t - van - .15) / 1.1 if film else 1.
         T.plak(fr, Pr.kaartje(l, u), x, y, nu(l.get('breedte', .42), t) * W / Pr.B * pop, r - 1.5)
@@ -1251,8 +1255,51 @@ def met_titel(spec, t, film, kwaliteit):
     return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film)
 
 
+CLIPS = os.path.join(T.BEELDEN, 'clips')
+_band = {}                        # per proces: het open clipje en het nummer van het volgende beeld
+
+
+def clip_op(spec, t):
+    """De laag "clip" die op tijd t het hele beeld vult (een vooraf getekend shot, zoals Onkel op ski's), of None."""
+    for l in spec.get('lagen', []):
+        if l['soort'] == 'clip':
+            n = clip_beelden(l['naam'])
+            eind = min(l.get('tot') or 1e9, l.get('van', 0) + n / FPS - l.get('begin', 0))
+            if l.get('van', 0) - 1e-6 <= t < eind - 1e-6:
+                return l
+
+
+def clip_beelden(naam):
+    pad = os.path.join(CLIPS, naam + '.mp4')
+    if not os.path.exists(pad):
+        raise SystemExit(f"Onbekend clipje '{naam}'. Kies uit: {', '.join(sorted(f[:-4] for f in os.listdir(CLIPS) if f.endswith('.mp4')))}")
+    return T.onthoud(('clip', naam), lambda: int(cv2.VideoCapture(pad).get(cv2.CAP_PROP_FRAME_COUNT)))
+
+
+def clip_beeld(l, t, W, H):
+    i = int(round((t - l.get('van', 0) + l.get('begin', 0)) * FPS))
+    if l['naam'] not in _band or _band[l['naam']][1] != i:
+        c = _band.get(l['naam'], (None,))[0] or cv2.VideoCapture(os.path.join(CLIPS, l['naam'] + '.mp4'))
+        c.set(cv2.CAP_PROP_POS_FRAMES, i)
+        _band[l['naam']] = [c, i]
+    goed, fr = _band[l['naam']][0].read()
+    if not goed:
+        raise SystemExit(f"Beeld {i} van clipje '{l['naam']}' is niet te lezen")
+    _band[l['naam']][1] = i + 1
+    h, w = fr.shape[:2]
+    z = max(W / w, H / h)
+    return fr if (w, h) == (W, H) else cv2.warpAffine(fr, np.float32([[z, 0, (W - w * z) / 2], [0, z, (H - h * z) / 2]]), (W, H), flags=cv2.INTER_LINEAR)
+
+
 def beeld(spec, t, film, kwaliteit):
     W, H = spec['_maat']
+    c = clip_op(spec, t)
+    if c:                         # het clipje heeft zijn licht en korrel al; alleen borden en ondertitels komen erover
+        fr = clip_beeld(c, t, W, H)
+        for l in spec['lagen']:
+            if l['soort'] in SCHERM:
+                teken_laag(fr, spec, l, t, film, kwaliteit)
+        return fr
     if spec.get('_decors'):
         D = spec['_decors']
         i = max(k for k in range(len(D)) if k == 0 or t + 1e-6 >= D[k][0] - VEEG / 2)
@@ -1383,7 +1430,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     zin = lambda l, t: l.get('van', 0) <= t and (l.get('tot') is None or t < l['tot'])
     onkels = [l for l in spec.get('lagen', []) if l['soort'] == 'onkel']
     klok = [time.time()]
-    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS)], werkers)
+    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) and not clip_op(spec, i / FPS)], werkers)
     klok.append(time.time())
     geluid = [{**z, 'van': z['van'] + td} for l in onkels for z in stemmen(spec, l)]   # stemmen na de titel
     geluid += [{'van': 0, **g, 'bestand': pad_van(spec, g['bestand'])} for g in spec.get('geluid', [])]   # alleen stemmen schuiven; muziek ('geluid') loopt vanaf de titel
