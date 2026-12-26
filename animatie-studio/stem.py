@@ -316,7 +316,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=(), wie='onkel')
     Een woord tussen *sterretjes* krijgt nadruk: hoger, iets langer en iets harder.
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied.
     wie: onkel, resi, poldi of wastl. Het gezin spreekt alleen met de nieuwe stemmaker (ONKEL_STEM=vrolijk)."""
-    if wie not in ('onkel', 'resi', 'poldi', 'wastl'):
+    if wie != 'onkel' and not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'nieuwe_stem', f'{wie}.wav')):
         raise ValueError('onbekende spreker: ' + str(wie))
     if wie != 'onkel' and os.environ.get('ONKEL_STEM', '') != 'vrolijk':
         raise RuntimeError(f'{wie} heeft geen oude stem; zet ONKEL_STEM=vrolijk')

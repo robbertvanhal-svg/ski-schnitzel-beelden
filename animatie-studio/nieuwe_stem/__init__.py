@@ -71,6 +71,14 @@ class Spreker:
         _loopt = None
 
 
+def middentoon(wie):
+    """Middentoon van het voorbeeld van deze stem in Hz; een nieuwe stem wordt een keer gemeten."""
+    if wie not in TOON:
+        q = voordracht.toonhoogte(np.array(_lees_wav(os.path.join(HIER, wie + '.wav'))) / 32768, HZ)
+        TOON[wie] = float(np.median(q[q > 0]))
+    return TOON[wie]
+
+
 def _spreker():
     global _loopt
     _loopt = _loopt or Spreker()
@@ -166,7 +174,7 @@ def spreek(jonas, tekst, wav, kortere_rust, even_luid, lettergrepen, wie='vrolij
                 os.remove(ruw)
         U, past = woordtijden.zet_over(A, HZ, W, np.array(a) / 32768, HZ)
         q = voordracht.toonhoogte(np.array(a) / 32768, HZ)
-        toon = 12 * float(np.log2(np.median(q[q > 0]) / TOON[wie])) if (q > 0).any() else 99.
+        toon = 12 * float(np.log2(np.median(q[q > 0]) / middentoon(wie))) if (q > 0).any() else 99.
         duur = len(a) / len(A)
         kort = min(d for _, d, _ in U)
         fout = max(0, past - past_tot) * 5 + max(0, abs(toon) - 3) + max(0, .6 - duur) * 10 + max(0, duur - 1.7) * 10
