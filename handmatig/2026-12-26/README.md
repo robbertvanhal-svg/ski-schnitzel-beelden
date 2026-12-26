@@ -164,7 +164,24 @@ Geen caption (story).
 
 ---
 
-## 12. 18:00 · reel (muziek zit al in het filmpje)
+## 12. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Ein Bett im Kornfeld – Jürgen Drews)
+
+- Filmpje: [apres-2026-12-26-ein-bett-im-kornfeld-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1632-reel-apres-2026-12-26-ein-bett-im-kornfeld-reel/01-apres-2026-12-26-ein-bett-im-kornfeld-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Ein Bett im Kornfeld van Jürgen Drews (1976) 🎶 Wist je dat? Een Duitse versie van "Let Your Love Flow", dat dat jaar een hit was voor de Bellamy Brothers. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Let_Your_Love_Flow
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 13. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-16-za-26dec-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-26/1800-reel-reel-16-za-26dec-onkel-wiener/01-reel-16-za-26dec-onkel-wiener.mp4)
 - Tags: geen
