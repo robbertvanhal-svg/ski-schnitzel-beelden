@@ -24,6 +24,7 @@ import numpy as np
 
 import houdingen as Hd
 import leefdecor as Ld
+import maatje as Mj
 import maatslag
 from plekken import plekken
 import stem
@@ -36,6 +37,7 @@ CACHE = os.environ.get('STUDIO_CACHE') or os.path.join(HIER, '.cache')
 FORMATEN = dict(post=(1080, 1350), vierkant=(1080, 1080), story=(1080, 1920), reel=(1080, 1920))
 FPS, TEKENINGEN = 24, 12          # Onkel krijgt 12 tekeningen per seconde, zoals oude tekenfilms
 LENGTE = 2.1                      # meter, van zool tot hoed
+MAATJE_OP = .20                    # meter van de hoedrand tot de deuk waar het maatje op zit
 KRAAI_VLUCHT = ('vl0', 'vl1', 'vl2', 'vl3', 'vl2', 'vl1')
 
 
@@ -129,6 +131,11 @@ def _onkel_houding(spec, laag, t, film):
         p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))
     else:
         p = {**Hd.RUST, **Hd.houding(h)}
+    if laag.get('blik'):                     # kijkt even omhoog: zit daar iets op zijn hoed?
+        a, b = laag['blik']
+        u = Hd.zacht((t - a) / .15) * Hd.zacht((b - t) / .15)
+        if u > 0:
+            p = {**p, 'kijk': Hd._meng(p['kijk'], (-.15, 1.), u), 'frons': p['frons'] * (1 - u) - .6 * u, 'hoofd': Hd._meng(p['hoofd'], (-7, 4, 0), u)}
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0),
                      None if 'tempo' in laag else spec.get('_tellen'), zwiep=not veert_mee(spec, film))
@@ -586,6 +593,7 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     if laag.get('schaduw', True):
         T.schaduw(fr, x, y + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
     T.leg(fr, l, info['voet'], x, y, z)
+    spec['_hoed'] = *((np.array(info['hoed']) - info['voet']) * z + (x, y)), m      # daar kan het maatje op zitten
     ademwolkjes(fr, spec, laag, t, info, x, y, z, film)
     if laag.get('vast'):           # ding in de hand, bv. {"naam": "pint", "hand": "L", "breedte": .2}
         v = laag['vast']
@@ -711,7 +719,7 @@ def lichtjes(fr, x, top, onder, halve_breedte, aantal, t, ster, ballen=0, slinge
 
 
 def s_in_decor(l):
-    return l['soort'] not in SCHERM + ('onkel', 'sneeuw', 'raam', 'vuurgloed', 'wimpels')
+    return l['soort'] not in SCHERM + ('onkel', 'maatje', 'sneeuw', 'raam', 'vuurgloed', 'wimpels')
 
 
 def voorgrond(fr, d, x, y, breedte, wazig, donker):
@@ -733,7 +741,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     if film or spec.get('_moment') is not None:
         if t < van or (tot is not None and t >= tot):
             return
-        if van > 0 and l['soort'] not in ('onkel', 'sneeuw', 'schaduw'):      # springt in beeld
+        if van > 0 and l['soort'] not in ('onkel', 'sneeuw', 'schaduw', 'maatje'):      # springt in beeld
             pop = .72 + .28 * Hd.terug((t - van) / .3)      # begint al bijna op maat, dus geen piepklein bordje
     if l['soort'] == 'prent':     # standaard rechts naast Onkel, tussen bord en ondertitel
         l = {'x': .755, 'y': .455, **l}
@@ -747,6 +755,12 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         p = l.get('pose', 'zit0')
         p = KRAAI_VLUCHT[int(t * 12 + 1e-6) % 6] if p == 'vlieg' else p
         T.kraai(fr, p, x, y, nu(l.get('hoogte', .12), t) * H * pop, l.get('spiegel', False), r)
+    elif s == 'maatje':
+        if spec.get('_hoed'):
+            hx, hy, m = spec['_hoed']
+            pose, dx, dy, spiegel = Mj.stand(l, t)
+            g = Mj.HOOGTE * H * spec.get('_shot', (1.,))[0]
+            T.kraai(fr, pose, hx + dx * g, hy - MAATJE_OP * m + dy * g, g, spiegel, 0.)
     elif s == 'ding':
         d, b = T.ding(l['naam']), nu(l.get('breedte', .3), t) * W
         g = ding_in_licht(d, x, y, b, spec, t) if l.get('belicht', True) else d
@@ -1098,7 +1112,7 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     lagen = spec.get('lagen', [])
     ACHTER, LICHT = ('raam', 'vuurgloed'), ('lantaarn', 'sneeuw')
     if spec.get('nacht') and lichtspec(spec):      # met een lichtbron houdt Onkel 's nachts zijn eigen kleuren
-        LICHT += ('onkel',)
+        LICHT += ('onkel', 'maatje')
     for l in lagen:                                # achterste vlak: decor + ramen + vuurgloed
         if l['soort'] in ACHTER:
             teken_laag(fr, spec, l, t, film, kwaliteit)
@@ -1447,7 +1461,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(plekken(opgeruimd(met_maat(met_houdingen(met_vraag(spec)))))))
+    return Mj.maatje(met_decors(regie(plekken(opgeruimd(met_maat(met_houdingen(met_vraag(spec))))))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
