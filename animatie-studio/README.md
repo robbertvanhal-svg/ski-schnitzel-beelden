@@ -161,6 +161,10 @@ Voor grappige valpartijen, zonder verwondingen. Voorbeeld met zeven scènes: `..
 - `piste.vrij` = zoveel meter voor de camera staan geen bomen. `stuif` met `"water": true` spat turquoise water op.
 - De armen zwaaien bij een val: controleer extra dat geen enkel beeld een gestrekte arm schuin omhoog heeft.
 
+### Onkel in een echt filmpje (`echt/`, sinds 27 december 2026)
+
+Onkel in een eigen telefoonopname zetten, met schaduw, spoor en juiste schaal: zie `echt/README.md`.
+
 ### Leesbaarheid en geluid (alle filmpjes)
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per
