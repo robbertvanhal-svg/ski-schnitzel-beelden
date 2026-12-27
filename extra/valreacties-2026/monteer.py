@@ -92,6 +92,26 @@ def lied(p, n):
     return uit
 
 
+def klank(uit, N, stem, zacht, klap, muziek):
+    """Muziek, stem en klappen samen in een wav van N monsters."""
+    t = np.arange(N) / HZ
+    vol, zang = lied(muziek, N)
+    praat = np.zeros(N, np.float32)
+    for a, b in zacht:                                             # als hij praat: zachter en bijna zonder zang, maar altijd goed hoorbaar
+        praat = np.maximum(praat, np.clip(np.minimum((t - a + .15) / .25, (b - t + .1) / .25), 0, 1))
+    tot = (vol * .095 * (1 - praat) + zang * .055 * praat).astype(np.float32)
+    for t0, s in stem:
+        i = int(t0 * HZ)
+        s = s[:N - i]
+        tot[i:i + len(s)] += s / (np.sqrt((s[abs(s) > .02] ** 2).mean()) + 1e-6) * .17
+    ks = Kg.spoor(klap, N / HZ)[:N]
+    tot[:len(ks)] += ks * .5
+    tot *= np.clip((N / HZ - t) / .8, 0, 1)
+    with wave.open(uit, 'wb') as f:
+        f.setnchannels(1), f.setsampwidth(2), f.setframerate(HZ)
+        f.writeframes((np.tanh(tot * 1.25) * 32767 * .95).astype('<i2').tobytes())
+
+
 def kaart(n):
     im = Image.new('RGB', (W, H), (228, 236, 242))
     d = ImageDraw.Draw(im)
@@ -179,22 +199,7 @@ def main(bron, uit):
     P.stdin.close()
     P.wait()
     N = int(n / FPS * HZ)
-    t = np.arange(N) / HZ
-    vol, zang = lied(MUZIEK, N)
-    praat = np.zeros(N, np.float32)
-    for a, b in zacht:                                             # als hij praat: zachter en bijna zonder zang, maar altijd goed hoorbaar
-        praat = np.maximum(praat, np.clip(np.minimum((t - a + .15) / .25, (b - t + .1) / .25), 0, 1))
-    tot = (vol * .095 * (1 - praat) + zang * .055 * praat).astype(np.float32)
-    for t0, s in stem:
-        i = int(t0 * HZ)
-        s = s[:N - i]
-        tot[i:i + len(s)] += s / (np.sqrt((s[abs(s) > .02] ** 2).mean()) + 1e-6) * .17
-    ks = Kg.spoor(klap, n / FPS)[:N]
-    tot[:len(ks)] += ks * .5
-    tot *= np.clip((n / FPS - t) / .8, 0, 1)
-    with wave.open(uit + '.wav', 'wb') as f:
-        f.setnchannels(1), f.setsampwidth(2), f.setframerate(HZ)
-        f.writeframes((np.tanh(tot * 1.25) * 32767 * .95).astype('<i2').tobytes())
+    klank(uit + '.wav', N, stem, zacht, klap, MUZIEK)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', uit + '.stil.mp4', '-i', uit + '.wav', '-c:v', 'copy', '-af', 'volume=3.6dB,alimiter=limit=.84:level=false', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', uit], check=True)
     os.remove(uit + '.stil.mp4'), os.remove(uit + '.wav')
     print('klaar', round(n / FPS, 1), 's')

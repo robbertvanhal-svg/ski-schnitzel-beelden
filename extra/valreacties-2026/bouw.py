@@ -51,14 +51,18 @@ def schrijf(naam, d, onkel, tekst=(), zoom=1.75, y=.47, extra=()):
     json.dump(spec, open(f'{M}/{naam}.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
 
-if __name__ == '__main__':
+def reacties(S, bord='kijkt naar skivallen'):
     for n, (nl, houd, act, (zoom, y)) in S.items():
         s = duur(n)
-        d = AANLOOP + s + (NA if n < 8 else 1.1)
+        d = AANLOOP + s + (NA if n < max(S) else 1.1)
         t = lambda f: AANLOOP + f * s
         tekst = [(t(f) - .05, t(nl[i + 1][0]) - .05 if i + 1 < len(nl) else d, x) for i, (f, x) in enumerate(nl)]
         schrijf(f'r{n}', d, dict(houding=[[round(max(0, t(f) - .12), 2) if f else 0, h] for f, h in houd], beweging=dict(zaad=20 + n, acties=[[round(t(f), 2), a, k] for a, f, k in act]),
                                  stem=[dict(bestand=f'stem/r{n}.wav', van=AANLOOP)]), tekst, zoom, y,
-                [dict(soort='bord', kop='Onkel Wiener', tekst='kijkt naar skivallen', x=.5, y=.14, breedte=.8, touw=True)] if n == 0 else ())
+                [dict(soort='bord', kop='Onkel Wiener', tekst=bord, x=.5, y=.14, breedte=.8, touw=True)] if n == 0 else ())
+
+
+if __name__ == '__main__':
+    reacties(S)
     kijk = [(0, dict(RUST, kijk=[-.7, .5], hoofd=[-3, 0, -10], mond=[0, .1, .5])), (1.6, dict(RUST, kijk=[-.7, .5], hoofd=[-1, 7, -8], mond=[.3, .2, 0], verr=.7)), (3.2, dict(WANG, kijk=[-.7, .5], hoofd=[2, 4, -10], mond=[.7, .1, 0], verr=1)), (4.8, dict(RUST, kijk=[-.7, .5], hoofd=[-4, -4, -9], mond=[0, .4, .7], verr=.5))]
     schrijf('kijk', 6., dict(houding=[[a, h] for a, h in kijk], beweging=dict(zaad=41)), zoom=1.9, y=.42)
