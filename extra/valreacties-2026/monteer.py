@@ -20,12 +20,13 @@ from PIL import Image, ImageDraw, ImageFont
 
 FPS, W, H, HZ = 24, 1080, 1920, 48000
 # per val: stukken uit de opname (van, tot in seconden), bovenkant van de uitsnede (beeldpunten in de opname), klappen (seconden na het begin van de val)
-STUK = [([(22.72, 24.), (.96, 1.44)], 175, [.80]), ([(1.48, 5.5)], 190, [2.95]), ([(7.13, 9.18)], 155, []), ([(9.27, 12.13)], 195, [1.65]),
+STUK = [([(22.72, 24.), (.96, 1.44)], 175, [.80]), ([(2.80, 5.5)], 190, [1.63]), ([(7.13, 9.18)], 155, []), ([(9.27, 12.13)], 195, [1.65]),
         ([(12.18, 13.44)], 155, []), ([(13.50, 16.88)], 268, [2.85]), ([(18., 22.60)], 255, [2.6, 3.55])]
 SNEDE = (420, 746, 95)                                             # breedte, hoogte, links: hierbinnen staan geen knoppen van de app
 BRON = 'beelden: @KANAL1ZE (YouTube)'
 MUZIEK = os.path.join(M, '..', '..', 'muziek', 'apres-ski-jawoi.mp3')
-HOEK = (W - 215, H - 470, 175)                                     # Onkel die meekijkt: midden en straal
+HOEK = (W - 320, H - 500, 175)                                     # Onkel die meekijkt: midden en straal
+ANDERS = {1: (215, H - 440), 4: (215, H - 440), 6: (215, 530)}                        # bij deze vallen gebeurt het rechtsonder: dan zit hij links
 
 
 def lees(p, extra=()):
@@ -49,12 +50,12 @@ def kaart(n):
 
 def main(bron, uit):
     kijk = lees(f'{M}/uit/kijk.mp4')
-    x, y, r = HOEK
+    r = HOEK[2]
     yy, xx = np.mgrid[-r - 8:r + 8, -r - 8:r + 8]
     af = np.hypot(xx, yy)
     in_, rand = np.clip(r - af, 0, 1)[..., None], np.clip(r + 7 - af, 0, 1)[..., None]
     klein = [cv2.resize(q[H // 2 - 620:H // 2 + 460], (2 * r + 16, 2 * r + 16), interpolation=cv2.INTER_AREA) for q in kijk]
-    P = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', uit + '.stil.mp4'], stdin=subprocess.PIPE)
+    P = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '20', '-maxrate', '10M', '-bufsize', '20M', '-pix_fmt', 'yuv420p', uit + '.stil.mp4'], stdin=subprocess.PIPE)
     n, stem, klap, zacht, beeldje = 0, [], [], [], 0
 
     def reactie(k):
@@ -78,13 +79,16 @@ def main(bron, uit):
             V = np.concatenate([np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{e - a:.3f}', '-i', bron, '-an', '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, H, W, 3) for a, e in delen])
         klap.append([n / FPS, 'zoef', .35, .3])
         klap += [[n / FPS + t, 'plof', 1.] for t in kl]
+        x, y = ANDERS.get(k, HOEK[:2])
+        beeldje = 84 if k == 5 else beeldje                        # val uit de lift: verbaasd kijken, niet lachen
         for q in V:
             q = q.copy()
             v = q[y - r - 8:y + r + 8, x - r - 8:x + r + 8]
             o = klein[beeldje % len(klein)]
+            o = o[:, ::-1] if x < W / 2 else o                         # hij kijkt altijd naar het midden van het beeld
             beeldje += 1
             v[:] = (v * (1 - rand) + np.array((250, 240, 214)) * (rand - rand * in_) + o * in_ * rand).clip(0, 255).astype(np.uint8)
-            q[60:150] = (q[60:150] * (1 - naam[..., 3:] / 255) + naam[..., :3] * naam[..., 3:] / 255).astype(np.uint8)
+            q[225:315] = (q[225:315] * (1 - naam[..., 3:] / 255) + naam[..., :3] * naam[..., 3:] / 255).astype(np.uint8)
             P.stdin.write(q.tobytes())
         n += len(V)
         reactie(k)
