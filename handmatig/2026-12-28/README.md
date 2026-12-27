@@ -24,3 +24,13 @@ Bron: naturhotel.at, gelezen op 27 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #kleinwalsertal
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1405-story-story-21-ma-28dec-skihotel-chesavalisa/01-story-21-ma-28dec-skihotel-chesavalisa.mp4)
+- Tags: @naturhotelchesavalisa @okbergbahnen
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
