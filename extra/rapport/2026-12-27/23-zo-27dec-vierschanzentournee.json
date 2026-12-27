@@ -1,0 +1,670 @@
+{
+ "formaat": "reel",
+ "duur": 36.49,
+ "achtergrond": {
+  "naam": "bergdorp",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    36.49,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-23-zo-27dec-vierschanzentournee-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.035,
+       0.675,
+       "Servus"
+      ],
+      [
+       1.2,
+       0.19,
+       "Wisst"
+      ],
+      [
+       1.41,
+       0.11,
+       "ihr"
+      ],
+      [
+       1.6271,
+       0.0929,
+       "was"
+      ],
+      [
+       1.7291,
+       0.1109,
+       "es"
+      ],
+      [
+       1.8728,
+       0.0372,
+       "bei"
+      ],
+      [
+       1.9684,
+       0.1016,
+       "der"
+      ],
+      [
+       2.0933,
+       0.9367,
+       "Vierschanzentournee"
+      ],
+      [
+       3.0344,
+       0.2156,
+       "in"
+      ],
+      [
+       3.3224,
+       0.1276,
+       "all"
+      ],
+      [
+       3.4811,
+       0.1489,
+       "den"
+      ],
+      [
+       3.6487,
+       0.2913,
+       "Jahren"
+      ],
+      [
+       3.9551,
+       0.2349,
+       "noch"
+      ],
+      [
+       4.2245,
+       0.1555,
+       "nie"
+      ],
+      [
+       4.44,
+       0.37,
+       "gegeben"
+      ],
+      [
+       4.8191,
+       0.2209,
+       "hat"
+      ]
+     ],
+     "tekst": "Servus! Wisst ihr, was es bei der Vierschanzentournee in all den Jahren noch nie gegeben hat …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-23-zo-27dec-vierschanzentournee-stem\\zin02.wav",
+     "van": 6.673,
+     "woorden": [
+      [
+       0.01,
+       0.17,
+       "Bei"
+      ],
+      [
+       0.18,
+       0.04,
+       "der"
+      ],
+      [
+       0.22,
+       0.94,
+       "fünfundsiebzigsten"
+      ],
+      [
+       1.2317,
+       0.2783,
+       "Tournee"
+      ],
+      [
+       1.5942,
+       0.6258,
+       "springen"
+      ],
+      [
+       2.2739,
+       0.4961,
+       "erstmals"
+      ],
+      [
+       2.82,
+       0.16,
+       "auch"
+      ],
+      [
+       3.01,
+       0.04,
+       "die"
+      ],
+      [
+       3.1087,
+       0.3813,
+       "Frauen"
+      ],
+      [
+       3.5582,
+       0.0718,
+       "um"
+      ],
+      [
+       3.6541,
+       0.0659,
+       "den"
+      ],
+      [
+       3.8217,
+       0.3783,
+       "Goldenen"
+      ],
+      [
+       4.2517,
+       0.3583,
+       "Adler"
+      ],
+      [
+       5.0,
+       0.11,
+       "Des"
+      ],
+      [
+       5.1244,
+       0.1456,
+       "is"
+      ],
+      [
+       5.3167,
+       0.3433,
+       "wos"
+      ]
+     ],
+     "tekst": "Bei der fünfundsiebzigsten Tournee springen erstmals auch die *Frauen* um den Goldenen Adler. Des is wos!",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-23-zo-27dec-vierschanzentournee-stem\\zin03.wav",
+     "van": 13.018,
+     "woorden": [
+      [
+       0.0,
+       0.13,
+       "Ab"
+      ],
+      [
+       0.22,
+       0.44,
+       "Montag"
+      ],
+      [
+       0.675,
+       0.205,
+       "sind"
+      ],
+      [
+       0.897,
+       0.443,
+       "vierzig"
+      ],
+      [
+       1.344,
+       0.576,
+       "Athletinnen"
+      ],
+      [
+       1.963,
+       0.417,
+       "dabei"
+      ],
+      [
+       2.83,
+       0.04,
+       "und"
+      ],
+      [
+       2.9213,
+       0.1487,
+       "ihre"
+      ],
+      [
+       3.09,
+       0.49,
+       "Wettkämpfe"
+      ],
+      [
+       3.6823,
+       0.2377,
+       "finden"
+      ],
+      [
+       3.9708,
+       0.3792,
+       "jeweils"
+      ],
+      [
+       4.3878,
+       0.3422,
+       "einen"
+      ],
+      [
+       4.7815,
+       0.2185,
+       "Tag"
+      ],
+      [
+       5.0135,
+       0.0665,
+       "vor"
+      ],
+      [
+       5.1829,
+       0.2271,
+       "jenen"
+      ],
+      [
+       5.441,
+       0.099,
+       "der"
+      ],
+      [
+       5.5614,
+       0.2486,
+       "Männer"
+      ],
+      [
+       5.8307,
+       0.3093,
+       "statt"
+      ]
+     ],
+     "tekst": "Ab Montag sind vierzig Athletinnen dabei, und ihre Wettkämpfe finden jeweils einen Tag vor jenen der Männer statt.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-23-zo-27dec-vierschanzentournee-stem\\zin04.wav",
+     "van": 19.767,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "In"
+      ],
+      [
+       0.14,
+       0.54,
+       "Österreich"
+      ],
+      [
+       0.68,
+       0.38,
+       "springen"
+      ],
+      [
+       1.06,
+       0.12,
+       "sie"
+      ],
+      [
+       1.19,
+       0.08,
+       "am"
+      ],
+      [
+       1.3237,
+       0.3563,
+       "zweiten"
+      ],
+      [
+       1.785,
+       0.185,
+       "Jänner"
+      ],
+      [
+       2.0548,
+       0.0452,
+       "am"
+      ],
+      [
+       2.1574,
+       0.5326,
+       "Bergisel"
+      ],
+      [
+       2.6969,
+       0.1131,
+       "in"
+      ],
+      [
+       2.846,
+       0.584,
+       "Innsbruck"
+      ],
+      [
+       3.84,
+       0.04,
+       "und"
+      ],
+      [
+       3.8875,
+       0.1725,
+       "am"
+      ],
+      [
+       4.0793,
+       0.3407,
+       "fünften"
+      ],
+      [
+       4.5066,
+       0.3034,
+       "Jänner"
+      ],
+      [
+       4.83,
+       0.21,
+       "steht"
+      ],
+      [
+       5.0538,
+       0.0762,
+       "in"
+      ],
+      [
+       5.1585,
+       0.8015,
+       "Bischofshofen"
+      ],
+      [
+       6.0143,
+       0.0557,
+       "die"
+      ],
+      [
+       6.1453,
+       0.2547,
+       "erste"
+      ],
+      [
+       6.4735,
+       0.4365,
+       "Siegerin"
+      ],
+      [
+       6.9163,
+       0.3337,
+       "fest"
+      ]
+     ],
+     "tekst": "In Österreich springen sie am zweiten Jänner am Bergisel in Innsbruck, und am fünften Jänner steht in Bischofshofen die erste Siegerin fest.",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-23-zo-27dec-vierschanzentournee-stem\\zin05.wav",
+     "van": 27.621,
+     "woorden": [
+      [
+       0.0,
+       0.45,
+       "Also"
+      ],
+      [
+       0.82,
+       0.19,
+       "schaut"
+      ],
+      [
+       1.11,
+       0.04,
+       "ihr"
+      ],
+      [
+       1.1991,
+       0.0709,
+       "im"
+      ],
+      [
+       1.2853,
+       0.4647,
+       "Stadion"
+      ],
+      [
+       1.7799,
+       0.1101,
+       "zu"
+      ],
+      [
+       1.9625,
+       0.2375,
+       "oder"
+      ],
+      [
+       2.2539,
+       0.3661,
+       "daheim"
+      ],
+      [
+       2.69,
+       0.1,
+       "auf"
+      ],
+      [
+       2.82,
+       0.12,
+       "dem"
+      ],
+      [
+       2.9592,
+       0.3808,
+       "Sofa"
+      ],
+      [
+       3.83,
+       0.09,
+       "Ich"
+      ],
+      [
+       3.94,
+       0.12,
+       "bin"
+      ],
+      [
+       4.1618,
+       0.4482,
+       "gespannt"
+      ],
+      [
+       5.12,
+       0.29,
+       "Pfiat"
+      ],
+      [
+       5.48,
+       0.23,
+       "enk"
+      ],
+      [
+       6.05,
+       0.08,
+       "und"
+      ],
+      [
+       6.1593,
+       0.4307,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, schaut ihr im Stadion zu oder daheim auf dem Sofa? Ich bin gespannt! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Evenement",
+   "tekst": "75e Vierschanzentournee",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.673
+  },
+  {
+   "soort": "bord",
+   "kop": "Voor het eerst",
+   "tekst": "ook vrouwen om de Gouden Adelaar",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.673,
+   "tot": 13.018
+  },
+  {
+   "soort": "bord",
+   "kop": "Vanaf ma 28 dec",
+   "tekst": "40 atletes · een dag vóór de mannen",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.018,
+   "tot": 19.767
+  },
+  {
+   "soort": "bord",
+   "kop": "In Oostenrijk",
+   "tekst": "Innsbruck 2 jan · Bischofshofen 5 jan",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.767,
+   "tot": 27.621
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "sport.orf.at · vierschanzentournee.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 27.621,
+   "tot": 36.487
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "75e",
+   "bij": "Vierschanzentournee",
+   "van": 6.673,
+   "tot": 13.018
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "40",
+   "bij": "atletes",
+   "van": 13.018,
+   "tot": 19.767
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@vierschanzentournee",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Weet je wat er op de Vierschanzentournee in al die jaren nog nooit was?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.673
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de 75e Tournee springen voor het eerst ook de vrouwen om de Gouden Adelaar!",
+   "y": 0.975,
+   "van": 6.673,
+   "tot": 13.018
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vanaf maandag doen 40 atletes mee, telkens een dag vóór de mannen.",
+   "y": 0.975,
+   "van": 13.018,
+   "tot": 19.767
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Innsbruck op 2 januari, en op 5 januari in Bischofshofen de eerste winnares.",
+   "y": 0.975,
+   "van": 19.767,
+   "tot": 27.621
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kijk jij in het stadion of thuis op de bank? Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 27.621,
+   "tot": 36.487
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-3.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

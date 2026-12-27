@@ -54,7 +54,28 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-23-zo-27dec-vierschanzentournee.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1200-reel-reel-23-zo-27dec-vierschanzentournee/01-reel-23-zo-27dec-vierschanzentournee.mp4)
+- Tags: @vierschanzentournee
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: op de Vierschanzentournee in Innsbruck en Bischofshofen springen dit jaar voor het eerst ook vrouwen (@vierschanzentournee) 🦅 Het is de 75e editie van het beroemde schansspringtoernooi, en volgens de ORF strijden vanaf maandag 28 december 40 atletes om de Gouden Adelaar. Hun wedstrijden zijn telkens een dag vóór die van de mannen. In Oostenrijk springen de vrouwen op zaterdag 2 januari op de Bergisel in Innsbruck, Tirol (wedstrijd om 15.30 uur, de mannen op zondag 3 januari om 16.30 uur). Op dinsdag 5 januari staat in Bischofshofen, Salzburgerland, de eerste winnares vast: 74 jaar na de eerste editie voor de mannen. De mannen sluiten daar af op 6 januari. De première was al eerder gepland, maar werd volgens de ORF uitgesteld door problemen met de organisatie en de infrastructuur: zo ontbrak op de Bergisel verlichting. Het prijzengeld is nog niet gelijk: de winnaar bij de mannen krijgt 100.000 euro, de winnares 30.000 euro. De prijzenpot voor de vrouwen moet tegen 2029 naar 50.000 euro stijgen. Het programma is onder voorbehoud.
+
+Jij: kijken in het stadion 🅰 of thuis op de bank 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Vierschanzentournee · schansspringen · Innsbruck Bergisel · Bischofshofen · wintersport Oostenrijk
+
+Bron: sport.orf.at (26 dec 2026), vierschanzentourneeinnsbruck.com en vierschanzentournee.com, gelezen op 27 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #innsbruck
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1400-reel-reel-17-zo-27dec-skihotel-thecrystal/01-reel-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -75,7 +96,7 @@ Bron: vayaresorts.com, gelezen op 26 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1405-story-story-17-zo-27dec-skihotel-thecrystal/01-story-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -85,7 +106,7 @@ Geen caption (story).
 
 ---
 
-## 6. 17:00 · reel (muziek zit al in het filmpje)
+## 7. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1700-reel-reel-20-zo-27dec-afdaling-langerzug/01-reel-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -106,7 +127,7 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 dec 2026.
 
 ---
 
-## 7. 17:05 · story (muziek zit al in het filmpje)
+## 8. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1705-story-story-20-zo-27dec-afdaling-langerzug/01-story-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
