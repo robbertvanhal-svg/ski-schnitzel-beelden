@@ -131,11 +131,8 @@ def _onkel_houding(spec, laag, t, film):
         p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))
     else:
         p = {**Hd.RUST, **Hd.houding(h)}
-    if laag.get('blik'):                     # kijkt even omhoog: zit daar iets op zijn hoed?
-        a, b = laag['blik']
-        u = Hd.zacht((t - a) / .15) * Hd.zacht((b - t) / .15)
-        if u > 0:
-            p = {**p, 'kijk': Hd._meng(p['kijk'], (-.15, 1.), u), 'frons': p['frons'] * (1 - u) - .6 * u, 'hoofd': Hd._meng(p['hoofd'], (-7, 4, 0), u)}
+    if laag.get('bezoek'):                   # het maatje op zijn hoed
+        p = Mj.invloed(p, laag['bezoek'], t)
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0),
                      None if 'tempo' in laag else spec.get('_tellen'), zwiep=not veert_mee(spec, film))
@@ -758,9 +755,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     elif s == 'maatje':
         if spec.get('_hoed'):
             hx, hy, m = spec['_hoed']
-            pose, dx, dy, spiegel = Mj.stand(l, t)
-            g = Mj.HOOGTE * H * spec.get('_shot', (1.,))[0]
-            T.kraai(fr, pose, hx + dx * g, hy - MAATJE_OP * m + dy * g, g, spiegel, 0.)
+            Mj.teken(fr, l, t, hx, hy - MAATJE_OP * m, Mj.HOOGTE * H * spec.get('_shot', (1.,))[0], lambda d, a, b, w: ding_in_licht(d, a, b, w, spec, t))
     elif s == 'ding':
         d, b = T.ding(l['naam']), nu(l.get('breedte', .3), t) * W
         g = ding_in_licht(d, x, y, b, spec, t) if l.get('belicht', True) else d

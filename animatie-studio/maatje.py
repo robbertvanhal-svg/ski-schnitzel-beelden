@@ -1,21 +1,31 @@
 """Een vast maatje: "maatje": "auto" laat in elke film een alpenkauw op Onkels hoed landen. Onkel zelf heeft niets in de gaten.
 
-Halverwege pikt hij aan de veer, praat hij Onkel na of kijkt hij mee, en als Onkel naar boven kijkt doet hij alsof er niets is.
-Aan het slot zit hij er weer en krast hij na "Tschüss". Welke streek het wordt hangt af van de tekst van de film, dus films
-van dezelfde dag verschillen. Zelf kiezen: "maatje": "veer", "napraten" of "meekijken".
+Halverwege trekt hij aan de veer, praat hij Onkel na, danst hij of valt hij in slaap, en als Onkel naar boven kijkt fluit hij onschuldig.
+Aan het slot zit hij er weer en maakt hij na "Tschüss" een buiging. Welke streek het wordt hangt af van de tekst van de film, dus films
+van dezelfde dag verschillen. Zelf kiezen: "maatje": "veer", "napraten", "dans" of "dutje".
+De tekeningen staan klaar in beelden/vogel (gemaakt met vogel_teken.py), dus op de pc kost hij bijna geen tijd.
 Hij komt niet in films over gevaar of ongevallen, niet bij de weerkaart, niet tijdens een clipje en niet als er onder het bord geen plek is.
 """
+import json
+import math
+import os
 import re
 import zlib
 
-import teken as T
+import cv2
 
-STREKEN = ('veer', 'napraten', 'meekijken')
+import teken as T
+from vogel_acts import ACTS, FPS
+
+STREKEN = ('veer', 'napraten', 'dans', 'dutje')
 ERNST = r'lawine|ongeval|ongeluk|gewond|nood|overle[ed]|\bdood|dode|gevaar|vermist|redding|storm|\b140\b|\b112\b'
-DUUR = 5.6                    # seconden dat hij halverwege blijft
-HOOGTE = .098                 # deel van de beeldhoogte, bij zoom 1
-VLUCHT = .75                  # seconden vliegen, heen en terug
-SLOT = 2.3                    # zo lang voor het laatste woord landt hij aan het slot
+HOOGTE = .102                 # deel van de beeldhoogte, bij zoom 1
+VLUCHT = .9                   # seconden vliegen, heen en terug
+PLOF = .21                    # zo lang na het begin van de landing raken de poten de hoed
+TREK = 30.                    # graden dat de veer meebuigt als hij trekt
+LANG_BEELD = {n: len(a) for n, a in ACTS.items()}
+LANG = {n: (k - 1) / FPS for n, k in LANG_BEELD.items()}
+SLOT = 2.6                    # zo lang voor het laatste woord landt hij aan het slot
 
 
 def _vast(o, k, d):
@@ -70,7 +80,8 @@ def maatje(spec):
     if None in (x, y, h) or y - h < .36 or o.get('van') or o.get('uitrusting', 'dracht') != 'dracht' or not woorden or re.search(ERNST, tekst, re.I):
         return spec
     subs = [s for _, s in spec.get('_decors', [])] or [spec]
-    streek = wens if wens in STREKEN else STREKEN[zlib.crc32(tekst.encode()) % len(STREKEN)]
+    eerst = STREKEN.index(wens) if wens in STREKEN else zlib.crc32(tekst.encode()) % len(STREKEN)
+    keus = [wens] if wens in STREKEN else STREKEN[eerst:] + STREKEN[:eerst]
     eind = max(e for _, e in woorden)
     slot = max(0., min(eind - SLOT, duur - 2.8))
     dicht = [(s['van'], s.get('tot', duur)) for q in subs for s in q.get('shots', []) if s.get('zoom', 1.) > 1.1]
@@ -85,18 +96,21 @@ def maatje(spec):
     else:
         slot = None
     # halverwege: het vrije stuk dat het dichtst bij 45% van de film ligt
-    tot = (slot if slot is not None else duur) - 5
-    kan = [t / 10 for t in range(50, int(max(0, tot - DUUR) * 10))
-           if vrij(t / 10, t / 10 + DUUR, dicht + clips + vol + [(w, w + .8) for w in wissels])]
+    tot = (slot if slot is not None else duur) - 3
     nieuw = []
-    if kan:
-        t0 = min(kan, key=lambda t: abs(t + DUUR / 2 - .45 * duur))
-        nieuw.append(dict(soort='maatje', van=t0, tot=round(t0 + DUUR, 2), streek=streek))
-        o['blik'] = [t0 + 2.75, t0 + 3.75]                      # dan kijkt Onkel even omhoog
+    for streek in keus:                                         # past de eerste keus niet rond het midden, dan een andere streek
+        d = duur_van(streek)
+        kan = [t / 10 for t in range(50, int(max(0, tot - d) * 10))
+               if vrij(t / 10, t / 10 + d, dicht + clips + vol + [(w, w + .8) for w in wissels])]
+        if kan:
+            t0 = min(kan, key=lambda t: abs(t + d / 2 - .45 * duur))
+            nieuw.append((abs(t0 + d / 2 - .45 * duur) > .16 * duur, len(nieuw), dict(soort='maatje', van=t0, tot=round(t0 + d, 2), streek=streek)))
+    nieuw = [min(nieuw, key=lambda n: n[:2])[2]] if nieuw else []
     if slot is not None:
         nieuw.append(dict(soort='maatje', van=round(slot, 2), streek='slot', krast=round(eind + .12, 2)))
     for l in nieuw:
         l['woorden'] = [w for w in woorden if w[1] > l['van']]
+    o['bezoek'] = nieuw                                         # Onkel merkt er iets van
     i = lagen.index(o) + 1
     spec['lagen'] = lagen[:i] + nieuw + lagen[i:]
     for _, s in spec.get('_decors', []):
@@ -105,38 +119,115 @@ def maatje(spec):
     return spec
 
 
-def zacht(u):
+# ---------- spelen: welk beeldje op welk moment, en wat Onkel ervan merkt
+def _zacht(u):
     u = max(0., min(1., u))
     return u * u * (3 - 2 * u)
 
 
-def stand(l, t):
-    """(pose, dx, dy, spiegel) op tijd t; dx en dy zijn de afstand tot de hoed, in eigen lengtes."""
-    u = t - l['van']
-    slag = ('vl0', 'vl1', 'vl2', 'vl3', 'vl2', 'vl1')[int(t * 14 + 1e-6) % 6]
-    if u < VLUCHT:                                              # van links boven, onder het bord door, op de hoed
-        k = zacht(u / VLUCHT)
-        return slag, -5.2 * (1 - k), -.5 - .25 * (1 - k), False
-    weg = l.get('tot', 1e9) - t
-    if weg < VLUCHT:                                            # en terug naar links
-        k = (1 - weg / VLUCHT) ** 1.6
-        return ('vh0', 'vh2')[int(t * 14) % 2] if k < .3 else slag, -5.6 * k, -.5 - .3 * k, True
-    u -= VLUCHT
-    plof = .10 * max(0., 1 - u / .18)                           # veert even door bij het landen
-    praat = any(a <= t < b for a, b in l.get('woorden', [])) and int(t * 9) % 2 == 0
+def verloop(l):
+    """[(begin, act)] van een bezoek; begin in seconden vanaf het binnenvliegen. None = tot het volgende."""
+    s = [(VLUCHT - PLOF, 'landing')]
+    na = lambda: s[-1][0] + LANG[s[-1][1]]
+    s.append((na(), 'rond'))
     if l['streek'] == 'slot':
-        if t >= l['krast']:
-            return ('zitv3' if (t - l['krast']) % .5 < .3 and t - l['krast'] < 1. else 'zitv'), 0, plof, False
-        return ('zit4' if u < .2 else 'zit3' if praat else 'zit0'), 0, plof, False
-    if u < .2:
-        return 'zit4', 0, plof, False
-    if u < .8:
-        return ('zitv' if u < .5 else 'zitv2'), 0, 0, False     # wie kijkt daar?
-    if 1.9 <= u < 3.05:                                         # Onkel kijkt omhoog: doodstil doen alsof er niets is
-        return 'zitv', 0, 0, False
-    na = u >= 3.05
-    if l['streek'] == 'veer':
-        return ('hapt' if (u * 2.6) % 1 < .5 else 'zit4'), 0, 0, True
+        slot = l['krast'] - l['van']
+        return s + [(na(), 'zit')] * (na() < slot - .05) + [(slot, 'buiging')]
     if l['streek'] == 'napraten':
-        return ('zitv3' if praat else 'zitv'), 0, 0, False
-    return ('zit2' if (u * 1.1) % 1 < .5 else 'zit1'), 0, 0, na
+        s.append((na(), 'praat'))
+        s.append((s[-1][0] + 2.4, 'betrapt_p'))
+    else:
+        s.append((na(), l['streek']))
+        if l['streek'] != 'dutje':
+            s.append((na(), 'betrapt' if l['streek'] == 'veer' else 'betrapt_r'))
+    return s + [(na(), 'opstijgen')]
+
+
+def duur_van(streek):
+    b, a = verloop(dict(streek=streek, van=0))[-1]
+    return b + LANG[a] + VLUCHT - .1
+
+
+def stand(l, t):
+    """(beeldje, dx, dy) op tijd t; dx en dy zijn de afstand van de poten tot de hoed, in vogels."""
+    u = t - l['van']
+    if u < VLUCHT - PLOF:
+        naam, i = 'heen', int(u * FPS + 1e-6) % LANG_BEELD['heen']
+    else:
+        S = verloop(l)
+        b, naam = max((x for x in S if x[0] <= u + 1e-6), key=lambda x: x[0])
+        i = int((u - b) * FPS + 1e-6)
+        if naam == 'praat':                                     # beweegt zijn snavel op Onkels woorden, en zijn kop per woord een andere kant op
+            w = next((k for k, (p, q) in enumerate(l['woorden']) if p <= t < q), None)
+            return f"stand_praat{(w or 0) % 2}{0 if w is None else (1, 2, 1, 0)[int(t * 12) % 4]}", 0, 0
+        if naam == 'zit':
+            return 'stand_zit' + ('dicht' if i % 40 in (18, 19, 20) else '10' if 24 < i % 60 < 46 else '00'), 0, 0
+        if naam == 'opstijgen' and i >= LANG_BEELD[naam]:
+            naam, i = 'weg', (i - LANG_BEELD[naam]) % LANG_BEELD['weg']
+        i = min(i, LANG_BEELD[naam] - 1)
+    k = 1.
+    if u < VLUCHT:                                              # scheert van links omhoog en remt af boven de hoed
+        k = 1 - (1 - u / VLUCHT) ** 1.7
+        return f'{naam}_{i:02d}', -4.6 * (1 - k), .40 * (1 - k)
+    if l['streek'] != 'slot':
+        b = verloop(l)[-1][0] + .18
+        if u > b:
+            k = (u - b) / (VLUCHT + .1)
+            return f'{naam}_{i:02d}', -4.8 * k ** 1.5, .22 * _zacht(k * 2) - .25 * k * k
+    return f'{naam}_{i:02d}', 0, 0
+
+
+def invloed(p, bezoeken, t):
+    """Wat Onkel merkt: een knikje als de vogel landt, een zwiep aan de veer als hij trekt, en dan kijkt hij naar boven."""
+    for l in bezoeken:
+        u = t - l['van']
+        if u < 0 or t > l.get('tot', 1e9):
+            continue
+        p, hoofd, veer, hoed = dict(p), 0., 0., 0.
+        dreun = lambda a, sterk, snel=16.: sterk * math.exp(-5 * (u - a)) * math.sin(snel * (u - a)) if u > a else 0.
+        hoofd += dreun(VLUCHT, 7.)
+        hoed += dreun(VLUCHT, 5., 20.)
+        for b, a in verloop(l):
+            if a == 'veer':
+                for q in (.86, 1.08):
+                    veer += dreun(b + q, 9., 26.)
+                trek = _zacht((u - b - 1.28) / .16) * (u < b + 1.95)
+                veer += -TREK * trek * (1 + .12 * math.sin(28 * u)) + dreun(b + 1.95, TREK * 1.2, 21.)
+                hoed += 3. * trek
+                hoofd += 2. * trek
+            if a == 'dutje':
+                hoed += dreun(b + 1.98, 6., 20.)
+            if a == 'dans' and b < u < b + 2.3:
+                hoed += 2.2 * math.sin(math.pi * (u - b - .12) / .29)
+            if a == 'opstijgen':
+                hoed += dreun(b + .16, 5., 20.)
+            if a.startswith('betrapt'):
+                k = _zacht((u - b + .10) / .13) * _zacht((b + .74 - u) / .13)
+                if k > 0:
+                    mix = lambda x, y: tuple(c + (d - c) * k for c, d in zip(x, y))
+                    p.update(kijk=mix(p['kijk'], (0., 1.)), hoofd=mix(p['hoofd'], (-11., 5., 0.)), frons=p['frons'] * (1 - k) - .8 * k, verr=max(p['verr'], .9 * k))
+                    if k > .4:
+                        p['knip'] = 0                           # ook als hij net lacht met zijn ogen dicht
+        h = p['hoofd']
+        p.update(hoofd=(h[0] + hoofd, *h[1:]), veer=p['veer'] + veer, hoed=p['hoed'] + hoed)
+    return p
+
+
+def teken(fr, l, t, x, y, g, licht):
+    """Zet hem met zijn poten op (x, y); g = zijn hoogte in beeldpunten. licht(laag, x, y, breedte) geeft hem het licht van de plek."""
+    A = T.onthoud('vogel-ankers', lambda: json.load(open(os.path.join(T.BEELDEN, 'vogel', 'ankers.json'))))
+    naam, dx, dy = stand(l, t)
+    d = T.onthoud(('vogel', naam), lambda: T.lees(os.path.join(T.BEELDEN, 'vogel', naam + '.webp')))
+    z = g / (1.1 * A['eenheid'])
+    ax, ay = A['poten'][naam]
+    x, y = x + dx * g, y + dy * g
+    if abs(dx) < .02:
+        T.schaduw(fr, x, y, .30 * g, .45)
+    n, kaal = d.shape, d
+    d = licht(d, x + (n[1] / 2 - ax) * z, y + (n[0] / 2 - ay) * z, n[1] * z)
+    if d.shape != n:                                            # het licht kreeg een rand lucht van 40 beeldpunten om hem heen
+        f = (d.shape[1] - 80) / n[1]
+        eigen = cv2.copyMakeBorder(cv2.resize(kaal, (d.shape[1] - 80, d.shape[0] - 80), interpolation=cv2.INTER_AREA), 40, 40, 40, 40, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0))
+        d = cv2.addWeighted(d, .3, eigen, .7, 0)                # veel zachter dan bij Onkel, anders verbleken zijn dunne poten
+        ax, ay, z = 40 + ax * f, 40 + ay * f, z / f
+    T.leg(fr, d, (ax, ay), x, y, z)

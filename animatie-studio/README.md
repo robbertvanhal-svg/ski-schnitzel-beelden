@@ -127,9 +127,11 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
-- Een vast maatje: `"maatje": "auto"`. Een alpenkauw landt halverwege op Onkels hoed en haalt een streek uit (`veer`, `napraten` of
-  `meekijken`, te kiezen in plaats van `auto`), en zit er bij "Tschüss" weer. Hij vraagt `woorden` bij de stem en slaat films over
-  gevaar of ongevallen, de weerkaart, clipjes en te lage borden over. Kost geen extra tekentijd van betekenis. Code: `maatje.py`.
+- Een vast maatje: `"maatje": "auto"`. Een alpenkauw met een geruit halsdoekje landt halverwege op Onkels hoed en haalt een streek uit
+  (`veer`, `napraten`, `dans` of `dutje`, te kiezen in plaats van `auto`). Onkels hoed wiebelt mee, de veer buigt en hij kijkt even omhoog.
+  Bij "Tschüss" zit de vogel er weer en maakt hij een buiging. Hij vraagt `woorden` bij de stem en slaat films over gevaar of ongevallen, de
+  weerkaart, clipjes en te lage borden over. Spelen: `maatje.py`. De 397 tekeningen staan klaar in `beelden/vogel`; alleen als de vogel zelf
+  verandert maak je ze opnieuw met `python vogel_teken.py` (bewegingen in `vogel_acts.py`, figuur in `onkel3d_model/vogel.py`).
 - Meteen beginnen: `"titel": {"vorm": "vraag", "tekst": "Een skihotel uit 1507?"}`. Onkel staat er vanaf het eerste beeld, met een korte
   vraag groot op een rood bord (hooguit 34 tekens; dat is ook de omslag). Na `duur` seconden (standaard 3) gaat het bord omhoog en komt het
   gewone bord. Dit kost geen tijd vooraf: laat de eerste zin op .35 beginnen.
