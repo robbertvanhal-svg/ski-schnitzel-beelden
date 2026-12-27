@@ -55,3 +55,13 @@ Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Ge
 #wintersport #skivakantie #oostenrijk #skigeschiedenis #vorarlberg
 ```
 
+---
+
+## 4. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1805-story-story-22-ma-28dec-merk-head/01-story-22-ma-28dec-merk-head.mp4)
+- Tags: @head_ski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
