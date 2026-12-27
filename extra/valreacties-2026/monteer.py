@@ -24,7 +24,7 @@ STUK = [([(22.72, 24.), (.96, 1.44)], 175, [.80]), ([(2.80, 5.5)], 190, [1.63]),
         ([(12.18, 13.44)], 155, []), ([(13.50, 16.88)], 268, [2.85]), ([(18., 22.60)], 255, [2.6, 3.55])]
 SNEDE = (420, 746, 95)                                             # breedte, hoogte, links: hierbinnen staan geen knoppen van de app
 BRON = 'beelden: @KANAL1ZE (YouTube)'
-MUZIEK = os.path.join(M, '..', '..', 'muziek', 'onkel-wiener-hollare.mp3')                # moet langer zijn dan de film
+MUZIEK = os.path.join(M, '..', '..', 'muziek', 'plat-op-zn-snoet.mp3')      # moet langer zijn dan de film; de film eindigt samen met het lied
 HOEK = (W - 320, H - 500, 175)                                     # Onkel die meekijkt: midden en straal
 ANDERS = {1: (215, H - 440), 4: (215, H - 440), 6: (215, 530)}                        # bij deze vallen gebeurt het rechtsonder: dan zit hij links
 
@@ -72,6 +72,24 @@ def plak(q, im, x, y):
 def geluid(p, **k):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(HZ), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
     return np.frombuffer(r, np.float32)
+
+
+def lied(p, n):
+    """De laatste n monsters van het lied, gelijkmatig van sterkte: gewoon, en met de zang gedempt (die zit in het midden)."""
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '2', '-ar', str(HZ), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    x = np.frombuffer(r, np.float32).reshape(-1, 2)
+    assert len(x) >= n, f'{p} is korter dan de film: dan valt de muziek weg'
+    x = x[-n:]
+    midden, zij = x.mean(1), (x[:, 0] - x[:, 1]) / 2
+    F, f = np.fft.rfft(midden), np.fft.rfftfreq(n, 1 / HZ)
+    laag = np.fft.irfft(F * (1 / (1 + (f / 190) ** 8) + .7 / (1 + (6500 / np.maximum(f, 1)) ** 8)), n)
+    uit = []
+    for y in (midden, laag + 1.6 * zij):
+        k = HZ // 10
+        e = np.sqrt(np.convolve([(y[i:i + k] ** 2).mean() for i in range(0, n, k)], np.ones(30) / 30, 'same') + 1e-7)
+        y = y * np.interp(np.arange(n), np.arange(len(e)) * k + k / 2, e) ** -.6
+        uit.append((y / np.sqrt((y ** 2).mean())).astype(np.float32))
+    return uit
 
 
 def kaart(n):
@@ -161,14 +179,12 @@ def main(bron, uit):
     P.stdin.close()
     P.wait()
     N = int(n / FPS * HZ)
-    mu = geluid(MUZIEK)
-    assert len(mu) >= N, f'{MUZIEK} is korter dan de film: dan valt de muziek weg'
-    mu = mu[:N] / np.sqrt((mu[:N] ** 2).mean())
     t = np.arange(N) / HZ
-    vol = np.full(N, .095)
-    for a, b in zacht:                                             # muziek zachter als hij praat, maar altijd goed hoorbaar
-        vol = np.minimum(vol, .095 - .045 * np.clip(np.minimum((t - a + .15) / .25, (b - t + .1) / .25), 0, 1))
-    tot = (mu * vol).astype(np.float32)
+    vol, zang = lied(MUZIEK, N)
+    praat = np.zeros(N, np.float32)
+    for a, b in zacht:                                             # als hij praat: zachter en bijna zonder zang, maar altijd goed hoorbaar
+        praat = np.maximum(praat, np.clip(np.minimum((t - a + .15) / .25, (b - t + .1) / .25), 0, 1))
+    tot = (vol * .095 * (1 - praat) + zang * .055 * praat).astype(np.float32)
     for t0, s in stem:
         i = int(t0 * HZ)
         s = s[:N - i]
