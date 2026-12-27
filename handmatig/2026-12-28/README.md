@@ -34,3 +34,24 @@ Bron: naturhotel.at, gelezen op 27 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 3. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1800-reel-reel-22-ma-28dec-merk-head/01-reel-22-ma-28dec-merk-head.mp4)
+- Tags: @head_ski
+
+Caption:
+
+```text
+Skimerk uit Oostenrijk: Head, Kennelbach in Vorarlberg (@head_ski) ⛷️ Het verhaal begint ver van de Alpen. Volgens de eigen site werkte Howard Head vanaf 1939 bij een Amerikaanse vliegtuigbouwer, eerst als klinker en later als ingenieur. Hij kocht voor 250 dollar een lintzaag en ging in zijn vrije tijd ski's ontwerpen. In 1947 begon hij aan de eerste metalen ski: twee lagen aluminium op zijwanden van multiplex, met een kern van kunststof in honingraatvorm. In 1950 richtte hij de HEAD Ski Company op. In 1969 stelde Head het eerste aluminium tennisracket voor, en in datzelfde jaar werd het bedrijf verkocht. Vandaag is HEAD Sport GmbH gevestigd in Kennelbach, in Vorarlberg.
+
+Jij: liever op ski's 🅰 of op de tennisbaan 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+skimerk Head · skigeschiedenis · metalen ski · Vorarlberg · wintersport Oostenrijk
+
+Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Geen samenwerking of advertentie.
+
+#wintersport #skivakantie #oostenrijk #skigeschiedenis #vorarlberg
+```
+
