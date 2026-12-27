@@ -1,0 +1,4 @@
+Soort: story
+Plaatsen: zo snel mogelijk
+Bestanden (in deze volgorde):
+  https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/b8f6e1cfe0074d8df07511743b172921877053b1/webcam/webcam-2026-12-27-zielhaus-hahnenkamm.mp4

@@ -54,7 +54,16 @@ Geen caption (story).
 
 ---
 
-## 4. 12:00 · reel (muziek zit al in het filmpje)
+## 4. zo snel mogelijk (klaargezet 09:55) · story (muziek zit al in het filmpje)
+
+- Filmpje: [webcam-2026-12-27-zielhaus-hahnenkamm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/0955-story-webcam-2026-12-27-zielhaus-hahnenkamm/01-webcam-2026-12-27-zielhaus-hahnenkamm.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 5. 12:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-23-zo-27dec-vierschanzentournee.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1200-reel-reel-23-zo-27dec-vierschanzentournee/01-reel-23-zo-27dec-vierschanzentournee.mp4)
 - Tags: @vierschanzentournee
@@ -75,7 +84,7 @@ Bron: sport.orf.at (26 dec 2026), vierschanzentourneeinnsbruck.com en vierschanz
 
 ---
 
-## 5. 12:05 · story (muziek zit al in het filmpje)
+## 6. 12:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-23-zo-27dec-vierschanzentournee.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1205-story-story-23-zo-27dec-vierschanzentournee/01-story-23-zo-27dec-vierschanzentournee.mp4)
 - Tags: @vierschanzentournee
@@ -85,7 +94,7 @@ Geen caption (story).
 
 ---
 
-## 6. 14:00 · reel (muziek zit al in het filmpje)
+## 7. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1400-reel-reel-17-zo-27dec-skihotel-thecrystal/01-reel-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -106,7 +115,7 @@ Bron: vayaresorts.com, gelezen op 26 dec 2026.
 
 ---
 
-## 7. 14:05 · story (muziek zit al in het filmpje)
+## 8. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1405-story-story-17-zo-27dec-skihotel-thecrystal/01-story-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -116,7 +125,7 @@ Geen caption (story).
 
 ---
 
-## 8. 17:00 · reel (muziek zit al in het filmpje)
+## 9. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1700-reel-reel-20-zo-27dec-afdaling-langerzug/01-reel-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -137,7 +146,7 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 en 27 dec 2
 
 ---
 
-## 9. 17:05 · story (muziek zit al in het filmpje)
+## 10. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1705-story-story-20-zo-27dec-afdaling-langerzug/01-story-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -147,7 +156,7 @@ Geen caption (story).
 
 ---
 
-## 10. 19:00 · reel (muziek zit al in het filmpje)
+## 11. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-24-zo-27dec-nachtski-semmering.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1900-reel-reel-24-zo-27dec-nachtski-semmering/01-reel-24-zo-27dec-nachtski-semmering.mp4)
 - Tags: @semmering_hirschenkogel
