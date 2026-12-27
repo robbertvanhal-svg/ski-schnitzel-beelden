@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (27 dec 2026).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-27.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/0831-story-weerbericht-2026-12-27/01-weerbericht-2026-12-27.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1400-reel-reel-17-zo-27dec-skihotel-thecrystal/01-reel-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -55,7 +66,7 @@ Bron: vayaresorts.com, gelezen op 26 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1405-story-story-17-zo-27dec-skihotel-thecrystal/01-story-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -65,7 +76,7 @@ Geen caption (story).
 
 ---
 
-## 4. 17:00 · reel (muziek zit al in het filmpje)
+## 5. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1700-reel-reel-20-zo-27dec-afdaling-langerzug/01-reel-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -86,7 +97,7 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 dec 2026.
 
 ---
 
-## 5. 17:05 · story (muziek zit al in het filmpje)
+## 6. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1705-story-story-20-zo-27dec-afdaling-langerzug/01-story-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
