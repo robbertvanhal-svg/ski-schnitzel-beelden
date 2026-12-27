@@ -1,6 +1,6 @@
 """Zet de echte valpartijen en de reacties van Onkel achter elkaar, met muziek, klappen en Onkel die in de hoek meekijkt.
 
-  python monteer.py opname.mp4 uit.mp4   (opname = schermopname van de short, 588 x 1280)
+  python monteer.py opname.mp4 uit.mp4 [muziek.mp3]   (opname = schermopname van de short, 588 x 1280)
   python monteer.py - proef.mp4          (zonder opname: een bordje op de plek van elke val)
 
 Het geluid van de short wordt niet gebruikt."""
@@ -185,4 +185,5 @@ def main(bron, uit):
 
 
 if __name__ == '__main__':
+    MUZIEK = sys.argv[3] if len(sys.argv) > 3 else MUZIEK
     main(sys.argv[1], sys.argv[2])
