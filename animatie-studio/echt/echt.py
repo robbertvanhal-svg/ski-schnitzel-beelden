@@ -19,7 +19,7 @@ class Helling:
     def hoogte(self,y):
         if np.ndim(y): return np.array([self.hoogte(q) for q in np.ravel(y)]).reshape(np.shape(y))
         return float(h2(self.midden(y),REF-y))
-    def schuin(self,y): return (self.hoogte(y+.6)-self.hoogte(y-.6))/1.2*-1
+    def schuin(self,y): return (self.hoogte(y+.6)-self.hoogte(y-.6))/1.2           # negatief = omlaag, net als in piste.py
 HL=Helling()
 # schuin(y) in skien.py: hoeveel de sneeuw per meter zakt naar het dal toe
 cam=lambda t: min(len(CAM)-1,int(round((t+START)*FPS)))
@@ -35,11 +35,11 @@ zj=HL.hoogte(yj); L=lambda *a: dict(lijn=[list(q) for q in a])
 zv=L(*[(t,zj+(HL.hoogte(yj+VY*VL)-zj)*min(1,(t-TJ)/VL)+g_*UP*(t-TJ)-.5*g_*(t-TJ)**2) for t in ts])
 hoogtegraad=lambda u: float(Hd.zacht(u))
 SK=dict(ski=1); STREK=dict(SK,L=[.56,-.34,1.18],R=[-.56,-.34,1.18],vL=[.135,.02,.17],vR=[-.135,.02,.17],romp=[6,0,0],hoofd=[-14,0,0],heup=[0,-.10,.02],sL=[30,16,0],sR=[30,-16,0],rek=1.05)
-HURK=dict(SK,L=[.52,-.42,1.00],R=[-.52,-.42,1.00],vL=[.16,-.16,.50],vR=[-.16,-.16,.50],rL=[-14,0,0],rR=[-14,0,0],romp=[26,0,0],hoofd=[-24,0,16],heup=[0,.02,-.02],sL=[62,16,0],sR=[62,-16,0])
-WUIF=lambda a: dict(SK,L=[.52,-.30,1.02],R=[-.50+.07*a,-.26,1.45],vL=[.20,-.14,.36],vR=[-.15,.04,.25],rL=[-10,0,0],rR=[4,0,0],hoofd=[-22,4*a,0],romp=[8,-3,0],sL=[48,16,0],sR=[20,-14,0])
+HEL=math.degrees(math.atan(-HL.schuin(yj))); print('helling bij de sprong',round(HEL)); HURK=dict(SK,L=[.52,-.42,1.00],R=[-.52,-.42,1.00],vL=[.16,-.16,.50],vR=[-.16,-.16,.50],rL=[3,0,0],rR=[3,0,0],romp=[26,0,0],hoofd=[-24,0,16],heup=[0,.02,-.02],sL=[62,16,0],sR=[62,-16,0])
+WUIF=lambda a: dict(SK,L=[.52,-.30,1.02],R=[-.50+.07*a,-.26,1.45],vL=[.20,-.14,.43],vR=[-.15,.02,.33],rL=[2,0,0],rR=[8,0,0],hoofd=[-22,4*a,0],romp=[8,-3,0],sL=[48,16,0],sR=[20,-14,0])
 U_=[0,.12,.25,.4,.55,.7,.82,.92,1.]
 dan=dict(van=TJ,spil=.9*MAAT,x=L((TJ,xj),(TP-.5,.55),(TP,.7),(TP+1.4,.8)),y=L((TJ,yj),(TJ+2.7,yj+VY*2.7)),zvast=zv,
-  rz=L((TJ-.01,0),(TJ,0),*[(TJ+.86*u,360*(u-.10*math.sin(2*math.pi*u)/math.pi)) for u in U_[1:]],(TJ+2.7,360)),rx=L((TJ,14),(TJ+.45,2),(TP-.3,-12),(TJ+2.6,0)),ry=L((TJ,0),(TJ+.20,14),(TJ+.60,12),(TJ+.95,-5),(TP,4)),
+  rz=L((TJ-.01,0),(TJ,0),*[(TJ+.86*u,360*(u-.10*math.sin(2*math.pi*u)/math.pi)) for u in U_[1:]],(TJ+2.7,360)),rx=L((TJ,HEL),(TJ+.45,7),(TP-.3,9),(TJ+2.6,HEL)),ry=L((TJ,0),(TJ+.20,14),(TJ+.60,12),(TJ+.95,-5),(TP,4)),
   slap=.35,houding=[[0,STREK],[TJ+.10,dict(HURK,**{'in':.22})]]+[[TJ+.80+.17*q,dict(WUIF(1 if q%2 else -1),**{'in':.22 if q==0 else .17})] for q in range(8)])
 laag=dict(leden=dict(onkel=dict(uitrusting='ski',skien=sk,dan=dan)),stuif=[dict(t=TJ-.06,duur=.12,volg='onkel',punt=.05,v=[0,2.5,1.9],sprei=2.1,maat=.85,n=50,leven=.7)])
 class Groep(Gr.Groep):
@@ -54,10 +54,16 @@ def mond(t):
     u=min(1,(t-a[-1][0])/.07); v=np.array(a[-1][1] or (0,.1,.7),float); w=np.array(a[-2][1] or (0,.1,.7),float) if len(a)>1 else v
     return tuple(round(float(q),2) for q in w+(v-w)*u)
 B2=np.diag([1.,-1.,1.])                                         # model-as y wijst van de kijker af: wereld(X, vooruit, op) -> (x, REF.., z)
+_MC={}
+def _recht(i):                                                   # hoeveel de ski in de lengte nog moet kantelen om overal op de echte sneeuw te liggen
+    A=b.matrix(b._i(i)); f=-A[:3,1]; P=A[:3,3]+A[:3,0]*(Sk.BREED*MAAT*(-1 if b.K['leun'][b._i(i)]>0 else 1)); q=P[:2]+(0,REF)
+    v,a=q+f[:2]*1.0,q-f[:2]*.75; return math.atan2(float(h2(*v)-h2(*a)),1.75*np.hypot(f[0],f[1]))-math.atan2(f[2],np.hypot(f[0],f[1]))
 def matrix(i):                                                   # figuur -> wereld (X rechts, Y vooruit, Z op)
     A=GR.plek('onkel',i).copy(); t=i/FPS
     if t<TJ:
         x,y=A[0,3],REF+A[1,3]; A[2,3]+=float(h2(x,y))-HL.hoogte(-A[1,3])
+        if i not in _MC: _MC[i]=float(np.mean([_recht(max(0,i+q)) for q in range(-3,4)]))
+        f=-A[:3,1]; f=np.array([f[0],f[1],0])/np.hypot(f[0],f[1]); as_=np.cross(f,(0,0,1)); w=_MC[i]; X=np.array([[0,-as_[2],as_[1]],[as_[2],0,-as_[0]],[-as_[1],as_[0],0]]); R_=np.eye(3)+math.sin(w)*X+(1-math.cos(w))*X@X; A[:3,:3]=R_@A[:3,:3]
     A[1,3]+=REF
     return A@np.diag([MAAT,MAAT,MAAT,1.])
 CACHE=M_+'cache'; os.makedirs(CACHE,exist_ok=True)
@@ -72,7 +78,7 @@ def opdracht(t):
     if t<TJ and any(m[0]<=t for m in MOND): p['verr']=.5
     p['mond']=mond(t); dv=min(d,22.); oog=P+(C-P)*dv/d; px=f0*1.5*zoom(t)[0]*3.6*MAAT/d                   # hoogte van het vak (3,6 m figuur) in beeldpunten
     m=int(np.clip(px*1.25,420,1500))//2*2
-    o=dict(houding=p,uitrusting='ski',M=[[round(float(q),4) for q in r] for r in A],oog=[float(oog[0]),-float(oog[1]),float(oog[2])],doel=[float(P[0]),-float(P[1]),float(P[2])],hoogte=round(3.6*MAAT*1.02,3),W=m,H=m,lijn=round(.62*m/900,3),samples=SAMP,v=11)
+    o=dict(houding=p,uitrusting='ski',M=[[round(float(q),4) for q in r] for r in A],oog=[float(oog[0]),-float(oog[1]),float(oog[2])],doel=[float(P[0]),-float(P[1]),float(P[2])],hoogte=round(3.6*MAAT*1.02,3),W=m,H=m,lijn=round(.62*m/900,3),samples=SAMP,v=13)
     o['oog'],o['doel']=Gr._rond(o['oog']),Gr._rond(o['doel'])
     o['uit']=os.path.join(CACHE,hashlib.sha1(json.dumps(o,sort_keys=True).encode()).hexdigest()[:20]); return o
 SAMP=12

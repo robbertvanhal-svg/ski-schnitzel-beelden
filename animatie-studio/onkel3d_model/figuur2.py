@@ -16,7 +16,7 @@ def scene(q,sp):
     global PR,SN,ARM;PR={};ARM=ar
     ROOD,GEEL,ZW,STAAL,KORST,CIT,IJS=mat('ski','#cf2f2a'),mat('skipunt','#f2c14a'),mat('zool ski','#2b2228'),mat('stok','#e9e2cf'),mat('korst','#dd9130'),mat('citroenschijf','#f8df55'),mat('ijs','#c6e6f3')
     for s in'LR':   # ski: lang plankje met opgekrulde punt (voorkant -Y)
-        P=[(.75,.02),(.5,.012),(0,.012),(-.6,.012),(-.95,.02),(-1.10,.07),(-1.20,.16),(-1.24,.26)];v=[];f=[]
+        P=[(.75,.02),(.5,.012),(0,.012),(-.6,.012),(-.95,.013),(-1.08,.032),(-1.18,.068),(-1.25,.112)];v=[];f=[]
         for i,(y,z) in enumerate(P):
             w=.062*(1 if i<5 else (.95,.8,.45)[i-5]);v+=[(-w,y,z-.012),(w,y,z-.012),(w,y,z+.012),(-w,y,z+.012)]
         for i in range(len(P)-1):

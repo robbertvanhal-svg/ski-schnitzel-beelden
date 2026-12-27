@@ -157,7 +157,7 @@ class Baan:
         diep = s.get('diep', 1.)
         G_ = s.get('gezicht', {'mond': [0, .1, .9]})
         G_ = G_ if isinstance(G_, list) else [[0, G_]]
-        st = dict(rompv=[16., 0], rompz=[0., 0], rompd=[0., 0], hv=[-12., 0], hz=[0., 0], hd=[0., 0], Lx=[.54, 0], Ly=[-.40, 0], Lz=[.98, 0], Rx=[-.54, 0], Ry=[-.40, 0], Rz=[.98, 0], sL=[40., 0], sR=[40., 0], veer=[14., 0], hx=[0., 0], hy=[-.08, 0], hzak=[-.05, 0])
+        st = dict(rompv=[16., 0], rompz=[0., 0], rompd=[0., 0], hv=[-12., 0], hz=[0., 0], hd=[0., 0], Lx=[.54, 0], Ly=[-.40, 0], Lz=[.98, 0], Rx=[-.54, 0], Ry=[-.40, 0], Rz=[.98, 0], sL=[40., 0], sR=[40., 0], veer=[14., 0], hx=[0., 0], hy=[-.04, 0], hzak=[-.05, 0])
         HZ = dict(rompv=(2.2, .7), rompz=(3., .8), rompd=(2.6, .8), hv=(2.4, .6), hz=(2.4, .65), hd=(2.4, .7), veer=(2.6, .22), sL=(3.2, .65), sR=(3.2, .65), hx=(4., .9), hy=(3., .8), hzak=(4., .9))
         self.P = []
         T = s.get('bocht', 1.5)
@@ -178,9 +178,9 @@ class Baan:
                 if K['leun'][i] * K['leun'][j] < 0 or abs(K['leun'][i]) < .10:
                     prik[nieuw] = min(1., v / 3.)
             zij = L / LEUN * (1 - staat)                                    # -1..1: hoe ver hij in de bocht hangt
-            d = dict(rompv=8 + 9 * gang + 9 * druk * diep, rompz=.62 * g, rompd=twist,
-                     hv=-6 - 7 * gang - 7 * druk, hz=.28 * g, hd=twist * .25, veer=10 + 2.6 * v,
-                     hx=.13 * zij * SCHUIF, hy=-.10 * gang * (1 - staat), hzak=(.012 - .128 * max(-.1, H) * diep) * (1 - .75 * staat))
+            d = dict(rompv=4 + 5 * gang + 9 * druk * diep, rompz=.62 * g, rompd=twist,
+                     hv=-8 - 14 * gang - 7 * druk, hz=.28 * g, hd=twist * .25, veer=10 + 2.6 * v,
+                     hx=.13 * zij * SCHUIF, hy=-.05 * gang * (1 - staat), hzak=(.012 - .128 * max(-.1, H) * diep) * (1 - .75 * staat))
             for k, sg in (('L', 1), ('R', -1)):
                 in_ = binnen == sg
                 d[k + 'x'] = sg * (.55 + .03 * druk)

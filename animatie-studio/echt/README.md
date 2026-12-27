@@ -17,3 +17,4 @@ Let op:
 - Houd de route vrij van bomen en laat hem groot genoeg in beeld komen: zoom in als hij ver weg is, sprong dicht bij de camera.
 - Zwaaien met gebogen elleboog, hand naast het hoofd. Bekijk de beelden rond de sprong een voor een.
 - Extra pakketten: `pycolmap`, `opencv-python-headless`, `pyworld`, `soundfile`, `scipy`.
+- `Helling.schuin` is negatief als het omlaag gaat, net als in `piste.py`. Met het verkeerde teken wijzen de skipunten omhoog en lijkt hij te waterskiën. Meet altijd de hoogte van punt, voet en achterkant boven de sneeuw: hooguit ongeveer 15 cm verschil.
