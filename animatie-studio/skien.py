@@ -20,6 +20,8 @@ De ski's laten sporen achter en in elke bocht spuit er een wolk sneeuw weg (teke
   wolk       hoeveel sneeuw er opspat (standaard 1)
   sprong     tijd van een afzet: vlak ervoor gaat hij rechtdoor, zakt diep in en strekt zich weer (samen met "los" en "dan")
   los        tijd waarop hij de controle verliest: daarna geldt "dan" van het lid (groep.py), geen sporen en stuif meer
+  pad        [[t, x, y], ...]: een gemeten lijn, bv. naast een echte skiër in een filmpje. Richting, leunen en snelheid
+             volgen dan uit de lijn; "van", "snelheid", "bocht", "hoek", "stop" en "sprong" tellen niet mee
   gezicht    houding-sleutels voor het gezicht of de armen, bv. {"mond": [0, 0, 1]}, of [[t, {...}], ...]
 Na het remmen veert hij overeind en blijft staan; "gezicht" mag dan ook "L" en "R" geven.
 """
@@ -63,16 +65,28 @@ class Baan:
         fase = s.get('fase', 0.)
         stop = s.get('stop')
         kant = {'L': -1, 'R': 1}.get(s.get('stopkant'))
-        K = {k: np.zeros(n) for k in ('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem', 'ver', 'pop')}
+        K = {k: np.zeros(n) for k in ('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem', 'ver', 'pop', 'dal')}
         x = y = 0.
         v, leun, lv, hef, hv, ski, sv, rem = _v(s.get('snelheid', 6.), -VOOR), 0., 0., 0., 0., 0., 0., 0.
         i0 = int(VOOR * FPS * SUB)
         rit = 0.
         sprong = s.get('sprong')
+        pad = s.get('pad')
+        if pad is not None:
+            stop = sprong = None
+            lijn = self._volg(pad, np.arange(n) * dt - VOOR)
+            K['dal'] = lijn['dal']
         for i in range(n):
             t = i * dt - VOOR
             p = math.pi * (t / T + fase)
-            if stop is None or t < stop:
+            if pad is not None:
+                x, y, v, rit, ver = (lijn[k][i] for k in ('x', 'y', 'v', 'rit', 'ver'))
+                drit = lijn['drit'][i]
+                doel_leun = LEUN * math.tanh(1.02 * math.atan(1.15 * v * drit / G) / LEUN)
+                doel_ski = rit + .13 * math.tanh(drit) * min(1., v / 4)
+                doel_hef = min(1.15, abs(leun) / math.radians(30)) * (.22 + .90 * math.sin(math.pi * min(1., ver ** 1.5)))
+                K['ver'][i] = ver
+            elif stop is None or t < stop:
                 v = _v(s.get('snelheid', 6.), t)
                 rit = teken * hoekmax * math.sin(p)
                 drit = teken * hoekmax * math.cos(p) * math.pi / T
@@ -104,23 +118,39 @@ class Baan:
             leun, lv = _veer(leun, lv, doel_leun, 2.6, .85, dt)
             hef, hv = _veer(hef, hv, doel_hef, 2.6, .68, dt)
             ski, sv = _veer(ski, sv, doel_ski, 4.2, .9, dt)
-            x += dt * v * math.sin(rit)
-            y += dt * v * math.cos(rit)
+            if pad is None:
+                x += dt * v * math.sin(rit)
+                y += dt * v * math.cos(rit)
             slip = abs(ski - rit)
             for k, w in zip(('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem'), (t, x, y, v, rit, ski, leun, hef, slip, max(0, rem - 1))):
                 K[k][i] = w
-        vx, vy = s.get('van', (0, 0))
-        K['y'] += vy - K['y'][i0]
-        mee = s.get('volgt', 1.)
-        mid = np.array([piste.midden(q) for q in K['y']]) * mee
-        voor = max(2, n if stop is None else i0 + int(stop * FPS * SUB))
-        K['x'] += mid - (K['x'][:voor].max() + K['x'][:voor].min()) / 2 + vx
+        if pad is None:
+            vx, vy = s.get('van', (0, 0))
+            K['y'] += vy - K['y'][i0]
+            mee = s.get('volgt', 1.)
+            mid = np.array([piste.midden(q) for q in K['y']]) * mee
+            voor = max(2, n if stop is None else i0 + int(stop * FPS * SUB))
+            K['x'] += mid - (K['x'][:voor].max() + K['x'][:voor].min()) / 2 + vx
         self.K, self.n, self.i0 = K, n, i0
         self._houdingen()
         self._sneeuw(zaad)
         self.los = s.get('los')                                             # vanaf hier skiet hij niet meer (zie "dan" in groep.py)
         if self.los is not None:
             self.D = self.D[self.D[:, 0] <= self.los]
+
+    def _volg(self, pad, t):
+        """Uit een gemeten lijn: plek, snelheid, richting, draaiing, hoe ver elke bocht om is, en de richting van het dal."""
+        from scipy.ndimage import gaussian_filter1d as glad
+        P, hz = np.array(pad, float), FPS * SUB
+        x, y = (np.where(t < P[0, 0], P[0, k] + (t - P[0, 0]) * (P[1, k] - P[0, k]) / (P[1, 0] - P[0, 0]), np.interp(t, P[:, 0], P[:, k])) for k in (1, 2))
+        x, y = glad(x, .10 * hz, mode='nearest'), glad(y, .10 * hz, mode='nearest')
+        vx, vy = np.gradient(x) * hz, np.gradient(y) * hz
+        rit = np.unwrap(np.arctan2(vx, np.maximum(vy, .25)))
+        drit = glad(np.gradient(rit) * hz, .06 * hz)
+        ver, k = np.zeros(len(t)), np.r_[0, np.where(np.diff(np.sign(drit)))[0], len(t)]
+        for a, b in zip(k[:-1], k[1:]):
+            ver[a:b] = np.linspace(0, 1, b - a, endpoint=False)
+        return dict(x=x, y=y, v=np.hypot(vx, vy), rit=rit, drit=drit, ver=ver, dal=glad(rit, 1.6 * hz, mode='nearest'))
 
     # ---- waar staat hij in de ruimte (assen van het model: x = zijn linkerhand, y = achteruit, z = omhoog)
     def frame(self, i):
@@ -169,7 +199,7 @@ class Baan:
             gang = min(1., v / 4.)
             binnen = 1 if L > 0 else -1                                    # +1: zijn linkerkant is de binnenkant
             g = math.degrees(L)
-            twist = -math.degrees(K['ski'][i]) * (.62 if K['rem'][i] else .72)
+            twist = -math.degrees(K['ski'][i] - K['dal'][i]) * (.62 if K['rem'][i] else .72)
             # stokinzet: kort voor de lichamen naar de andere kant vallen
             prik = {'L': 0., 'R': 0.}
             if not K['rem'][i]:

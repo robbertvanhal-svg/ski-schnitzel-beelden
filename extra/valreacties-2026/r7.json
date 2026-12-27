@@ -1,0 +1,169 @@
+{
+ "formaat": "reel",
+ "duur": 5.25,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "skihut_binnen",
+  "zoom": 1.15,
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.62,
+  "y": 0.3,
+  "straal": 0.9,
+  "kleur": [
+   255,
+   200,
+   125
+  ],
+  "diepte": 0.3,
+  "sterkte": 0.4
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.95,
+   "x": 0.5,
+   "y": 0.455
+  }
+ ],
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.93,
+   "hoogte": 0.62,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.2,
+       -0.34,
+       0.98
+      ],
+      "R": [
+       -0.2,
+       -0.34,
+       0.94
+      ],
+      "mond": [
+       0,
+       1,
+       0.3
+      ],
+      "knip": 1,
+      "hoofd": [
+       -16,
+       6,
+       0
+      ],
+      "romp": [
+       -9,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     0.91,
+     {
+      "L": [
+       0.46,
+       -0.32,
+       1.08
+      ],
+      "R": [
+       -0.46,
+       -0.32,
+       1.08
+      ],
+      "mond": [
+       0,
+       1,
+       0.3
+      ],
+      "verr": 0.8
+     }
+    ],
+    [
+     3.06,
+     {
+      "L": [
+       0.2,
+       -0.34,
+       0.98
+      ],
+      "R": [
+       -0.2,
+       -0.34,
+       0.94
+      ],
+      "mond": [
+       0,
+       1,
+       0.3
+      ],
+      "knip": 1,
+      "hoofd": [
+       -13,
+       -7,
+       0
+      ],
+      "romp": [
+       -6,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 27,
+    "acties": [
+     [
+      0.22,
+      "lach",
+      1.5
+     ],
+     [
+      3.18,
+      "lach",
+      1.4
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/r7.wav",
+     "van": 0.22
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hahahaha!",
+   "van": 0.17,
+   "tot": 0.98,
+   "y": 0.82
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er valt er één,\nen iedereen valt mee!",
+   "van": 0.98,
+   "tot": 3.13,
+   "y": 0.82
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Net als domino!",
+   "van": 3.13,
+   "tot": 5.25,
+   "y": 0.82
+  }
+ ]
+}
