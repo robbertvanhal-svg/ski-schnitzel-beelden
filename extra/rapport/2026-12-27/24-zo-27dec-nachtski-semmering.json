@@ -1,0 +1,670 @@
+{
+ "formaat": "reel",
+ "duur": 34.11,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    34.11,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-24-zo-27dec-nachtski-semmering-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.65,
+       "Servus"
+      ],
+      [
+       1.12,
+       0.07,
+       "Wer"
+      ],
+      [
+       1.2331,
+       0.1469,
+       "von"
+      ],
+      [
+       1.4565,
+       0.1435,
+       "euch"
+      ],
+      [
+       1.6085,
+       0.1415,
+       "hat"
+      ],
+      [
+       1.7691,
+       0.2709,
+       "heute"
+      ],
+      [
+       2.0736,
+       0.1164,
+       "nach"
+      ],
+      [
+       2.2178,
+       0.1322,
+       "dem"
+      ],
+      [
+       2.37,
+       0.56,
+       "Abendessen"
+      ],
+      [
+       2.9329,
+       0.1471,
+       "noch"
+      ],
+      [
+       3.15,
+       0.25,
+       "Lust"
+      ],
+      [
+       3.4143,
+       0.1357,
+       "auf"
+      ],
+      [
+       3.5519,
+       0.1681,
+       "eine"
+      ],
+      [
+       3.8328,
+       0.3872,
+       "Abfahrt"
+      ]
+     ],
+     "tekst": "Servus! Wer von euch hat heute nach dem Abendessen noch Lust auf eine Abfahrt …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-24-zo-27dec-nachtski-semmering-stem\\zin02.wav",
+     "van": 5.908,
+     "woorden": [
+      [
+       0.02,
+       0.17,
+       "Na"
+      ],
+      [
+       0.19,
+       0.27,
+       "habe"
+      ],
+      [
+       0.49,
+       0.04,
+       "die"
+      ],
+      [
+       0.5903,
+       0.2497,
+       "Ehre"
+      ],
+      [
+       0.99,
+       0.08,
+       "am"
+      ],
+      [
+       1.0907,
+       0.4993,
+       "Semmering"
+      ],
+      [
+       1.628,
+       0.722,
+       "Hirschenkogel"
+      ],
+      [
+       2.36,
+       0.11,
+       "in"
+      ],
+      [
+       2.5178,
+       0.7622,
+       "Niederösterreich"
+      ],
+      [
+       3.31,
+       0.18,
+       "geht"
+      ],
+      [
+       3.5067,
+       0.1533,
+       "das"
+      ],
+      [
+       3.6837,
+       0.4463,
+       "wirklich"
+      ],
+      [
+       4.48,
+       0.06,
+       "weil"
+      ],
+      [
+       4.5615,
+       0.2685,
+       "dort"
+      ],
+      [
+       4.91,
+       0.34,
+       "jeden"
+      ],
+      [
+       5.2505,
+       0.3095,
+       "Abend"
+      ],
+      [
+       5.5757,
+       0.1843,
+       "von"
+      ],
+      [
+       5.8036,
+       0.4964,
+       "achtzehn"
+      ],
+      [
+       6.3164,
+       0.1736,
+       "bis"
+      ],
+      [
+       6.5443,
+       0.6557,
+       "einundzwanzig"
+      ],
+      [
+       7.2739,
+       0.0561,
+       "Uhr"
+      ],
+      [
+       7.3422,
+       0.7078,
+       "Nachtskilauf"
+      ],
+      [
+       8.13,
+       0.16,
+       "ist"
+      ]
+     ],
+     "tekst": "Na hawidere, am Semmering Hirschenkogel in Niederösterreich geht das wirklich, weil dort jeden Abend von achtzehn bis einundzwanzig Uhr Nachtskilauf ist!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-24-zo-27dec-nachtski-semmering-stem\\zin03.wav",
+     "van": 14.825,
+     "woorden": [
+      [
+       0.01,
+       0.35,
+       "Sechs"
+      ],
+      [
+       0.36,
+       0.51,
+       "Nachtpisten"
+      ],
+      [
+       0.93,
+       0.16,
+       "gibt"
+      ],
+      [
+       1.0938,
+       0.1362,
+       "es"
+      ],
+      [
+       1.27,
+       0.28,
+       "dort"
+      ],
+      [
+       1.88,
+       0.04,
+       "und"
+      ],
+      [
+       1.9393,
+       0.0807,
+       "die"
+      ],
+      [
+       2.0714,
+       0.2786,
+       "werden"
+      ],
+      [
+       2.36,
+       0.24,
+       "jeden"
+      ],
+      [
+       2.6429,
+       0.2371,
+       "Tag"
+      ],
+      [
+       2.9006,
+       0.1594,
+       "in"
+      ],
+      [
+       3.06,
+       0.04,
+       "der"
+      ],
+      [
+       3.1645,
+       0.3155,
+       "Pause"
+      ],
+      [
+       3.5071,
+       0.1429,
+       "von"
+      ],
+      [
+       3.6783,
+       0.4417,
+       "sechzehn"
+      ],
+      [
+       4.1379,
+       0.1321,
+       "bis"
+      ],
+      [
+       4.3143,
+       0.3557,
+       "achtzehn"
+      ],
+      [
+       4.7071,
+       0.1029,
+       "Uhr"
+      ],
+      [
+       4.8406,
+       0.2894,
+       "frisch"
+      ],
+      [
+       5.16,
+       0.58,
+       "präpariert"
+      ]
+     ],
+     "tekst": "Sechs Nachtpisten gibt es dort, und die werden jeden Tag in der Pause von sechzehn bis achtzehn Uhr frisch präpariert.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-24-zo-27dec-nachtski-semmering-stem\\zin04.wav",
+     "van": 21.235,
+     "woorden": [
+      [
+       0.0,
+       0.19,
+       "Auch"
+      ],
+      [
+       0.22,
+       0.04,
+       "die"
+      ],
+      [
+       0.3013,
+       0.6087,
+       "Rodelbahn"
+      ],
+      [
+       0.9632,
+       0.1268,
+       "ist"
+      ],
+      [
+       1.09,
+       0.14,
+       "am"
+      ],
+      [
+       1.2929,
+       0.2671,
+       "Abend"
+      ],
+      [
+       1.571,
+       0.499,
+       "beleuchtet"
+      ],
+      [
+       2.0942,
+       0.1258,
+       "und"
+      ],
+      [
+       2.31,
+       0.25,
+       "offen"
+      ],
+      [
+       2.92,
+       0.04,
+       "und"
+      ],
+      [
+       2.9699,
+       0.1801,
+       "so"
+      ],
+      [
+       3.2319,
+       0.1781,
+       "geht"
+      ],
+      [
+       3.4159,
+       0.1341,
+       "das"
+      ],
+      [
+       3.5571,
+       0.4729,
+       "täglich"
+      ],
+      [
+       4.06,
+       0.12,
+       "bis"
+      ],
+      [
+       4.1861,
+       0.1639,
+       "zum"
+      ],
+      [
+       4.4,
+       0.27,
+       "neunten"
+      ],
+      [
+       4.75,
+       0.37,
+       "Jänner"
+      ]
+     ],
+     "tekst": "Auch die Rodelbahn ist am Abend beleuchtet und offen, und so geht das täglich bis zum neunten Jänner.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-24-zo-27dec-nachtski-semmering-stem\\zin05.wav",
+     "van": 27.019,
+     "woorden": [
+      [
+       0.0,
+       0.39,
+       "Also"
+      ],
+      [
+       0.41,
+       0.16,
+       "Ski"
+      ],
+      [
+       0.65,
+       0.14,
+       "oder"
+      ],
+      [
+       0.882,
+       0.278,
+       "Rodel"
+      ],
+      [
+       1.187,
+       0.153,
+       "bei"
+      ],
+      [
+       1.3801,
+       0.5399,
+       "Flutlicht"
+      ],
+      [
+       2.34,
+       0.28,
+       "Schreibt"
+      ],
+      [
+       2.6285,
+       0.1315,
+       "es"
+      ],
+      [
+       2.7622,
+       0.0678,
+       "in"
+      ],
+      [
+       2.871,
+       0.039,
+       "die"
+      ],
+      [
+       2.9764,
+       0.6436,
+       "Kommentare"
+      ],
+      [
+       3.84,
+       0.24,
+       "Pfiat"
+      ],
+      [
+       4.1376,
+       0.1624,
+       "enk"
+      ],
+      [
+       4.36,
+       0.11,
+       "und"
+      ],
+      [
+       4.4981,
+       0.3919,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, Ski oder Rodel bei Flutlicht? Schreibt es in die Kommentare! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Weekendsfeer",
+   "tekst": "Nachtskiën op de Semmering",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 5.908
+  },
+  {
+   "soort": "bord",
+   "kop": "Elke avond",
+   "tekst": "nachtskiën 18.00–21.00 uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.908,
+   "tot": 14.825
+  },
+  {
+   "soort": "bord",
+   "kop": "Zes nachtpistes",
+   "tekst": "elke dag vers geprepareerd",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.825,
+   "tot": 21.235
+  },
+  {
+   "soort": "bord",
+   "kop": "Rodelbaan",
+   "tekst": "verlicht en open · dagelijks t/m 9 jan",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 21.235,
+   "tot": 27.019
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "semmering.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 27.019,
+   "tot": 34.111
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "18–21 uur",
+   "bij": "nachtskiën",
+   "van": 5.908,
+   "tot": 14.825
+  },
+  {
+   "soort": "prent",
+   "prent": "status",
+   "waarde": "open",
+   "bij": "rodelbaan verlicht",
+   "van": 21.235,
+   "tot": 27.019
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@semmering_hirschenkogel",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Wie heeft er vanavond na het eten nog zin in een afdaling?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 5.908
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nou zeg, op de Semmering kan dat echt: elke avond nachtskiën van 18 tot 21 uur!",
+   "y": 0.975,
+   "van": 5.908,
+   "tot": 14.825
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er zijn zes nachtpistes, elke dag vers geprepareerd in de pauze van 16 tot 18 uur.",
+   "y": 0.975,
+   "van": 14.825,
+   "tot": 21.235
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ook de rodelbaan is 's avonds verlicht en open, elke dag t/m 9 januari.",
+   "y": 0.975,
+   "van": 21.235,
+   "tot": 27.019
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: ski's of slee onder de lampen? Zet het in de reacties! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 27.019,
+   "tot": 34.111
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

@@ -145,3 +145,24 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 10. 19:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-24-zo-27dec-nachtski-semmering.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1900-reel-reel-24-zo-27dec-nachtski-semmering/01-reel-24-zo-27dec-nachtski-semmering.mp4)
+- Tags: @semmering_hirschenkogel
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: op de Semmering Hirschenkogel in Neder-Oostenrijk kun je deze week elke avond nachtskiën (@semmering_hirschenkogel) 🌙 Van 25 december tot en met 9 januari draaien de liften er volgens de eigen site elke avond van 18 tot 21 uur. Er zijn zes nachtpistes, en die worden elke dag in de pauze tussen 16 en 18 uur vers geprepareerd. Tijdens het nachtskiën zijn alle pistes verlicht, behalve de Osthang (het freeridegebied). Ook de rodelbaan is 's avonds verlicht en open. De Semmering ligt volgens het gebied op een uur van Wenen. De openingstijden zijn onder voorbehoud: kijk voor je vertrekt even op de site.
+
+Jij onder de lampen: op ski's 🅰 of op de slee 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+nachtskiën Oostenrijk · Semmering · Hirschenkogel · rodelen · skiën bij Wenen
+
+Bron: semmering.com, gelezen op 27 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #skien #semmering
+```
+

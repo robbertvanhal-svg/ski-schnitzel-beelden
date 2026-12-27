@@ -1,0 +1,650 @@
+{
+ "formaat": "reel",
+ "duur": 37.87,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    37.87,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-22-ma-28dec-merk-head-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.31,
+       "Grüß"
+      ],
+      [
+       0.31,
+       0.22,
+       "euch"
+      ],
+      [
+       1.03,
+       0.13,
+       "Wisst"
+      ],
+      [
+       1.1866,
+       0.1034,
+       "ihr"
+      ],
+      [
+       1.62,
+       0.07,
+       "was"
+      ],
+      [
+       1.6941,
+       0.1059,
+       "ein"
+      ],
+      [
+       1.8595,
+       0.4005,
+       "Ingenieur"
+      ],
+      [
+       2.3241,
+       0.1359,
+       "aus"
+      ],
+      [
+       2.4654,
+       0.1446,
+       "dem"
+      ],
+      [
+       2.6308,
+       0.6492,
+       "Flugzeugbau"
+      ],
+      [
+       3.2974,
+       0.1426,
+       "mit"
+      ],
+      [
+       3.45,
+       0.18,
+       "einer"
+      ],
+      [
+       3.6679,
+       0.6021,
+       "Bandsäge"
+      ],
+      [
+       4.3205,
+       0.0895,
+       "um"
+      ],
+      [
+       4.44,
+       0.97,
+       "zweihundertfünfzig"
+      ],
+      [
+       5.457,
+       0.223,
+       "Dollar"
+      ],
+      [
+       5.7561,
+       0.6039,
+       "angefangen"
+      ],
+      [
+       6.36,
+       0.08,
+       "hat"
+      ]
+     ],
+     "tekst": "Grüß euch! Wisst ihr, was ein Ingenieur aus dem Flugzeugbau mit einer Bandsäge um zweihundertfünfzig Dollar angefangen hat …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-22-ma-28dec-merk-head-stem\\zin02.wav",
+     "van": 8.056,
+     "woorden": [
+      [
+       0.02,
+       0.07,
+       "Der"
+      ],
+      [
+       0.1144,
+       0.3256,
+       "Howard"
+      ],
+      [
+       0.4633,
+       0.1667,
+       "Head"
+      ],
+      [
+       0.6376,
+       0.2024,
+       "hat"
+      ],
+      [
+       0.84,
+       0.34,
+       "damit"
+      ],
+      [
+       1.2,
+       0.09,
+       "in"
+      ],
+      [
+       1.308,
+       0.222,
+       "seiner"
+      ],
+      [
+       1.5561,
+       0.4739,
+       "Freizeit"
+      ],
+      [
+       2.0376,
+       0.1824,
+       "Ski"
+      ],
+      [
+       2.2228,
+       0.6172,
+       "entworfen"
+      ],
+      [
+       3.18,
+       0.08,
+       "und"
+      ],
+      [
+       3.3011,
+       1.5289,
+       "neunzehnhundertsiebenundvierzig"
+      ],
+      [
+       4.85,
+       0.29,
+       "begann"
+      ],
+      [
+       5.1798,
+       0.0602,
+       "er"
+      ],
+      [
+       5.2531,
+       0.1369,
+       "mit"
+      ],
+      [
+       5.4136,
+       0.0864,
+       "dem"
+      ],
+      [
+       5.58,
+       0.24,
+       "ersten"
+      ],
+      [
+       5.82,
+       0.66,
+       "Metallski"
+      ]
+     ],
+     "tekst": "Der Howard Head hat damit in seiner Freizeit Ski entworfen, und neunzehnhundertsiebenundvierzig begann er mit dem ersten *Metallski*.",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-22-ma-28dec-merk-head-stem\\zin03.wav",
+     "van": 15.17,
+     "woorden": [
+      [
+       0.01,
+       1.43,
+       "Neunzehnhundertfünfzig"
+      ],
+      [
+       1.52,
+       0.29,
+       "gründete"
+      ],
+      [
+       1.8737,
+       0.0563,
+       "er"
+      ],
+      [
+       1.9899,
+       0.1901,
+       "dann"
+      ],
+      [
+       2.2305,
+       0.0795,
+       "die"
+      ],
+      [
+       2.35,
+       0.2,
+       "HEAD"
+      ],
+      [
+       2.5513,
+       0.1587,
+       "Ski"
+      ],
+      [
+       2.9233,
+       0.4467,
+       "Company"
+      ],
+      [
+       3.84,
+       0.04,
+       "und"
+      ],
+      [
+       3.9121,
+       0.3179,
+       "heute"
+      ],
+      [
+       4.2757,
+       0.2243,
+       "sitzt"
+      ],
+      [
+       4.5336,
+       0.0664,
+       "die"
+      ],
+      [
+       4.6768,
+       0.1832,
+       "HEAD"
+      ],
+      [
+       4.8644,
+       0.3856,
+       "Sport"
+      ],
+      [
+       5.31,
+       0.53,
+       "GmbH"
+      ],
+      [
+       5.871,
+       0.089,
+       "in"
+      ],
+      [
+       6.0227,
+       0.5173,
+       "Kennelbach"
+      ],
+      [
+       6.5614,
+       0.1286,
+       "in"
+      ],
+      [
+       6.6975,
+       0.7625,
+       "Vorarlberg"
+      ]
+     ],
+     "tekst": "Neunzehnhundertfünfzig gründete er dann die HEAD Ski Company, und heute sitzt die HEAD Sport GmbH in Kennelbach in Vorarlberg.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-22-ma-28dec-merk-head-stem\\zin04.wav",
+     "van": 23.272,
+     "woorden": [
+      [
+       0.0,
+       0.15,
+       "Und"
+      ],
+      [
+       0.25,
+       1.59,
+       "neunzehnhundertneunundsechzig"
+      ],
+      [
+       1.8609,
+       0.2591,
+       "kam"
+      ],
+      [
+       2.1673,
+       0.1627,
+       "noch"
+      ],
+      [
+       2.3449,
+       0.3051,
+       "etwas"
+      ],
+      [
+       2.72,
+       0.22,
+       "ganz"
+      ],
+      [
+       2.98,
+       0.38,
+       "anderes"
+      ],
+      [
+       3.3757,
+       0.3843,
+       "dazu"
+      ],
+      [
+       4.08,
+       0.26,
+       "nämlich"
+      ],
+      [
+       4.3413,
+       0.1587,
+       "ein"
+      ],
+      [
+       4.5491,
+       0.6209,
+       "Tennisschläger"
+      ],
+      [
+       5.2469,
+       0.0931,
+       "aus"
+      ],
+      [
+       5.3604,
+       0.5796,
+       "Aluminium"
+      ]
+     ],
+     "tekst": "Und neunzehnhundertneunundsechzig kam noch etwas ganz anderes dazu … nämlich ein Tennisschläger aus Aluminium!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-22-ma-28dec-merk-head-stem\\zin05.wav",
+     "van": 29.838,
+     "woorden": [
+      [
+       0.0,
+       0.41,
+       "Also"
+      ],
+      [
+       0.52,
+       0.11,
+       "fahrt"
+      ],
+      [
+       0.7079,
+       0.0321,
+       "ihr"
+      ],
+      [
+       0.7571,
+       0.2029,
+       "lieber"
+      ],
+      [
+       0.9956,
+       0.2644,
+       "Ski"
+      ],
+      [
+       1.3693,
+       0.1907,
+       "oder"
+      ],
+      [
+       1.5742,
+       0.1458,
+       "spielt"
+      ],
+      [
+       1.92,
+       0.04,
+       "ihr"
+      ],
+      [
+       1.99,
+       0.19,
+       "lieber"
+      ],
+      [
+       2.2412,
+       0.3988,
+       "Tennis"
+      ],
+      [
+       2.9,
+       0.07,
+       "Ich"
+      ],
+      [
+       3.0064,
+       0.1636,
+       "bin"
+      ],
+      [
+       3.2381,
+       0.4819,
+       "gespannt"
+      ],
+      [
+       4.16,
+       0.19,
+       "Also"
+      ],
+      [
+       4.36,
+       0.27,
+       "dann"
+      ],
+      [
+       4.8,
+       0.25,
+       "pfiat"
+      ],
+      [
+       5.14,
+       0.16,
+       "enk"
+      ],
+      [
+       5.48,
+       0.28,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, fahrt ihr lieber Ski oder spielt ihr lieber Tennis? Ich bin gespannt! Also dann, pfiat enk, Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Merk van de week",
+   "tekst": "Head · Kennelbach · Vorarlberg",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 8.056
+  },
+  {
+   "soort": "bord",
+   "kop": "Hoe het begon",
+   "tekst": "1947 · ontwerp eerste metalen ski",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 8.056,
+   "tot": 15.17
+  },
+  {
+   "soort": "bord",
+   "kop": "Opgericht",
+   "tekst": "1950 · nu in Kennelbach, Vorarlberg",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.17,
+   "tot": 23.272
+  },
+  {
+   "soort": "bord",
+   "kop": "Weetje",
+   "tekst": "1969 · aluminium tennisracket",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 23.272,
+   "tot": 29.838
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "head.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 29.838,
+   "tot": 37.871
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "1947",
+   "bij": "eerste metalen ski",
+   "van": 8.056,
+   "tot": 15.17
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "1969",
+   "bij": "aluminium tennisracket",
+   "van": 23.272,
+   "tot": 29.838
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@head_ski",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Wat begon een vliegtuigingenieur met een lintzaag van 250 dollar?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 8.056
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Howard Head ontwierp er ski's mee, en in 1947 begon hij aan de eerste metalen ski.",
+   "y": 0.975,
+   "van": 8.056,
+   "tot": 15.17
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In 1950 richtte hij de HEAD Ski Company op; nu zit Head in Kennelbach, Vorarlberg.",
+   "y": 0.975,
+   "van": 15.17,
+   "tot": 23.272
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in 1969 kwam er nog iets heel anders bij: een tennisracket van aluminium!",
+   "y": 0.975,
+   "van": 23.272,
+   "tot": 29.838
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: ski je liever of tennis je liever? Ik ben benieuwd! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 29.838,
+   "tot": 37.871
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\ski-schnitzel-polka.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
