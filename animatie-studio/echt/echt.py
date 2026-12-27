@@ -25,21 +25,23 @@ HL=Helling()
 cam=lambda t: min(len(CAM)-1,int(round((t+START)*FPS)))
 yp=REF-CAM[cam(TP)][1]                                          # hier passeren ze elkaar
 VL=1.62; TJ=TP-VL; VY=11.; V0=10.2
-sk=dict(van=[0,0],snelheid=V0,bocht=.90,hoek=27,wolk=1.0,los=TJ,diep=1.05)
+sk=dict(van=[-1.1,0],snelheid=V0,bocht=1.18,hoek=29,wolk=.9,los=TJ,sprong=TJ,diep=1.)
 def baan(): return Sk.Baan(sk,DUUR,HL,MAAT)
-b=baan(); k=b._i(int(TJ*FPS)); sk['van']=[0,sk['van'][1]+(yp-VY*VL)-b.K['y'][k]]; b=baan(); k=b._i(int(TJ*FPS)); sk['van'][1]+=(yp-VY*VL)-b.K['y'][k]; b=baan(); k=b._i(int(TJ*FPS))
-xj,yj=b.K['x'][k],b.K['y'][k]; print('sprong op Y',REF-yj,'onder de lift op Y',REF-yp,'camera hoog',CAM[cam(TP)][2]-h2(1.5,REF-yp)); 
+b=baan(); k=b._i(int(TJ*FPS)); sk['van']=[sk['van'][0],sk['van'][1]+(yp-VY*VL)-b.K['y'][k]]; b=baan(); k=b._i(int(TJ*FPS)); sk['van'][1]+=(yp-VY*VL)-b.K['y'][k]; b=baan(); k=b._i(int(TJ*FPS))
+xj,yj=b.K['x'][k],b.K['y'][k]; print('sprong op X',round(xj,2),'Y',REF-yj,'onder de lift op Y',REF-yp,'camera hoog',CAM[cam(TP)][2]-h2(1.5,REF-yp)); 
 i=[q for q in range(0,int(TJ*FPS)) if REF-b.K['y'][b._i(q)]<KAM]; print('komt over de top op film-t',i[0]/FPS)
 TOP=7.3; UP=1.18; g_=2*TOP/UP**2; ts=[TJ+q/30 for q in range(int(2.7*30))]
 zj=HL.hoogte(yj); L=lambda *a: dict(lijn=[list(q) for q in a])
 zv=L(*[(t,zj+(HL.hoogte(yj+VY*VL)-zj)*min(1,(t-TJ)/VL)+g_*UP*(t-TJ)-.5*g_*(t-TJ)**2) for t in ts])
 hoogtegraad=lambda u: float(Hd.zacht(u))
-SK=dict(ski=1); LUCHT=dict(SK,L=[.44,-.26,1.30],R=[-.44,-.26,1.30],vL=[.17,-.10,.34],vR=[-.17,-.10,.34],romp=[10,0,0],hoofd=[-14,0,0])
-WUIF=lambda a: dict(LUCHT,L=[.46,-.26,1.02],R=[-.50+.07*a,-.26,1.45],hoofd=[-22,3*a,0],romp=[4,0,0])
+SK=dict(ski=1); STREK=dict(SK,L=[.56,-.34,1.18],R=[-.56,-.34,1.18],vL=[.135,.02,.17],vR=[-.135,.02,.17],romp=[6,0,0],hoofd=[-14,0,0],heup=[0,-.10,.02],sL=[30,16,0],sR=[30,-16,0],rek=1.05)
+HURK=dict(SK,L=[.52,-.42,1.00],R=[-.52,-.42,1.00],vL=[.16,-.16,.50],vR=[-.16,-.16,.50],rL=[-14,0,0],rR=[-14,0,0],romp=[26,0,0],hoofd=[-24,0,16],heup=[0,.02,-.02],sL=[62,16,0],sR=[62,-16,0])
+WUIF=lambda a: dict(SK,L=[.52,-.30,1.02],R=[-.50+.07*a,-.26,1.45],vL=[.20,-.14,.36],vR=[-.15,.04,.25],rL=[-10,0,0],rR=[4,0,0],hoofd=[-22,4*a,0],romp=[8,-3,0],sL=[48,16,0],sR=[20,-14,0])
+U_=[0,.12,.25,.4,.55,.7,.82,.92,1.]
 dan=dict(van=TJ,spil=.9*MAAT,x=L((TJ,xj),(TP-.5,.55),(TP,.7),(TP+1.4,.8)),y=L((TJ,yj),(TJ+2.7,yj+VY*2.7)),zvast=zv,
-  rz=L((TJ,0),*[(TJ+.05+.95*q/14,360*float(Hd.zacht(q/14))) for q in range(1,15)],(TJ+2.7,360)),rx=L((TJ,4),(TJ+.5,-4),(TP-.3,-14),(TJ+2.6,0)),ry=L((TJ,0),(TJ+.35,10),(TJ+.8,-5),(TP,4)),
-  slap=.35,houding=[[0,dict(SK,L=[.40,-.30,.95],R=[-.40,-.30,.95])],[TJ+.05,dict(LUCHT,**{'in':.3})]]+[[TJ+.86+.17*q,dict(WUIF(1 if q%2 else -1),**{'in':.17})] for q in range(8)])
-laag=dict(leden=dict(onkel=dict(uitrusting='ski',skien=sk,dan=dan)),stuif=[dict(t=TJ-.06,duur=.12,volg='onkel',punt=.05,v=[0,1.0,3.4],sprei=1.5,maat=1.9,n=70,leven=1.)])
+  rz=L((TJ-.01,0),(TJ,0),*[(TJ+.86*u,360*(u-.10*math.sin(2*math.pi*u)/math.pi)) for u in U_[1:]],(TJ+2.7,360)),rx=L((TJ,14),(TJ+.45,2),(TP-.3,-12),(TJ+2.6,0)),ry=L((TJ,0),(TJ+.20,14),(TJ+.60,12),(TJ+.95,-5),(TP,4)),
+  slap=.35,houding=[[0,STREK],[TJ+.10,dict(HURK,**{'in':.22})]]+[[TJ+.80+.17*q,dict(WUIF(1 if q%2 else -1),**{'in':.22 if q==0 else .17})] for q in range(8)])
+laag=dict(leden=dict(onkel=dict(uitrusting='ski',skien=sk,dan=dan)),stuif=[dict(t=TJ-.06,duur=.12,volg='onkel',punt=.05,v=[0,2.5,1.9],sprei=2.1,maat=.85,n=50,leven=.7)])
 class Groep(Gr.Groep):
     def __init__(s,l,duur,mond):
         s.l,s.duur,s.mond,s.C,s.sim,s.piste=l['leden'],duur,lambda m,p,t:p,{},{},HL
@@ -70,7 +72,7 @@ def opdracht(t):
     if t<TJ and any(m[0]<=t for m in MOND): p['verr']=.5
     p['mond']=mond(t); dv=min(d,22.); oog=P+(C-P)*dv/d; px=f0*1.5*zoom(t)[0]*3.6*MAAT/d                   # hoogte van het vak (3,6 m figuur) in beeldpunten
     m=int(np.clip(px*1.25,420,1500))//2*2
-    o=dict(houding=p,uitrusting='ski',M=[[round(float(q),4) for q in r] for r in A],oog=[float(oog[0]),-float(oog[1]),float(oog[2])],doel=[float(P[0]),-float(P[1]),float(P[2])],hoogte=round(3.6*MAAT*1.02,3),W=m,H=m,lijn=round(.62*m/900,3),samples=SAMP,v=10)
+    o=dict(houding=p,uitrusting='ski',M=[[round(float(q),4) for q in r] for r in A],oog=[float(oog[0]),-float(oog[1]),float(oog[2])],doel=[float(P[0]),-float(P[1]),float(P[2])],hoogte=round(3.6*MAAT*1.02,3),W=m,H=m,lijn=round(.62*m/900,3),samples=SAMP,v=11)
     o['oog'],o['doel']=Gr._rond(o['oog']),Gr._rond(o['doel'])
     o['uit']=os.path.join(CACHE,hashlib.sha1(json.dumps(o,sort_keys=True).encode()).hexdigest()[:20]); return o
 SAMP=12

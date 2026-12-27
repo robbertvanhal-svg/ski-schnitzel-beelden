@@ -65,7 +65,7 @@ def zet(p):
     bpy.context.view_layer.update();M=P['root'].matrix@P['root'].bone.matrix_local.inverted()
     rot=lambda r:Euler([R_(x) for x in r]).to_matrix().to_4x4()
     for s in'LR':
-        o=PR['ski.'+s];o.hide_render=not q['ski'];o.matrix_local=M@Matrix.Translation(Vector(q['v'+s])+Vector((0,-.05,-.205)))@rot(q['r'+s])
+        o=PR['ski.'+s];o.hide_render=not q['ski'];o.matrix_local=M@Matrix.Translation(Vector(q['v'+s])+Vector((0,-.05,-.205)))@rot(q['r'+s])@Matrix.Diagonal((1,.82,1,1))      # skilengte tot aan zijn kin, zoals echte slalomski's
         o=PR['stok.'+s];r=q['s'+s];o.hide_render=r is None
         h=P['hand.'+s];hm=h.matrix@Vector((0,.07,0))
         if r is not None:o.matrix_local=Matrix.Translation(hm)@M.to_3x3().normalized().to_4x4()@rot(r)

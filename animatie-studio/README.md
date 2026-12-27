@@ -144,6 +144,8 @@ Gebruik dit voor elke scène waarin iemand skiet. Schuif geen figuur meer met `"
 - Voorbeeld met drie shots: `../extra/ski-proef-2026/bouw.py`. Nieuwe dingen langs de piste: `decors3d/skipiste.py`.
 - Bekijk per scène minstens zes beelden: gezicht vrij, armen gebogen, geen boom vlak voor de camera.
 
+**Skitechniek sinds 27 december 2026** (vergeleken met een echte skileraar): tussen twee bochten staat hij lang, in de bocht schuift de heup naar binnen, strekt het buitenbeen en blijft het bovenlijf rechtop; handen breed voor het lijf. Neem bochten van 1.1 tot 1.5 seconde; korter dan 1 seconde oogt gehaast. `"sprong": t` geeft een aanloop met inzakken en afzetten, gebruik daarna `los` en `dan`. Controleer elke nieuwe instelling eerst met `ski_proef.py`.
+
 ### Vallen, vliegen en rollen (`dan`, `stuif`, `wit`)
 
 Voor grappige valpartijen, zonder verwondingen. Voorbeeld met zeven scènes: `../extra/skiblunders-2026/bouw.py`.

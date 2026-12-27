@@ -19,7 +19,7 @@ y=y+lp(echo,1800)
 wind=lp(g.standard_normal(n+H),420)[H:]*(.7+.3*np.sin(2*np.pi*.13*t+1)+.2*np.sin(2*np.pi*.31*t)); wind/=wind.std()
 zoem=lp(hp(g.standard_normal(n+H),70),130)[H:]; zoem/=zoem.std()
 ski=hp(lp(g.standard_normal(n),7000),1400); ski/=ski.std(); TJ=TP-1.62
-bocht=.55+.45*np.abs(np.sin(np.pi*t/.90)); ski=ski*bocht*np.where((t>2.1)&(t<TJ),1,0)*np.interp(afst,[4,20,60,125],[.05,.045,.014,.003]); k=np.ones(960)/960
+bocht=.55+.45*np.abs(np.cos(np.pi*t/1.18))**1.5; ski=ski*bocht*np.where((t>2.1)&(t<TJ),1,0)*np.interp(afst,[4,20,60,125],[.05,.045,.014,.003]); k=np.ones(960)/960
 los=Kg.spoor([[TJ-.03,'plof',.55],[TP-.38,'zoef',1.0,.75],[TP+1.12,'dof',.35]],DUUR)[:n]
 los=np.r_[los,np.zeros(n-len(los))]
 tot=y+wind*.010+zoem*.006+ski+los*.5

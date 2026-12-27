@@ -2,8 +2,9 @@
 
 De baan wordt 96 keer per seconde nagerekend, zoals een skiër echt beweegt:
   - bochten zijn bogen: het lijf leunt naar binnen, hoe harder en krapper hoe verder, en de ski's kantelen mee op hun kant;
-  - het buitenbeen strekt, het binnenbeen buigt; in de bocht zakt hij diep, tussen twee bochten komt hij omhoog;
-  - de romp en het hoofd blijven naar het dal kijken terwijl de benen draaien; bij elke nieuwe bocht prikt de binnenste stok;
+  - de heup schuift naar binnen: het buitenbeen wordt lang, het binnenbeen buigt, en de benen zwaaien onder een rustig lijf door;
+  - tussen twee bochten staat hij lang boven zijn ski's, daarna zakt hij; het diepst is hij als de bocht voor twee derde om is;
+  - de romp en het hoofd blijven rechtop en naar het dal kijken; handen breed en voor het lijf, de binnenste stok prikt bij elke nieuwe bocht;
   - hoofd, romp, armen en veer hangen aan veren en komen dus iets later.
 De ski's laten sporen achter en in elke bocht spuit er een wolk sneeuw weg (tekent piste.py).
 
@@ -17,6 +18,7 @@ De ski's laten sporen achter en in elke bocht spuit er een wolk sneeuw weg (teke
   stop       tijd waarop hij dwars gaat staan en remt met een grote sneeuwwolk; "stopkant": "L" of "R"
   diep       hoe diep hij door de knieën gaat (standaard 1)
   wolk       hoeveel sneeuw er opspat (standaard 1)
+  sprong     tijd van een afzet: vlak ervoor gaat hij rechtdoor, zakt diep in en strekt zich weer (samen met "los" en "dan")
   los        tijd waarop hij de controle verliest: daarna geldt "dan" van het lid (groep.py), geen sporen en stuif meer
   gezicht    houding-sleutels voor het gezicht of de armen, bv. {"mond": [0, 0, 1]}, of [[t, {...}], ...]
 Na het remmen veert hij overeind en blijft staan; "gezicht" mag dan ook "L" en "R" geven.
@@ -30,6 +32,8 @@ import houdingen as Hd
 
 FPS, SUB, VOOR = 24, 4, 2.5                 # beelden per seconde, rekenstappen per beeld, seconden aanloop voor tijd 0
 G = 9.8
+LEUN = math.radians(39)                      # verder leunt hij niet
+SCHUIF, STOKUIT = 1., 14.                    # heup naar binnen; stokken iets naar buiten (graden)
 BREED = .135                                # halve afstand tussen de ski's (m)
 
 
@@ -59,11 +63,12 @@ class Baan:
         fase = s.get('fase', 0.)
         stop = s.get('stop')
         kant = {'L': -1, 'R': 1}.get(s.get('stopkant'))
-        K = {k: np.zeros(n) for k in ('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem')}
+        K = {k: np.zeros(n) for k in ('t', 'x', 'y', 'v', 'rit', 'ski', 'leun', 'hef', 'slip', 'rem', 'ver', 'pop')}
         x = y = 0.
         v, leun, lv, hef, hv, ski, sv, rem = _v(s.get('snelheid', 6.), -VOOR), 0., 0., 0., 0., 0., 0., 0.
         i0 = int(VOOR * FPS * SUB)
         rit = 0.
+        sprong = s.get('sprong')
         for i in range(n):
             t = i * dt - VOOR
             p = math.pi * (t / T + fase)
@@ -72,9 +77,16 @@ class Baan:
                 rit = teken * hoekmax * math.sin(p)
                 drit = teken * hoekmax * math.cos(p) * math.pi / T
                 doel_leun = 1.02 * math.atan(1.15 * v * drit / G)
-                doel_leun = math.radians(37) * math.tanh(doel_leun / math.radians(37))
+                doel_leun = LEUN * math.tanh(doel_leun / LEUN)
                 doel_ski = rit + .13 * math.tanh(drit)                      # het achterste stuk van de ski glijdt een beetje weg
-                doel_hef = abs(leun) / math.radians(34)
+                ver = (p / math.pi + .5) % 1                               # hoe ver de bocht om is
+                doel_hef = min(1.15, abs(leun) / math.radians(30)) * (.22 + .90 * math.sin(math.pi * min(1., ver ** 1.5)))
+                if sprong is not None and t > sprong - 1.:
+                    recht = Hd.zacht((t - sprong + .85) / .45)
+                    rit, doel_ski, doel_leun = rit * (1 - recht), doel_ski * (1 - recht), doel_leun * (1 - recht)
+                    doel_hef = doel_hef * (1 - recht)
+                    K['pop'][i] = Hd.zacht((t - sprong + .72) / .26) * (1 - Hd.zacht((t - sprong + .24) / .12)) - .08 * Hd.zacht((t - sprong + .24) / .12)      # inzakken en dan afzetten
+                K['ver'][i] = ver
             else:                                                          # dwars zetten en remmen
                 if kant is None:
                     kant = 1 if teken * math.cos(p) >= 0 else -1
@@ -90,7 +102,7 @@ class Baan:
                 doel_hef = 1.05 * druk * (1 - rust)
                 rem = 1. + druk
             leun, lv = _veer(leun, lv, doel_leun, 2.6, .85, dt)
-            hef, hv = _veer(hef, hv, doel_hef, 2.2, .62, dt)
+            hef, hv = _veer(hef, hv, doel_hef, 2.6, .68, dt)
             ski, sv = _veer(ski, sv, doel_ski, 4.2, .9, dt)
             x += dt * v * math.sin(rit)
             y += dt * v * math.cos(rit)
@@ -145,8 +157,8 @@ class Baan:
         diep = s.get('diep', 1.)
         G_ = s.get('gezicht', {'mond': [0, .1, .9]})
         G_ = G_ if isinstance(G_, list) else [[0, G_]]
-        st = dict(rompv=[20., 0], rompz=[0., 0], rompd=[0., 0], hv=[-12., 0], hz=[0., 0], hd=[0., 0], Lx=[.42, 0], Ly=[-.36, 0], Lz=[.95, 0], Rx=[-.42, 0], Ry=[-.36, 0], Rz=[.95, 0], sL=[48., 0], sR=[48., 0], veer=[14., 0], hx=[0., 0], hzak=[-.1, 0])
-        HZ = dict(rompv=(2., .7), rompz=(2.1, .7), rompd=(2.2, .75), hv=(2.4, .6), hz=(2.4, .6), hd=(2.2, .7), veer=(2.6, .22), sL=(3., .7), sR=(3., .7), hx=(2.4, .8), hzak=(3., .8))
+        st = dict(rompv=[16., 0], rompz=[0., 0], rompd=[0., 0], hv=[-12., 0], hz=[0., 0], hd=[0., 0], Lx=[.54, 0], Ly=[-.40, 0], Lz=[.98, 0], Rx=[-.54, 0], Ry=[-.40, 0], Rz=[.98, 0], sL=[40., 0], sR=[40., 0], veer=[14., 0], hx=[0., 0], hy=[-.08, 0], hzak=[-.05, 0])
+        HZ = dict(rompv=(2.2, .7), rompz=(3., .8), rompd=(2.6, .8), hv=(2.4, .6), hz=(2.4, .65), hd=(2.4, .7), veer=(2.6, .22), sL=(3.2, .65), sR=(3.2, .65), hx=(4., .9), hy=(3., .8), hzak=(4., .9))
         self.P = []
         T = s.get('bocht', 1.5)
         for i in range(self.n):
@@ -157,7 +169,7 @@ class Baan:
             gang = min(1., v / 4.)
             binnen = 1 if L > 0 else -1                                    # +1: zijn linkerkant is de binnenkant
             g = math.degrees(L)
-            twist = -math.degrees(K['ski'][i]) * (.62 if K['rem'][i] else .50)
+            twist = -math.degrees(K['ski'][i]) * (.62 if K['rem'][i] else .72)
             # stokinzet: kort voor de lichamen naar de andere kant vallen
             prik = {'L': 0., 'R': 0.}
             if not K['rem'][i]:
@@ -165,21 +177,32 @@ class Baan:
                 nieuw = 'L' if K['leun'][min(self.n - 1, j + int(.12 * FPS * SUB))] > 0 else 'R'
                 if K['leun'][i] * K['leun'][j] < 0 or abs(K['leun'][i]) < .10:
                     prik[nieuw] = min(1., v / 3.)
-            d = dict(rompv=9 + 17 * gang + 9 * druk * diep, rompz=.50 * g, rompd=twist,
-                     hv=-6 - 12 * gang - 5 * druk, hz=.38 * g, hd=twist * .35, veer=10 + 2.6 * v ,
-                     hx=-.055 * L / .6, hzak=-(.055 + .185 * druk * diep) * (1 - .75 * staat))
+            zij = L / LEUN * (1 - staat)                                    # -1..1: hoe ver hij in de bocht hangt
+            d = dict(rompv=8 + 9 * gang + 9 * druk * diep, rompz=.62 * g, rompd=twist,
+                     hv=-6 - 7 * gang - 7 * druk, hz=.28 * g, hd=twist * .25, veer=10 + 2.6 * v,
+                     hx=.13 * zij * SCHUIF, hy=-.10 * gang * (1 - staat), hzak=(.012 - .128 * max(-.1, H) * diep) * (1 - .75 * staat))
             for k, sg in (('L', 1), ('R', -1)):
                 in_ = binnen == sg
-                d[k + 'x'] = sg * (.43 + .05 * druk * (0 if in_ else 1))
-                d[k + 'y'] = -.30 - .10 * gang - .13 * prik[k]
-                d[k + 'z'] = .97 - .10 * druk * diep + (.035 if in_ else -.03) * druk - .03 * prik[k]
-                d['s' + k] = 20 + 38 * gang - 46 * prik[k] + 6 * druk
+                d[k + 'x'] = sg * (.55 + .03 * druk)
+                d[k + 'y'] = -.36 - .06 * gang - .12 * prik[k]
+                d[k + 'z'] = 1.0 - .10 * druk * diep + (.15 if in_ else -.09) * abs(zij) - .05 * prik[k]
+                d['s' + k] = 16 + 30 * gang - 44 * prik[k] + 8 * druk
             if staat:
                 for k, sg in (('L', 1), ('R', -1)):
                     d[k + 'x'], d[k + 'y'], d[k + 'z'] = (a + (b - a) * staat for a, b in zip((d[k + 'x'], d[k + 'y'], d[k + 'z']), (sg * .44, -.22, .98)))
                     d['s' + k] = d['s' + k] * (1 - staat) + 12 * staat
+            pop = K['pop'][i]
+            if pop:                                                        # diep inzakken met de armen naar achteren, dan strekken en de armen naar voren
+                d['hzak'] -= .23 * pop
+                d['hy'] += .05 * max(0, pop)
+                d['rompv'] += 22 * pop
+                d['hv'] -= 12 * pop
+                for k in 'LR':
+                    d[k + 'y'] += .22 * pop
+                    d[k + 'z'] -= .06 * pop
+                    d['s' + k] += 18 * pop
             for k, doel in d.items():
-                hz, demp = HZ.get(k, (2.6, .62))
+                hz, demp = HZ.get(k, (2.6, .62)) if not pop else (4.2, .8)
                 st[k][0], st[k][1] = _veer(st[k][0], st[k][1], doel, hz, demp, dt)
             if (i - self.i0) % SUB:
                 continue
@@ -189,14 +212,14 @@ class Baan:
             p = {**Hd.RUST, 'ski': 1, 'draai': 0., 'kantel': 0.}
             for k, sg in (('L', 1), ('R', -1)):
                 op = 2 * BREED * tan if (binnen == sg) else 0.             # binnenste ski ligt hoger in het schuine lijf
-                p['v' + k] = (sg * BREED, -.05 * min(1, abs(L) * 2.5) * (1 if binnen == sg else -.4), .2 + op)
+                p['v' + k] = (sg * BREED, -.09 * min(1, abs(L) * 2.5) * (1 if binnen == sg else -.3), .2 + op)
                 p['r' + k] = (0, 0, 0)
-                p[k] = (q[k + 'x'] + .7 * q['hx'], q[k + 'y'], q[k + 'z'] + .75 * q['hzak'] + hobbel)
-                p['s' + k] = (q['s' + k], 0, 0)
-            p['heup'] = (q['hx'], .03 + .05 * druk, q['hzak'] + hobbel)
+                p[k] = (q[k + 'x'] + .9 * q['hx'], q[k + 'y'] + .5 * q['hy'], q[k + 'z'] + .75 * q['hzak'] + hobbel)
+                p['s' + k] = (q['s' + k], sg * STOKUIT * gang * (1 - staat), 0)
+            p['heup'] = (q['hx'], q['hy'], q['hzak'] + hobbel)
             p['romp'], p['hoofd'] = (q['rompv'], q['rompz'], q['rompd']), (q['hv'], q['hz'], q['hd'])
             p['veer'] = q['veer'] + 5 * gang * math.sin(2 * math.pi * 3.7 * t) + 3 * gang * math.sin(2 * math.pi * 6.1 * t + .7)
-            p['rek'] = 1 + .025 * (1 - druk) * gang - .02 * druk
+            p['rek'] = 1 + .035 * (1 - druk) * gang - .02 * druk
             for ts, h in reversed(G_):
                 if t >= ts:
                     p.update({k: tuple(w) if isinstance(w, list) else w for k, w in h.items() if k not in ('L', 'R') or staat > .6})
@@ -231,7 +254,7 @@ class Baan:
         R = []
         for i in range(0, self.n, 2):
             v, L = K['v'][i], K['leun'][i]
-            kr = max(0., abs(L) - .16) / .45 * min(1.4, v / 6)
+            kr = max(0., abs(L) - .16) / .45 * min(1.4, v / 6) * Hd.zacht((K['ver'][i] - .12) / .35)      # de meeste sneeuw als hij druk zet
             rem = K['rem'][i] * min(1., v / 2.5)
             kracht = W * (2.0 * kr * (1 - rem) + 1.25 * rem)
             if kracht < .03:
@@ -241,7 +264,7 @@ class Baan:
             uit_ = -1 if L > 0 else 1
             rijd = np.array([math.sin(K['rit'][i]), -math.cos(K['rit'][i]), self.piste.schuin(K['y'][i])])
             basis = np.array(self.plek(i)) * (1, -1, 1) + X * BREED * uit_
-            for soort, aantal in ((0, 1.5), (1, 2.2)):                     # 0 = wolkje, 1 = vlok
+            for soort, aantal in ((0, 1.3), (1, 4.5)):                     # 0 = wolkje, 1 = vlok
                 for _ in range(rng.poisson(aantal * kracht)):
                     langs = rng.uniform(-.75, .55 if rem > .2 else .15)
                     p = basis + f * langs + n * .03
