@@ -63,7 +63,7 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 | `vuurgloed` | flakkerende oranje gloed, bv. bij de kachel: `x`, `y`, `straal`, `sterkte` |
 | `lantaarn` | warme lantaarngloed (ook in een nachtshot): `x`, `y`, `straal`, `sterkte` |
 | `kaart` | kaart van Oostenrijk (crème papier, inktrand) met weer-pins: `x`, `y`, `breedte`, `pins` = [{naam, lat, lon, icoon, temp}], `licht` = [[t, i]] (pin i licht op vanaf t; -1 = overzicht met alle namen). Ligt op het scherm, beweegt niet mee met de camera. |
-| `prent` | getekend kaartje naast Onkel bij de zin: `prent` (`lawine`, `sneeuw`, `helling`, `piste`, `status`, `getal`, `bad`, `snowpark`, `ding`), `waarde`, `bij` (korte tekst eronder), `van`, `tot`. Plek en maat staan al goed. Uitleg per prentje: bovenin `prent.py`. |
+| `prent` | getekend kaartje naast Onkel bij de zin: `prent` (`lawine`, `sneeuw`, `helling`, `piste`, `status`, `getal`, `bad`, `snowpark`, `ding`, `telefoon`, `klok`, `kalender`, `huis`, `ski`, `racket`, `schans`, `nacht`, `slee`, `beker`, `mensen`, `lift`, `sauna`), `waarde`, `bij` (korte tekst eronder), `van`, `tot`. Plek en maat staan al goed. Uitleg per prentje: bovenin `prent.py`. |
 | `clip` | vooraf getekend shot dat het hele beeld vult, met borden, ondertitels en stem eroverheen: `naam` (`ski_stop`, `ski_voor`, `ski_achter`), `van`, `tot`, eventueel `begin` (seconde in het clipje). Is het clipje op, dan staat Onkel er weer. Kost geen tekentijd: Onkel wordt dan niet getekend. |
 | `zon`, `wolk`, `wimpels`, `sneeuw`, `schaduw` | `x`, `y`, `straal`, `grootte`, `aantal`, `breedte` |
 
