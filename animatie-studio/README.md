@@ -154,6 +154,11 @@ Voor grappige valpartijen, zonder verwondingen. Voorbeeld met zeven scènes: `..
 - `piste.schans` maakt een springschans (wie erachter zit, is niet te zien), `piste.plas` smeltwater met kringen.
 - Losse dingen (`"uitrusting": "ding"`): `ski` en `bal` (sneeuwbal met straal 1, groeit met `maat`).
 - Camera: `tril` = uit de hand gefilmd, `schok` = klap op een moment.
+- Gewicht (`val.py`), in `dan`: `slap` (0..1 of een lijn) laat handen, voeten, romp en hoofd aan veren meezwiepen en deukt het lijf in bij een klap; `paniek` (0..1 of een lijn) laat hem wieken en trappelen. `zspil` = hoogte van het draaipunt zelf, met `val.steunhoogte(rx, ry)` ligt hij precies op de sneeuw.
+- `val.py` buigt elke arm die opzij of omhoog wijst sterk en legt hem voor de borst. Haal dat er niet uit.
+- Opbouw van een grap: aanloop, even hangen, klap, reactie. Na de klap binnen een seconde weer iets laten bewegen.
+- Geluid bij klappen (`klapgeluid.py`, zelf uitgerekend): `spoor([[t, naam, sterkte, duur], ...], lengte)`.
+- `piste.vrij` = zoveel meter voor de camera staan geen bomen. `stuif` met `"water": true` spat turquoise water op.
 - De armen zwaaien bij een val: controleer extra dat geen enkel beeld een gestrekte arm schuin omhoog heeft.
 
 ### Leesbaarheid en geluid (alle filmpjes)

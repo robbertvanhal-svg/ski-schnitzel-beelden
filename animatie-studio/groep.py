@@ -24,9 +24,10 @@ lid:
   dan          vallen, vliegen en rollen na "skien": {"van": t, "x", "y", "z", "rz", "rx", "ry", "spil": .9, "houding": [[t, h], ...]}. x en y op de
                piste, z boven de sneeuw ("zvast": hoogte in de wereld in plaats van z); rx = voorover, ry = opzij, rz = draaien, om een punt op
                heuphoogte (spil). Alles mag een lijn zijn; geef "skien" dezelfde tijd als "los"
+               "slap": 0..1 laat armen, benen, romp en hoofd nazwiepen, "paniek": 0..1 laat hem molenwieken; "zspil" = hoogte van het draaipunt (val.tuimel). Zie val.py
   wit          0..1 hoeveel sneeuw er op hem plakt (getal of lijn); 1 = een sneeuwpop
 stuif:         in de laag: [{"t": 1.2, "duur": .3, "plek": [x, y, z], "v": [vx, vy, vz], "sprei": 1, "maat": 1, "n": 40, "volg": naam}, ...] sneeuw die opspat;
-               "wolk_over": true laat de wolk ook over het gezicht gaan
+               "water": true = opspattend smeltwater; "wolk_over": true laat de wolk ook over het gezicht gaan
 piste:         {...} maakt van de achtergrond een echte skipiste waar de camera doorheen kan rijden, zie piste.py
 """
 import hashlib
@@ -41,6 +42,7 @@ import beweging as Bw
 import houdingen as Hd
 import piste as Pi
 import skien as Sk
+import val as Vl
 
 FPS = 24
 MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
@@ -89,7 +91,7 @@ class Groep:
         for k, (n, m) in enumerate(self.l.items()):
             if m.get('skien'):
                 self.baan[n] = Sk.Baan(m['skien'], duur, self.piste, MAAT.get(m.get('uitrusting'), 1.), zaad=k + 1)
-        self.stuif = Stuif(laag['stuif'], self) if laag.get('stuif') and self.piste else None
+        self.stuif, self.water = (Stuif(S, self) if S and self.piste else None for S in ([s for s in laag.get('stuif', []) if not s.get('water')], [s for s in laag.get('stuif', []) if s.get('water')]))
         for n, m in self.l.items():
             if m.get('beweging'):
                 x = m.get('x', 0)
@@ -127,7 +129,7 @@ class Groep:
                 d = m['dan']
                 g = lambda a, s=0: wrd(d.get(a, s), t)
                 y, sp = g('y'), d.get('spil', .9)
-                z = g('zvast') if 'zvast' in d else self.piste.hoogte(y) + g('z')
+                z = g('zspil') - sp if 'zspil' in d else g('zvast') if 'zvast' in d else self.piste.hoogte(y) + g('z')        # zspil: hoogte van het draaipunt zelf (val.tuimel)
                 self.C[k] = zet(g('x'), -y, z + sp) @ rot('z', g('rz')) @ rot('x', g('rx')) @ rot('y', g('ry')) @ zet(0, 0, -sp)
                 if 'maat' in m:
                     self.C[k] = self.C[k] @ np.diag([wrd(m['maat'], t)] * 3 + [1.])
@@ -170,6 +172,10 @@ class Groep:
             return self.C[k]
         m, t = self.l[n], i / FPS
         p = self.ruw(n, i)
+        if 'slap' in m.get('dan', {}) and t >= m['dan'].get('van', 0):
+            if ('slap', n) not in self.C:
+                self.C['slap', n] = Vl.Slap(self, n, wrd)
+            p = self.C['slap', n].houding(i)
         if 'L' in p:
             for van, tot, hand, doel in m.get('raak', []):
                 rand = .32
@@ -243,6 +249,10 @@ def besneeuw(a, w, zaad=3):
     m = np.clip((r * .5 + r2 * .22 - (1.15 - 2.6 * w)) * 5, 0, 1) * min(1, w * 1.6)
     c = a[..., :3]
     L = c @ np.array((.114, .587, .299), np.float32) / 255
+    if w < .8:                                                                                    # zijn gezicht blijft herkenbaar: op huid plakt bijna niets
+        b_, g_, r_ = c[..., 0], c[..., 1], c[..., 2]
+        huid = np.clip((r_ - 120) / 40, 0, 1) * np.clip((r_ - g_ - 28) / 16, 0, 1) * np.clip((g_ - b_ - 4) / 14, 0, 1) * np.clip((b_ - 52) / 24, 0, 1)
+        m = m * (1 - .92 * np.clip(cv2.GaussianBlur(huid, (0, 0), max(1., .008 * h)) * 1.5, 0, 1))
     m = m * np.clip((L - .10) / .10, 0, 1) * np.clip((.93 - L) / .06, .55, 1) * .95                 # inkt en oogwit blijven staan
     zacht_ = cv2.GaussianBlur(L, (0, 0), max(1., .004 * h))
     u = np.clip(.50 + .75 * zacht_, 0, 1)[..., None]

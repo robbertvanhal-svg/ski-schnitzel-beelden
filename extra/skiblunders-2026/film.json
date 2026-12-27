@@ -33,11 +33,11 @@
    "stem": "stem/s7.wav"
   }
  ],
- "overgang": 0.12,
+ "overgang": 0.06,
  "muziek": {
   "bestand": "../../muziek/stubenlichtlied.mp3",
-  "volume": 0.2,
-  "uitvloeien": 1.5
+  "volume": 0.17,
+  "uitvloeien": 1.2
  },
  "wind": []
 }

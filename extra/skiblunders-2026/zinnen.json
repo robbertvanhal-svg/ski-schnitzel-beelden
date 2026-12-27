@@ -123,12 +123,44 @@
   ]
  },
  {
-  "id": "15",
+  "id": "16",
   "wie": "onkel",
-  "de": "Ha! Aber ich steh wenigstens noch. Tschüss!",
+  "de": "Hoppla!",
+  "nl": [
+   "Hoppla!"
+  ]
+ },
+ {
+  "id": "17",
+  "wie": "onkel",
+  "de": "Oh, oh!",
+  "nl": [
+   "O, o!"
+  ]
+ },
+ {
+  "id": "18",
+  "wie": "resi",
+  "de": "Haha! Noch einmal!",
+  "nl": [
+   "Haha!",
+   "Nog een keer!"
+  ]
+ },
+ {
+  "id": "15a",
+  "wie": "onkel",
+  "de": "Ha! Aber ich steh wenigstens noch.",
   "nl": [
    "Ha!",
-   "Maar ik sta tenminste nog.",
+   "Maar ik sta tenminste nog."
+  ]
+ },
+ {
+  "id": "15b",
+  "wie": "onkel",
+  "de": "Tschüss!",
+  "nl": [
    "Tschüss!"
   ]
  }

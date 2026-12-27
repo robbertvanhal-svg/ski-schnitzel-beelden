@@ -9,6 +9,7 @@ x naar rechts; de hoogte van de sneeuw hoort bij y, dus een lid op de piste hoef
   bos         0..1.5 hoe dicht het bos langs de rand staat (1)               lift      stoeltjeslift langs de piste (true)
   dingen      [[naam, y, kant of x], ...] losse dingen uit beelden/piste: bord_blauw, bord_rood, bord_zwart, kanon, hooihut
   bord        borden langs de rand: blauw (nummer 3), rood (7) of zwart (9); standaard geen        zaad      ander bos, andere glooiing
+  vrij        zoveel meter voor de camera staan er geen bomen in de weg (standaard 1.2)
   spoor       oude sporen van andere skiërs (0..1, standaard .5)
   schans      [[y, hoog, lang], ...] een sneeuwschans dwars over de piste     plas      [[x, y, rx, ry, [t, x, y]], ...] smeltwater (kringen vanaf t)
 "camera" bij een piste mag ook meerijden:
@@ -327,7 +328,7 @@ class Piste:
         """Alles wat langs de piste staat, van ver naar dichtbij: (diepte, naam, x, y, z, hoogte in m of None, gespiegeld)."""
         ri = 1 if V.B[2][1] < 0 else -1
         oy, uit, zaad = -V.oog[1], [], self.s.get('zaad', 1)
-        a, b = sorted((oy + ri * 1.2, oy + ri * ver))
+        a, b = sorted((oy + ri * self.s.get('vrij', 1.2), oy + ri * ver))
         cel, dicht = 1.35, self.s.get('bos', 1.)
         for j in range(int(a // cel), int(b // cel) + 1):
             g = np.random.default_rng((zaad * 7919 + j * 31 + 100000) % (2 ** 32))
@@ -518,7 +519,7 @@ class Piste:
             vrij[sl] = np.where(lab[sl] == i, deel, vrij[sl])
         return cv2.GaussianBlur(vrij, (0, 0), 3.)
 
-    def stuif(self, fr, V, D, diep, zaad=0, over=False):
+    def stuif(self, fr, V, D, diep, zaad=0, over=False, water=False):
         """D = [(x, y, z, straal, dekking, soort)] in de assen van het model; diep = diepte van de figuren per beeldpunt (halve maat)."""
         if not len(D):
             return
@@ -543,15 +544,17 @@ class Piste:
             A = cv2.GaussianBlur(A, (0, 0), 1.6)
             # wolk met een geschilderde rand: vorm uit de dichtheid, licht van linksboven, blauw aan de onderkant
             rafel = eens(('rafel', h, w), lambda: cv2.resize(tegel(512, ((16, 1.), (44, .6)), 9), (w, h), interpolation=cv2.INTER_CUBIC))
-            B = A * (1 + .42 * rafel)
-            vorm = .78 * stap(B, .18, .52) + .14 * stap(B, .02, .5) + .08 * stap(B, .7, 1.9)
+            B = A * (1 + .62 * rafel)
+            vorm = .66 * stap(B, .18, .62) + .26 * stap(B, .02, .5) + .08 * stap(B, .7, 1.9)
             s = max(3, int(.011 * h))
             schuin = cv2.GaussianBlur(A, (0, 0), s * .7)
             lt = np.clip((schuin - np.roll(np.roll(schuin, s, 0), s, 1)) / (.12 + schuin), -1, 1)
             u = np.clip(.64 + 1.25 * lt - .10 * stap(A, 1.2, 3.2), 0, 1)[..., None]
             kl = np.array((226, 190, 160), np.float32) * (1 - u) + np.array((250, 253, 255), np.float32) * u
+            if water:                                                                    # opspattend smeltwater: turquoise
+                kl = np.array((190, 158, 70), np.float32) * (1 - u) + np.array((250, 240, 196), np.float32) * u
             zoom = np.exp(-((B - .30) / .10) ** 2)[..., None] * .70                     # dunne blauwe schilderrand om de wolk
-            kl = kl * (1 - zoom) + np.array((214, 170, 134), np.float32) * zoom
+            kl = kl * (1 - zoom) + np.array((172, 134, 62) if water else (214, 170, 134), np.float32) * zoom
             if diep is not None and not over:
                 vorm = vorm * self.lijf_vrij(diep)
             al = cv2.resize(vorm, (V.W, V.H))[..., None] * .96
@@ -564,5 +567,5 @@ class Piste:
                 continue
             p, q = (int(round(x * 16)), int(round(y * 16))), int(round(R * 16))
             if R > 2.5:
-                cv2.circle(fr, (p[0] + int(R * 4), p[1] + int(R * 5)), q, (222, 190, 168), -1, cv2.LINE_AA, 4)
-            cv2.circle(fr, p, q, (252, 254, 255), -1, cv2.LINE_AA, 4)
+                cv2.circle(fr, (p[0] + int(R * 4), p[1] + int(R * 5)), q, (176, 140, 66) if water else (222, 190, 168), -1, cv2.LINE_AA, 4)
+            cv2.circle(fr, p, q, (244, 226, 160) if water else (252, 254, 255), -1, cv2.LINE_AA, 4)
