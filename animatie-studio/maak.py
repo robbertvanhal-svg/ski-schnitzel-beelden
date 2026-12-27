@@ -1277,7 +1277,8 @@ def clip_beelden(naam):
 
 
 def clip_beeld(l, t, W, H):
-    i = int(round((t - l.get('van', 0) + l.get('begin', 0)) * FPS))
+    # 27 dec 2026: afronden gaf op het laatste moment van een clip beeld n (bestaat niet); dat liet de film vastlopen.
+    i = min(max(0, int(round((t - l.get('van', 0) + l.get('begin', 0)) * FPS))), clip_beelden(l['naam']) - 1)
     if l['naam'] not in _band or _band[l['naam']][1] != i:
         c = _band.get(l['naam'], (None,))[0] or cv2.VideoCapture(os.path.join(CLIPS, l['naam'] + '.mp4'))
         c.set(cv2.CAP_PROP_POS_FRAMES, i)
@@ -1398,7 +1399,10 @@ def montage_start(spec, kwaliteit):
 
 def montage_stuk(i, j):
     spec, kwaliteit = _werk
-    return b''.join(met_titel(spec, k / FPS, True, kwaliteit).tobytes() for k in range(i, j))
+    try:
+        return b''.join(met_titel(spec, k / FPS, True, kwaliteit).tobytes() for k in range(i, j))
+    except SystemExit as e:       # 27 dec 2026: SystemExit in een werker liet de pool eeuwig wachten; nu een gewone fout
+        raise RuntimeError(f'beeld {i}-{j}: {e}') from None
 
 
 def montage(spec, n, kwaliteit, stuk=8):
