@@ -25,6 +25,7 @@ import numpy as np
 import houdingen as Hd
 import leefdecor as Ld
 import maatslag
+from plekken import plekken
 import stem
 import klanken
 import prent as Pr
@@ -1379,11 +1380,13 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(opgeruimd(met_maat(met_houdingen(spec)))))
+    return met_decors(regie(plekken(opgeruimd(met_maat(met_houdingen(spec))))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
     spec['_moment'] = moment
+    for _, sub in spec.get('_decors', []):
+        sub['_moment'] = moment
     t = moment or 0.
     render_onkel([onkel_opdracht(spec, l, t, False, kwaliteit) for l in spec.get('lagen', []) if l['soort'] == 'onkel'], werkers)
     opties = [cv2.IMWRITE_JPEG_QUALITY, 94] if uit.lower().endswith(('.jpg', '.jpeg')) else []

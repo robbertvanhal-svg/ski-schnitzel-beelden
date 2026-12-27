@@ -127,6 +127,9 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
+- `"plekken": "auto"` kiest die decors zelf: bij elk bord een plek die past bij de tekst (lift = dalstation, afdaling = piste,
+  eten = binnen in de hut, sauna = bij de kachel). De film begint en eindigt op de plek uit `achtergrond`. Zelf kiezen kan ook, per
+  bord: `"plekken": [null, "piste", null, "berghut_kachel", null]`. Woorden toevoegen: `plekken.py`.
 - `melodie.py` maakt de zinsmelodie levendiger bij een blije zin en rustiger bij een gezellige. Zonder het pakket
   `praat-parselmouth` blijft het geluid zoals het is.
 - `"regie": "auto"` (naast `"stijl": "jaren50"`) vult zelf het licht en de camerawissels in: afwisselend dichtbij en totaal,
