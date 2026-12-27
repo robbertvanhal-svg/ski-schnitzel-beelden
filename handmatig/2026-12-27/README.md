@@ -75,7 +75,17 @@ Bron: sport.orf.at (26 dec 2026), vierschanzentourneeinnsbruck.com en vierschanz
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-23-zo-27dec-vierschanzentournee.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1205-story-story-23-zo-27dec-vierschanzentournee/01-story-23-zo-27dec-vierschanzentournee.mp4)
+- Tags: @vierschanzentournee
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1400-reel-reel-17-zo-27dec-skihotel-thecrystal/01-reel-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -96,7 +106,7 @@ Bron: vayaresorts.com, gelezen op 26 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-17-zo-27dec-skihotel-thecrystal.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1405-story-story-17-zo-27dec-skihotel-thecrystal/01-story-17-zo-27dec-skihotel-thecrystal.mp4)
 - Tags: @vayaresorts @gurgl.official
@@ -106,7 +116,7 @@ Geen caption (story).
 
 ---
 
-## 7. 17:00 · reel (muziek zit al in het filmpje)
+## 8. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1700-reel-reel-20-zo-27dec-afdaling-langerzug/01-reel-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -127,7 +137,7 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 dec 2026.
 
 ---
 
-## 8. 17:05 · story (muziek zit al in het filmpje)
+## 9. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1705-story-story-20-zo-27dec-afdaling-langerzug/01-story-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
