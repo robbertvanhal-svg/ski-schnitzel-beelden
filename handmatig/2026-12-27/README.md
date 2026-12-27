@@ -134,7 +134,24 @@ Geen caption (story).
 
 ---
 
-## 10. 17:00 · reel (muziek zit al in het filmpje)
+## 10. 16:32 · reel · **MELDING: zelf muziek toevoegen** (1000 und 1 Nacht (Zoom!) – Klaus Lage Band)
+
+- Filmpje: [apres-2026-12-27-1000-und-1-nacht-zoom-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1632-reel-apres-2026-12-27-1000-und-1-nacht-zoom-reel/01-apres-2026-12-27-1000-und-1-nacht-zoom-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: 1000 und 1 Nacht (Zoom!) van Klaus Lage Band (1984) 🎶 Wist je dat? Plaats 5 in Duitsland: tot vandaag de hoogst genoteerde single van Klaus Lage. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/1000_und_1_Nacht_(Zoom!)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 11. 17:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1700-reel-reel-20-zo-27dec-afdaling-langerzug/01-reel-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -155,7 +172,7 @@ Bron: skiarlberg.at (officiële site van Ski Arlberg), gelezen op 26 en 27 dec 2
 
 ---
 
-## 11. 17:05 · story (muziek zit al in het filmpje)
+## 12. 17:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-20-zo-27dec-afdaling-langerzug.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1705-story-story-20-zo-27dec-afdaling-langerzug/01-story-20-zo-27dec-afdaling-langerzug.mp4)
 - Tags: @lechzuers
@@ -165,7 +182,7 @@ Geen caption (story).
 
 ---
 
-## 12. 19:00 · reel (muziek zit al in het filmpje)
+## 13. 19:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-24-zo-27dec-nachtski-semmering.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-27/1900-reel-reel-24-zo-27dec-nachtski-semmering/01-reel-24-zo-27dec-nachtski-semmering.mp4)
 - Tags: @semmering_hirschenkogel
