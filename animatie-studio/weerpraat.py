@@ -34,6 +34,7 @@ def cm(n):
     return 'ein Zentimeter' if round(n) == 1 else zahl(n) + ' Zentimeter'
 
 
+# Zes gebieden per film: houd daarom minstens zes vormen per soort (veel mag vijf), dan komt geen zin twee keer.
 # per soort weer: (Duits, Nederlands, gevoel per stuk). {n} naam, {s} sneeuw, {g} graden.
 # Hooguit twee stukken per gebied en niet elke keer de graden: die staan altijd op het bord. Zo blijft het filmpje kort.
 VORM = {
@@ -42,26 +43,40 @@ VORM = {
         ('Wer braucht eine Schaufel? {n}, mit {s}!', 'Wie heeft er een schop nodig? {n}, met {s} sneeuw!', ('vraag', 'blij')),
         ('{n}: {s} Neuschnee bei {g} am Berg.', '{n}: {s} verse sneeuw, {g} op de berg.', ('trots',)),
         ('Und {n} … {s} Neuschnee!', 'En {n}... {s} verse sneeuw!', ('spanning', 'blij')),
+        ('In {n} hat Frau Holle fleißig geschüttelt: {s} Neuschnee!', 'In {n} heeft Vrouw Holle flink geschud: {s} verse sneeuw!', ('blij',)),
+        ('{s} Neuschnee in {n} (da stapft man ordentlich).', '{n}: {s} verse sneeuw (dat wordt stevig stappen).', ('trots', 'terzijde')),
     ],
     'wat': [                                                                                     # 1 tot 9 cm
         ('{n}: rund {s} Neuschnee bei {g}.', '{n}: {s} verse sneeuw, {g} op de berg.', ('feit',)),
         ('Neuschnee in {n}? Ja, rund {s}!', 'Verse sneeuw in {n}? Ja, {s}!', ('vraag', 'blij')),
         ('In {n} rund {s} Neuschnee (besser als nix).', '{n}: {s} verse sneeuw (beter dan niks).', ('feit', 'terzijde')),
+        ('Und {n}? Da gibt es rund {s} Neuschnee!', 'En {n}? Daar valt {s} verse sneeuw!', ('vraag', 'blij')),
+        ('{n} bekommt rund {s} Neuschnee dazu.', '{n} krijgt er {s} verse sneeuw bij.', ('gezellig',)),
+        ('Frisch angezuckert: {n}, mit rund {s} Neuschnee!', 'Met een laagje poedersuiker: {n}, {s} verse sneeuw!', ('blij',)),
     ],
     'zon': [                                                                                     # 3 uur zon of meer
         ('{n}: die Sonne schaut oft vorbei!', '{n}: geregeld zon!', ('blij',)),
         ('Wo ist die Sonne? Oft in {n}!', 'Waar is de zon? Vaak in {n}!', ('vraag', 'blij')),
         ('{n}: oft Sonne bei {g} am Berg.', '{n}: geregeld zon, {g} op de berg.', ('feit',)),
+        ('Sonnenbrille einpacken! In {n} scheint oft die Sonne.', 'Zonnebril mee! In {n} schijnt geregeld de zon.', ('blij', 'gezellig')),
+        ('Und {n}? Sonne, und zwar oft!', 'En {n}? Zon, en geregeld ook!', ('vraag', 'blij')),
+        ('In {n} oft Sonne (Nase eincremen).', '{n}: geregeld zon (smeer je neus in).', ('gezellig', 'terzijde')),
     ],
     'beetje': [                                                                                  # 1 tot 3 uur zon
         ('{n}: ab und zu Sonne bei {g} am Berg.', '{n}: af en toe zon, {g} op de berg.', ('gezellig',)),
         ('In {n} spielt die Sonne Verstecken …', '{n}: de zon speelt verstoppertje.', ('spanning',)),
         ('Und {n}? Ab und zu Sonne.', 'En {n}? Af en toe zon.', ('vraag', 'gezellig')),
+        ('In {n} kommt die Sonne ab und zu auf Besuch!', 'In {n} komt de zon af en toe op bezoek!', ('blij',)),
+        ('{n}: einmal Wolken, einmal Sonne.', '{n}: dan weer wolken, dan weer zon.', ('gezellig',)),
+        ('Ab und zu Sonne in {n} (ein bisserl was geht immer).', '{n}: af en toe zon (een beetje is ook goed).', ('feit', 'terzijde')),
     ],
     'grijs': [
         ('{n}: grau und wechselhaft bei {g} am Berg.', '{n}: grijs en wisselvallig, {g} op de berg.', ('feit',)),
         ('In {n} grau und wechselhaft (Hüttenwetter).', '{n}: grijs en wisselvallig (weer voor de hut).', ('feit', 'terzijde')),
         ('Und {n}? Grau und wechselhaft.', 'En {n}? Grijs en wisselvallig.', ('vraag', 'feit')),
+        ('{n} hat heute die graue Haube auf.', '{n} heeft vandaag een grijze muts op.', ('gezellig',)),
+        ('In {n} versteckt sich die Sonne meistens.', 'In {n} verstopt de zon zich meestal.', ('spanning',)),
+        ('{n}: viel Grau, wenig Sonne (Zeit für einen Kakao).', '{n}: veel grijs, weinig zon (tijd voor warme chocolademelk).', ('feit', 'terzijde')),
     ],
 }
 KOUDST = (' Und {g}, am kältesten!', ' En {g}, het koudst van allemaal!', 'trots')

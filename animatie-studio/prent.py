@@ -12,9 +12,25 @@ getal         "4,7 km"                het getal, groot
 bad           niets                   dampend buitenbad
 snowpark      niets                   schans en rail
 ding          naam uit beelden/dingen gondel, schnitzel, strudel, soep, pint ...
+telefoon      "140"                   telefoon die overgaat, het nummer op het scherm
+klok          "18-21"                 klok met het stuk tussen die uren gekleurd (hele of halve uren, 18.30)
+kalender      "2 jan"                 scheurkalender met de dag en de maand
+huis          "1507" of niets         oud houten huis, het jaartal boven de deur
+ski           "1947" of niets         een paar ski's
+racket        niets                   tennisracket en bal
+schans        niets                   springer vliegt van de schans
+nacht         niets                   maan, lichtmasten en een verlichte piste
+slee          niets                   slee op de rodelbaan
+beker         "1" of niets            wedstrijdbeker
+mensen        "40" of niets           skiërs op een rij
+lift          niets                   stoeltjeslift
+sauna         niets                   houten sauna met damp
+
+Neem liever een echt beeld dan getal: een getal staat al op het bord.
 
 `bij` is de korte tekst eronder. Een waarde komt altijd uit hetzelfde feit als de zin; is er geen passend prentje, laat het dan weg."""
 import math
+import re
 
 import cv2
 import numpy as np
@@ -25,7 +41,8 @@ PAPIER, SNEEUW, LUCHT = (222, 246, 255), (252, 250, 246), (232, 214, 178)
 INKT_, ROOD_ = (44, 26, 22), (179, 38, 43)                # letters gaan als rood, groen, blauw
 ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 44, 40)
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
-SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding')
+SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
+           'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna')
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
 
@@ -50,6 +67,8 @@ def streep(v, q, kleur, dik):
 
 
 def schrift(v, tekst, x, y, sz, kleur=INKT_, breed=400, rand=0, font=None):
+    if not str(tekst).strip():
+        return
     g = T.letters(str(tekst), font or T.TEKST, round(sz * S), tuple(kleur), rand * S, 0)
     T.plak(v, g, x * S, y * S, min(1., breed * S / g.shape[1]))
 
@@ -160,6 +179,246 @@ def _ding(v, w, u, l):
     d = T.ding(l.get('naam', w))
     z = min(370 * S / d.shape[1], 262 * S / d.shape[0]) * (.9 + .1 * u)
     T.plak(v, d, 230 * S, 166 * S, z)
+
+
+HOUT, HOUTD, GEEL, HUID, NACHT = (86, 134, 190), (52, 84, 128), (90, 205, 250), (150, 190, 236), (112, 62, 38)
+
+
+def vlak(v, x0, y0, x1, y1, kleur, lijn=5):
+    vorm(v, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], kleur, lijn)
+
+
+def _telefoon(v, w, u, l):
+    s = 5 * math.sin(u * 40) * (1 - u)                    # trilt terwijl hij overgaat
+    vorm(v, [(150 + s, 26), (310 + s, 26), (318 + s, 34), (318 + s, 292), (310 + s, 300), (150 + s, 300), (142 + s, 292), (142 + s, 34)], (74, 60, 54), 6)
+    vlak(v, 156 + s, 50, 304 + s, 262, (244, 232, 206), 3)
+    schrift(v, w, 230 + s, 122, 74, ROOD_, 132)
+    rond(v, 230 + s, 212, 30, (96, 178, 80), 4)
+    streep(v, [(216 + s, 204), (218 + s, 218), (230 + s, 226), (244 + s, 224)], (255, 255, 255), 8)
+    rond(v, 230 + s, 281, 8, (190, 190, 190), 0)
+    for i in range(1 + int(2.99 * u)):
+        for k in (-1, 1):
+            q = [(230 + k * (112 + 26 * i) * math.cos(a), 160 + (112 + 26 * i) * math.sin(a)) for a in [(-.42 + .84 * j / 12) for j in range(13)]]
+            streep(v, q, ROOD, 8)
+
+
+def _klok(v, w, u, l):
+    t = [int(q[0]) + int(q[1] or 0) / 60 for q in re.findall(r'(\d{1,2})(?:[.:](\d\d))?', str(w))]
+    if len(t) != 2 or not 0 < t[1] - t[0] <= 12:             # niet te lezen als twee tijden: dan het getal zelf
+        return _getal(v, w, u, l)
+    a, b = t
+    h = lambda t: math.radians(t % 12 * 30 - 90)
+    eind = a + (b - a) * u
+    rond(v, 230, 166, 134, HOUTD, 7)
+    rond(v, 230, 166, 114, SNEEUW, 4)
+    n = max(2, int((eind - a) * 8))
+    vorm(v, [(230, 166)] + [(230 + 108 * math.cos(h(a) + math.radians(30 * (eind - a)) * i / n), 166 + 108 * math.sin(h(a) + math.radians(30 * (eind - a)) * i / n)) for i in range(n + 1)], GEEL, 0)
+    for i in range(12):
+        c, s = math.cos(i * math.pi / 6), math.sin(i * math.pi / 6)
+        r = 88 if i % 3 == 0 else 97
+        streep(v, [(230 + r * c, 166 + r * s), (230 + 105 * c, 166 + 105 * s)], T.INKT, 8 if i % 3 == 0 else 5)
+    m = math.radians(eind % 1 * 360 - 90)
+    streep(v, [(230, 166), (230 + 88 * math.cos(m), 166 + 88 * math.sin(m))], T.INKT, 8)
+    streep(v, [(230, 166), (230 + 62 * math.cos(h(eind)), 166 + 62 * math.sin(h(eind)))], ROOD, 13)
+    rond(v, 230, 166, 10, T.INKT, 0)
+
+
+def _kalender(v, w, u, l):
+    dag, _, maand = str(w).partition(' ')
+    vlak(v, 128, 66, 344, 304, (206, 214, 222))
+    vlak(v, 118, 54, 334, 294, SNEEUW, 6)
+    vlak(v, 118, 54, 334, 116, ROOD, 6)
+    schrift(v, maand.upper(), 226, 84, 46, (255, 255, 255), 196)
+    schrift(v, dag, 226, 206, 146, INKT_, 190)
+    for x in (166, 286):
+        streep(v, [(x, 34), (x, 70)], T.INKT, 13)
+        streep(v, [(x, 36), (x, 68)], (196, 200, 206), 6)
+    if u < 1:                                             # het vorige blaadje waait weg
+        a, dx, dy = -.9 * u, 210 * u, -230 * u * u
+        d = lambda x, y: (226 + dx + math.cos(a) * (x - 226) - math.sin(a) * (y - 206), 206 + dy + math.sin(a) * (x - 226) + math.cos(a) * (y - 206))
+        vorm(v, [d(124, 122), d(328, 122), d(328, 288), d(124, 288)], (232, 240, 244), 5)
+
+
+def _huis(v, w, u, l):
+    vorm(v, [(18, 306), (18, 284), (160, 276), (300, 282), (442, 276), (442, 306)], SNEEUW)
+    vlak(v, 96, 204, 364, 286, (214, 230, 240))
+    vlak(v, 96, 132, 364, 206, HOUT)
+    for y in (150, 168, 187):
+        streep(v, [(99, y), (361, y)], HOUTD, 3)
+    vorm(v, [(96, 132), (230, 62), (364, 132)], HOUT)
+    vorm(v, [(52, 142), (230, 34), (408, 142), (396, 158), (230, 62), (64, 158)], SNEEUW, 6)
+    for x in (112, 304):
+        vlak(v, x, 222, x + 44, 260, GEEL if u > .4 else (150, 130, 110), 4)
+        streep(v, [(x + 22, 222), (x + 22, 260)], T.INKT, 3)
+        vlak(v, x, 148, x + 44, 184, GEEL if u > .7 else (150, 130, 110), 4)
+    vlak(v, 204, 224, 256, 286, GROEN, 4)
+    if str(w).strip():
+        vlak(v, 168, 134, 292, 190, PAPIER, 4)
+        schrift(v, w, 230, 162, 44, ROOD_, 112)
+
+
+def _ski(v, w, u, l):
+    for k in (-1, 1):
+        a = k * (.10 + .30 * u)
+        d = lambda x, y: (230 + math.cos(a) * x - math.sin(a) * (y - 170), 170 + math.sin(a) * x + math.cos(a) * (y - 170))
+        q = [(-17, 304), (-15, 150), (-19, 62), (-12, 36), (0, 24), (12, 36), (19, 62), (15, 150), (17, 304)]
+        vorm(v, [d(*p) for p in q], (212, 206, 198) if k < 0 else ROOD, 5)
+        streep(v, [d(0, 70), d(0, 146)], (255, 255, 255) if k > 0 else (150, 140, 130), 5)
+        vorm(v, [d(-15, 176), d(15, 176), d(15, 222), d(-15, 222)], T.INKT, 0)
+    if w:
+        vlak(v, 156, 146, 304, 214, PAPIER, 5)
+        schrift(v, w, 230, 178, 58, ROOD_, 132)
+
+
+def _racket(v, w, u, l):
+    a = math.radians(-32 + 22 * u)
+    d = lambda x, y: (196 + math.cos(a) * x - math.sin(a) * y, 206 + math.sin(a) * x + math.cos(a) * y)
+    o = [d(70 * math.cos(i * math.pi / 20), -84 + 86 * math.sin(i * math.pi / 20)) for i in range(41)]
+    cv2.fillPoly(v, [_p(*o)], SNEEUW, cv2.LINE_AA)
+    for i in range(-3, 4):
+        x, y = 70 * math.sqrt(1 - (i / 4) ** 2), 86 * math.sqrt(1 - (i / 4) ** 2)
+        streep(v, [d(-x, -84 + 21.5 * i), d(x, -84 + 21.5 * i)], (176, 170, 164), 3)
+        streep(v, [d(17.5 * i, -84 - y), d(17.5 * i, -84 + y)], (176, 170, 164), 3)
+    streep(v, o, T.INKT, 20)
+    streep(v, o, (206, 200, 194), 11)
+    streep(v, [d(-26, -2), d(0, 34), d(26, -2)], T.INKT, 14)
+    streep(v, [d(-26, -2), d(0, 34), d(26, -2)], (206, 200, 194), 6)
+    streep(v, [d(0, 32), d(0, 104)], T.INKT, 30)
+    streep(v, [d(0, 34), d(0, 102)], ROOD, 20)
+    x, y = 300 + 78 * u, 150 - 80 * math.sin(u * 2.2)
+    rond(v, x, y, 27, (70, 236, 214), 5)
+    streep(v, [(x - 20, y - 12), (x - 4, y - 2), (x - 6, y + 20)], (255, 255, 255), 4)
+
+
+def _schans(v, w, u, l):
+    vlak(v, 20, 24, 440, 200, LUCHT, 0)
+    vorm(v, [(20, 306), (20, 200), (110, 250), (230, 268), (440, 290), (440, 306)], SNEEUW)
+    vorm(v, [(20, 62), (44, 62), (96, 150), (150, 178), (182, 178), (182, 190), (146, 192), (84, 170), (20, 96)], ROOD, 5)
+    for x, y in ((52, 128), (112, 184), (160, 192)):
+        streep(v, [(x, y), (x, y + 62)], T.INKT, 7)
+    x, y = 170 + 170 * u, 150 - 74 * math.sin(.35 + 1.9 * u)
+    a = -.32 + .5 * u
+    d = lambda p, q: (x + 1.2 * (math.cos(a) * p - math.sin(a) * q), y + 1.2 * (math.sin(a) * p + math.cos(a) * q))
+    streep(v, [d(-46, 14), d(46, 4), d(56, -4)], GEEL, 8)
+    streep(v, [d(-46, 14), d(46, 4)], T.INKT, 3)
+    streep(v, [d(-8, 6), d(14, -20)], T.INKT, 12)
+    streep(v, [d(12, -18), d(44, -38)], BLAUW, 18)
+    streep(v, [d(34, -36), d(10, -26)], BLAUW, 8)            # armen strak langs het lijf
+    rond(v, *d(57, -47), 13, ROOD, 4)
+
+
+def _nacht(v, w, u, l):
+    vlak(v, 20, 24, 440, 306, NACHT, 0)
+    for x, y in ((60, 60), (130, 44), (212, 84), (300, 46), (404, 118), (90, 120)):
+        rond(v, x, y, 4, (255, 255, 255), 0)
+    rond(v, 368, 76, 32, GEEL, 0)
+    rond(v, 354, 68, 27, NACHT, 0)
+    aan = u > .35
+    vorm(v, [(20, 306), (20, 250), (150, 196), (300, 158), (440, 190), (440, 306)], (250, 246, 236) if aan else (186, 150, 120))
+    if aan:
+        vorm(v, [(150, 306), (236, 180), (300, 160), (352, 172), (330, 306)], (206, 246, 255), 0)
+    for x, y in ((112, 214), (398, 182)):
+        streep(v, [(x, y), (x, y - 92)], T.INKT, 9)
+        vlak(v, x - 24, y - 112, x + 24, y - 88, (160, 240, 255) if aan else (120, 110, 104), 4)
+    for x, y in ((56, 244), (424, 206)):
+        vorm(v, [(x - 26, y), (x, y - 62), (x + 26, y)], (70, 74, 40), 4)
+    k = .2 + .7 * u
+    x, y = 300 - 74 * k, 176 + 110 * k
+    streep(v, [(x - 26, y + 12), (x + 26, y + 2)], ROOD, 7)
+    streep(v, [(x, y + 4), (x - 4, y - 18)], BLAUW, 15)
+    rond(v, x - 4, y - 32, 10, ROOD, 3)
+
+
+def _slee(v, w, u, l):
+    vorm(v, [(20, 306), (20, 172), (440, 268), (440, 306)], SNEEUW)
+    dx, dy = -60 + 80 * u, (-60 + 80 * u) * .2286
+    d = lambda x, y: (230 + dx + .974 * x - .223 * y, 214 + dy + .223 * x + .974 * y)
+    streep(v, [d(-104, -4), d(84, -4), d(112, -22), d(108, -48)], T.INKT, 16)
+    streep(v, [d(-104, -4), d(84, -4), d(112, -22), d(108, -48)], HOUT, 7)
+    for x in (-70, 0, 62):
+        streep(v, [d(x, -8), d(x, -44)], T.INKT, 13)
+        streep(v, [d(x, -8), d(x, -44)], HOUT, 5)
+    vorm(v, [d(-108, -62), d(94, -62), d(94, -44), d(-108, -44)], ROOD, 5)
+    streep(v, [d(-20, -70), d(34, -72), d(74, -56)], T.INKT, 22)
+    streep(v, [d(-22, -76), d(-30, -128)], BLAUW, 44)
+    streep(v, [d(-26, -112), d(16, -92), d(56, -98)], BLAUW, 15)
+    streep(v, [d(56, -98), d(106, -48)], (70, 90, 110), 4)
+    rond(v, *d(-28, -168), 24, HUID, 4)
+    vorm(v, [d(-54, -174), d(-50, -196), d(-28, -206), d(-6, -196), d(-2, -174)], GROEN, 4)
+    streep(v, golf(230 + dx - 150, 230 + dx - 112, 190 + dy, 6, 1.5), LUCHT, 10)
+
+
+def _beker(v, w, u, l):
+    for k in (-1, 1):
+        q = [(230 + k * (76 + 42 * math.sin(t)), 104 - 40 * math.cos(t)) for t in [i * math.pi / 12 for i in range(13)]]
+        streep(v, q, T.INKT, 21)
+        streep(v, q, (60, 190, 240), 11)
+    vorm(v, [(142, 46), (318, 46), (308, 122), (276, 172), (244, 194), (216, 194), (184, 172), (152, 122)], (60, 200, 250), 6)
+    vlak(v, 216, 194, 244, 246, (50, 170, 226))
+    vlak(v, 176, 246, 284, 266, (60, 200, 250))
+    vlak(v, 156, 266, 304, 302, HOUTD)
+    streep(v, [(170, 64), (178, 116), (196, 148)], (190, 244, 255), 10)
+    if w:
+        schrift(v, w, 236, 112, 78, INKT_, 110)
+    for i, (x, y) in enumerate(((78, 60), (386, 56), (356, 216), (92, 210))):
+        if u * 5 > i + 1:
+            streep(v, [(x - 15, y), (x + 15, y)], ROOD, 6)
+            streep(v, [(x, y - 15), (x, y + 15)], ROOD, 6)
+
+
+def _mensen(v, w, u, l):
+    vorm(v, golf(20, 440, 280, 4, 2) + [(440, 306), (20, 306)], SNEEUW)
+    for i, (x, kl, hoed) in enumerate(((78, BLAUW, ROOD), (154, GROEN, GEEL), (230, ROOD, BLAUW), (306, (60, 150, 240), GROEN), (382, (150, 80, 130), ROOD))):
+        k = min(1., max(0., u * 6 - i))
+        if not k:
+            continue
+        y = 284 - 24 * math.sin(k * math.pi)
+        vorm(v, [(x - 30, y), (x - 26, y - 66), (x - 12, y - 80), (x + 12, y - 80), (x + 26, y - 66), (x + 30, y)], kl)
+        rond(v, x, y - 100, 23, HUID, 4)
+        vorm(v, [(x - 24, y - 104), (x - 20, y - 124), (x, y - 134), (x + 20, y - 124), (x + 24, y - 104)], hoed, 4)
+        rond(v, x - 8, y - 97, 2.6, T.INKT, 0)
+        rond(v, x + 8, y - 97, 2.6, T.INKT, 0)
+    if w:
+        schrift(v, w, 230, 78, 96, ROOD_, 380)
+
+
+def _lift(v, w, u, l):
+    vlak(v, 20, 24, 440, 250, LUCHT, 0)
+    vorm(v, [(20, 250), (130, 150), (210, 214), (330, 120), (440, 226), (440, 306), (20, 306)], SNEEUW)
+    streep(v, [(20, 92), (440, 40)], T.INKT, 7)
+    streep(v, [(392, 46), (392, 262)], T.INKT, 20)
+    streep(v, [(392, 48), (392, 258)], (176, 170, 164), 11)
+    x = 130 + 90 * u
+    y = 92 - (x - 20) * 52 / 420
+    streep(v, [(x, y), (x, y + 60), (x - 74, y + 66), (x - 74, y + 128)], T.INKT, 8)
+    vlak(v, x - 84, y + 82, x + 78, y + 136, ROOD, 5)
+    for i, kl in enumerate((BLAUW, GROEN, (60, 150, 240))):
+        a = x - 50 + i * 48
+        streep(v, [(a, y + 126), (a, y + 92)], kl, 30)
+        rond(v, a, y + 68, 14, HUID, 3)
+        streep(v, [(a - 13, y + 60), (a + 13, y + 60)], ROOD if i != 1 else GEEL, 9)
+        streep(v, [(a + 2, y + 138), (a + 10, y + 172)], T.INKT, 11)
+        streep(v, [(a - 14, y + 180), (a + 34, y + 172)], GEEL, 6)
+    vlak(v, x - 90, y + 132, x + 84, y + 146, HOUTD, 4)
+
+
+def _sauna(v, w, u, l):
+    vlak(v, 40, 30, 420, 300, HOUT, 6)
+    for y in range(66, 300, 36):
+        streep(v, [(44, y), (416, y)], HOUTD, 3)
+    vlak(v, 66, 212, 270, 234, (130, 180, 226), 5)
+    vlak(v, 66, 234, 270, 294, HOUTD, 5)
+    streep(v, [(150, 204), (150, 150)], SNEEUW, 50)
+    rond(v, 150, 112, 27, HUID, 4)
+    vorm(v, [(122, 104), (128, 78), (150, 68), (172, 78), (178, 104)], GROEN, 4)
+    streep(v, [(139, 114), (146, 116)], T.INKT, 4)
+    streep(v, [(155, 116), (162, 114)], T.INKT, 4)
+    vlak(v, 306, 206, 396, 296, (96, 88, 84), 5)
+    for x, y in ((322, 202), (350, 196), (378, 202), (338, 184), (364, 182)):
+        rond(v, x, y, 16, (140, 132, 128), 4)
+    for i, x in enumerate((322, 350, 378)):
+        q = [(x + 10 * math.sin(j / 3 + 5 * u + i), 166 - j * 7 * (.3 + .7 * u)) for j in range(15)]
+        streep(v, q, (244, 246, 250), 12)
 
 
 def kaartje(l, u):
