@@ -333,10 +333,12 @@ def regie(spec):
         P = {naam(p) for j, (t, p) in enumerate(H_) if t < t1 - .05 and (H_[j + 1][0] if j + 1 < len(H_) else 1e9) > t0 + .05}
         bord = any(l.get('van', 0) < t1 - .05 and (l.get('tot') or 1e9) > t0 + .05 for l in borden)
         kaart_ = any(l['soort'] in ('kaart', 'prent') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
-        z = min(1.36 if bord else 1.5, .80 / h)
+        c = spec.get('titel') or {}
+        vraag = c.get('vorm') == 'vraag' and t0 < c.get('duur', 3.) - .1
+        z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h)
         kan = z >= 1.12 and not kaart_ and not P & set(BREED) and 'eigen' not in P
         if dicht and kan:                              # hoed net onder het bord, Onkel blijft op zijn plek in beeld
-            top = .30 if bord else .17
+            top = .335 if vraag else .30 if bord else .17
             shots.append(dict(van=t0, zoom=round(z, 3), x=round(x + (.5 - x) / z, 4), y=round(y - h - (top - .5) / z, 4)))
         else:
             shots.append(dict(van=t0, zoom=1.))
@@ -1173,7 +1175,7 @@ def titelkaart(spec, t):
 def titelduur(spec):
     """Seconden die de openingstitel vóór de eerste scène inneemt; een titel als band ligt over de scène heen en kost geen tijd."""
     c = spec.get('titel')
-    return c.get('duur', 2.4) if c and c.get('vorm') != 'band' else 0
+    return c.get('duur', 2.4) if c and c.get('vorm') not in ('band', 'vraag') else 0
 
 
 def titelband(fr, spec, t):
@@ -1212,6 +1214,69 @@ def titelband(fr, spec, t):
     return fr
 
 
+def vraagbord(fr, spec, t):
+    """Titel met "vorm": "vraag": de film begint meteen met Onkel en een korte vraag groot op een rood bord, dus ook op de omslag.
+    De camera veert in het eerste halve seconde naar achteren; na "duur" seconden (standaard 3) gaat het bord omhoog en komt het gewone bord."""
+    W, H = spec['_maat']
+    c = spec['titel']
+    weg = c.get('duur', 3.)
+    if t < .5:
+        z = 1 + .16 * (1 - Hd.zacht(t / .5))
+        fr = cv2.warpAffine(fr, np.float32([[z, 0, W * .36 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    if t >= weg:
+        return fr
+
+    def bord():
+        b, sz = int(W * .90), int(W * .098)
+        woorden, regels = c.get('tekst', '').split(), []
+        n = 1 if len(c.get('tekst', '')) <= 15 else 2 if len(c.get('tekst', '')) <= 34 else 3                  # regels ongeveer even lang
+        while woorden:
+            doel = len(' '.join(woorden)) / max(1, n - len(regels))
+            k = min(range(1, len(woorden) + 1), key=lambda q: abs(len(' '.join(woorden[:q])) - doel)) if len(regels) < n - 1 else len(woorden)
+            regels.append(' '.join(woorden[:k]))
+            woorden = woorden[k:]
+        L = [T.letters(r, T.TEKST, sz, (255, 246, 222), 9, 0) for r in regels]
+        z = min(1., .86 * b / max(g.shape[1] for g in L))
+        L = [T.letters(c.get('naam', 'De Ski-Schnitzel'), T.GOTISCH, int(W * .046), (250, 214, 120), 5, 0)] + [cv2.resize(g, None, fx=z, fy=z, interpolation=cv2.INTER_AREA) for g in L]
+        stap = int(sz * z * 1.16)
+        h, rand = int(W * .098) + stap * len(regels) + int(W * .035), 12
+        p = np.zeros((h + 24, b + 24, 4), np.uint8)
+        y, x = np.mgrid[0:h, 0:b].astype(np.float32)
+        doek = np.array((30, 24, 120), np.float32) * np.clip(1.22 - .75 * np.hypot((x - b / 2) / b, (y - h / 2) / h), .4, 1.2)[..., None]
+        p[rand:rand + h, rand:rand + b, :3], p[rand:rand + h, rand:rand + b, 3] = doek.astype(np.uint8), 255
+        cv2.rectangle(p, (rand, rand), (rand + b, rand + h), (*T.INKT[:3], 255), 9, cv2.LINE_AA)
+        for d, dik in ((16, 7), (30, 3)):
+            cv2.rectangle(p, (rand + d, rand + d), (rand + b - d, rand + h - d), (60, 170, 225, 255), dik, cv2.LINE_AA)
+        for i, g in enumerate(L):
+            m = rand + (int(W * .062) if i == 0 else int(W * .098) + stap * (i - 1) + stap // 2)
+            y0, x0 = max(0, m - g.shape[0] // 2), (p.shape[1] - g.shape[1]) // 2
+            deel = p[y0:y0 + g.shape[0], x0:x0 + g.shape[1], :3]
+            g = g[:deel.shape[0]]
+            deel[:] = (g[..., :3] + deel * (1 - g[..., 3:] / 255.)).clip(0, 255).astype(np.uint8)
+        return p
+    l = T.onthoud(('vraagbord', W, H, c.get('tekst'), c.get('naam')), bord)
+    h = l.shape[0]
+    u = max(0., (t - weg + .42) / .42)
+    y = H * .066 + h / 2 + H * (.018 * math.sin(math.pi * min(1, u / .4)) - .42 * max(0, (u - .3) / .7) ** 2)
+    draai = 1.3 * math.sin(2 * math.pi * .7 * t) * math.exp(-.8 * t)
+    for k in (-.3, .3):
+        for kleur, dik in ((T.INKT, 13), ((92, 142, 190), 7)):
+            cv2.line(fr, (int(W * (.5 + k)), 0), (int(W * (.5 + k)), int(max(0, y - h * .45))), kleur, dik, cv2.LINE_AA)
+    T.plak(fr, l, W / 2, y, 1., draai)
+    return fr
+
+
+def met_vraag(spec):
+    """Bij een titel met "vorm": "vraag" wacht het eerste gewone bord tot het vraagbord weg is."""
+    c = spec.get('titel')
+    if c and c.get('vorm') == 'vraag':
+        weg = c.get('duur', 3.)
+        for l in spec.get('lagen', []):
+            if l['soort'] in ('bord', 'prent') and l.get('van', 0) < weg and (l.get('tot') or 1e9) > weg + 1.5:
+                l['van'] = weg
+    return spec
+
+
 def voorduur(spec):
     """Seconden vóór de hoofdscène: openingstitel + voorshots."""
     return titelduur(spec) + sum(v['duur'] for v in spec.get('voorshots', []))
@@ -1242,7 +1307,9 @@ def met_titel(spec, t, film, kwaliteit):
     td = titelduur(spec)
     if t >= td:
         fr = eerste_beeld(spec, t - td, film, kwaliteit)
-        return titelband(fr, spec, t) if spec.get('titel') and not td else fr
+        if spec.get('titel') and not td:
+            return vraagbord(fr, spec, t) if spec['titel'].get('vorm') == 'vraag' else titelband(fr, spec, t)
+        return fr
     fr = titelkaart(spec, t)
     iris = .6
     if t > td - iris:                              # iris gaat open naar de eerste scène
@@ -1380,7 +1447,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(plekken(opgeruimd(met_maat(met_houdingen(spec))))))
+    return met_decors(regie(plekken(opgeruimd(met_maat(met_houdingen(met_vraag(spec)))))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
@@ -1390,7 +1457,10 @@ def maak_beeld(spec, uit, moment, kwaliteit, werkers):
     t = moment or 0.
     render_onkel([onkel_opdracht(spec, l, t, False, kwaliteit) for l in spec.get('lagen', []) if l['soort'] == 'onkel'], werkers)
     opties = [cv2.IMWRITE_JPEG_QUALITY, 94] if uit.lower().endswith(('.jpg', '.jpeg')) else []
-    if not cv2.imwrite(uit, beeld(spec, t, False, kwaliteit), opties):
+    fr = beeld(spec, t, False, kwaliteit)
+    if (spec.get('titel') or {}).get('vorm') == 'vraag':
+        fr = vraagbord(fr, spec, t)
+    if not cv2.imwrite(uit, fr, opties):
         raise SystemExit('Kon niet schrijven: ' + uit)
 
 
