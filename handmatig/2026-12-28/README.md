@@ -136,7 +136,24 @@ Geen caption (story).
 
 ---
 
-## 10. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 16:32 · reel · **MELDING: zelf muziek toevoegen** (Westerland – Die Ärzte)
+
+- Filmpje: [apres-2026-12-28-westerland-reel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1632-reel-apres-2026-12-28-westerland-reel/01-apres-2026-12-28-westerland-reel.mp4)
+- Tags: geen
+
+Caption:
+
+```text
+Après-ski-hit Oostenrijk: Westerland van Die Ärzte (1988) 🎶 Wist je dat? Werd in 1988 vaak op de radio gedraaid en groeide uit tot een van de bekendste nummers van de band. Welk nummer mag bij jou op de après-ski niet ontbreken? 👇
+
+Bron: https://de.wikipedia.org/wiki/Westerland_(Lied)
+
+#apresski #wintersport #oostenrijk #skivakantie #apreskihit
+```
+
+---
+
+## 11. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1800-reel-reel-22-ma-28dec-merk-head/01-reel-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
@@ -157,7 +174,7 @@ Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Ge
 
 ---
 
-## 11. 18:05 · story (muziek zit al in het filmpje)
+## 12. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1805-story-story-22-ma-28dec-merk-head/01-story-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
