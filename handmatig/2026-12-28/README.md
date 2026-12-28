@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-28.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/0830-reel-weerbericht-2026-12-28/01-weerbericht-2026-12-28.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, maandag 28 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 3 cm verse sneeuw, -5° op de berg, 3° in het dal
+🌨️ Sölden (@soelden.official): rond de 1 cm verse sneeuw, -8° op de berg, 4° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 1 cm verse sneeuw, -3° op de berg, 4° in het dal
+🌤️ Nassfeld (@nassfeld_presseggersee): de zon komt geregeld kijken, -2° op de berg, 6° in het dal
+🌨️ Obertauern: rond de 5 cm verse sneeuw, -4° op de berg, -1° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 7 cm verse sneeuw, 0° op de berg, 2° in het dal
+
+Waar sta jij vandaag het liefst op de lat? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (28 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1400-reel-reel-21-ma-28dec-skihotel-chesavalisa/01-reel-21-ma-28dec-skihotel-chesavalisa.mp4)
 - Tags: @naturhotelchesavalisa @okbergbahnen
@@ -26,7 +55,7 @@ Bron: naturhotel.at, gelezen op 27 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1405-story-story-21-ma-28dec-skihotel-chesavalisa/01-story-21-ma-28dec-skihotel-chesavalisa.mp4)
 - Tags: @naturhotelchesavalisa @okbergbahnen
@@ -36,7 +65,7 @@ Geen caption (story).
 
 ---
 
-## 3. 18:00 · reel (muziek zit al in het filmpje)
+## 4. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1800-reel-reel-22-ma-28dec-merk-head/01-reel-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
@@ -57,7 +86,7 @@ Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Ge
 
 ---
 
-## 4. 18:05 · story (muziek zit al in het filmpje)
+## 5. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1805-story-story-22-ma-28dec-merk-head/01-story-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
