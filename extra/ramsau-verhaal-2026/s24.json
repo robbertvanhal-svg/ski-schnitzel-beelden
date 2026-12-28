@@ -1,0 +1,566 @@
+{
+ "formaat": "reel",
+ "duur": 7.92,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_halseralm",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    7.92,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.745,
+   "y": 0.772,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.3,
+       1.02
+      ],
+      "R": [
+       -0.5,
+       -0.28,
+       1.06
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     3.28,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.4,
+       -0.4,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.8
+      ],
+      "kijk": [
+       0.3,
+       -0.8
+      ],
+      "hoofd": [
+       6,
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     5.11,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.44,
+       -0.44,
+       1.06
+      ],
+      "R": [
+       -0.36,
+       -0.34,
+       1.1
+      ],
+      "mond": [
+       0.2,
+       0.7,
+       0
+      ],
+      "verr": 1,
+      "frons": -1,
+      "hoofd": [
+       -6,
+       0,
+       -8
+      ],
+      "kijk": [
+       0.5,
+       -0.7
+      ]
+     }
+    ],
+    [
+     6.3,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.44,
+       -0.44,
+       1.06
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.9
+      ],
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 24,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.2,
+      0.3
+     ],
+     [
+      3.28,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      7.27,
+      "lach",
+      0.5
+     ]
+    ]
+   },
+   "dik": {
+    "lijn": [
+     [
+      0,
+      0.3
+     ],
+     [
+      6.45,
+      0.3
+     ],
+     [
+      6.59,
+      0.83
+     ],
+     [
+      6.75,
+      0.59
+     ],
+     [
+      6.89,
+      0.65
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "vast": [
+    {
+     "naam": "schmarrn",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 3.23,
+     "tot": 5.16
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.16,
+     "tot": 5.29
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.29,
+     "tot": 5.41
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.41,
+     "tot": 5.54
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.54,
+     "tot": 5.66
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.66,
+     "tot": 5.79
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.79,
+     "tot": 5.91
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 5.91,
+     "tot": 6.04
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.04,
+     "tot": 6.16
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.16,
+     "tot": 6.29
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.29,
+     "tot": 6.41
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.41,
+     "tot": 6.54
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.54,
+     "tot": 6.66
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.66,
+     "tot": 6.79
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.79,
+     "tot": 6.91
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 6.91,
+     "tot": 7.04
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.04,
+     "tot": 7.16
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.16,
+     "tot": 7.29
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.29,
+     "tot": 7.41
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.41,
+     "tot": 7.54
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.54,
+     "tot": 7.66
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.66,
+     "tot": 7.79
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.79,
+     "tot": 7.91
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 7.91,
+     "tot": 8.04
+    },
+    {
+     "naam": "schmarrn_vlam1",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 8.04,
+     "tot": 8.16
+    },
+    {
+     "naam": "schmarrn_vlam0",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.83
+     ],
+     "van": 8.16,
+     "tot": 8.29
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/22.mp3",
+     "van": 0.2,
+     "woorden": "stem/22.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Halseralm",
+   "tekst": "varkensgebraad uit de houtoven",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.2,
+   "tot": 8.92
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de Halseralm komt het varkensgebraad uit de houtoven.",
+   "van": 0.15,
+   "tot": 3.33,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En de Kaiserschmarrn wordt in brand gestoken!",
+   "van": 3.33,
+   "tot": 6.35,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met opzet.",
+   "van": 6.35,
+   "tot": 7.92,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.04,
+   "tot": 3.23
+  },
+  {
+   "van": 3.28,
+   "zoom": 1.32,
+   "x": 0.66,
+   "y": 0.53,
+   "naar": 1.3900000000000001,
+   "tot": 7.92
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "formaat": "reel",
+ "duur": 4.24,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "helling": 0.03,
+    "golf": 0.25,
+    "kronkel": 0.25,
+    "lift": false,
+    "bos": 0.9,
+    "spoor": 0,
+    "breedte": 4.6,
+    "zaad": 12,
+    "dingen": [
+     [
+      "hooihut",
+      46,
+      "links"
+     ]
+    ]
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "achter",
+    "afstand": {
+     "lijn": [
+      [
+       0,
+       4.4
+      ],
+      [
+       2.32,
+       4.4
+      ],
+      [
+       4.24,
+       5.0
+      ]
+     ]
+    },
+    "hoog": 2.3,
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       5.4
+      ],
+      [
+       2.32,
+       5.4
+      ],
+      [
+       4.24,
+       5.8
+      ]
+     ]
+    },
+    "kijk": 1.0
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "stijl": "klassiek",
+      "van": [
+       0.75,
+       6
+      ],
+      "snelheid": 2.8,
+      "gezicht": [
+       [
+        0,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "hoofd": [
+          0,
+          0,
+          28
+         ],
+         "mond": [
+          0,
+          0.3,
+          0
+         ],
+         "verr": 1
+        }
+       ],
+       [
+        1.26,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "hoofd": [
+          0,
+          0,
+          -28
+         ],
+         "mond": [
+          0,
+          0.3,
+          0
+         ],
+         "verr": 1
+        }
+       ],
+       [
+        2.32,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "mond": [
+          0.2,
+          0.3,
+          0
+         ],
+         "frons": -1
+        }
+       ]
+      ],
+      "pas": 1.7
+     },
+     "stem": [
+      {
+       "bestand": "stem/26b.mp3",
+       "van": 0.25,
+       "woorden": "stem/26b.json"
+      }
+     ]
+    },
+    "resi": {
+     "uitrusting": "resi",
+     "skien": {
+      "stijl": "klassiek",
+      "van": [
+       -0.9,
+       16
+      ],
+      "snelheid": 4.4,
+      "gezicht": [
+       [
+        0,
+        {
+         "mond": [
+          0,
+          0.1,
+          0.9
+         ]
+        }
+       ]
+      ],
+      "pas": 1.0
+     }
+    }
+   }
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Resi?",
+   "van": 0.39,
+   "tot": 1.31,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Waar ben je?",
+   "van": 1.31,
+   "tot": 2.37,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "O.",
+   "van": 2.37,
+   "tot": 3.31,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar vooraan.",
+   "van": 3.31,
+   "tot": 4.24,
+   "y": 0.8
+  }
+ ]
+}

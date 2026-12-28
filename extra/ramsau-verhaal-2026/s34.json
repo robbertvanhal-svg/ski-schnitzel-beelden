@@ -1,0 +1,235 @@
+{
+ "formaat": "reel",
+ "duur": 7.54,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_dorp",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    7.54,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.34,
+   "y": 0.762,
+   "hoogte": 0.41,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     1.82,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     3.48,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.48,
+       -0.32,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     5.86,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.9
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 35,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      1.92,
+      "knik",
+      0.8
+     ],
+     [
+      3.58,
+      "knik",
+      0.8
+     ],
+     [
+      6.26,
+      "lach",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/30.mp3",
+     "van": 0.2,
+     "woorden": "stem/30.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Ramsau am Dachstein",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.12,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.2,
+   "tot": 8.54
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "van": 1.82,
+   "tot": 3.48,
+   "waarde": "900",
+   "bij": "jaar geschiedenis",
+   "x": 0.75,
+   "y": 0.4
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "van": 3.48,
+   "tot": 5.86,
+   "waarde": "220",
+   "bij": "kilometer loipe",
+   "x": 0.75,
+   "y": 0.4
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "van": 5.86,
+   "tot": 8.54,
+   "waarde": "80x",
+   "bij": "lunch",
+   "x": 0.75,
+   "y": 0.4
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat was Ramsau am Dachstein: 900 jaar geschiedenis, 220 kilometer loipe en 80 keer lunch!",
+   "van": 0.15,
+   "tot": 7.54,
+   "y": 0.8
+  }
+ ]
+}

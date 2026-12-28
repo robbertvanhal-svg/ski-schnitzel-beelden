@@ -1,0 +1,404 @@
+{
+ "formaat": "reel",
+ "duur": 7.53,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_stadion",
+  "zoom": [
+   [
+    0,
+    1.05
+   ],
+   [
+    7.53,
+    1.1
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/finish_onkel.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      1.05,
+      -0.35
+     ],
+     [
+      1.5,
+      0.407
+     ],
+     [
+      1.67,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 1.05,
+   "tot": 8.53
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.762,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.2
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.2
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     0.25,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.28
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.28
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     0.5,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.2
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.2
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     0.75,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.28
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.28
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     1.05,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "frons": 0.6,
+      "hoofd": [
+       0,
+       0,
+       -10
+      ]
+     }
+    ],
+    [
+     2.05,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "frons": 0.6
+     }
+    ],
+    [
+     3.75,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "verr": 1,
+      "mond": [
+       0,
+       0.5,
+       0
+      ],
+      "kijk": [
+       0,
+       -1
+      ],
+      "hoofd": [
+       8,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     4.15,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "frons": -1,
+      "mond": [
+       0.4,
+       0,
+       0
+      ],
+      "hoofd": [
+       10,
+       0,
+       6
+      ],
+      "knip": 0.4
+     }
+    ],
+    [
+     5.13,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.46,
+       -0.3,
+       1.12
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.12
+      ],
+      "verr": 1,
+      "frons": -1,
+      "hoofd": [
+       -2,
+       8,
+       0
+      ],
+      "mond": [
+       0.2,
+       0.4,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 32,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.05,
+      0.3
+     ],
+     [
+      4.15,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      0.35,
+      "hop",
+      0.08
+     ],
+     [
+      0.9,
+      "hop",
+      0.08
+     ],
+     [
+      4.35,
+      "schud",
+      0.8
+     ]
+    ]
+   },
+   "dik": 1.0,
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/28.mp3",
+     "van": 0.15,
+     "woorden": "stem/28.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Gewonnen!",
+   "van": 0.1,
+   "tot": 1.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wat zeg je?",
+   "van": 1.1,
+   "tot": 2.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De schoen telt, en niet de buik?",
+   "van": 2.1,
+   "tot": 4.2,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Verloren.",
+   "van": 4.2,
+   "tot": 5.18,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met twee tiende van een seconde!",
+   "van": 5.18,
+   "tot": 7.53,
+   "y": 0.8
+  }
+ ]
+}

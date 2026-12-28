@@ -1,0 +1,248 @@
+{
+ "formaat": "reel",
+ "duur": 5.91,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_dorp",
+  "zoom": [
+   [
+    0,
+    1.1
+   ],
+   [
+    5.91,
+    1.16
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.55
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.34,
+   "y": 0.772,
+   "hoogte": 0.41,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     1.34,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.3
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.86,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.3
+      ]
+     }
+    ],
+    [
+     5.26,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "mond": [
+       0.2,
+       0,
+       0.3
+      ],
+      "kijk": [
+       0,
+       -1
+      ],
+      "hoofd": [
+       8,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 26,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.2,
+      0.7
+     ],
+     [
+      1.34,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      1.44,
+      "hop",
+      0.05
+     ],
+     [
+      4.36,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "dik": 1.0,
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/24.mp3",
+     "van": 0.2,
+     "woorden": "stem/24.json"
+    }
+   ]
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "van": 0.5,
+   "tot": 3.86,
+   "waarde": "80",
+   "bij": "plekken om te eten",
+   "x": 0.75,
+   "y": 0.4
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "van": 3.86,
+   "tot": 6.91,
+   "waarde": "3",
+   "bij": "vandaag gehaald",
+   "x": 0.75,
+   "y": 0.4
+  },
+  {
+   "soort": "bord",
+   "kop": "4. Hutten",
+   "tekst": "langs de loipes",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.2,
+   "tot": 6.91
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Langs de loipes kun je op zo'n 80 plekken iets eten.",
+   "van": 0.15,
+   "tot": 3.19,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Tachtig!",
+   "van": 3.19,
+   "tot": 3.91,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik heb er vandaag nog maar drie gehaald.",
+   "van": 3.91,
+   "tot": 5.91,
+   "y": 0.8
+  }
+ ]
+}

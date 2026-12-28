@@ -1,0 +1,250 @@
+{
+ "formaat": "reel",
+ "duur": 3.98,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_stadion",
+  "zoom": [
+   [
+    0,
+    1.3
+   ],
+   [
+    3.98,
+    1.36
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.772,
+   "hoogte": 0.43,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.34,
+       1.26
+      ],
+      "wL": 1,
+      "tL": -60,
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.2
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     1.19,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.42,
+       1.12
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "kijk": [
+       0.4,
+       -0.8
+      ]
+     }
+    ],
+    [
+     2.66,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.14,
+       -0.46,
+       1.36
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       1,
+       0
+      ],
+      "verr": 1,
+      "vaart": 2.2
+     }
+    ],
+    [
+     2.94,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.42,
+       1.12
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0,
+       0.7
+      ],
+      "knip": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     3.43,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.1,
+       1
+      ],
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 22,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      2.98,
+      "kauw",
+      0.7
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "vast": [
+    {
+     "naam": "schnitzel",
+     "hand": "L",
+     "breedte": 0.34,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 1.14,
+     "tot": 2.92
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/20.mp3",
+     "van": 0.15,
+     "woorden": "stem/20.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Twee tiende!",
+   "van": 0.1,
+   "tot": 1.24,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo snel is bij mij alleen de schnitzel op.",
+   "van": 1.24,
+   "tot": 3.98,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.03,
+   "tot": 1.14
+  },
+  {
+   "van": 1.19,
+   "zoom": 1.4,
+   "x": 0.5,
+   "y": 0.55,
+   "naar": 1.48,
+   "tot": 3.98
+  }
+ ]
+}

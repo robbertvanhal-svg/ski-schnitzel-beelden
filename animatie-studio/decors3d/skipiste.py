@@ -1,7 +1,7 @@
 """Bouwstenen voor de skipiste waar de camera doorheen kan rijden (piste.py zet ze neer).
 
   python decors3d/skipiste.py <wat> <uit.png> [--deel .5]
-wat: spar0 .. spar5, paal_links, paal_rechts, bord_blauw, bord_rood, bord_zwart, kanon, mast, stoeltje, hooihut (los, doorzichtig),
+wat: spar0 .. spar5, paal_links, paal_rechts, bord_blauw, bord_rood, bord_zwart, kanon, mast, stoeltje, hooihut, poort_ziel, poort_start (los, doorzichtig),
      bergen (breed panorama, doorzichtig boven de kam)
 Bij elk los ding komt een json met de voet (beeldpunt) en de schaal (beeldpunten per meter).
 """
@@ -127,8 +127,23 @@ def hooihut():
         bol((x, -1.7, 0), (.9, .5, .25), SNEEUW, n=20)
 
 
-HOOG = dict(paal_links=2.2, paal_rechts=2.2, bord_blauw=2.6, bord_rood=2.6, bord_zwart=2.6, kanon=3.0, mast=10.2, stoeltje=3.4, hooihut=5.2)
-BREED = dict(kanon=2.6, mast=4.6, stoeltje=2.2, hooihut=6.0, paal_links=.8, paal_rechts=.8)
+def poort(start=False):
+    """Finishpoort over de loipe: twee dikke palen en een doek met ZIEL (of START) erop, blokjes eronder."""
+    for s in (-1, 1):
+        blok((s * 1.98, 0, 1.75), (.34, .34, 3.5), '#c22f2b' if s < 0 else '#c22f2b', rond=.05)
+        for i in range(4):
+            blok((s * 1.98, -.02, .55 + .8 * i), (.37, .37, .34), '#fbf7f0', rond=.04)
+        blok((s * 1.98, 0, 3.58), (.46, .46, .20), SNEEUW, rond=.08)
+    blok((0, 0, 3.05), (3.8, .12, .95), '#a5231f', rond=.03)
+    for j in range(2):
+        for i in range(18):
+            blok((-1.7 + .2 * i, -.08, 2.42 - .17 * j), (.195, .06, .165), ('#26262e', '#fbf7f0')[(i + j) % 2])
+    letters('START' if start else 'ZIEL', (0, -.12, 3.08), .88, '#fbf7f0', font='AlegreyaSC-Bold.ttf', diep=.03)
+    blok((0, 0, 3.60), (3.7, .30, .16), SNEEUW, rond=.07)
+
+
+HOOG = dict(poort_ziel=4.0, poort_start=4.0, paal_links=2.2, paal_rechts=2.2, bord_blauw=2.6, bord_rood=2.6, bord_zwart=2.6, kanon=3.0, mast=10.2, stoeltje=3.4, hooihut=5.2)
+BREED = dict(poort_ziel=4.7, poort_start=4.7, kanon=2.6, mast=4.6, stoeltje=2.2, hooihut=6.0, paal_links=.8, paal_rechts=.8)
 
 
 def los_ding(a):
@@ -142,7 +157,7 @@ def los_ding(a):
         H = h * 1.09
     else:
         {'paal_links': lambda: paal(-1), 'paal_rechts': lambda: paal(1), 'bord_blauw': lambda: bord('#1f5fa8'), 'bord_rood': lambda: bord('#c9302f'),
-         'bord_zwart': lambda: bord('#26262e'), 'kanon': kanon, 'mast': mast, 'stoeltje': stoeltje, 'hooihut': hooihut}[w]()
+         'bord_zwart': lambda: bord('#26262e'), 'kanon': kanon, 'mast': mast, 'stoeltje': stoeltje, 'hooihut': hooihut, 'poort_ziel': poort, 'poort_start': lambda: poort(True)}[w]()
         H, b = HOOG[w], BREED.get(w, 1.1)
     onder = -3.05 if w == 'stoeltje' else -.05 * H
     pm = min(130 if w.startswith('spar') else 300, 1500 / H)

@@ -139,6 +139,7 @@ Gebruik dit voor elke scène waarin iemand skiet. Schuif geen figuur meer met `"
 ```
 
 - `skien` (`skien.py`) rekent de bochten na: leunen, kanten, door de knieën, stokinzet, een sneeuwwolk in elke bocht en sporen in de sneeuw. `stop` = remmen met een grote wolk.
+- Langlaufen (`langlaufen.py`, 28 december 2026): zet `"stijl": "klassiek"`, `"dubbel"` (met twee stokken duwen) of `"skating"` in `skien`, met `snelheid` (0 = hij staat stil) en `pas`. Gebruik een bijna vlakke piste (`"helling": .03, "lift": false`) en `"helm": 0, "hoedaan": 1, "bril": null` in `gezicht`, dan heeft hij zijn hoed op. Poorten: `"dingen": [["poort_ziel", 40, 0]]` (of `poort_start`) met `"vrij": 2`. Andere lopers: uitrusting `resi`, `loper_rood`, `loper_blauw`. Voorbeeld: `extra/ramsau-verhaal-2026/`.
 - `piste` (`piste.py`) maakt de besneeuwde helling met ribbels, bos, palen, borden en een stoeltjeslift. Een ander `zaad` geeft een andere piste; `helling`, `breedte`, `kronkel` en `bos` veranderen het karakter.
 - `camera`: `"kant": "voor"` skiet hij naar de kijker toe, `"achter"` kijkt mee het dal in. Kies per scène een andere kant.
 - Laat een tweede skiër ongeveer 4,5 meter hoger beginnen met een andere `fase`, zodat ze niet door elkaar skiën.

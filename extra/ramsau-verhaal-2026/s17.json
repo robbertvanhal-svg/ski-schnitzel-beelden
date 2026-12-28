@@ -1,0 +1,336 @@
+{
+ "formaat": "reel",
+ "duur": 11.28,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.1
+   ],
+   [
+    11.28,
+    1.16
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/hoog_1.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      0.1,
+      -0.35
+     ],
+     [
+      0.55,
+      0.407
+     ],
+     [
+      0.72,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 0.1,
+   "tot": 2.94
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/hoog_2.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 2.94,
+   "tot": 5.22
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/hoog_3.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 5.22,
+   "tot": 12.28
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": {
+    "lijn": [
+     [
+      -2,
+      0.752
+     ],
+     [
+      9.98,
+      0.752
+     ],
+     [
+      10.33,
+      0.635
+     ],
+     [
+      60,
+      0.635
+     ]
+    ]
+   },
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     2.94,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.48,
+       -0.32,
+       1.16
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "verr": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     5.22,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     8.36,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     9.73,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.44,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.44,
+       -0.34,
+       1.1
+      ],
+      "mond": [
+       0.2,
+       0.8,
+       0
+      ],
+      "verr": 1,
+      "kantel": -12,
+      "vaart": 1.5
+     }
+    ],
+    [
+     10.03,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.44,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.44,
+       -0.34,
+       1.1
+      ],
+      "mond": [
+       0.2,
+       0.8,
+       0
+      ],
+      "verr": 1,
+      "kantel": -84,
+      "vaart": 2.2
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 17,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.2,
+      0.3
+     ],
+     [
+      8.36,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      3.24,
+      "hop",
+      0.04
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/16.mp3",
+     "van": 0.2,
+     "woorden": "stem/16.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de Rittisberg loop je op 1500 meter hoogte.",
+   "van": 0.15,
+   "tot": 2.99,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de gletsjer zelfs op 2700!",
+   "van": 2.99,
+   "tot": 5.27,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in het stadion is er een loipe met licht.",
+   "van": 5.27,
+   "tot": 8.41,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo zie je ook 's avonds hoe ik omval.",
+   "van": 8.41,
+   "tot": 11.28,
+   "y": 0.8
+  }
+ ]
+}

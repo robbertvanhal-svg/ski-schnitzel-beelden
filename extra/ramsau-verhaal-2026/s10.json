@@ -1,0 +1,289 @@
+{
+ "formaat": "reel",
+ "duur": 11.48,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "dalstation_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    11.48,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/kabel_0.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      0.0,
+      -0.35
+     ],
+     [
+      0.45,
+      0.407
+     ],
+     [
+      0.62,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 0.0,
+   "tot": 3.74
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/kabel_1.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 3.74,
+   "tot": 6.98
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/kabel_2.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 6.98,
+   "tot": 9.08
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/kabel_3.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 9.08,
+   "tot": 12.48
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     3.21,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.24,
+       -0.44,
+       1.18
+      ],
+      "R": [
+       -0.24,
+       -0.44,
+       1.18
+      ],
+      "mond": [
+       0.3,
+       0.3,
+       0
+      ],
+      "verr": 1,
+      "frons": -1,
+      "knip": 1
+     }
+    ],
+    [
+     3.74,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     6.98,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.48,
+       -0.32,
+       1.16
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     9.08,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "basis": "schouders",
+      "verr": 1,
+      "mond": [
+       0,
+       0.6,
+       0.2
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 10,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.2,
+      0.3
+     ],
+     [
+      3.21,
+      null
+     ],
+     [
+      6.98,
+      0.3
+     ]
+    ],
+    "acties": [
+     [
+      3.26,
+      "hop",
+      0.06
+     ],
+     [
+      4.14,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/10.mp3",
+     "van": 0.2,
+     "woorden": "stem/10.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Voor het bergstation is 3400 kilo springstof nodig.",
+   "van": 0.15,
+   "tot": 3.79,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in juni 1969 rijdt de kabelbaan!",
+   "van": 3.79,
+   "tot": 7.03,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Duizend meter omhoog, en daartussen geen enkele mast.",
+   "van": 7.03,
+   "tot": 11.48,
+   "y": 0.8
+  }
+ ]
+}

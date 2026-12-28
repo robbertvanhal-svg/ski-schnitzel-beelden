@@ -1,0 +1,374 @@
+{
+ "formaat": "reel",
+ "duur": 5.67,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "berghut_kachel",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    5.67,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.5,
+  "y": 0.3,
+  "straal": 0.85,
+  "kleur": [
+   255,
+   200,
+   120
+  ],
+  "diepte": 0.3,
+  "sterkte": 0.4,
+  "flakker": false
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.22,
+   "y": 0.732,
+   "hoogte": 0.37,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     1.79,
+     {
+      "L": [
+       0.1,
+       -0.44,
+       1.08
+      ],
+      "R": [
+       -0.3,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.83,
+     {
+      "L": [
+       0.1,
+       -0.44,
+       1.08
+      ],
+      "R": [
+       -0.3,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.1,
+       1
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 34,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0,
+      0.7
+     ],
+     [
+      4.13,
+      0.7
+     ]
+    ],
+    "acties": [
+     [
+      1.99,
+      "hop",
+      0.05
+     ],
+     [
+      4.87,
+      "lach",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "resi",
+   "vast": [
+    {
+     "naam": "schmarrn",
+     "hand": "L",
+     "breedte": 0.25,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 1.74
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": 0.64,
+   "y": 0.772,
+   "hoogte": 0.41,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "basis": "schouders",
+      "mond": [
+       0.2,
+       0.2,
+       0.1
+      ]
+     }
+    ],
+    [
+     1.11,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.1,
+       -0.37,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.12,
+       0.95
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.2
+      ]
+     }
+    ],
+    [
+     1.79,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     3.83,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.4,
+       -0.42,
+       1.08
+      ],
+      "R": [
+       -0.4,
+       -0.42,
+       1.08
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.9
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     4.92,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.4,
+       -0.42,
+       1.08
+      ],
+      "R": [
+       -0.4,
+       -0.42,
+       1.08
+      ],
+      "mond": [
+       0,
+       0.2,
+       1
+      ],
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 33,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.79,
+      0.25
+     ],
+     [
+      3.83,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      1.31,
+      "knik",
+      0.8
+     ],
+     [
+      4.92,
+      "lach",
+      0.7
+     ]
+    ]
+   },
+   "dik": 1.0,
+   "uitrusting": "ski",
+   "vast": [
+    {
+     "naam": "schmarrn",
+     "hand": "L",
+     "breedte": 0.27,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 3.78
+    },
+    {
+     "naam": "schmarrn",
+     "hand": "R",
+     "breedte": 0.27,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 3.78
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/29.mp3",
+     "van": 0.25,
+     "woorden": "stem/29.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Onkel trakteert",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.11,
+   "tot": 6.67
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goed dan.",
+   "van": 0.2,
+   "tot": 1.16,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik betaal.",
+   "van": 1.16,
+   "tot": 1.84,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eén Kaiserschmarrn voor Resi.",
+   "van": 1.84,
+   "tot": 3.88,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En twee voor mij!",
+   "van": 3.88,
+   "tot": 5.67,
+   "y": 0.8
+  }
+ ]
+}

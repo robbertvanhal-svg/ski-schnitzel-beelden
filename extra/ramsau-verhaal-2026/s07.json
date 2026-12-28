@@ -1,0 +1,259 @@
+{
+ "formaat": "reel",
+ "duur": 9.75,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "winterpad_brandalm",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    9.75,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "prent",
+   "prent": "huis",
+   "van": 2.05,
+   "tot": 3.99,
+   "waarde": "1880",
+   "bij": "Austriahütte, 1638 m",
+   "x": 0.34,
+   "y": 0.4
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/wand_0.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      3.99,
+      -0.35
+     ],
+     [
+      4.44,
+      0.407
+     ],
+     [
+      4.61,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 3.99,
+   "tot": 6.79
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/wand_1.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 6.79,
+   "tot": 10.75
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     2.05,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     3.99,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     6.79,
+     {
+      "R": [
+       -0.48,
+       -0.32,
+       1.16
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "verr": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 7,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.05,
+      0.3
+     ]
+    ],
+    "acties": [
+     [
+      2.25,
+      "knik",
+      0.8
+     ],
+     [
+      7.09,
+      "hop",
+      0.04
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/07.mp3",
+     "van": 0.35,
+     "woorden": "stem/07.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "De bergbeklimmers",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.35,
+   "tot": 3.94
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dan komen de bergbeklimmers.",
+   "van": 0.3,
+   "tot": 2.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In 1880 wordt de Austriahütte gebouwd.",
+   "van": 2.1,
+   "tot": 4.04,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in 1909 klimmen de broers Steiner recht omhoog, dwars door de zuidwand van de Dachstein!",
+   "van": 4.04,
+   "tot": 9.75,
+   "y": 0.8
+  }
+ ]
+}

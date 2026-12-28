@@ -6,10 +6,11 @@ Sk.FPS=Gr.FPS=30
 class H:
     s={}
     midden=lambda s,y:0.
-    hoogte=lambda s,y:-.38*np.asarray(y) if np.ndim(y) else -.38*y
-    schuin=lambda s,y:-.38
+    hoogte=lambda s,y:-HEL*np.asarray(y) if np.ndim(y) else -HEL*y
+    schuin=lambda s,y:-HEL
+HEL=.02 if 'stijl' in ' '.join(sys.argv) else .38
 sk=json.loads(sys.argv[2]) if len(sys.argv)>2 else {}
-sk={**dict(van=[0,0],snelheid=10,bocht=1.2,hoek=31),**sk}; b=Sk.Baan(sk,4,H(),1.5); O=[]; n=12; stap=float(sys.argv[3]) if len(sys.argv)>3 else .1; t0=float(sys.argv[4]) if len(sys.argv)>4 else 1.
+sk={**dict(van=[0,0],snelheid=10,bocht=1.2,hoek=31),**sk}; b=(__import__('langlaufen').Loop if sk.get('stijl') else Sk.Baan)(sk,4,H(),1.5); O=[]; n=12; stap=float(sys.argv[3]) if len(sys.argv)>3 else .1; t0=float(sys.argv[4]) if len(sys.argv)>4 else 1.
 os.makedirs('/tmp/ski-proef',exist_ok=True)
 for kijk in ((0,9,3.6),(6.5,6.5,2.)):
     for q in range(n):

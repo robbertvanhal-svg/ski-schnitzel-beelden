@@ -1,0 +1,203 @@
+{
+ "scenes": [
+  {
+   "bestand": "s01.json",
+   "stem": "stem/s01.wav"
+  },
+  {
+   "bestand": "s02.json",
+   "stem": "stem/s02.wav"
+  },
+  {
+   "bestand": "s03.json",
+   "stem": "stem/s03.wav"
+  },
+  {
+   "bestand": "s04.json",
+   "stem": "stem/s04.wav"
+  },
+  {
+   "bestand": "s05.json",
+   "stem": "stem/s05.wav"
+  },
+  {
+   "bestand": "s06.json",
+   "stem": "stem/s06.wav"
+  },
+  {
+   "bestand": "s07.json",
+   "stem": "stem/s07.wav"
+  },
+  {
+   "bestand": "s08.json",
+   "stem": "stem/s08.wav"
+  },
+  {
+   "bestand": "s09.json",
+   "stem": "stem/s09.wav"
+  },
+  {
+   "bestand": "s10.json",
+   "stem": "stem/s10.wav"
+  },
+  {
+   "bestand": "s11.json",
+   "stem": "stem/s11.wav"
+  },
+  {
+   "bestand": "s12.json",
+   "stem": "stem/s12.wav"
+  },
+  {
+   "bestand": "s13.json",
+   "stem": "stem/s13.wav"
+  },
+  {
+   "bestand": "s14.json",
+   "stem": "stem/s14.wav"
+  },
+  {
+   "bestand": "s15.json",
+   "stem": "stem/s15.wav"
+  },
+  {
+   "bestand": "s16.json",
+   "stem": "stem/s16.wav"
+  },
+  {
+   "bestand": "s17.json",
+   "stem": "stem/s17.wav"
+  },
+  {
+   "bestand": "s18.json",
+   "stem": "stem/s18.wav"
+  },
+  {
+   "bestand": "s19.json",
+   "stem": "stem/s19.wav"
+  },
+  {
+   "bestand": "s20.json",
+   "stem": "stem/s20.wav"
+  },
+  {
+   "bestand": "s21.json",
+   "stem": "stem/s21.wav"
+  },
+  {
+   "bestand": "s22.json",
+   "stem": "stem/s22.wav"
+  },
+  {
+   "bestand": "s23.json",
+   "stem": "stem/s23.wav"
+  },
+  {
+   "bestand": "s24.json",
+   "stem": "stem/s24.wav"
+  },
+  {
+   "bestand": "s25.json",
+   "stem": "stem/s25.wav"
+  },
+  {
+   "bestand": "s26.json",
+   "stem": "stem/s26.wav"
+  },
+  {
+   "bestand": "s27.json",
+   "stem": "stem/s27.wav"
+  },
+  {
+   "bestand": "s28.json",
+   "stem": "stem/s28.wav"
+  },
+  {
+   "bestand": "s29.json",
+   "stem": "stem/s29.wav"
+  },
+  {
+   "bestand": "s30.json",
+   "stem": "stem/s30.wav"
+  },
+  {
+   "bestand": "s31.json",
+   "stem": "stem/s31.wav"
+  },
+  {
+   "bestand": "s32.json",
+   "stem": "stem/s32.wav"
+  },
+  {
+   "bestand": "s33.json",
+   "stem": "stem/s33.wav"
+  },
+  {
+   "bestand": "s34.json",
+   "stem": "stem/s34.wav"
+  },
+  {
+   "bestand": "s35.json",
+   "stem": "stem/s35.wav"
+  }
+ ],
+ "overgang": 0.2,
+ "muziek": [
+  {
+   "bestand": "../../muziek/die-berge-leuchten.mp3",
+   "volume": 0.17,
+   "van": 0,
+   "tot": 20.14,
+   "invloeien": 0.3,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/stubenlichtlied.mp3",
+   "volume": 0.22,
+   "van": 19.14,
+   "tot": 63.99,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/onkel-wiener-hollare.mp3",
+   "volume": 0.17,
+   "van": 62.99,
+   "tot": 151.85,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/schni-schna-schnitzel.mp3",
+   "volume": 0.17,
+   "van": 150.85,
+   "tot": 164.01,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/kimm-eina-in-dhuettn.mp3",
+   "volume": 0.17,
+   "van": 163.01,
+   "tot": 188.2,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/onkel-wiener-hollare.mp3",
+   "volume": 0.17,
+   "van": 187.2,
+   "tot": 212.33,
+   "invloeien": 1.2,
+   "uitvloeien": 1.6
+  },
+  {
+   "bestand": "../../muziek/oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.18,
+   "van": 211.33,
+   "tot": 232.1,
+   "invloeien": 1.2,
+   "uitvloeien": 2.4
+  }
+ ]
+}

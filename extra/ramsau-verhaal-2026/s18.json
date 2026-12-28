@@ -1,0 +1,306 @@
+{
+ "formaat": "reel",
+ "duur": 8.54,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_stadion",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    8.54,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/depot_0.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      1.52,
+      -0.35
+     ],
+     [
+      1.97,
+      0.407
+     ],
+     [
+      2.14,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 1.52,
+   "tot": 3.84
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/depot_1.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 3.84,
+   "tot": 9.54
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "basis": "geheim"
+     }
+    ],
+    [
+     1.52,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.84,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     6.38,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.44,
+       1.12
+      ],
+      "R": [
+       -0.2,
+       -0.44,
+       1.12
+      ],
+      "basis": "verliefd"
+     }
+    ],
+    [
+     6.82,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "frons": -1,
+      "mond": [
+       0.3,
+       0.1,
+       0
+      ],
+      "hoofd": [
+       8,
+       0,
+       8
+      ],
+      "kijk": [
+       0,
+       -1
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 18,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.52,
+      0.3
+     ],
+     [
+      6.38,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      6.48,
+      "hop",
+      0.08
+     ],
+     [
+      7.22,
+      "schud",
+      0.7
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/17.mp3",
+     "van": 0.2,
+     "woorden": "stem/17.json"
+    }
+   ]
+  },
+  {
+   "soort": "ding",
+   "naam": "schnitzel",
+   "x": 0.34,
+   "y": 0.43,
+   "breedte": {
+    "lijn": [
+     [
+      6.38,
+      0.05
+     ],
+     [
+      6.6,
+      0.62
+     ],
+     [
+      6.72,
+      0.55
+     ],
+     [
+      6.82,
+      0.55
+     ],
+     [
+      7.12,
+      0.02
+     ]
+    ]
+   },
+   "van": 6.38,
+   "tot": 7.12
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu een geheim.",
+   "van": 0.15,
+   "tot": 1.57,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de zomer bewaren ze hier de sneeuw!",
+   "van": 1.57,
+   "tot": 3.89,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Onder een dikke deken van houtsnippers: Hackschnitzel.",
+   "van": 3.89,
+   "tot": 6.43,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Schnitzel!",
+   "van": 6.43,
+   "tot": 6.87,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Helaas alleen van hout.",
+   "van": 6.87,
+   "tot": 8.54,
+   "y": 0.8
+  }
+ ]
+}

@@ -5,7 +5,7 @@ staat voorop wat het dichtst bij de camera is, en de schaduwen op de sneeuw volg
 laag:  {"soort": "groep", "camera": {"oog": [0, 9, 3], "doel": [0, 0, 1], "hoogte": 5.1}, "leden": {naam: lid, ...}}
   camera   in meters: x naar rechts, y naar de kijker toe, z omhoog; hoogte = hoeveel meter er op de plek van het doel in beeld past
 lid:
-  uitrusting   ski, pak, dracht, resi, poldi, wastl, skier, redder of ding (losse dingen, zie onkel3d_model/dingen3d.py)
+  uitrusting   ski, pak, dracht, resi, poldi, wastl, skier, redder, loper_rood, loper_blauw of ding (losse dingen, zie onkel3d_model/dingen3d.py)
   x, y, z      plek in meters (y naar de kijker toe), getal of {"lijn": [[t, v], ...]}
   houding      [[t, houding], ...]; met "beweging" gaat het via beweging.py, anders glijdt hij zacht over ("in": seconden, standaard .7)
   lig          plat op de rug, hoofd naar links: {"rol": graden (- = naar de kijker), "op": bovenkant optillen, "richting": graden}, elk ook een lijn
@@ -20,7 +20,7 @@ lid:
   grond        hoogte van de sneeuw onder dit lid (getal of lijn), voor de schaduw en het afsnijden; standaard 0
   voor         zoveel meter eerder tekenen dan de echte plek, bijvoorbeeld een deken die overal over de armen moet liggen
   vloer        false = niet afsnijden onder de sneeuw
-  skien        echt skiën over de piste, zie skien.py; dan zijn houding, x, y en z niet nodig
+  skien        echt skiën over de piste, zie skien.py; dan zijn houding, x, y en z niet nodig. Met "stijl": langlaufen, zie langlaufen.py
   dan          vallen, vliegen en rollen na "skien": {"van": t, "x", "y", "z", "rz", "rx", "ry", "spil": .9, "houding": [[t, h], ...]}. x en y op de
                piste, z boven de sneeuw ("zvast": hoogte in de wereld in plaats van z); rx = voorover, ry = opzij, rz = draaien, om een punt op
                heuphoogte (spil). Alles mag een lijn zijn; geef "skien" dezelfde tijd als "los"
@@ -40,12 +40,13 @@ import numpy as np
 
 import beweging as Bw
 import houdingen as Hd
+import langlaufen as Ll
 import piste as Pi
 import skien as Sk
 import val as Vl
 
 FPS = 24
-MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
+MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95, loper_rood=.97, loper_blauw=.97)
 VERSIE = dict(stoel=13, ski=10, pak=10, skier=8, redder=8, telefoon=7)                                  # ophogen als het model verandert, dan tekent hij opnieuw
 BREED = 3.2                                                                    # beweging.py rekent in delen van het beeld; hier 3,2 m
 
@@ -90,7 +91,7 @@ class Groep:
         self.piste = Pi.Piste(laag['piste']) if 'piste' in laag else None
         for k, (n, m) in enumerate(self.l.items()):
             if m.get('skien'):
-                self.baan[n] = Sk.Baan(m['skien'], duur, self.piste, MAAT.get(m.get('uitrusting'), 1.), zaad=k + 1)
+                self.baan[n] = (Ll.Loop if m['skien'].get('stijl') else Sk.Baan)(m['skien'], duur, self.piste, MAAT.get(m.get('uitrusting'), 1.), zaad=k + 1)
         self.stuif, self.water = (Stuif(S, self) if S and self.piste else None for S in ([s for s in laag.get('stuif', []) if not s.get('water')], [s for s in laag.get('stuif', []) if s.get('water')]))
         for n, m in self.l.items():
             if m.get('beweging'):

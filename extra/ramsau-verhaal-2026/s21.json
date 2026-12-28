@@ -1,0 +1,304 @@
+{
+ "formaat": "reel",
+ "duur": 3.86,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_stadion",
+  "zoom": [
+   [
+    0,
+    1.05
+   ],
+   [
+    3.86,
+    1.1
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/finish.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": -1,
+   "tot": 4.86
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.2
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.2
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     0.25,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.28
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.28
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     0.5,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.2
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.2
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     0.75,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.28
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.28
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     1.0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.2
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.2
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     1.25,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.36,
+       1.28
+      ],
+      "R": [
+       -0.36,
+       -0.36,
+       1.28
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ],
+      "verr": 1,
+      "vaart": 1.6
+     }
+    ],
+    [
+     1.6,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.11,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "basis": "trots"
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 21,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.6,
+      0.3
+     ],
+     [
+      3.06,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      0.3,
+      "hop",
+      0.08
+     ],
+     [
+      0.9,
+      "hop",
+      0.08
+     ],
+     [
+      1.9,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/19b.mp3",
+     "van": 0.05,
+     "woorden": "stem/19b.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En Oostenrijk wint!",
+   "van": 0.25,
+   "tot": 1.65,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Met twee tiende van een seconde!",
+   "van": 1.65,
+   "tot": 3.86,
+   "y": 0.8
+  }
+ ]
+}

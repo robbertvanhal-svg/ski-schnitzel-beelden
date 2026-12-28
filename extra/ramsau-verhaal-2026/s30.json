@@ -1,0 +1,163 @@
+{
+ "formaat": "reel",
+ "duur": 2.46,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "helling": 0.03,
+    "golf": 0.25,
+    "kronkel": 0.25,
+    "lift": false,
+    "bos": 0.9,
+    "spoor": 0,
+    "breedte": 4.6,
+    "zaad": 13
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "voor",
+    "afstand": {
+     "lijn": [
+      [
+       0,
+       5.6
+      ],
+      [
+       2.46,
+       4.6
+      ]
+     ]
+    },
+    "hoog": 1.6,
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       5.8
+      ],
+      [
+       2.46,
+       4.8
+      ]
+     ]
+    },
+    "kijk": {
+     "lijn": [
+      [
+       0,
+       0.62
+      ],
+      [
+       2.46,
+       0.8
+      ]
+     ]
+    },
+    "tril": 1.0
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "stijl": "dubbel",
+      "van": [
+       0.75,
+       0
+      ],
+      "snelheid": {
+       "lijn": [
+        [
+         0,
+         3.6
+        ],
+        [
+         2.46,
+         5.6
+        ]
+       ]
+      },
+      "gezicht": [
+       [
+        0,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "mond": [
+          0.3,
+          0.3,
+          0
+         ],
+         "frons": 1
+        }
+       ],
+       [
+        0.88,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "mond": [
+          0.2,
+          0.7,
+          0
+         ],
+         "frons": 1
+        }
+       ]
+      ],
+      "pas": 0.8,
+      "lenen": {
+       "lijn": [
+        [
+         0,
+         0.0
+        ],
+        [
+         2.46,
+         8.0
+        ]
+       ]
+      },
+      "wolk": 1.8
+     },
+     "stem": [
+      {
+       "bestand": "stem/27a.mp3",
+       "van": 0.1,
+       "woorden": "stem/27a.json"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wacht maar!",
+   "van": 0.05,
+   "tot": 0.93,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Sneller!",
+   "van": 0.93,
+   "tot": 1.63,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nog sneller!",
+   "van": 1.63,
+   "tot": 2.46,
+   "y": 0.8
+  }
+ ]
+}

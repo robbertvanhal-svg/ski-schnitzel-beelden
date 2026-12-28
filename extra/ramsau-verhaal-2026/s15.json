@@ -1,0 +1,126 @@
+{
+ "formaat": "reel",
+ "duur": 4.1,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "helling": 0.03,
+    "golf": 0.25,
+    "kronkel": 0.25,
+    "lift": false,
+    "bos": 0.9,
+    "spoor": 0,
+    "breedte": 4.6,
+    "zaad": 3
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "voor",
+    "afstand": 6.2,
+    "hoog": 1.7,
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       5.8
+      ],
+      [
+       4.1,
+       5.4
+      ]
+     ]
+    },
+    "kijk": 0.62
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "stijl": "klassiek",
+      "van": [
+       0,
+       0
+      ],
+      "snelheid": 3.4,
+      "gezicht": [
+       [
+        0,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "mond": [
+          0,
+          0.4,
+          0.6
+         ]
+        }
+       ],
+       [
+        1.71,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "mond": [
+          0,
+          0.2,
+          0.9
+         ]
+        }
+       ]
+      ]
+     },
+     "stem": [
+      {
+       "bestand": "stem/15a.mp3",
+       "van": 0.25,
+       "woorden": "stem/15a.json"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "3. Langlaufen",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.115,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.25,
+   "tot": 1.71
+  },
+  {
+   "soort": "bord",
+   "kop": "Klassiek",
+   "tekst": "netjes in het spoor",
+   "x": 0.5,
+   "y": 0.115,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.71,
+   "tot": 5.1
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er zijn twee manieren.",
+   "van": 0.2,
+   "tot": 1.76,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Klassiek: dan blijf je mooi in het spoor.",
+   "van": 1.76,
+   "tot": 4.1,
+   "y": 0.8
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "formaat": "reel",
+ "duur": 4.92,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "helling": 0.03,
+    "golf": 0.25,
+    "kronkel": 0.25,
+    "lift": false,
+    "bos": 0.9,
+    "spoor": 0,
+    "breedte": 4.6,
+    "zaad": 8,
+    "dingen": [
+     [
+      "poort_ziel",
+      40.0,
+      0.0
+     ]
+    ],
+    "vrij": 2.0
+   },
+   "camera": {
+    "oog": [
+     {
+      "lijn": [
+       [
+        0,
+        1.2
+       ],
+       [
+        4.92,
+        0.7
+       ]
+      ]
+     },
+     49.0,
+     0.268
+    ],
+    "doel": [
+     0,
+     40.0,
+     0.209
+    ],
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       7.9
+      ],
+      [
+       4.92,
+       7.3
+      ]
+     ]
+    },
+    "tril": 0.7
+   },
+   "leden": {
+    "rood": {
+     "uitrusting": "loper_rood",
+     "skien": {
+      "stijl": "dubbel",
+      "van": [
+       -0.75,
+       21.329
+      ],
+      "snelheid": 4.3,
+      "gezicht": [
+       [
+        0,
+        {
+         "mond": [
+          0.2,
+          0.5,
+          0
+         ],
+         "frons": 0.6
+        }
+       ]
+      ],
+      "pas": 0.8,
+      "lenen": 6
+     }
+    },
+    "blauw": {
+     "uitrusting": "loper_blauw",
+     "skien": {
+      "stijl": "dubbel",
+      "van": [
+       0.8,
+       20.6055
+      ],
+      "snelheid": 4.35,
+      "gezicht": [
+       [
+        0,
+        {
+         "mond": [
+          0.2,
+          0.5,
+          0
+         ],
+         "frons": 0.6
+        }
+       ]
+      ],
+      "pas": 0.78,
+      "fase": 0.4,
+      "lenen": 6
+     }
+    }
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Na 40 kilometer",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.1,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.1,
+   "tot": 5.92
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Na meer dan anderhalf uur komen ze samen op het laatste rechte stuk.",
+   "van": 0.05,
+   "tot": 4.92,
+   "y": 0.8
+  }
+ ]
+}

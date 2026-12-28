@@ -2,6 +2,7 @@
 
   python decors3d/ramsau.py <decor> <uit.jpg> [--deel .4]
 decors: dorp, welt, zentrale, kerk, hof, petershof, brandalm, baan, brug (van voren), brugzij, treppe, top
+lange film (december 2026): walke, rittisstadl, halseralm, stadion
 losse dingen (png): cabine (Gletscherbahn met balkon op het dak), brughek (voorste net van brugzij, zelfde camera)
 Geen logo's van de serie of de Bergrettung: de borden zijn gewone houten naamborden.
 """
@@ -528,6 +529,159 @@ def top(a):
     for h in (1.05, 1.5):
         buis((-14, 10.0, h), (14, 10.0, h), .06, OUDHOUT, n=8)
     klaar(a, (0, -18, 2.8), (0, 0, 5.4), 37)
+
+
+# ---------- decors van de lange Ramsau-film ----------
+def walke(a):
+    """De oude Lodenwalke: donkere houten molen op palen aan de beek; het water valt uit houten goten op de raderen."""
+    begin()
+    beek = lambda x, y: math.exp(-((x - 3.9 - .10 * (y - 1)) / 1.7) ** 4)
+    vlak(-34, 34, -26, 60, lambda x, y: .10 * ruis(x, y, 1.1) + .2 * ruis(x, y, 3.4, 3) * (abs(x) > 8) + max(0, y - 8) * .20 - 1.0 * beek(x, y) , n=230)
+    rng = np.random.default_rng(12)
+    for i in range(60):
+        x, y = -28 + 56 * rng.random(), 13 + 26 * rng.random()
+        spar(x, y, max(0, y - 8) * .20 - .2, 6 + 4 * rng.random(), i)
+    for x, y, h in ((-9.4, 5, 9), (10.2, 6, 9), (-8.0, 10, 9)):
+        spar(x, y, 0, h, int(h * 10 + x))
+    dachstein(95, 200, 62, 6)
+    h = ('#4b3426', '#55392a', '#412c20')
+    huis(-1.2, 7.4, 7, 4.1, 7.2, muur=h[0], hout=h, over=1.2, voor=1.5, dik=.65, rand=4.2, hout_vanaf=.4)
+    for i in range(14):                                                                              # liggende balken
+        blok((-1.2, -.06, .32 + .27 * i), (7.5, .12, .24), h[i % 3])
+    for q, z in ((-2.6, 1.7), (-.9, 1.7), (-2.4, 4.75), (0, 4.75), (2.4, 4.75)):
+        raam(-1.2 + q, -.16, z, .8, .85, kozijn='#d9cba9', sneeuw=z < 2)
+    blok((.9, -.16, 1.15), (1.15, .12, 2.2), '#6b4a30')
+    balkon(-4.6, 2.2, -1.2, 3.05, .85, '#7a5537', bloemen=False)
+    schoorsteen(.6, 3, 7.0, 1.4)
+    for k, y in enumerate((-.6, 1.4)):                                                                # twee waterraderen met een goot erboven
+        x, z, r = 3.9, 1.35, 1.75
+        for q in (-.42, .42):
+            n = 22
+            for i in range(n):
+                t, u = 2 * math.pi * i / n, 2 * math.pi * (i + 1) / n
+                buis((x + r * math.cos(t), y + q, z + r * math.sin(t)), (x + r * math.cos(u), y + q, z + r * math.sin(u)), .10, '#6b4a30', n=7)
+            for i in range(4):
+                t = math.pi * i / 4 + .2
+                buis((x - r * math.cos(t), y + q, z - r * math.sin(t)), (x + r * math.cos(t), y + q, z + r * math.sin(t)), .07, '#7d5a3a', n=7)
+        for i in range(16):
+            t = 2 * math.pi * i / 16
+            blok((x + (r - .1) * math.cos(t), y, z + (r - .1) * math.sin(t)), (.44, .86, .07), '#85603f', (0, -math.degrees(t), 0))
+        blok((x + 2.1, y, z + r + .55), (4.6, .9, .14), '#6b4a30')                                     # goot
+        for q in (-.45, .45):
+            blok((x + 2.1, y + q, z + r + .75), (4.6, .10, .42), '#7d5a3a')
+            blok((x + 2.1, y + q, z + r + 1.0), (4.6, .20, .12), SNEEUW, rond=.05)
+        buis((x + 3.6, y, -.6), (x + 3.6, y, z + r + .5), .13, '#5a3f2a')
+        for j in range(5):                                                                            # vallend water
+            for i in range(9):
+                u = i / 9
+                buis((x + .1 + .75 * u ** .5, y - .32 + .16 * j, z + r + .60 - 3.3 * u ** 1.6), (x + .1 + .75 * ((i + 1) / 9) ** .5, y - .32 + .16 * j, z + r + .60 - 3.3 * ((i + 1) / 9) ** 1.6), .085, ('#cfe6f0', '#a9d0e2')[(i + j) % 2], n=6, gloei=.15)
+    vlak(1.9, 6.6, -20, 5, lambda x, y: -.42 + .03 * ruis(x, y, .7), k='#7fb4cd', n=60)
+    for i in range(16):
+        bol((2.2 + (i % 2) * 3.7 + .3 * rng.random(), -12 + 1.05 * i, -.18), (.5, .42, .30), ('#a39a90', '#8b8580', SNEEUW)[i % 3], n=12)
+    klaar(a, (-.4, -21, 3.3), (.3, 0, 4.7), 38)
+
+
+def rittisstadl(a):
+    """Rittisstadl op de Rittisberg: licht houten hut onder een flauw dak, breed terras; erachter het lange houten bergstation en de Dachstein."""
+    begin()
+    omgeving(bomen=[(-9.8, 8, 8), (9.6, 5, 8), (8.4, 11, 9)], helling=.08, bos=34, bos_x=(-28, 28), bos_y=(22, 36), top=(82, 190, 64, 4), vlakte=16)
+    st = ('#c98a45', '#d39a55', '#bd7d3a')
+    blok((3.4, 12.5, 2.9), (13.5, 4.5, 3.4), st[0])                                                     # bergstation
+    for i in range(45):
+        blok((-3.2 + .30 * i, 10.2, 2.9), (.24, .08, 3.4), st[i % 3])
+    blok((3.4, 10.10, 3.1), (10.5, .10, .80), '#3b3f46')
+    blok((3.4, 12.3, 4.85), (14.4, 5.4, .55), SNEEUW, rond=.2)
+    huis(-1.0, 9.0, 7, 2.7, 4.9, muur=st[2], hout=st, over=1.2, voor=1.6, dik=.55, rand=2.9, hout_vanaf=.3)
+    for x in (-4.4, -2.9, .9, 2.4):
+        raam(x, -.10, 1.55, 1.05, 1.0)
+    for x in (-1.9, -.1):
+        raam(x, -.12, 3.65, .8, .75)
+    blok((-1.0, -.14, 1.15), (1.2, .12, 2.2), '#7a4a22')
+    blok((-1.0, -.22, 1.55), (.75, .05, 1.0), RAAM, gloei=1.2)
+    naambord('Rittisstadl', (-1.0, -.50, 2.78), 4.6, .92, .98)
+    schoorsteen(1.8, 3, 4.9, 1.2)
+    terras(-6.6, 5.0, -4.4, -.3, .32, kl='#c49663', wand='#7d5a3a', rail=False)
+    for x in (-5.0, -2.4, 1.0, 3.6):
+        tafel(x, -2.6, .32)
+    for x, kl in ((-5.2, (ROOD, '#fbf7f0')), (3.2, ('#2f7a45', '#fbf7f0'))):
+        parasol(x, -2.2, .32, kl, 2.6, 1.4)
+    vlaggenmast(6.3, -1.4, 0, 6.6, (ROOD, '#fbf7f0', ROOD), b=.95, hang=2.6)
+    for i, x in enumerate((-7.6, -7.2, -6.8)):                                                          # langlaufski's in de sneeuw
+        for q in (0, .12):
+            blok((x + q, -4.6, 1.0), (.06, .03, 2.1), (ROOD, '#2f6fb3', '#f0b62e')[i], (-7, 0, i * 2 - 2))
+    klaar(a, (-.3, -21.5, 3.3), (-.3, 0, 4.4), 38)
+
+
+def halseralm(a):
+    """Halseralm: bijna zwart oud hout onder een groot scheef sneeuwdak, dikke gemetselde schoorsteen, kale berk ervoor."""
+    begin()
+    omgeving(bomen=[(-10.0, 8, 9), (10.2, 9, 9)], helling=.14, bos=30, bos_x=(-28, 28), bos_y=(20, 34), top=(84, 185, 60, 4), vlakte=15)
+    h = ('#3f2d23', '#4a3529', '#35251c')
+    huis(-6.2, 5.4, 5, 2.3, 4.0, muur=h[1], hout=h, y=2.6, over=.8, voor=1.0, dik=.55, hout_vanaf=.2, zaad=3)       # schuur
+    blok((-6.2, 2.45, 1.0), (1.9, .12, 1.9), '#5b4433')
+    huis(.9, 9.4, 7, 3.1, 6.6, muur=h[0], hout=h, over=1.2, voor=1.5, dik=.75, rand=3.2, hout_vanaf=.3)
+    for i in range(11):
+        blok((.9, -.07, .30 + .27 * i), (9.5, .13, .23), h[i % 3])
+    for x in (-2.5, -.9, 2.8, 4.2):
+        raam(x, -.18, 1.65, .85, .85, kozijn='#cbb48a')
+    for x in (-.4, 2.2):
+        raam(x, -.14, 4.45, .85, .95, kozijn='#cbb48a')
+    blok((.95, -.18, 1.1), (1.2, .12, 2.1), '#7a5232')
+    hart(.95, -.27, 1.5, .16, .05, '#2b1d15')
+    hek(-1.2, 3.0, -.55, 3.25, h=.7, kl='#6a4a33', dicht=True)
+    naambord('Halseralm', (.95, -.60, 2.86), 4.3, .92, .98)
+    schoorsteen(2.7, 3, 6.0, 2.3, '#a39a90')
+    for i, (q, r) in enumerate(((.05, .45), (.30, .60), (.75, .75))):                                      # rook van de houtoven
+        bol((2.7 + q, 3, 9.2 + .75 * i), (r, r * .7, r * .8), '#e9edf3', n=14)
+    for x in (-2.6, 4.5):
+        tafel(x, -2.6, 0)
+    for i in range(9):                                                                               # brandhout
+        for j in range(3):
+            buis((5.95 + .02 * j, -1.0 + .0 * i, .22 + .30 * j), (5.95 + .02 * j, -1.02, .22 + .30 * j), .01, OUDHOUT)
+            buis((-4.3 + .28 * (i % 5), -.9, .18 + .26 * j), (-4.3 + .28 * (i % 5), -.35, .18 + .26 * j), .13, ('#b98a57', '#a87a48')[(i + j) % 2], n=10)
+    rng = np.random.default_rng(3)                                                                   # berk
+    x, y = 7.6, -1.2
+    buis((x, y, -.2), (x + .2, y, 6.8), .17, '#e9e4da', .05, n=10)
+    for i in range(8):
+        blok((x + .02 + .02 * i, y - .13, .6 + .7 * i), (.22, .06, .10), '#3a3432')
+    for i in range(16):
+        z, t = 2.6 + 4 * rng.random(), 6.28 * rng.random()
+        L = 1.2 + .8 * rng.random()
+        p, q = (x + .1, y, z), (x + .1 + L * math.cos(t), y + .5 * L * math.sin(t), z + .7)
+        buis(p, q, .045, '#b9b0a4', .02, n=6)
+        buis(q, (q[0] + .15 * math.cos(t), q[1], q[2] - 1.0), .02, '#8a7f74', .01, n=5)
+    klaar(a, (.1, -21.5, 3.3), (.1, 0, 4.7), 38)
+
+
+def stadion(a):
+    """Het WM-stadion: lang rood gebouw met vensterband, vlaggen en een vlak veld met loipes ervoor; de Dachstein erachter."""
+    begin()
+    groef = lambda x, y: -.16 * sum(math.exp(-((y - q) / .10) ** 2) for q in (-3.2, -3.75, -5.2, -5.75))
+    vlak(-34, 34, -26, 60, lambda x, y: .03 * ruis(x, y, 2.4) + max(0, y - 14) * .16 + groef(x, y), n=330, pad=lambda x, y: .35 * (.5 + .5 * math.sin(y * 9)) * (y < 6))
+    rng = np.random.default_rng(6)
+    for i in range(70):
+        x, y = -32 + 64 * rng.random(), 19 + 18 * rng.random()
+        spar(x, y, (y - 14) * .16 - .2, 6 + 4 * rng.random(), i)
+    dachstein(90, 200, 66, 4)
+    R, D = '#a5312b', '#8c2621'
+    blok((1.0, 9.0, 2.3), (15, 5, 4.6), R)
+    for i in range(50):
+        blok((-6.35 + .30 * i, 6.46, 2.3), (.24, .06, 4.6), (R, D, R)[i % 3])
+    blok((1.0, 6.40, 2.55), (13.6, .10, 1.05), '#3b3f46')
+    for i in range(12):
+        blok((-5.2 + 1.13 * i, 6.33, 2.55), (.95, .06, .88), RAAM, gloei=.8)
+    letters('WM-Stadion Ramsau', (-.7, 6.30, 3.72), 1.0, '#fbf7f0', font='AlegreyaSC-Bold.ttf', diep=.03)
+    blok((1.0, 8.9, 4.85), (15.8, 5.8, .55), SNEEUW, rond=.2)
+    for i, b in enumerate(((ROOD, '#fbf7f0', ROOD), ('#ba1f2e', '#f4f4f4', '#21468b'), ('#2b2b31', '#d2302c', '#f0c22c'), ('#2f7a45', '#fbf7f0'), ('#2f6fb3', '#f0c22c'))):
+        x = -7.4 + 1.3 * i + (8.6 if i > 1 else 0)
+        vlaggenmast(x, 3.4, 0, 6.0, b, b=.8, hang=2.3)
+    n = 24                                                                                           # hekwerk
+    for i in range(n + 1):
+        x = -13 + 26 * i / n
+        buis((x, 2.2, 0), (x, 2.2, 1.15), .04, '#5a5f66', n=6)
+    blok((0, 2.2, .70), (26, .06, .75), '#f0c22c')
+    blok((0, 2.2, 1.12), (26, .10, .08), SNEEUW)
+    klaar(a, (0, -20, 3.2), (0, 0, 4.6), 38)
 
 
 if __name__ == '__main__':

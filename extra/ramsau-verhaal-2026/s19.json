@@ -1,0 +1,207 @@
+{
+ "formaat": "reel",
+ "duur": 9.15,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_stadion",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    9.15,
+    1.08
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.4
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.762,
+   "hoogte": 0.41,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "verr": 0.6
+     }
+    ],
+    [
+     4.31,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.36,
+       -0.34,
+       1.26
+      ],
+      "wL": 1,
+      "tL": -60,
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.2
+      ]
+     }
+    ],
+    [
+     6.97,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.24,
+       -0.42,
+       1.14
+      ],
+      "R": [
+       -0.24,
+       -0.42,
+       1.14
+      ],
+      "mond": [
+       0,
+       0.6,
+       0.2
+      ],
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 19,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      4.51,
+      "knik",
+      1
+     ],
+     [
+      7.47,
+      "hop",
+      0.05
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/18.mp3",
+     "van": 0.25,
+     "woorden": "stem/18.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "WK in Ramsau",
+   "tekst": "19 tot 28 februari 1999",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.25,
+   "tot": 4.31
+  },
+  {
+   "soort": "bord",
+   "kop": "Estafette",
+   "tekst": "vier keer tien kilometer",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 4.31,
+   "tot": 6.97
+  },
+  {
+   "soort": "bord",
+   "kop": "Oostenrijk - Noorwegen",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 6.97,
+   "tot": 10.15
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In februari 1999 is hier het wereldkampioenschap.",
+   "van": 0.2,
+   "tot": 4.36,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De estafette: vier keer tien kilometer.",
+   "van": 4.36,
+   "tot": 7.02,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Oostenrijk tegen het grote Noorwegen!",
+   "van": 7.02,
+   "tot": 9.15,
+   "y": 0.8
+  }
+ ]
+}

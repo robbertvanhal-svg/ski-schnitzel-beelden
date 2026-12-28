@@ -1,0 +1,212 @@
+{
+ "formaat": "reel",
+ "duur": 8.88,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_kerk",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    8.88,
+    1.06
+   ]
+  ],
+  "x": 0.4,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.72,
+   "y": 0.752,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     1.29,
+     {
+      "L": [
+       0.1,
+       -0.37,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.12,
+       0.95
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.2
+      ]
+     }
+    ],
+    [
+     1.49,
+     {
+      "basis": "trots"
+     }
+    ],
+    [
+     2.67,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.2
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 6,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.67,
+      0.3
+     ],
+     [
+      1.29,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      1.95,
+      "knik",
+      0.8
+     ],
+     [
+      1.79,
+      "knik",
+      0.6
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/06.mp3",
+     "van": 0.25,
+     "woorden": "stem/06.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "De mensen van Ramsau",
+   "tekst": "een eigen wil",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.35,
+   "tot": 2.67
+  },
+  {
+   "soort": "bord",
+   "kop": "Protestants in het geheim",
+   "tekst": "1599 tot 1781",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.67,
+   "tot": 1.29
+  },
+  {
+   "soort": "bord",
+   "kop": "Verstopte bijbels",
+   "tekst": "over de bergen gedragen",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.29,
+   "tot": 9.88
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En de mensen van Ramsau hebben een eigen wil.",
+   "van": 0.2,
+   "tot": 2.72,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Bijna 200 jaar waren velen van hen in het geheim protestants.",
+   "van": 2.72,
+   "tot": 6.36,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hun bijbels kwamen verstopt over de bergen.",
+   "van": 6.36,
+   "tot": 8.88,
+   "y": 0.8
+  }
+ ]
+}

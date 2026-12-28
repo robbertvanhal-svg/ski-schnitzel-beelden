@@ -1,0 +1,314 @@
+{
+ "formaat": "reel",
+ "duur": 10.45,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.12
+   ],
+   [
+    10.45,
+    1.18
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      1.2
+     ],
+     [
+      -0.2,
+      1.1
+     ],
+     [
+      1.3,
+      0.34
+     ],
+     [
+      60,
+      0.34
+     ]
+    ]
+   },
+   "y": 0.742,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     1.2,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     2.31,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     6.29,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0.5,
+       0.2
+      ]
+     }
+    ],
+    [
+     7.65,
+     {
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "mond": [
+       0.3,
+       0.3,
+       0
+      ],
+      "verr": 1,
+      "frons": -1
+     }
+    ],
+    [
+     9.53,
+     {
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "frons": -1,
+      "hoofd": [
+       6,
+       0,
+       8
+      ],
+      "mond": [
+       0.2,
+       0.3,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 4,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      2.51,
+      "knik",
+      1
+     ],
+     [
+      7.95,
+      "schud",
+      0.8
+     ],
+     [
+      9.73,
+      "schud",
+      0.5
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/04.mp3",
+     "van": 0.35,
+     "woorden": "stem/04.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "1. Geschiedenis",
+   "tekst": "rond het jaar 1120: „Ramsowe“",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.29
+  },
+  {
+   "soort": "bord",
+   "kop": "Geen loipe",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 6.29,
+   "tot": 7.65
+  },
+  {
+   "soort": "bord",
+   "kop": "Geen schnitzel!",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 7.65,
+   "tot": 11.45
+  },
+  {
+   "soort": "prent",
+   "prent": "kalender",
+   "van": 2.31,
+   "tot": 6.29,
+   "waarde": "900",
+   "bij": "jaar geleden",
+   "y": 0.4
+  },
+  {
+   "soort": "prent",
+   "prent": "ding",
+   "van": 7.65,
+   "tot": 11.45,
+   "waarde": "schnitzel",
+   "bij": "bestond nog niet",
+   "y": 0.4
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Eerst ver terug.",
+   "van": 0.3,
+   "tot": 1.88,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ongeveer 900 jaar geleden wordt de naam Ramsau voor het eerst opgeschreven.",
+   "van": 1.88,
+   "tot": 6.34,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Er was nog geen loipe.",
+   "van": 6.34,
+   "tot": 7.7,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En geen schnitzel.",
+   "van": 7.7,
+   "tot": 9.58,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Arme mensen!",
+   "van": 9.58,
+   "tot": 10.45,
+   "y": 0.8
+  }
+ ]
+}

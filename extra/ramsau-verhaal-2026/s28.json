@@ -1,0 +1,143 @@
+{
+ "formaat": "reel",
+ "duur": 3.0,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "helling": 0.03,
+    "golf": 0.25,
+    "kronkel": 0.25,
+    "lift": false,
+    "bos": 0.9,
+    "spoor": 0,
+    "breedte": 4.6,
+    "zaad": 12
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "voor",
+    "afstand": 6.0,
+    "hoog": 1.7,
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       6.0
+      ],
+      [
+       3.0,
+       5.4
+      ]
+     ]
+    },
+    "kijk": 0.62
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "stijl": "klassiek",
+      "van": [
+       0.75,
+       0
+      ],
+      "snelheid": 2.8,
+      "gezicht": [
+       [
+        0,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "mond": [
+          0,
+          0.3,
+          0.9
+         ]
+        }
+       ],
+       [
+        0.41,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "dik": 0.6,
+         "mond": [
+          0,
+          0.1,
+          1
+         ],
+         "knip": 1
+        }
+       ]
+      ],
+      "pas": 2.0
+     },
+     "stem": [
+      {
+       "bestand": "stem/26a.mp3",
+       "van": 0.15,
+       "woorden": "stem/26a.json"
+      }
+     ]
+    },
+    "resi": {
+     "uitrusting": "resi",
+     "skien": {
+      "stijl": "klassiek",
+      "van": [
+       -0.95,
+       -4.2
+      ],
+      "snelheid": 5.4,
+      "gezicht": [
+       [
+        0,
+        {
+         "mond": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      ],
+      "pas": 1.0
+     }
+    }
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Als een zwaan",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.115,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.41,
+   "tot": 4.0
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kijk hoe ik glijd!",
+   "van": 0.1,
+   "tot": 1.64,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Als een zwaan!",
+   "van": 1.64,
+   "tot": 3.0,
+   "y": 0.8
+  }
+ ]
+}

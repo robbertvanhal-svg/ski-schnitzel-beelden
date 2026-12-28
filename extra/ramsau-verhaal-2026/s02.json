@@ -1,0 +1,348 @@
+{
+ "formaat": "reel",
+ "duur": 9.16,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "ramsau_dorp",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    9.16,
+    1.07
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.34,
+   "y": 0.752,
+   "hoogte": 0.41,
+   "houding": [
+    [
+     0,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     1.19,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     4.19,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.1,
+       -0.37,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.12,
+       0.95
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     5.51,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     6.35,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.48,
+       -0.32,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     7.15,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     8.31,
+     {
+      "helm": 0,
+      "hoedaan": 1,
+      "bril": null,
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 2,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      0.45,
+      "hop",
+      0.06
+     ],
+     [
+      2.79,
+      "knik",
+      1
+     ],
+     [
+      8.51,
+      "hop",
+      0.06
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/02.mp3",
+     "van": 0.25,
+     "woorden": "stem/02.json"
+    }
+   ]
+  },
+  {
+   "soort": "prent",
+   "prent": "beker",
+   "van": 0.25,
+   "tot": 5.51,
+   "bij": "goud!",
+   "y": 0.4,
+   "x": 0.75
+  },
+  {
+   "soort": "bord",
+   "kop": "Ramsau am Dachstein",
+   "tekst": "Stiermarken, Oostenrijk",
+   "x": 0.5,
+   "y": 0.12,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.19,
+   "tot": 10.16
+  },
+  {
+   "soort": "bord",
+   "kop": "1. Geschiedenis",
+   "tekst": "",
+   "x": 0.735,
+   "y": 0.3,
+   "breedte": 0.42,
+   "touw": false,
+   "van": 5.51,
+   "tot": 10.16
+  },
+  {
+   "soort": "bord",
+   "kop": "2. Liften",
+   "tekst": "",
+   "x": 0.735,
+   "y": 0.385,
+   "breedte": 0.42,
+   "touw": false,
+   "van": 6.35,
+   "tot": 10.16
+  },
+  {
+   "soort": "bord",
+   "kop": "3. Langlaufen",
+   "tekst": "",
+   "x": 0.735,
+   "y": 0.47,
+   "breedte": 0.42,
+   "touw": false,
+   "van": 7.15,
+   "tot": 10.16
+  },
+  {
+   "soort": "bord",
+   "kop": "4. Hutten",
+   "tekst": "",
+   "x": 0.735,
+   "y": 0.5549999999999999,
+   "breedte": 0.42,
+   "touw": false,
+   "van": 8.31,
+   "tot": 10.16
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een gouden medaille!",
+   "van": 0.2,
+   "tot": 1.24,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En wel hier, in Ramsau am Dachstein.",
+   "van": 1.24,
+   "tot": 4.24,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik laat je alles zien: de geschiedenis, de liften, het langlaufen en de hutten!",
+   "van": 4.24,
+   "tot": 9.16,
+   "y": 0.8
+  }
+ ]
+}

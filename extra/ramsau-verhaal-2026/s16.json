@@ -1,0 +1,126 @@
+{
+ "formaat": "reel",
+ "duur": 4.52,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "helling": 0.03,
+    "golf": 0.25,
+    "kronkel": 0.25,
+    "lift": false,
+    "bos": 0.9,
+    "spoor": 0,
+    "breedte": 4.6,
+    "zaad": 5
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "voor",
+    "afstand": 6.2,
+    "hoog": 1.7,
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       6.0
+      ],
+      [
+       4.52,
+       5.2
+      ]
+     ]
+    },
+    "kijk": 0.62
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "stijl": "skating",
+      "van": [
+       0,
+       0
+      ],
+      "snelheid": 4.2,
+      "gezicht": [
+       [
+        0,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "mond": [
+          0,
+          0.3,
+          0.8
+         ]
+        }
+       ],
+       [
+        2.64,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "mond": [
+          0.2,
+          0.7,
+          0
+         ],
+         "frons": -1,
+         "knip": 0.4
+        }
+       ],
+       [
+        3.72,
+        {
+         "helm": 0,
+         "hoedaan": 1,
+         "bril": null,
+         "mond": [
+          0,
+          0.9,
+          0
+         ],
+         "frons": -1,
+         "knip": 0.6
+        }
+       ]
+      ],
+      "pas": 1.6
+     },
+     "stem": [
+      {
+       "bestand": "stem/15b.mp3",
+       "van": 0.05,
+       "woorden": "stem/15b.json"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Skating",
+   "tekst": "schaatsen op de sneeuw",
+   "x": 0.5,
+   "y": 0.115,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.05,
+   "tot": 5.52
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En skating: dat is net schaatsen, maar dan met meer puffen!",
+   "van": 0.21,
+   "tot": 4.52,
+   "y": 0.8
+  }
+ ]
+}

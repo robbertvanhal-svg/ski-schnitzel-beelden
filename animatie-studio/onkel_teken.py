@@ -23,6 +23,8 @@ import figuur2
 import figuur4
 import poldi
 import redder
+import loper_rood
+import loper_blauw
 import resi
 import sjaal
 import skier
@@ -41,6 +43,8 @@ UITRUSTING = {      # welk model, en wat hij standaard draagt
     'wastl': (wastl, {}),
     'skier': (skier, {}),        # de onbekende skier en de bergredding (film over een pisteongeval)
     'redder': (redder, {}),
+    'loper_rood': (loper_rood, {}),          # twee langlaufers voor een wedstrijd
+    'loper_blauw': (loper_blauw, {}),
     'ding': (dingen3d, {}),
     'ski': (figuur4, {**PAK, 'helm': 1, 'bril': 1, 'want': 1, 'hoedaan': 0}),
 }
