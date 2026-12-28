@@ -80,7 +80,7 @@ automatisch, ook tijdens overgangen. Zwaaien (`zwaai`) is wuiven met de hand naa
 - Getallen mogen verlopen: `"x": [[0, 0.5], [2, 0.36]]`.
 - Houdingen ook: `"houding": [[0, "sta"], [1.5, "zwaai"]]`.
 - `"stem": {"bestand": "zin.wav", "van": 1.0}` bij Onkel speelt de zin af en laat zijn mond meebewegen op het volume.
-- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit.
+- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit. Is het liedje dan korter dan de film, dan loopt het vanzelf door (`doorlopen.py` zoekt een plek die bijna hetzelfde klinkt en last op de maat); `"herhaal": false` zet dat uit.
 - Decors `dalstation_leeg`, `skihut_buiten_leeg` en `skihut_deur_leeg` zijn dezelfde tekeningen zonder het opschrift (Rittisbergbahn/Rittisstadl): die mogen bij elk gebied. De versies met opschrift alleen bij Rittisberg.
 - `"stijl": "jaren50"` (optioneel): sfeer van een oude kersttekenfilm. Verzadigder, warmer decor met gloed rond lichtbronnen, decor en voorgrond bewegen apart (multiplane) met een trage camerabeweging, sterker meeveren van Onkel, lichte flikkering, donkere hoeken en een fijn raster. Onkel zelf wordt niet anders getekend. Borden, tekst en ondertitels liggen vast op het beeld.
 - `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
@@ -127,6 +127,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
+- Rond: `"rondje": true` bij een film met een vraag als titel. In de laatste halve seconde waait het slotbeeld weg en staat het eerste beeld er weer,
+  zodat een film die opnieuw begint geen harde overgang heeft.
 - Een vast maatje: `"maatje": "auto"`. Een alpenkauw met een geruit halsdoekje landt halverwege op Onkels hoed en haalt een streek uit
   (`veer`, `napraten`, `dans` of `dutje`, te kiezen in plaats van `auto`). Onkels hoed wiebelt mee, de veer buigt en hij kijkt even omhoog.
   Bij "Tschüss" zit de vogel er weer en maakt hij een buiging. Hij vraagt `woorden` bij de stem en slaat films over gevaar of ongevallen, de
