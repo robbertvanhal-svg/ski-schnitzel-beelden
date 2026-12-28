@@ -45,7 +45,16 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 3. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-28-38.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/0915-story-pisteregel-2026-12-28-38/01-pisteregel-2026-12-28-38.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1400-reel-reel-21-ma-28dec-skihotel-chesavalisa/01-reel-21-ma-28dec-skihotel-chesavalisa.mp4)
 - Tags: @naturhotelchesavalisa @okbergbahnen
@@ -66,7 +75,7 @@ Bron: naturhotel.at, gelezen op 27 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1405-story-story-21-ma-28dec-skihotel-chesavalisa/01-story-21-ma-28dec-skihotel-chesavalisa.mp4)
 - Tags: @naturhotelchesavalisa @okbergbahnen
@@ -76,7 +85,7 @@ Geen caption (story).
 
 ---
 
-## 5. 18:00 · reel (muziek zit al in het filmpje)
+## 6. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1800-reel-reel-22-ma-28dec-merk-head/01-reel-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
@@ -97,7 +106,7 @@ Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Ge
 
 ---
 
-## 6. 18:05 · story (muziek zit al in het filmpje)
+## 7. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1805-story-story-22-ma-28dec-merk-head/01-story-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski

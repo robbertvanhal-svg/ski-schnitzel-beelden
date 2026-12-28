@@ -1,0 +1,578 @@
+{
+ "formaat": "reel",
+ "duur": 29.53,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    29.53,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-28-stem\\zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.27,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.41,
+       0.21,
+       "Ehre"
+      ],
+      [
+       1.0,
+       0.18,
+       "Dürft"
+      ],
+      [
+       1.2039,
+       0.0761,
+       "ihr"
+      ],
+      [
+       1.28,
+       0.12,
+       "mit"
+      ],
+      [
+       1.4162,
+       0.1238,
+       "dem"
+      ],
+      [
+       1.5538,
+       0.3062,
+       "Schlitten"
+      ],
+      [
+       1.9608,
+       0.3992,
+       "eigentlich"
+      ],
+      [
+       2.39,
+       0.38,
+       "einfach"
+      ],
+      [
+       2.78,
+       0.1,
+       "auf"
+      ],
+      [
+       2.9155,
+       0.0345,
+       "der"
+      ],
+      [
+       3.0209,
+       0.5491,
+       "Skipiste"
+      ],
+      [
+       3.6519,
+       0.7981,
+       "hinunterrodeln"
+      ]
+     ],
+     "tekst": "Hawidere! Dürft ihr mit dem Schlitten eigentlich einfach auf der Skipiste hinunterrodeln …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-28-stem\\zin02.wav",
+     "van": 5.46,
+     "woorden": [
+      [
+       0.02,
+       0.38,
+       "Nein"
+      ],
+      [
+       0.4,
+       0.09,
+       "das"
+      ],
+      [
+       0.5054,
+       0.2746,
+       "dürft"
+      ],
+      [
+       0.84,
+       0.05,
+       "ihr"
+      ],
+      [
+       0.94,
+       0.26,
+       "nicht"
+      ],
+      [
+       1.7,
+       0.35,
+       "Rodeln"
+      ],
+      [
+       2.0732,
+       0.1568,
+       "auf"
+      ],
+      [
+       2.2508,
+       0.5892,
+       "Skipisten"
+      ],
+      [
+       2.9154,
+       0.1146,
+       "ist"
+      ],
+      [
+       3.06,
+       0.58,
+       "gefährlich"
+      ],
+      [
+       3.649,
+       0.111,
+       "und"
+      ],
+      [
+       3.76,
+       0.52,
+       "verboten"
+      ],
+      [
+       4.65,
+       0.04,
+       "und"
+      ],
+      [
+       4.7194,
+       0.3206,
+       "darum"
+      ],
+      [
+       5.0861,
+       0.2839,
+       "bleibt"
+      ],
+      [
+       5.41,
+       0.04,
+       "ihr"
+      ],
+      [
+       5.5048,
+       0.1452,
+       "auf"
+      ],
+      [
+       5.7,
+       0.04,
+       "der"
+      ],
+      [
+       5.7742,
+       0.5758,
+       "Rodelbahn"
+      ]
+     ],
+     "tekst": "Nein, das dürft ihr nicht! Rodeln auf Skipisten ist gefährlich und verboten, und darum bleibt ihr auf der Rodelbahn.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-28-stem\\zin03.wav",
+     "van": 12.459,
+     "woorden": [
+      [
+       0.0,
+       0.17,
+       "Und"
+      ],
+      [
+       0.17,
+       0.09,
+       "wenn"
+      ],
+      [
+       0.3,
+       0.07,
+       "ihr"
+      ],
+      [
+       0.41,
+       0.1,
+       "zu"
+      ],
+      [
+       0.5448,
+       0.2452,
+       "Fuß"
+      ],
+      [
+       0.8161,
+       0.5639,
+       "hinaufgeht"
+      ],
+      [
+       1.69,
+       0.04,
+       "dann"
+      ],
+      [
+       1.8,
+       0.17,
+       "geht"
+      ],
+      [
+       2.04,
+       0.06,
+       "ihr"
+      ],
+      [
+       2.1594,
+       0.2106,
+       "immer"
+      ],
+      [
+       2.4402,
+       0.2698,
+       "rechts"
+      ],
+      [
+       2.82,
+       0.09,
+       "und"
+      ],
+      [
+       2.9119,
+       0.2581,
+       "schön"
+      ],
+      [
+       3.19,
+       0.68,
+       "hintereinander"
+      ]
+     ],
+     "tekst": "Und wenn ihr zu Fuß hinaufgeht, dann geht ihr immer rechts und schön hintereinander,",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-28-stem\\zin04.wav",
+     "van": 17.039,
+     "woorden": [
+      [
+       0.0,
+       0.24,
+       "und"
+      ],
+      [
+       0.24,
+       0.05,
+       "ihr"
+      ],
+      [
+       0.3098,
+       0.3302,
+       "bleibt"
+      ],
+      [
+       0.73,
+       0.11,
+       "nie"
+      ],
+      [
+       0.9815,
+       0.1585,
+       "an"
+      ],
+      [
+       1.1699,
+       0.2901,
+       "engen"
+      ],
+      [
+       1.4887,
+       0.1813,
+       "oder"
+      ],
+      [
+       1.791,
+       0.769,
+       "unübersichtlichen"
+      ],
+      [
+       2.59,
+       0.3,
+       "Stellen"
+      ],
+      [
+       2.9005,
+       0.3395,
+       "stehen"
+      ],
+      [
+       3.57,
+       0.07,
+       "und"
+      ],
+      [
+       3.6922,
+       0.2678,
+       "einen"
+      ],
+      [
+       3.9609,
+       0.2791,
+       "Helm"
+      ],
+      [
+       4.29,
+       0.3,
+       "tragt"
+      ],
+      [
+       4.66,
+       0.04,
+       "ihr"
+      ],
+      [
+       4.7322,
+       0.1778,
+       "bitte"
+      ],
+      [
+       4.98,
+       0.24,
+       "auch"
+      ]
+     ],
+     "tekst": "und ihr bleibt nie an engen oder unübersichtlichen Stellen stehen, und einen *Helm* tragt ihr bitte auch.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-28-stem\\zin05.wav",
+     "van": 22.867,
+     "woorden": [
+      [
+       0.0,
+       0.22,
+       "So"
+      ],
+      [
+       0.22,
+       0.19,
+       "steht"
+      ],
+      [
+       0.4131,
+       0.1069,
+       "es"
+      ],
+      [
+       0.5393,
+       0.0807,
+       "in"
+      ],
+      [
+       0.6525,
+       0.0975,
+       "den"
+      ],
+      [
+       0.7586,
+       0.8714,
+       "Rodelempfehlungen"
+      ],
+      [
+       1.86,
+       0.18,
+       "Merkt"
+      ],
+      [
+       2.11,
+       0.09,
+       "euch"
+      ],
+      [
+       2.229,
+       0.131,
+       "das"
+      ],
+      [
+       2.44,
+       0.2,
+       "gut"
+      ],
+      [
+       3.17,
+       0.27,
+       "Pfiat"
+      ],
+      [
+       3.52,
+       0.18,
+       "enk"
+      ],
+      [
+       3.99,
+       0.08,
+       "und"
+      ],
+      [
+       4.1,
+       0.35,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "So steht es in den Rodelempfehlungen. Merkt euch das gut! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Rodelbaan: zo doe je het",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.46
+  },
+  {
+   "soort": "bord",
+   "kop": "Rodelen op skipistes",
+   "tekst": "gevaarlijk en verboden",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.46,
+   "tot": 12.459
+  },
+  {
+   "soort": "bord",
+   "kop": "Omhoog lopen",
+   "tekst": "rechts · achter elkaar",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.459,
+   "tot": 17.039
+  },
+  {
+   "soort": "bord",
+   "kop": "Let op",
+   "tekst": "stop nooit op smalle plekken · draag een helm",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 17.039,
+   "tot": 22.867
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "alpinesicherheit.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 22.867,
+   "tot": 29.528
+  },
+  {
+   "soort": "prent",
+   "prent": "slee",
+   "bij": "rechts en achter elkaar",
+   "van": 12.459,
+   "tot": 17.039
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Mag je met de slee eigenlijk gewoon de skipiste af rodelen?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.46
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nee, dat mag niet! Rodelen op skipistes is gevaarlijk en verboden. Blijf op de rodelbaan.",
+   "y": 0.975,
+   "van": 5.46,
+   "tot": 12.459
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En loop je te voet omhoog, loop dan altijd rechts en netjes achter elkaar,",
+   "y": 0.975,
+   "van": 12.459,
+   "tot": 17.039
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "stop nooit op smalle of onoverzichtelijke plekken, en draag ook een helm.",
+   "y": 0.975,
+   "van": 17.039,
+   "tot": 22.867
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo staat het in de rodeltips. Onthoud het goed! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 22.867,
+   "tot": 29.528
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Rodelen op de skipiste? Mag dat?",
+  "duur": 3.0
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\oesterreich-ausm-bilderbuch.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
