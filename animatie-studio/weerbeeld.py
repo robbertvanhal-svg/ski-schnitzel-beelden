@@ -1,7 +1,7 @@
 """Het weer van elke plaats ook echt laten gebeuren: "weerbeeld": true in een film met een weerkaart.
 
 Zolang een pin op de kaart oplicht, hoort het beeld erbij: hoe meer verse sneeuw er op het bord staat, hoe dichter de bui,
-zonlicht en geen vlok bij zon, regen bij regen, en bij de koudste plaats (-8 graden of kouder) blauw licht en een rillende Onkel.
+zonlicht en geen vlok bij zon, regen bij regen, en bij de koudste plaats (-8 graden of kouder) een rillende Onkel (zonder blauw licht of bevroren snor: zijn uiterlijk blijft hetzelfde).
 Alles komt uit de pins ("icoon", "temp") en het bord ("3 cm") van de film zelf; er wordt niets bij verzonnen.
 In het overzicht en bij de groet valt de gewone sneeuw van de film.
 """
@@ -62,7 +62,7 @@ def _rillen(sleutels, P, duur):
             tot = P[k + 1][0] if k + 1 < len(P) else duur
             a = t + max(1.2, (tot - t) * .45)
             na = [s for s in sleutels if s[0] >= tot - .3]
-            sleutels = [s for s in sleutels if s[0] < a - .4] + [[round(a, 2), 'kou']] + (na or [[round(tot, 2), 'vertel']])
+            sleutels = [s for s in sleutels if s[0] < a - .4] + [[round(a, 2), 'rillen']] + (na or [[round(tot, 2), 'vertel']])
     return sleutels
 
 
@@ -86,9 +86,9 @@ def ervoor(fr, P, t, per_seconde):
     """Over Onkel heen, onder de borden: licht van de zon, kou, regen en een paar grote vlokken vlak voor de camera."""
     w = nu(P, t)
     H, W = fr.shape[:2]
-    if w['koud'] or w['grijs']:
-        a, g = w['koud'], w['grijs']
-        fr = cv2.transform(fr, np.diag((1 + .07 * a - .05 * g, 1 - .05 * a - .08 * g, 1 - .17 * a - .11 * g)).astype(np.float32))
+    if w['grijs']:                     # bij kou geen blauw licht over Onkel: zijn eigen uiterlijk blijft ongewijzigd (alleen rillen)
+        g = w['grijs']
+        fr = cv2.transform(fr, np.diag((1 - .05 * g, 1 - .08 * g, 1 - .11 * g)).astype(np.float32))
     if w['bui']:                       # een dichte bui houdt licht tegen; zo zijn witte vlokken ook voor de witte piste te zien
         b = w['bui']
         fr = cv2.transform(fr, np.diag((1 - .13 * b, 1 - .22 * b, 1 - .29 * b)).astype(np.float32))
