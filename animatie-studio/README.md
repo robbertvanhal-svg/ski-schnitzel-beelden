@@ -117,6 +117,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   Code en plekken staan in `leefdecor.py`; `"leefdecor": false` zet het uit.
 - `"houding": "auto"` bij Onkel: per zin een houding die past bij het gevoel. Zet bij elke `stem` een `"gevoel"` of de Duitse
   `"tekst"`. De lijst staat in `BIJ_GEVOEL` in `houdingen.py`.
+- Begint de eerste zin (`"tekst"` van zijn stem) met "Hawidere", dan groet hij vanzelf: hand op het hart, een buiging en de hoed wipt
+  even op (`hoedgroet` in `houdingen.py`). In een film over gevaar alleen de buiging. Uitzetten: `"hoedgroet": false` bij Onkel.
 - Mimiek: `kijk` (waar hij heen kijkt, de ogen gaan voor het hoofd uit), `frons` (1 streng, -1 bezorgd), `knip` .5 = ogen half dicht.
   Hij knippert vanzelf en kijkt na een seconde weer naar de kijker.
 - Losse dingen (pint, boom, bord eten) krijgen hetzelfde licht als Onkel; `"belicht": false` zet dat uit.
