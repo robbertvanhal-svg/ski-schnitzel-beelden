@@ -238,6 +238,43 @@ def hoedveer(houdingen, stap, slag=1.7, demping=.2, grens=26.):
     return uit
 
 
+GROET = 1.15          # seconden dat de groet duurt
+
+
+def hoedgroet(p, u, rustig=False):
+    """De groet bij "Hawidere!" (Habe die Ehre): hand op het hart, een buiging, en de hoed wipt even van zijn hoofd.
+    u = seconden sinds het woord begint. Geen hand aan de hoedrand: dat is met zijn korte armen bijna een gestrekte arm.
+    rustig: alleen de buiging, voor een ernstige film."""
+    if not -.22 < u < GROET + .25:
+        return p
+    p = dict(p)
+    rek_op = math.exp(-((u + .06) / .08) ** 2)                           # aanloop: even omhoog
+    w = zacht((u + .16) / .26) * zacht((GROET + .22 - u) / .34)          # hand op het hart
+    buig = zacht((u - .02) / .22) * zacht((GROET - .02 - u) / .36)
+    for k, v in (('L', (.09, -.29, 1.07)), ('R', HEUP['R']), ('romp', (0, 0, 0)), ('hoofd', (0, 0, 0)), ('kijk', (0, .4)), ('mond', LACH)):
+        p[k] = _meng(p[k], v, w)
+    for k in ('tL', 'pL', 'wL', 'golf'):
+        p[k] = p.get(k, 0) * (1 - w)
+    r, h = p['romp'], p['hoofd']
+    p['romp'] = (r[0] + 9 * buig - 3 * rek_op, r[1], r[2])
+    p['hoofd'] = (h[0] + 7 * buig - 5 * rek_op, h[1], h[2])
+    p['rek'] *= 1 + .02 * rek_op - .03 * buig
+    if w > .3:                                                           # niet knipperen: een halfdicht oog lijkt in een buiging boos
+        p['knip'] = 0
+    if not rustig:
+        a = (u - .12) / .62                                              # de hoed wipt op, hangt even en ploft terug
+        if 0 < a < 1:
+            boog = (4 * a * (1 - a)) ** .7
+            p['hoedop'] += .15 * boog
+            p['hoed'] = p.get('hoed', 0) + 13 * math.sin(2 * math.pi * a) * boog ** .5
+        d = u - .74
+        if d > 0:                                                        # landing: hoofd en wenkbrauwen veren na
+            p['rek'] *= 1 - .025 * math.exp(-9 * d) * math.cos(16 * d)
+            p['hoed'] = p.get('hoed', 0) + 5 * math.exp(-7 * d) * math.sin(20 * d)
+        p['verr'] = max(p['verr'], .9 * zacht((u - .05) / .15) * zacht((1.0 - u) / .3))
+    return p
+
+
 SCHOUDER, ARMLENGTE, GEBOGEN, JUICHEN = (.24, 0., 1.24), .515, .36, .43
 
 

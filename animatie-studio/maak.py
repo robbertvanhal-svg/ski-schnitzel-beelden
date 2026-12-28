@@ -128,6 +128,18 @@ def veert_mee(spec, film):
     return film and spec.get('stijl') == 'jaren50' and 'duur' in spec
 
 
+def groet_op(spec, laag):
+    """(tijdstip, rustig) van "Hawidere" als de film daarmee begint, anders None. Uit te zetten met "hoedgroet": false bij Onkel."""
+    if laag.get('hoedgroet') is False or spec.get('stijl') != 'jaren50' or laag.get('uitrusting', 'dracht') in ('ski', 'pak'):
+        return None
+    z = min(stemmen(spec, laag), key=lambda z: z['van'], default=None)
+    if not z or not re.match(r'\W*hawidere\b', z.get('tekst') or '', re.I):
+        return None
+    W = woordtijden(z)
+    alles = ' '.join((q.get('tekst') or '') for q in stemmen(spec, laag)) + ' ' + ' '.join(l['tekst'] for l in spec['lagen'] if isinstance(l.get('tekst'), str))
+    return z['van'] + (W[0][0] if W else 0), bool(re.search(Mj.ERNST, alles, re.I))
+
+
 def _onkel_houding(spec, laag, t, film):
     h = laag.get('houding', 'sta')
     if isinstance(h, list):
@@ -142,6 +154,9 @@ def _onkel_houding(spec, laag, t, film):
     if film and spec.get('vloeiend'):
         for z in stemmen(spec, laag):
             p = Hd.nadruk(p, t, T.onthoud(('accent', z['bestand'], z['van']), lambda: accenten(woordtijden(z), z['van'])))
+    g = T.onthoud(('groet', id(laag)), lambda: groet_op(spec, laag)) if film else None
+    if g:
+        p = Hd.hoedgroet(p, t - g[0], g[1])
     p = Hd.veilige_armen(Hd.wuif(p, t))      # nooit een gestrekte arm omhoog/opzij, ook niet in een overgang
     for z in stemmen(spec, laag):
         M = T.onthoud(('mond', z['bestand']), lambda: mond_uit_stem(z['bestand'], woordtijden(z)))
@@ -1462,6 +1477,8 @@ def met_houdingen(spec):
             if not S:
                 Z.append((z['van'], tot, (g[0] if isinstance(g, list) and g else g) or 'feit'))
         l['houding'] = Hd.uit_gevoel(Z, 'wijs_links' if nu(l.get('x', .5), 0) > .55 else 'wijs_rechts')
+        if groet_op(spec, l) and l['houding'][0][1] == 'zwaai':      # de hoed groet al; zwaaien bewaart hij voor het afscheid
+            l['houding'][0][1] = 'sta'
     return spec
 
 
