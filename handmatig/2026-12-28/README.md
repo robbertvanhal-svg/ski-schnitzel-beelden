@@ -182,3 +182,12 @@ Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Ge
 
 Geen caption (story).
 
+---
+
+## 13. 20:00 · story · **MELDING: zelf de poll-sticker toevoegen** (POLL: Apfelstrudel of Germknödel? | Apfelstrudel / Germknödel)
+
+- Filmpje: [poll-2026-12-28-apfelstrudel-of-germknodel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/2000-story-poll-2026-12-28-apfelstrudel-of-germknodel/01-poll-2026-12-28-apfelstrudel-of-germknodel.mp4)
+- Tags: geen
+
+Geen caption (story).
+
