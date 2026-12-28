@@ -25,3 +25,14 @@ Bron: hotel-theresia.com, gelezen op 28 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #saalbach
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1405-story-story-01-di-29dec-skihotel-theresia/01-story-01-di-29dec-skihotel-theresia.mp4)
+- Tags: @gartenhoteltheresia @saalbach_com
+  (in de story: vermeldingssticker met deze @)
+- Let op: Story bij de reel van 14:00 (zelfde Onkel Wiener-film), @gartenhoteltheresia staat in beeld.
+
+Geen caption (story).
+
