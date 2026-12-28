@@ -17,6 +17,7 @@ _AL = re.compile(r'^\W*hawidere\b', re.I)
 
 def begin(de, nl):
     de, nl = de.strip(), nl.strip()
+    de = re.sub(r'^\W*na\s+hawidere\b', 'Hawidere', de, flags=re.I)      # de uitroep wordt de groet
     erbij = False
     if not _AL.match(de):
         nieuw, n = _groet(DE).subn('Hawidere', de)
