@@ -54,7 +54,29 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-25-ma-28dec-schartenkogel-express.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1200-reel-reel-25-ma-28dec-schartenkogel-express/01-reel-25-ma-28dec-schartenkogel-express.mp4)
+- Tags: @glungezerbahn
+- Let op: Onkel Wiener-film (STEM: vrolijk). Check eerst de liftstatus op glungezerbahn.at: de site noemt geen exacte openingsdag.
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de nieuwe Schartenkogel-Express op de Glungezer in Tulfes, Tirol (@glungezerbahn) is in bedrijf 🚡 "Het wachten heeft een einde", meldt de Glungezerbahn op haar site. De oude lift is vervangen door een moderne 6-persoons stoeltjeslift, verwarmbaar en met kap. De rit naar boven duurt volgens de bergbaan nog maar rond de zeven minuten, en het skigebied groeit ermee naar 24 kilometer piste. In het liftoverzicht stond de Schartenkogel-Express vanochtend (stand 28 december, 7 uur) op open. De rodelbaan is nog in voorbereiding en stond op gesloten. Een exacte openingsdag noemt de site niet: check de liftstatus op glungezerbahn.at voor je vertrekt.
+
+Jij: als eerste bij de lift 🅰 of liever rustig uitslapen 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+Glungezer · Tulfes · nieuwe stoeltjeslift · skiën in Tirol · skivakantie Oostenrijk
+
+Bron: glungezerbahn.at (officiële site van de Glungezerbahn), gelezen op 28 dec 2026.
+
+#wintersport #skilift #oostenrijk #skivakantie #glungezer
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1400-reel-reel-21-ma-28dec-skihotel-chesavalisa/01-reel-21-ma-28dec-skihotel-chesavalisa.mp4)
 - Tags: @naturhotelchesavalisa @okbergbahnen
@@ -75,7 +97,7 @@ Bron: naturhotel.at, gelezen op 27 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-21-ma-28dec-skihotel-chesavalisa.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1405-story-story-21-ma-28dec-skihotel-chesavalisa/01-story-21-ma-28dec-skihotel-chesavalisa.mp4)
 - Tags: @naturhotelchesavalisa @okbergbahnen
@@ -85,7 +107,7 @@ Geen caption (story).
 
 ---
 
-## 6. 18:00 · reel (muziek zit al in het filmpje)
+## 7. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1800-reel-reel-22-ma-28dec-merk-head/01-reel-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
@@ -106,7 +128,7 @@ Bron: head.com (The Story of HEAD, About en Imprint), gelezen op 27 dec 2026. Ge
 
 ---
 
-## 7. 18:05 · story (muziek zit al in het filmpje)
+## 8. 18:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-22-ma-28dec-merk-head.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-28/1805-story-story-22-ma-28dec-merk-head/01-story-22-ma-28dec-merk-head.mp4)
 - Tags: @head_ski
