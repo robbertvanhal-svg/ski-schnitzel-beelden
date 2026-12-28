@@ -503,7 +503,7 @@ duur = t + .9
 DR = dict(L=[.36, -.42, 1.12], R=[-.36, -.24, 1.0])
 so, weg = T('20', 'So', -.1), T('20', 'weg', -.05)
 on = wiener(.5, Y + .05, .43, [[0, vinger(verr=1)], [so, dict(DR, mond=[0, .4, .5], kijk=[.4, -.8])], [weg - .22, dict(L=[.14, -.46, 1.36], R=[-.36, -.24, 1.0], mond=[0, 1, 0], verr=1, vaart=2.2)], [weg + .06, dict(DR, mond=[0, 0, .7], knip=1, vaart=1.6)], [weg + .55, dict(BUIK, mond=[0, .1, 1], knip=[1, 0])]], ids, acties=[(weg + .1, 'kauw', .7)], zaad=22, vast=[dict(naam='schnitzel', hand='L', breedte=.34, anker=[.5, .72], van=round(so - .05, 2), tot=round(weg + .04, 2))])
-schrijf('s22', ids, duur, achtergrond=decor('ramsau_stadion', duur, 1.30, 1.36, .5, .6), **DAG, lagen=[SNEEUW, on, *ondertitels(ids, duur)], shots=[shot(0, so - .05, 1., .5, .5, 1.03), shot(so, duur, 1.40, .5, .55, 1.48)], geluid=[[weg - .10, 'zoef', .8], [weg + .06, 'pop', .8]])
+schrijf('s22', ids, duur, achtergrond=decor('ramsau_stadion', duur, 1.30, 1.36, .5, .6), **DAG, lagen=[SNEEUW, on, *ondertitels(ids, duur)], shots=[shot(0, so - .05, 1., .5, .5, 1.03), shot(so, duur, 1.40, .5, .55, 1.48)], geluid=[[E('20', .08), 'pop', .8]])
 
 
 # ================================================================ 21 tot 23. de hutten, en een buik die meegroeit
