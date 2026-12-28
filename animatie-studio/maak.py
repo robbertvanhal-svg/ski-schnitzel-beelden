@@ -26,6 +26,7 @@ import doorlopen
 import houdingen as Hd
 import leefdecor as Ld
 import maatje as Mj
+import weerbeeld as Wb
 import maatslag
 from plekken import plekken
 import stem
@@ -810,7 +811,10 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     elif s == 'wimpels':
         T.wimpels(fr, l.get('y', .02) * H, l.get('aantal', 9), t)
     elif s == 'sneeuw':
-        T.sneeuw(fr, t, l.get('aantal', 200), tekeningen(spec))
+        if spec.get('_weerbeeld'):
+            Wb.lucht(fr, spec['_weerbeeld'], t, tekeningen(spec))
+        else:
+            T.sneeuw(fr, t, l.get('aantal', 200), tekeningen(spec))
     elif s == 'schaduw':
         T.schaduw(fr, x, y, l.get('breedte', .3) * W / 2)
     elif s == 'raam':             # raam met nachtlucht en vallende sneeuw: x, y (midden), breedte, hoogte
@@ -884,9 +888,12 @@ def _kaart_basis(bw):
 
 def _weer_icoon(fr, soort, x, y, r):
     if soort in ('zon', 'zonwolk'):
-        cv2.circle(fr, (int(x - r * .25), int(y - r * .2)), int(r * .62), (80, 212, 254), -1, cv2.LINE_AA)
-        cv2.circle(fr, (int(x - r * .25), int(y - r * .2)), int(r * .62), T.INKT, max(2, int(r / 9)), cv2.LINE_AA)
-    if soort != 'zon':
+        zx, zy, zr = (x, y + r * .3, r * .74) if soort == 'zon' else (x - r * .42, y - r * .30, r * .66)     # bij zonwolk steekt de zon boven de wolk uit
+        cv2.circle(fr, (int(zx), int(zy)), int(zr), (80, 212, 254), -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(zx), int(zy)), int(zr), T.INKT, max(2, int(r / 9)), cv2.LINE_AA)
+    if soort == 'zonwolk':
+        T.wolk(fr, x + r * .32, y + r * .42, r / 160, (250, 250, 248))
+    elif soort != 'zon':
         T.wolk(fr, x + r * .1, y + r * .1, r / 120, (250, 250, 248) if soort != 'regen' else (215, 215, 220))
     if soort == 'sneeuw':
         for k in (-1, 0, 1):
@@ -1147,6 +1154,8 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     for l in lagen:                                # voorste vlak beweegt het meest
         if l['soort'] == 'voorgrond':
             teken_laag(fr, spec, {**l, 'x': nu(l.get('x', .5), t) + 2.2 * dx / fr.shape[1], 'y': nu(l.get('y', .5), t) + 2.2 * dy / fr.shape[0]}, t, film, kwaliteit)
+    if spec.get('_weerbeeld'):                     # sneeuwbui, zon of kou van de plaats die op de kaart oplicht
+        fr = Wb.ervoor(fr, spec['_weerbeeld'], t, tekeningen(spec))
     fr = hoeken_en_raster(fr)
     for l in lagen:
         if l['soort'] in SCHERM:
@@ -1494,7 +1503,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return Mj.maatje(met_decors(regie(plekken(opgeruimd(met_maat(met_doorlopen(met_houdingen(met_vraag(spec)))))))))
+    return Mj.maatje(met_decors(regie(plekken(opgeruimd(met_maat(met_doorlopen(Wb.plan(met_houdingen(met_vraag(spec))))))))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):

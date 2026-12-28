@@ -127,6 +127,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
+- Weer: `"weerbeeld": true` bij een film met een weerkaart (`kaart` met `pins` en `licht`). Het beeld volgt de plaats die oplicht: een bui zo dicht als de cm
+  op het bord, zonlicht zonder vlokken bij `zon`/`zonwolk`, regen, en een rillende Onkel bij de koudste plaats (-8 of kouder). Zie `weerbeeld.py`.
 - Rond: `"rondje": true` bij een film met een vraag als titel. In de laatste halve seconde waait het slotbeeld weg en staat het eerste beeld er weer,
   zodat een film die opnieuw begint geen harde overgang heeft.
 - Een vast maatje: `"maatje": "auto"`. Een alpenkauw met een geruit halsdoekje landt halverwege op Onkels hoed en haalt een streek uit

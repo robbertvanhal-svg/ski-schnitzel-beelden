@@ -371,13 +371,15 @@ def wimpels(fr, y, n=9, t=0.):
 _VLOKKEN = np.random.default_rng(8).random((900, 4))
 
 
-def sneeuw(fr, t, n=200, per_seconde=12):
+def sneeuw(fr, t, n=200, per_seconde=12, vloeiend=None):
+    """vloeiend: een aantal met komma; de laatste vlokken zijn dan kleiner, zodat een bui rustig dichter wordt."""
     H, W = fr.shape[:2]
     t = math.floor(t * per_seconde + 1e-6) / per_seconde
-    for x, y, z, p in _VLOKKEN[:n]:
+    for i, (x, y, z, p) in enumerate(_VLOKKEN[:n]):
+        k = 1. if vloeiend is None else min(1., (vloeiend - i) / 40)
         X = ((x + .03 * math.sin(t * 1.2 + p * 6) + t * .035 * z) % 1.04 - .02) * W
         Y = ((y + t * (.07 + .16 * z)) % 1.04 - .02) * H
-        cv2.circle(fr, (int(X * 8), int(Y * 8)), int(8 * (2.2 + 9 * z ** 3) * W / 1080), (236, 246, 252), -1, cv2.LINE_AA, 3)
+        cv2.circle(fr, (int(X * 8), int(Y * 8)), int(8 * k * (2.2 + 9 * z ** 3) * W / 1080), (236, 246, 252), -1, cv2.LINE_AA, 3)
 
 
 # ---------- oude filmkopie
