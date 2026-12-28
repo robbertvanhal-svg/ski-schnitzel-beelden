@@ -1,0 +1,223 @@
+{
+ "formaat": "reel",
+ "duur": 7.61,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "skihut_buiten_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    7.61,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      1.2
+     ],
+     [
+      -0.2,
+      1.1
+     ],
+     [
+      1.3,
+      0.74
+     ],
+     [
+      60,
+      0.74
+     ]
+    ]
+   },
+   "y": 0.742,
+   "hoogte": 0.38,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     1.2,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     1.67,
+     {
+      "basis": "vertel",
+      "verr": 1
+     }
+    ],
+    [
+     4.51,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     5.73,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0.7,
+       0.4
+      ],
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 4,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      4.51,
+      0.3
+     ],
+     [
+      5.73,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      5.93,
+      "hop",
+      0.06
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/04.mp3",
+     "van": 0.45,
+     "woorden": "stem/04.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "1928",
+   "tekst": "de eerste skihut op de Reiteralm",
+   "x": 0.5,
+   "y": 0.12,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.67,
+   "tot": 8.61
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "We reizen terug, naar het jaar 1928.",
+   "van": 0.4,
+   "tot": 3.7,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Op de Reiteralm staat de eerste skihut, en er is meteen een wedstrijd!",
+   "van": 3.7,
+   "tot": 7.61,
+   "y": 0.8
+  }
+ ]
+}

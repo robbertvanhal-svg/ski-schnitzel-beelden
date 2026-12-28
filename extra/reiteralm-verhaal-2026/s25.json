@@ -1,0 +1,254 @@
+{
+ "formaat": "reel",
+ "duur": 6.91,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_bankwirt",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    6.91,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.68,
+   "y": 0.772,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "ski": 0,
+      "L": [
+       0.36,
+       -0.3,
+       1.02
+      ],
+      "R": [
+       -0.5,
+       -0.28,
+       1.06
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ]
+     }
+    ],
+    [
+     1.49,
+     {
+      "ski": 0,
+      "L": [
+       0.4,
+       -0.4,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.8
+      ],
+      "kijk": [
+       0.3,
+       -0.8
+      ],
+      "hoofd": [
+       6,
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     4.63,
+     {
+      "ski": 0,
+      "L": [
+       0.4,
+       -0.4,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.24,
+       1.0
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.4
+      ],
+      "frons": -1,
+      "kijk": [
+       0,
+       -1
+      ],
+      "hoofd": [
+       8,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 26,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.2,
+      0.3
+     ],
+     [
+      1.49,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      2.09,
+      "kauw",
+      1
+     ],
+     [
+      6.26,
+      "lach",
+      0.5
+     ]
+    ]
+   },
+   "dik": {
+    "lijn": [
+     [
+      0,
+      1.15
+     ],
+     [
+      4.78,
+      1.15
+     ],
+     [
+      4.92,
+      1.73
+     ],
+     [
+      5.08,
+      1.49
+     ],
+     [
+      5.22,
+      1.55
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "vast": [
+    {
+     "naam": "reiter_schaumrol",
+     "hand": "L",
+     "breedte": 0.32,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 1.44
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/23.mp3",
+     "van": 0.25,
+     "woorden": "stem/23.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Bankwirt",
+   "tekst": "Schaumrollen sinds 1949",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.25,
+   "tot": 7.91
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En bij de Bankwirt zijn er Schaumrollen, roomhoorntjes, al sinds 1949!",
+   "van": 0.2,
+   "tot": 4.68,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nu ben ik zelf een roomhoorntje.",
+   "van": 4.68,
+   "tot": 6.91,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.04,
+   "tot": 1.44
+  },
+  {
+   "van": 1.49,
+   "zoom": 1.14,
+   "x": 0.66,
+   "y": 0.53,
+   "naar": 1.21,
+   "tot": 6.91
+  }
+ ]
+}

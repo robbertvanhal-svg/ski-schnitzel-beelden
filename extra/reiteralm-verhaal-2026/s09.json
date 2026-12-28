@@ -1,0 +1,248 @@
+{
+ "formaat": "reel",
+ "duur": 6.61,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "dalstation_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    6.61,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "ding",
+   "naam": "gondel",
+   "x": {
+    "lijn": [
+     [
+      1.03,
+      1.25
+     ],
+     [
+      3.43,
+      0.6
+     ],
+     [
+      7.61,
+      0.28
+     ]
+    ]
+   },
+   "y": {
+    "lijn": [
+     [
+      1.03,
+      0.24
+     ],
+     [
+      3.43,
+      0.335
+     ],
+     [
+      7.61,
+      0.39
+     ]
+    ]
+   },
+   "breedte": 0.34,
+   "van": 1.03,
+   "tot": 3.43,
+   "belicht": false
+  },
+  {
+   "soort": "onkel",
+   "x": 0.32,
+   "y": 0.752,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     1.33,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "ski": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     3.43,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.4
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 9,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.33,
+      0.8
+     ],
+     [
+      3.43,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      3.73,
+      "hop",
+      0.07
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/09.mp3",
+     "van": 0.25,
+     "woorden": "stem/09.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "1980",
+   "tekst": "de eerste gondel, vanuit Gleiming",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.33,
+   "tot": 3.43
+  },
+  {
+   "soort": "bord",
+   "kop": "December 2006",
+   "tekst": "de wereldbeker komt!",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 3.53,
+   "tot": 7.61
+  },
+  {
+   "soort": "prent",
+   "prent": "beker",
+   "van": 3.63,
+   "tot": 7.61,
+   "waarde": "2006",
+   "bij": "wereldbeker skiën",
+   "y": 0.42
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dan gaat het snel.",
+   "van": 0.2,
+   "tot": 1.38,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In 1980 komt de eerste gondel.",
+   "van": 1.38,
+   "tot": 3.48,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in december 2006 komt de wereldbeker!",
+   "van": 3.48,
+   "tot": 6.61,
+   "y": 0.8
+  }
+ ]
+}

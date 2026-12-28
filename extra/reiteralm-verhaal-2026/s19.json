@@ -1,0 +1,262 @@
+{
+ "formaat": "reel",
+ "duur": 8.33,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "lagen": [
+  {
+   "soort": "groep",
+   "piste": {
+    "zaad": 5,
+    "dingen": [
+     [
+      "kanon",
+      27,
+      "links"
+     ],
+     [
+      "hooihut",
+      58,
+      "links"
+     ],
+     [
+      "kanon",
+      74,
+      "rechts"
+     ]
+    ],
+    "helling": 0.28,
+    "lift": false,
+    "bos": 0.9
+   },
+   "camera": {
+    "volg": "onkel",
+    "kant": "voor",
+    "afstand": {
+     "lijn": [
+      [
+       0,
+       8.2
+      ],
+      [
+       3.95,
+       6.2
+      ],
+      [
+       5.45,
+       5.2
+      ],
+      [
+       8.33,
+       4.8
+      ]
+     ]
+    },
+    "hoog": 2.5,
+    "hoogte": {
+     "lijn": [
+      [
+       0,
+       6.8
+      ],
+      [
+       3.95,
+       6.2
+      ],
+      [
+       5.55,
+       4.9
+      ],
+      [
+       8.33,
+       4.6
+      ]
+     ]
+    },
+    "kijk": 0.95
+   },
+   "leden": {
+    "onkel": {
+     "uitrusting": "ski",
+     "skien": {
+      "van": [
+       0.1,
+       4
+      ],
+      "snelheid": 8.6,
+      "bocht": 1.3,
+      "hoek": 36,
+      "fase": 0.1,
+      "gezicht": [
+       [
+        0,
+        {
+         "mond": [
+          0,
+          0.1,
+          0.9
+         ]
+        }
+       ],
+       [
+        4.95,
+        {
+         "L": [
+          0.2,
+          -0.4,
+          1.02
+         ],
+         "R": [
+          -0.2,
+          -0.4,
+          1.02
+         ],
+         "mond": [
+          0,
+          0.4,
+          0.4
+         ],
+         "hoofd": [
+          -6,
+          0,
+          0
+         ],
+         "knip": 0.4
+        }
+       ],
+       [
+        6.49,
+        {
+         "L": [
+          0.46,
+          -0.3,
+          1.12
+         ],
+         "R": [
+          -0.46,
+          -0.3,
+          1.12
+         ],
+         "verr": 1,
+         "frons": -1,
+         "hoofd": [
+          -2,
+          8,
+          0
+         ],
+         "mond": [
+          0,
+          0.4,
+          0.3
+         ]
+        }
+       ],
+       [
+        7.88,
+        {
+         "L": [
+          0.4,
+          -0.24,
+          1.0
+         ],
+         "R": [
+          -0.4,
+          -0.24,
+          1.0
+         ],
+         "mond": [
+          0,
+          0.1,
+          0.9
+         ],
+         "knip": [
+          1,
+          0
+         ],
+         "hoofd": [
+          0,
+          6,
+          0
+         ]
+        }
+       ]
+      ],
+      "stop": 3.95,
+      "stopkant": "L",
+      "wolk": 1.4
+     },
+     "stem": [
+      {
+       "bestand": "stem/17.mp3",
+       "van": 0.35,
+       "woorden": "stem/17.json"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "soort": "bord",
+   "kop": "Piste 1",
+   "tekst": "de Weltcupstrecke",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.35,
+   "tot": 2.63
+  },
+  {
+   "soort": "bord",
+   "kop": "Marcel Hirscher",
+   "tekst": "trainde op de Reiteralm",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.73,
+   "tot": 4.95
+  },
+  {
+   "soort": "bord",
+   "kop": "Onkel Wiener",
+   "tekst": "traint ook",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 5.05,
+   "tot": 9.33
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nummer één is de Weltcupstrecke.",
+   "van": 0.3,
+   "tot": 2.68,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hier trainde ook Marcel Hirscher.",
+   "van": 2.68,
+   "tot": 5.0,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik train hier ook.",
+   "van": 5.0,
+   "tot": 6.54,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Je ziet het alleen niet meteen.",
+   "van": 6.54,
+   "tot": 8.33,
+   "y": 0.8
+  }
+ ]
+}

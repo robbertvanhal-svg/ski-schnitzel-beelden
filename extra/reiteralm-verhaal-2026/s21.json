@@ -1,0 +1,269 @@
+{
+ "formaat": "reel",
+ "duur": 7.4,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_finale",
+  "zoom": [
+   [
+    0,
+    1.35
+   ],
+   [
+    7.4,
+    1.42
+   ]
+  ],
+  "x": 0.78,
+  "y": 0.36
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "prent",
+   "prent": "helling",
+   "van": 0.25,
+   "tot": 5.21,
+   "waarde": 80,
+   "bij": "Black Rose",
+   "y": 0.4
+  },
+  {
+   "soort": "onkel",
+   "x": {
+    "lijn": [
+     [
+      -2,
+      0.34
+     ],
+     [
+      5.83,
+      0.34
+     ],
+     [
+      7.13,
+      1.0
+     ],
+     [
+      60,
+      1.6
+     ]
+    ]
+   },
+   "y": 0.752,
+   "hoogte": 0.41,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ],
+      "ski": 1,
+      "frons": 0.4
+     }
+    ],
+    [
+     3.33,
+     {
+      "basis": "trots",
+      "ski": 1
+     }
+    ],
+    [
+     4.25,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "ski": 1,
+      "frons": 0.6
+     }
+    ],
+    [
+     5.21,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.12
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.12
+      ],
+      "verr": 1,
+      "frons": -1,
+      "hoofd": [
+       -2,
+       8,
+       0
+      ],
+      "ski": 1,
+      "mond": [
+       0.4,
+       0.1,
+       0
+      ],
+      "kijk": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     5.53,
+     {
+      "L": [
+       0.2,
+       -0.4,
+       1.02
+      ],
+      "R": [
+       -0.2,
+       -0.4,
+       1.02
+      ],
+      "ski": 0,
+      "verr": 1,
+      "mond": [
+       0,
+       0.8,
+       0.6
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 22,
+    "pas": 0.3,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      4.45,
+      "knik",
+      1
+     ],
+     [
+      5.31,
+      "schud",
+      0.5
+     ],
+     [
+      5.63,
+      "hop",
+      0.07
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/19.mp3",
+     "van": 0.25,
+     "woorden": "stem/19.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Black Rose",
+   "tekst": "piste 2, Hahn'l Steilhang",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.25,
+   "tot": 4.25
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De Black Rose is de steilste, tot tachtig procent.",
+   "van": 0.2,
+   "tot": 3.38,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goed dan.",
+   "van": 3.38,
+   "tot": 4.3,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik vertrek nu.",
+   "van": 4.3,
+   "tot": 5.26,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo meteen.",
+   "van": 5.26,
+   "tot": 5.58,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Na het eten!",
+   "van": 5.58,
+   "tot": 7.4,
+   "y": 0.8
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "formaat": "reel",
+ "duur": 9.17,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_muehlstodl",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    9.17,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "nacht": {
+  "ramen_vanaf": 0.4
+ },
+ "licht": {
+  "x": 0.45,
+  "y": 0.62,
+  "straal": 0.6,
+  "kleur": [
+   255,
+   214,
+   150
+  ],
+  "sterkte": 0.22,
+  "diepte": 0.3,
+  "flakker": false
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.72,
+   "y": 0.772,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     1.09,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.44,
+       -0.32,
+       1.16
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "frons": 0.4
+     }
+    ],
+    [
+     2.19,
+     {
+      "L": [
+       0.4,
+       -0.38,
+       1.14
+      ],
+      "R": [
+       -0.34,
+       -0.12,
+       0.95
+      ],
+      "mond": [
+       0,
+       0.3,
+       0.9
+      ],
+      "hoofd": [
+       2,
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     3.77,
+     {
+      "L": [
+       0.4,
+       -0.38,
+       1.1
+      ],
+      "R": [
+       -0.44,
+       -0.3,
+       1.06
+      ],
+      "mond": [
+       0,
+       0.6,
+       0.4
+      ]
+     }
+    ],
+    [
+     4.95,
+     {
+      "L": [
+       0.36,
+       -0.4,
+       1.16
+      ],
+      "R": [
+       -0.2,
+       -0.38,
+       1.06
+      ],
+      "mond": [
+       0,
+       0.2,
+       0.9
+      ],
+      "knip": [
+       1,
+       0
+      ]
+     }
+    ],
+    [
+     6.05,
+     {
+      "basis": "zwaai"
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 29,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      5.25,
+      "lach",
+      0.7
+     ],
+     [
+      7.37,
+      "knik",
+      0.8
+     ]
+    ]
+   },
+   "vast": [
+    {
+     "naam": "strudel",
+     "hand": "L",
+     "breedte": 0.3,
+     "anker": [
+      0.5,
+      0.72
+     ],
+     "van": 2.14,
+     "tot": 6.05
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/28.mp3",
+     "van": 0.35,
+     "woorden": "stem/28.json"
+    }
+   ]
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 130
+  },
+  {
+   "soort": "bord",
+   "kop": "Black Rose of apfelstrudel?",
+   "tekst": "Schrijf het in de reacties",
+   "x": 0.5,
+   "y": 0.13,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 1.09,
+   "tot": 6.05
+  },
+  {
+   "soort": "bord",
+   "kop": "Tschüss!",
+   "tekst": "@de.ski.schnitzel",
+   "x": 0.5,
+   "y": 0.13,
+   "breedte": 0.7,
+   "touw": true,
+   "van": 6.1,
+   "tot": 10.17
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En jij?",
+   "van": 0.3,
+   "tot": 1.14,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Neem jij de Black Rose of de apfelstrudel?",
+   "van": 1.14,
+   "tot": 3.82,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Schrijf het me!",
+   "van": 3.82,
+   "tot": 5.0,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik neem allebei.",
+   "van": 5.0,
+   "tot": 6.1,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het ga jullie goed, en tschüss!",
+   "van": 6.1,
+   "tot": 8.22,
+   "y": 0.8
+  }
+ ]
+}

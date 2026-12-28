@@ -1,0 +1,220 @@
+{
+ "formaat": "reel",
+ "duur": 5.72,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_muehlstodl",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    5.72,
+    1.04
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/liften_0.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      0.05,
+      -0.35
+     ],
+     [
+      0.5,
+      0.407
+     ],
+     [
+      0.67,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 0.05,
+   "tot": 6.72
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ],
+    [
+     1.94,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     3.65,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.16
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "ski": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.61,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "ski": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 12,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.94,
+      0.3
+     ],
+     [
+      4.35,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      4.71,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/12a.mp3",
+     "van": 0.35,
+     "woorden": "stem/12a.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo, nu de liften!",
+   "van": 0.3,
+   "tot": 2.04,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vanuit Gleiming brengt de Silver Jet je naar boven, in ongeveer vijf minuten.",
+   "van": 2.04,
+   "tot": 5.72,
+   "y": 0.8
+  }
+ ]
+}

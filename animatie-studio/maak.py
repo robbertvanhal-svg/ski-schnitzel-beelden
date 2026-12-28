@@ -136,7 +136,7 @@ def veert_mee(spec, film):
 
 def gesimuleerd(spec, laag):
     """Alle houdingen van een laag met "beweging", een per beeld (zie beweging.py)."""
-    kern = {k: v for k, v in laag.items() if k not in ('van', 'tot', 'vast', 'y')}
+    kern = {k: v for k, v in laag.items() if k not in ('van', 'tot', 'vast', 'y', 'dik')}
 
     def maak():
         W, H = spec['_maat']
@@ -165,6 +165,8 @@ def _onkel_houding(spec, laag, t, film):
         S = gesimuleerd(spec, laag)
         p = Hd.wuif(S[min(len(S) - 1, int(t * FPS + 1e-6))], t)
         p.setdefault('golf', 0)
+        if 'dik' in laag:                    # zijn buik groeit (0 tot 1.8, een lijn mag), alleen bij uitrusting 'ski' en 'pak'
+            p['dik'] = nu(laag['dik'], t)
         return met_mond(spec, laag, Hd.veilige_armen(p), t)
     if isinstance(h, list):
         p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))

@@ -1,0 +1,288 @@
+{
+ "formaat": "reel",
+ "duur": 5.99,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_mulde",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    5.99,
+    1.04
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/km_0.png",
+   "x": 0.34,
+   "y": {
+    "lijn": [
+     [
+      0.56,
+      -0.35
+     ],
+     [
+      1.01,
+      0.407
+     ],
+     [
+      1.18,
+      0.395
+     ]
+    ]
+   },
+   "breedte": 0.63,
+   "van": 0.56,
+   "tot": 2.96
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/km_1.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 2.96,
+   "tot": 3.86
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/km_2.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 3.86,
+   "tot": 4.52
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/km_3.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": 4.52,
+   "tot": 6.99
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ],
+    [
+     1.06,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ],
+    [
+     2.96,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     4.52,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.1
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "ski": 1,
+      "frons": 0.6
+     }
+    ],
+    [
+     5.54,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.12
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.12
+      ],
+      "verr": 1,
+      "frons": -1,
+      "hoofd": [
+       -2,
+       8,
+       0
+      ],
+      "ski": 1,
+      "mond": [
+       0.3,
+       0,
+       0.2
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 20,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.96,
+      0.25
+     ],
+     [
+      3.86,
+      0.35
+     ],
+     [
+      4.52,
+      0.5
+     ],
+     [
+      5.49,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      1.26,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/16.mp3",
+     "van": 0.25,
+     "woorden": "stem/16.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En nu de pistes!",
+   "van": 0.2,
+   "tot": 1.11,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Tweeëndertig kilometer.",
+   "van": 1.11,
+   "tot": 3.06,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Elf blauw, achttien rood en drie zwart.",
+   "van": 3.06,
+   "tot": 5.99,
+   "y": 0.8
+  }
+ ]
+}

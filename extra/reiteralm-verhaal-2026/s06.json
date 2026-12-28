@@ -1,0 +1,310 @@
+{
+ "formaat": "reel",
+ "duur": 7.48,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "berghut_bar",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    7.48,
+    1.06
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.45
+ },
+ "licht": {
+  "x": 0.5,
+  "y": 0.3,
+  "straal": 0.85,
+  "kleur": [
+   255,
+   200,
+   120
+  ],
+  "diepte": 0.3,
+  "sterkte": 0.4,
+  "flakker": false
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.17,
+   "y": 0.6869999999999999,
+   "hoogte": 0.34,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.95,
+     {
+      "basis": "verliefd",
+      "knip": 0
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 16,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0,
+      0.5
+     ]
+    ],
+    "acties": [
+     [
+      5.25,
+      "klap",
+      0.8
+     ],
+     [
+      6.15,
+      "klap",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "resi"
+  },
+  {
+   "soort": "onkel",
+   "x": 0.83,
+   "y": 0.6869999999999999,
+   "hoogte": 0.32,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.95,
+     {
+      "L": [
+       0.36,
+       -0.12,
+       0.93
+      ],
+      "R": [
+       -0.36,
+       -0.12,
+       0.93
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 17,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0,
+      0.5
+     ]
+    ],
+    "acties": [
+     [
+      3.99,
+      "knik",
+      0.8
+     ],
+     [
+      5.35,
+      "hop",
+      0.05
+     ]
+    ]
+   },
+   "uitrusting": "wastl"
+  },
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.752,
+   "hoogte": 0.4,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ]
+     }
+    ],
+    [
+     3.39,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       12
+      ]
+     }
+    ],
+    [
+     4.95,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 6,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      5.15,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/06.mp3",
+     "van": 0.35,
+     "woorden": "stem/06.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "21 maart 1971",
+   "tekst": "Hotel Pichlmayrgut, Pichl",
+   "x": 0.5,
+   "y": 0.13,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.55,
+   "tot": 4.95
+  },
+  {
+   "soort": "bord",
+   "kop": "92 aandeelhouders",
+   "tekst": "samen één liftmaatschappij",
+   "x": 0.5,
+   "y": 0.13,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 5.05,
+   "tot": 8.48
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In maart 1971 is het zover.",
+   "van": 0.3,
+   "tot": 3.44,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In een hotel in Pichl richten 92 mensen een liftmaatschappij op.",
+   "van": 3.44,
+   "tot": 7.48,
+   "y": 0.8
+  }
+ ]
+}

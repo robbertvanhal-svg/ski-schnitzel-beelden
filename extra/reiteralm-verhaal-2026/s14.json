@@ -1,0 +1,184 @@
+{
+ "formaat": "reel",
+ "duur": 5.1,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_bankwirt",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    5.1,
+    1.04
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.6
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/liften_1.png",
+   "x": 0.34,
+   "y": 0.395,
+   "breedte": 0.63,
+   "van": -1,
+   "tot": 6.1
+  },
+  {
+   "soort": "onkel",
+   "x": 0.815,
+   "y": 0.752,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     2.81,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ],
+    [
+     3.67,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.16
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "ski": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 14,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.2,
+      0.4
+     ],
+     [
+      2.81,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      3.01,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/13a.mp3",
+     "van": 0.25,
+     "woorden": "stem/13a.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Aan de andere kant, in het Preuneggtal, rijdt de Preunegg Jet.",
+   "van": 0.2,
+   "tot": 2.86,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zevenhonderd meter hoger stap je uit.",
+   "van": 2.86,
+   "tot": 5.1,
+   "y": 0.8
+  }
+ ]
+}

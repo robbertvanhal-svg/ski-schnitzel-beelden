@@ -1,0 +1,278 @@
+{
+ "formaat": "reel",
+ "duur": 8.75,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    8.75,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.55
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/bergen_1.png",
+   "x": 0.5,
+   "y": {
+    "lijn": [
+     [
+      0.35,
+      -0.35
+     ],
+     [
+      0.8,
+      0.287
+     ],
+     [
+      0.97,
+      0.275
+     ]
+    ]
+   },
+   "breedte": 0.9,
+   "van": 0.35,
+   "tot": 5.56
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/bergen_2.png",
+   "x": 0.5,
+   "y": 0.275,
+   "breedte": 0.9,
+   "van": 5.56,
+   "tot": 6.26
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/bergen_3.png",
+   "x": 0.5,
+   "y": 0.275,
+   "breedte": 0.9,
+   "van": 6.26,
+   "tot": 7.16
+  },
+  {
+   "soort": "foto",
+   "bestand": "platen/bergen_4.png",
+   "x": 0.5,
+   "y": 0.275,
+   "breedte": 0.9,
+   "van": 7.16,
+   "tot": 9.75
+  },
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.757,
+   "hoogte": 0.3,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.38,
+       -0.34,
+       1.1
+      ],
+      "R": [
+       -0.36,
+       -0.3,
+       1.02
+      ],
+      "mond": [
+       0,
+       0.5,
+       0.3
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     1.17,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     4.82,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "ski": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     6.26,
+     {
+      "L": [
+       0.5,
+       -0.28,
+       1.04
+      ],
+      "R": [
+       -0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "ski": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     8.3,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 11,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      4.82,
+      0.2
+     ],
+     [
+      5.56,
+      0.4
+     ],
+     [
+      6.26,
+      0.65
+     ],
+     [
+      7.16,
+      0.85
+     ],
+     [
+      8.35,
+      null
+     ]
+    ],
+    "acties": []
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/11.mp3",
+     "van": 0.25,
+     "woorden": "stem/11.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En vandaag?",
+   "van": 0.2,
+   "tot": 1.22,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vandaag hoort de Reiteralm bij vier bergen die met elkaar verbonden zijn: Reiteralm, Hochwurzen, Planai en Hauser Kaibling!",
+   "van": 1.22,
+   "tot": 8.75,
+   "y": 0.8
+  }
+ ]
+}

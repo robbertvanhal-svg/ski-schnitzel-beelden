@@ -1,0 +1,239 @@
+{
+ "formaat": "reel",
+ "duur": 7.22,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "reiter_herz",
+  "zoom": [
+   [
+    0,
+    1.14
+   ],
+   [
+    2.2,
+    1.0
+   ],
+   [
+    7.22,
+    1.05
+   ]
+  ],
+  "x": 0.5,
+  "y": 0.5
+ },
+ "licht": {
+  "x": 0.8,
+  "y": 0.32,
+  "straal": 0.95,
+  "flakker": false,
+  "kleur": [
+   255,
+   214,
+   165
+  ],
+  "diepte": 0.2,
+  "sterkte": 0.28
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 60
+  },
+  {
+   "soort": "onkel",
+   "x": 0.77,
+   "y": 0.772,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.46,
+       -0.3,
+       1.04
+      ],
+      "R": [
+       -0.46,
+       -0.3,
+       1.04
+      ],
+      "mond": [
+       0,
+       0.8,
+       0.3
+      ],
+      "ski": 1,
+      "verr": 1
+     }
+    ],
+    [
+     1.99,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       0,
+       0,
+       -12
+      ],
+      "ski": 1
+     }
+    ],
+    [
+     4.13,
+     {
+      "R": [
+       -0.5,
+       -0.28,
+       1.04
+      ],
+      "L": [
+       0.34,
+       -0.08,
+       0.96
+      ],
+      "mond": [
+       0,
+       0.4,
+       0.5
+      ],
+      "hoofd": [
+       -10,
+       0,
+       0
+      ],
+      "ski": 1,
+      "verr": 1,
+      "kijk": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     4.99,
+     {
+      "basis": "verliefd",
+      "ski": 1
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 19,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.99,
+      0.3
+     ],
+     [
+      4.99,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      0.65,
+      "hop",
+      0.06
+     ],
+     [
+      6.42,
+      "lach",
+      0.6
+     ]
+    ]
+   },
+   "uitrusting": "ski",
+   "stem": [
+    {
+     "bestand": "stem/15.mp3",
+     "van": 0.25,
+     "woorden": "stem/15.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Gasselhöhe",
+   "tekst": "1860 meter hoog",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.25,
+   "tot": 1.99
+  },
+  {
+   "soort": "bord",
+   "kop": "Steirerherz",
+   "tekst": "recht voor de Dachstein",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 2.09,
+   "tot": 8.22
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "1860 meter!",
+   "van": 0.2,
+   "tot": 2.04,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar staat het Steirerherz, recht voor de Dachstein.",
+   "van": 2.04,
+   "tot": 5.04,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar krijg zelfs ik het warm van.",
+   "van": 5.04,
+   "tot": 7.22,
+   "y": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.04,
+   "tot": 4.94
+  },
+  {
+   "van": 4.99,
+   "zoom": 1.35,
+   "x": 0.64,
+   "y": 0.52,
+   "naar": 1.45,
+   "tot": 7.22
+  }
+ ]
+}
