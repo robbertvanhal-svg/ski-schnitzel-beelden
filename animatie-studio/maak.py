@@ -28,6 +28,7 @@ import leefdecor as Ld
 import maatje as Mj
 import weerbeeld as Wb
 import maatslag
+import slotzin
 from plekken import plekken
 import stem
 import klanken
@@ -1503,7 +1504,10 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return Mj.maatje(met_decors(regie(plekken(opgeruimd(met_maat(met_doorlopen(Wb.plan(met_houdingen(met_vraag(spec))))))))))
+    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, plekken,
+                 lambda s: slotzin.ondertitels(s, woordtijden), regie, met_decors, Mj.maatje):
+        spec = stap(spec)
+    return spec
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
