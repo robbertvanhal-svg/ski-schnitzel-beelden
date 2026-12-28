@@ -1,0 +1,633 @@
+{
+ "formaat": "reel",
+ "duur": 37.17,
+ "achtergrond": {
+  "naam": "skihut_buiten_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    37.17,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-21-ma-28dec-skihotel-chesavalisa-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.01,
+       0.2,
+       "Habe"
+      ],
+      [
+       0.21,
+       0.04,
+       "die"
+      ],
+      [
+       0.25,
+       0.3,
+       "Ehre"
+      ],
+      [
+       1.05,
+       0.12,
+       "Wisst"
+      ],
+      [
+       1.28,
+       0.06,
+       "ihr"
+      ],
+      [
+       1.42,
+       0.04,
+       "wie"
+      ],
+      [
+       1.4885,
+       0.2415,
+       "alt"
+      ],
+      [
+       1.732,
+       0.158,
+       "ein"
+      ],
+      [
+       1.9225,
+       0.5375,
+       "Skihotel"
+      ],
+      [
+       2.4686,
+       0.1714,
+       "sein"
+      ],
+      [
+       2.8259,
+       0.2341,
+       "kann"
+      ],
+      [
+       3.35,
+       0.06,
+       "das"
+      ],
+      [
+       3.431,
+       0.399,
+       "direkt"
+      ],
+      [
+       3.91,
+       0.11,
+       "auf"
+      ],
+      [
+       4.07,
+       0.04,
+       "der"
+      ],
+      [
+       4.1736,
+       0.5264,
+       "Skipiste"
+      ],
+      [
+       4.7579,
+       0.3421,
+       "steht"
+      ]
+     ],
+     "tekst": "Hawidere! Wisst ihr, wie alt ein Skihotel sein kann, das direkt auf der Skipiste steht …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-21-ma-28dec-skihotel-chesavalisa-stem\\zin02.wav",
+     "van": 6.731,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "Das"
+      ],
+      [
+       0.14,
+       0.52,
+       "Stammhaus"
+      ],
+      [
+       0.73,
+       0.09,
+       "vom"
+      ],
+      [
+       0.87,
+       0.73,
+       "Naturhotel"
+      ],
+      [
+       1.6407,
+       0.4393,
+       "Chesa"
+      ],
+      [
+       2.1025,
+       0.4875,
+       "Valisa"
+      ],
+      [
+       2.6384,
+       0.1116,
+       "in"
+      ],
+      [
+       2.7513,
+       0.4987,
+       "Hirschegg"
+      ],
+      [
+       3.28,
+       0.42,
+       "wurde"
+      ],
+      [
+       3.7419,
+       0.1781,
+       "schon"
+      ],
+      [
+       3.9504,
+       0.0996,
+       "im"
+      ],
+      [
+       4.06,
+       0.15,
+       "Jahr"
+      ],
+      [
+       4.2294,
+       1.0106,
+       "fünfzehnhundertsieben"
+      ],
+      [
+       5.2612,
+       0.4088,
+       "erbaut"
+      ],
+      [
+       6.0,
+       0.09,
+       "Na"
+      ],
+      [
+       6.1261,
+       0.6139,
+       "servas"
+      ]
+     ],
+     "tekst": "Das Stammhaus vom Naturhotel {Chesa Valisa} in Hirschegg wurde schon im Jahr fünfzehnhundertsieben erbaut. Na servas!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-21-ma-28dec-skihotel-chesavalisa-stem\\zin03.wav",
+     "van": 14.135,
+     "woorden": [
+      [
+       0.01,
+       0.31,
+       "Heute"
+      ],
+      [
+       0.32,
+       0.09,
+       "ist"
+      ],
+      [
+       0.4118,
+       0.1182,
+       "es"
+      ],
+      [
+       0.5351,
+       0.1349,
+       "ein"
+      ],
+      [
+       0.6983,
+       0.8817,
+       "familiengeführtes"
+      ],
+      [
+       1.613,
+       1.507,
+       "Vier-Sterne-Superior-Hotel"
+      ],
+      [
+       3.1348,
+       0.1652,
+       "auf"
+      ],
+      [
+       3.35,
+       0.57,
+       "zwölfhundert"
+      ],
+      [
+       3.9372,
+       0.3828,
+       "Metern"
+      ],
+      [
+       4.6,
+       0.04,
+       "und"
+      ],
+      [
+       4.6683,
+       0.0617,
+       "die"
+      ],
+      [
+       4.7678,
+       0.5922,
+       "Heubergbahn"
+      ],
+      [
+       5.41,
+       0.18,
+       "liegt"
+      ],
+      [
+       5.6286,
+       0.3214,
+       "direkt"
+      ],
+      [
+       6.01,
+       0.34,
+       "daneben"
+      ]
+     ],
+     "tekst": "Heute ist es ein familiengeführtes Vier-Sterne-Superior-Hotel auf zwölfhundert Metern, und die Heubergbahn liegt direkt daneben.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-21-ma-28dec-skihotel-chesavalisa-stem\\zin04.wav",
+     "van": 21.161,
+     "woorden": [
+      [
+       0.01,
+       0.2,
+       "Nach"
+      ],
+      [
+       0.27,
+       0.04,
+       "dem"
+      ],
+      [
+       0.3367,
+       0.5533,
+       "Skifahren"
+      ],
+      [
+       0.8943,
+       0.4757,
+       "wartet"
+      ],
+      [
+       1.3854,
+       0.1546,
+       "das"
+      ],
+      [
+       1.5612,
+       0.7188,
+       "AlpinSPA"
+      ],
+      [
+       2.2875,
+       0.1925,
+       "mit"
+      ],
+      [
+       2.496,
+       0.674,
+       "zweitausend"
+      ],
+      [
+       3.2273,
+       0.7927,
+       "Quadratmetern"
+      ],
+      [
+       4.3,
+       0.07,
+       "mit"
+      ],
+      [
+       4.3747,
+       0.4553,
+       "Saunen"
+      ],
+      [
+       4.8697,
+       0.1003,
+       "und"
+      ],
+      [
+       5.0066,
+       0.2034,
+       "einem"
+      ],
+      [
+       5.2123,
+       0.5177,
+       "beheizten"
+      ],
+      [
+       5.8164,
+       0.5936,
+       "Außenpool"
+      ],
+      [
+       6.72,
+       0.39,
+       "Herrlich"
+      ]
+     ],
+     "tekst": "Nach dem Skifahren wartet das AlpinSPA mit zweitausend Quadratmetern, mit Saunen und einem beheizten Außenpool … Herrlich!",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-21-ma-28dec-skihotel-chesavalisa-stem\\zin05.wav",
+     "van": 28.967,
+     "woorden": [
+      [
+       0.0,
+       0.39,
+       "Also"
+      ],
+      [
+       0.62,
+       0.32,
+       "zuerst"
+      ],
+      [
+       0.9569,
+       0.0831,
+       "in"
+      ],
+      [
+       1.0687,
+       0.0513,
+       "die"
+      ],
+      [
+       1.1719,
+       0.3881,
+       "Sauna"
+      ],
+      [
+       1.6505,
+       0.3195,
+       "oder"
+      ],
+      [
+       1.9953,
+       0.3447,
+       "gleich"
+      ],
+      [
+       2.35,
+       0.05,
+       "in"
+      ],
+      [
+       2.4196,
+       0.0904,
+       "den"
+      ],
+      [
+       2.5601,
+       0.5299,
+       "Außenpool"
+      ],
+      [
+       3.53,
+       0.31,
+       "Schreibt"
+      ],
+      [
+       3.9,
+       0.08,
+       "es"
+      ],
+      [
+       4.0129,
+       0.2771,
+       "mir"
+      ],
+      [
+       4.63,
+       0.31,
+       "Pfiat"
+      ],
+      [
+       5.0188,
+       0.2412,
+       "enk"
+      ],
+      [
+       5.56,
+       0.07,
+       "und"
+      ],
+      [
+       5.6592,
+       0.3208,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, zuerst in die Sauna oder gleich in den Außenpool? Schreibt es mir! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Naturhotel Chesa Valisa · Hirschegg · Kleinwalsertal",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.731
+  },
+  {
+   "soort": "bord",
+   "kop": "Stamhuis",
+   "tekst": "gebouwd in 1507",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.731,
+   "tot": 14.135
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging",
+   "tekst": "direct op de skipiste · Heubergbahn ernaast · bio sinds 2007",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.135,
+   "tot": 21.161
+  },
+  {
+   "soort": "bord",
+   "kop": "AlpinSPA",
+   "tekst": "2.000 m² · sauna's · verwarmd buitenbad",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 21.161,
+   "tot": 28.967
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "naturhotel.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 28.967,
+   "tot": 37.167
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "1507",
+   "bij": "bouwjaar stamhuis",
+   "van": 6.731,
+   "tot": 14.135
+  },
+  {
+   "soort": "prent",
+   "prent": "ding",
+   "naam": "gondel",
+   "bij": "Heubergbahn ernaast",
+   "van": 14.135,
+   "tot": 21.161
+  },
+  {
+   "soort": "prent",
+   "prent": "bad",
+   "waarde": "2.000 m²",
+   "bij": "verwarmd buitenbad",
+   "van": 21.161,
+   "tot": 28.967
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@naturhotelchesavalisa",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Weet je hoe oud een skihotel kan zijn dat direct op de skipiste staat?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.731
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het stamhuis van Naturhotel Chesa Valisa in Hirschegg werd al in 1507 gebouwd!",
+   "y": 0.975,
+   "van": 6.731,
+   "tot": 14.135
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nu is het een familiehotel met 4 sterren superior op 1.200 m, met de Heubergbahn ernaast.",
+   "y": 0.975,
+   "van": 14.135,
+   "tot": 21.161
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Na het skiën wacht de AlpinSPA van 2.000 m², met sauna's en een verwarmd buitenbad.",
+   "y": 0.975,
+   "van": 21.161,
+   "tot": 28.967
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: eerst de sauna of meteen het buitenbad in? Schrijf het me! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 28.967,
+   "tot": 37.167
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\stubenlichtlied.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

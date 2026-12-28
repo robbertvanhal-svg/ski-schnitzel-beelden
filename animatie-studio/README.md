@@ -63,6 +63,8 @@ De letters komen uit `../onkel-wiener/fonts`. Gebruik je de map los van deze rep
 | `vuurgloed` | flakkerende oranje gloed, bv. bij de kachel: `x`, `y`, `straal`, `sterkte` |
 | `lantaarn` | warme lantaarngloed (ook in een nachtshot): `x`, `y`, `straal`, `sterkte` |
 | `kaart` | kaart van Oostenrijk (crème papier, inktrand) met weer-pins: `x`, `y`, `breedte`, `pins` = [{naam, lat, lon, icoon, temp}], `licht` = [[t, i]] (pin i licht op vanaf t; -1 = overzicht met alle namen). Ligt op het scherm, beweegt niet mee met de camera. |
+| `prent` | getekend kaartje naast Onkel bij de zin: `prent` (`lawine`, `sneeuw`, `helling`, `piste`, `status`, `getal`, `bad`, `snowpark`, `ding`, `telefoon`, `klok`, `kalender`, `huis`, `ski`, `racket`, `schans`, `nacht`, `slee`, `beker`, `mensen`, `lift`, `sauna`), `waarde`, `bij` (korte tekst eronder), `van`, `tot`. Plek en maat staan al goed. Uitleg per prentje: bovenin `prent.py`. |
+| `clip` | vooraf getekend shot dat het hele beeld vult, met borden, ondertitels en stem eroverheen: `naam` (`ski_voor`, `ski_achter`, `ski_stop` = remt, `ski_steil` = zwarte piste, `ski_bos` = tussen de bomen, `ski_rustig` = brede blauwe piste, `ski_nacht` = nachtskiën onder lampen, `lift_stoel` = Onkel zit in de stoeltjeslift; alleen bij een stoeltjeslift, niet bij een gondel), `van`, `tot`, eventueel `begin` (seconde in het clipje). Is het clipje op, dan staat Onkel er weer; is het maar iets te kort, dan speelt het vanzelf wat rustiger. Kost geen tekentijd: Onkel wordt dan niet getekend. |
 | `zon`, `wolk`, `wimpels`, `sneeuw`, `schaduw` | `x`, `y`, `straal`, `grootte`, `aantal`, `breedte` |
 
 Met `"sjaal": 1` in een houding draagt een figuur een gebreide sjaal (dracht, resi, poldi, wastl; `onkel3d_model/sjaal.py`). Iets op het hoofd zetten: `"vast"` met
@@ -81,7 +83,7 @@ automatisch, ook tijdens overgangen. Zwaaien (`zwaai`) is wuiven met de hand naa
 - Getallen mogen verlopen: `"x": [[0, 0.5], [2, 0.36]]`.
 - Houdingen ook: `"houding": [[0, "sta"], [1.5, "zwaai"]]`.
 - `"stem": {"bestand": "zin.wav", "van": 1.0}` bij Onkel speelt de zin af en laat zijn mond meebewegen op het volume.
-- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit.
+- `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit. Is het liedje dan korter dan de film, dan loopt het vanzelf door (`doorlopen.py` zoekt een plek die bijna hetzelfde klinkt en last op de maat); `"herhaal": false` zet dat uit.
 - Decors `dalstation_leeg`, `skihut_buiten_leeg` en `skihut_deur_leeg` zijn dezelfde tekeningen zonder het opschrift (Rittisbergbahn/Rittisstadl): die mogen bij elk gebied. De versies met opschrift alleen bij Rittisberg.
 - `"stijl": "jaren50"` (optioneel): sfeer van een oude kersttekenfilm. Verzadigder, warmer decor met gloed rond lichtbronnen, decor en voorgrond bewegen apart (multiplane) met een trage camerabeweging, sterker meeveren van Onkel, lichte flikkering, donkere hoeken en een fijn raster. Onkel zelf wordt niet anders getekend. Borden, tekst en ondertitels liggen vast op het beeld.
 - `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
@@ -195,6 +197,21 @@ Onkel in een eigen telefoonopname zetten, met schaduw, spoor en juiste schaal: z
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
+- Weer: `"weerbeeld": true` bij een film met een weerkaart (`kaart` met `pins` en `licht`). Het beeld volgt de plaats die oplicht: een bui zo dicht als de cm
+  op het bord, zonlicht zonder vlokken bij `zon`/`zonwolk`, regen, en een rillende Onkel bij de koudste plaats (-8 of kouder). Zie `weerbeeld.py`.
+- Rond: `"rondje": true` bij een film met een vraag als titel. In de laatste halve seconde waait het slotbeeld weg en staat het eerste beeld er weer,
+  zodat een film die opnieuw begint geen harde overgang heeft.
+- Een vast maatje: `"maatje": "auto"`. Een alpenkauw met een geruit halsdoekje landt halverwege op Onkels hoed en haalt een streek uit
+  (`veer`, `napraten`, `dans` of `dutje`, te kiezen in plaats van `auto`). Onkels hoed wiebelt mee, de veer buigt en hij kijkt even omhoog.
+  Bij "Tschüss" zit de vogel er weer en maakt hij een buiging. Hij vraagt `woorden` bij de stem en slaat films over gevaar of ongevallen, de
+  weerkaart, clipjes en te lage borden over. Spelen: `maatje.py`. De 397 tekeningen staan klaar in `beelden/vogel`; alleen als de vogel zelf
+  verandert maak je ze opnieuw met `python vogel_teken.py` (bewegingen in `vogel_acts.py`, figuur in `onkel3d_model/vogel.py`).
+- Meteen beginnen: `"titel": {"vorm": "vraag", "tekst": "Een skihotel uit 1507?"}`. Onkel staat er vanaf het eerste beeld, met een korte
+  vraag groot op een rood bord (hooguit 34 tekens; dat is ook de omslag). Na `duur` seconden (standaard 3) gaat het bord omhoog en komt het
+  gewone bord. Dit kost geen tijd vooraf: laat de eerste zin op .35 beginnen.
+- `"plekken": "auto"` kiest die decors zelf: bij elk bord een plek die past bij de tekst (lift = dalstation, afdaling = piste,
+  eten = binnen in de hut, sauna = bij de kachel). De film begint en eindigt op de plek uit `achtergrond`. Zelf kiezen kan ook, per
+  bord: `"plekken": [null, "piste", null, "berghut_kachel", null]`. Woorden toevoegen: `plekken.py`.
 - `melodie.py` maakt de zinsmelodie levendiger bij een blije zin en rustiger bij een gezellige. Zonder het pakket
   `praat-parselmouth` blijft het geluid zoals het is.
 - `"regie": "auto"` (naast `"stijl": "jaren50"`) vult zelf het licht en de camerawissels in: afwisselend dichtbij en totaal,

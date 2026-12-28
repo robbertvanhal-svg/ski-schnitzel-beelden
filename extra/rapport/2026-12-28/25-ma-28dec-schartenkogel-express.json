@@ -1,0 +1,731 @@
+{
+ "formaat": "reel",
+ "duur": 36.94,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    36.94,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-25-ma-28dec-schartenkogel-express-stem\\zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.015,
+       0.305,
+       "Grüß"
+      ],
+      [
+       0.32,
+       0.29,
+       "euch"
+      ],
+      [
+       1.16,
+       0.04,
+       "Am"
+      ],
+      [
+       1.2612,
+       0.5088,
+       "Glungezer"
+      ],
+      [
+       1.8028,
+       0.1072,
+       "in"
+      ],
+      [
+       1.9319,
+       0.4181,
+       "Tulfes"
+      ],
+      [
+       2.3589,
+       0.1311,
+       "hat"
+      ],
+      [
+       2.49,
+       0.16,
+       "das"
+      ],
+      [
+       2.69,
+       0.23,
+       "Warten"
+      ],
+      [
+       2.99,
+       0.14,
+       "ein"
+      ],
+      [
+       3.17,
+       0.38,
+       "Ende"
+      ],
+      [
+       3.88,
+       0.04,
+       "und"
+      ],
+      [
+       3.9442,
+       0.2058,
+       "wisst"
+      ],
+      [
+       4.21,
+       0.04,
+       "ihr"
+      ],
+      [
+       4.3012,
+       0.1388,
+       "auch"
+      ],
+      [
+       4.4543,
+       0.2057,
+       "schon"
+      ],
+      [
+       4.72,
+       0.26,
+       "warum"
+      ]
+     ],
+     "tekst": "Grüß euch! Am Glungezer in Tulfes hat das Warten ein Ende … und wisst ihr auch schon, warum?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-25-ma-28dec-schartenkogel-express-stem\\zin02.wav",
+     "van": 6.053,
+     "woorden": [
+      [
+       0.03,
+       0.07,
+       "Der"
+      ],
+      [
+       0.1006,
+       0.2494,
+       "neue"
+      ],
+      [
+       0.3899,
+       1.0601,
+       "Schartenkogel-Express"
+      ],
+      [
+       1.5035,
+       0.1665,
+       "ist"
+      ],
+      [
+       1.67,
+       0.1,
+       "in"
+      ],
+      [
+       1.7987,
+       0.4113,
+       "Betrieb"
+      ],
+      [
+       2.58,
+       0.04,
+       "Na"
+      ],
+      [
+       2.6437,
+       0.3063,
+       "habe"
+      ],
+      [
+       2.9832,
+       0.0368,
+       "die"
+      ],
+      [
+       3.0422,
+       0.2778,
+       "Ehre"
+      ],
+      [
+       3.47,
+       0.08,
+       "das"
+      ],
+      [
+       3.5514,
+       0.2186,
+       "ist"
+      ],
+      [
+       3.7834,
+       0.2666,
+       "was"
+      ]
+     ],
+     "tekst": "Der neue {Schartenkogel-Express} ist in Betrieb! Na hawidere, das ist was!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-25-ma-28dec-schartenkogel-express-stem\\zin03.wav",
+     "van": 10.778,
+     "woorden": [
+      [
+       0.0,
+       0.09,
+       "Der"
+      ],
+      [
+       0.1657,
+       0.1243,
+       "alte"
+      ],
+      [
+       0.3486,
+       0.3014,
+       "Lift"
+      ],
+      [
+       0.6572,
+       0.2228,
+       "wurde"
+      ],
+      [
+       0.938,
+       0.192,
+       "durch"
+      ],
+      [
+       1.1545,
+       0.1655,
+       "einen"
+      ],
+      [
+       1.3394,
+       0.5406,
+       "modernen"
+      ],
+      [
+       1.9033,
+       0.9967,
+       "Sechser-Sessellift"
+      ],
+      [
+       2.9,
+       0.49,
+       "ersetzt"
+      ],
+      [
+       3.72,
+       0.04,
+       "der"
+      ],
+      [
+       3.7684,
+       0.5916,
+       "beheizbar"
+      ],
+      [
+       4.398,
+       0.252,
+       "ist"
+      ],
+      [
+       4.7015,
+       0.1085,
+       "und"
+      ],
+      [
+       4.8264,
+       0.1936,
+       "eine"
+      ],
+      [
+       5.0828,
+       0.2672,
+       "Haube"
+      ],
+      [
+       5.428,
+       0.232,
+       "hat"
+      ]
+     ],
+     "tekst": "Der alte Lift wurde durch einen modernen Sechser-Sessellift ersetzt, der beheizbar ist und eine Haube hat,",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-25-ma-28dec-schartenkogel-express-stem\\zin04.wav",
+     "van": 17.119,
+     "woorden": [
+      [
+       0.0,
+       0.13,
+       "und"
+      ],
+      [
+       0.15,
+       0.04,
+       "die"
+      ],
+      [
+       0.2211,
+       0.3189,
+       "Fahrt"
+      ],
+      [
+       0.5563,
+       0.3137,
+       "dauert"
+      ],
+      [
+       0.8815,
+       0.1785,
+       "nur"
+      ],
+      [
+       1.065,
+       0.095,
+       "mehr"
+      ],
+      [
+       1.2158,
+       0.2142,
+       "rund"
+      ],
+      [
+       1.4308,
+       0.3092,
+       "sieben"
+      ],
+      [
+       1.7531,
+       0.4969,
+       "Minuten"
+      ],
+      [
+       2.64,
+       0.04,
+       "und"
+      ],
+      [
+       2.69,
+       0.11,
+       "das"
+      ],
+      [
+       2.8236,
+       0.5964,
+       "Skigebiet"
+      ],
+      [
+       3.48,
+       0.19,
+       "wächst"
+      ],
+      [
+       3.6889,
+       0.3811,
+       "damit"
+      ],
+      [
+       4.16,
+       0.12,
+       "auf"
+      ],
+      [
+       4.2832,
+       0.7068,
+       "vierundzwanzig"
+      ],
+      [
+       5.0133,
+       0.8667,
+       "Pistenkilometer"
+      ]
+     ],
+     "tekst": "und die Fahrt dauert nur mehr rund sieben Minuten, und das Skigebiet wächst damit auf vierundzwanzig Pistenkilometer.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-25-ma-28dec-schartenkogel-express-stem\\zin05.wav",
+     "van": 23.612,
+     "woorden": [
+      [
+       0.01,
+       0.19,
+       "Nur"
+      ],
+      [
+       0.2,
+       0.06,
+       "die"
+      ],
+      [
+       0.292,
+       0.518,
+       "Rodelbahn"
+      ],
+      [
+       0.83,
+       0.15,
+       "ist"
+      ],
+      [
+       0.9815,
+       0.1585,
+       "noch"
+      ],
+      [
+       1.1474,
+       0.1326,
+       "in"
+      ],
+      [
+       1.2924,
+       0.7876,
+       "Vorbereitung"
+      ],
+      [
+       2.5,
+       0.21,
+       "also"
+      ],
+      [
+       2.7235,
+       0.2565,
+       "schaut"
+      ],
+      [
+       3.0188,
+       0.1812,
+       "bitte"
+      ],
+      [
+       3.2581,
+       0.3619,
+       "vorher"
+      ],
+      [
+       3.6995,
+       0.0705,
+       "auf"
+      ],
+      [
+       3.78,
+       0.11,
+       "den"
+      ],
+      [
+       3.9035,
+       0.8165,
+       "Liftstatus"
+      ]
+     ],
+     "tekst": "Nur die Rodelbahn ist noch in Vorbereitung … also schaut bitte vorher auf den Liftstatus.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-25-ma-28dec-schartenkogel-express-stem\\zin06.wav",
+     "van": 28.976,
+     "woorden": [
+      [
+       0.01,
+       0.3,
+       "Seid"
+      ],
+      [
+       0.31,
+       0.04,
+       "ihr"
+      ],
+      [
+       0.35,
+       0.1,
+       "die"
+      ],
+      [
+       0.54,
+       0.26,
+       "Ersten"
+      ],
+      [
+       0.86,
+       0.12,
+       "am"
+      ],
+      [
+       1.017,
+       0.293,
+       "Lift"
+      ],
+      [
+       1.4,
+       0.26,
+       "oder"
+      ],
+      [
+       1.68,
+       0.35,
+       "schlaft"
+      ],
+      [
+       2.08,
+       0.04,
+       "ihr"
+      ],
+      [
+       2.1576,
+       0.1924,
+       "lieber"
+      ],
+      [
+       2.4895,
+       0.1805,
+       "aus"
+      ],
+      [
+       3.19,
+       0.3,
+       "Schreibt"
+      ],
+      [
+       3.57,
+       0.07,
+       "es"
+      ],
+      [
+       3.6955,
+       0.2445,
+       "mir"
+      ],
+      [
+       4.34,
+       0.25,
+       "Pfiat"
+      ],
+      [
+       4.6765,
+       0.1935,
+       "enk"
+      ],
+      [
+       5.24,
+       0.04,
+       "und"
+      ],
+      [
+       5.3169,
+       0.3931,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Seid ihr die Ersten am Lift oder schlaft ihr lieber aus? Schreibt es mir! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Nieuwe lift",
+   "tekst": "Schartenkogel-Express · Glungezer · Tulfes",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.053
+  },
+  {
+   "soort": "bord",
+   "kop": "Status",
+   "tekst": "in bedrijf · 28 dec, 7 uur: open",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.053,
+   "tot": 10.778
+  },
+  {
+   "soort": "bord",
+   "kop": "De lift",
+   "tekst": "6-persoons stoeltjeslift · verwarmbaar · met kap",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 10.778,
+   "tot": 17.119
+  },
+  {
+   "soort": "bord",
+   "kop": "Cijfers",
+   "tekst": "rit rond 7 minuten · 24 km piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 17.119,
+   "tot": 23.612
+  },
+  {
+   "soort": "bord",
+   "kop": "Let op",
+   "tekst": "rodelbaan nog in voorbereiding",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 23.612,
+   "tot": 28.976
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "glungezerbahn.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 28.976,
+   "tot": 36.94
+  },
+  {
+   "soort": "prent",
+   "prent": "status",
+   "waarde": "open",
+   "bij": "liftstatus 28 dec",
+   "van": 6.053,
+   "tot": 10.778
+  },
+  {
+   "soort": "prent",
+   "prent": "lift",
+   "bij": "6 personen, met kap",
+   "van": 10.778,
+   "tot": 17.119
+  },
+  {
+   "soort": "prent",
+   "prent": "slee",
+   "bij": "nog in voorbereiding",
+   "van": 23.612,
+   "tot": 28.976
+  },
+  {
+   "soort": "clip",
+   "naam": "ski_stop",
+   "van": 0.0,
+   "tot": 4.0
+  },
+  {
+   "soort": "clip",
+   "naam": "ski_voor",
+   "van": 17.119,
+   "tot": 23.612
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@glungezerbahn",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Op de Glungezer in Tulfes is het wachten voorbij … weet je ook al waarom?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.053
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De nieuwe Schartenkogel-Express is in bedrijf! Nou zeg, dat is nog eens wat!",
+   "y": 0.975,
+   "van": 6.053,
+   "tot": 10.778
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De oude lift is vervangen door een moderne 6-persoons stoeltjeslift, verwarmbaar en met kap,",
+   "y": 0.975,
+   "van": 10.778,
+   "tot": 17.119
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "de rit duurt nog maar rond 7 minuten en het skigebied groeit naar 24 km piste.",
+   "y": 0.975,
+   "van": 17.119,
+   "tot": 23.612
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Alleen de rodelbaan is nog in voorbereiding. Kijk dus eerst naar de liftstatus.",
+   "y": 0.975,
+   "van": 23.612,
+   "tot": 28.976
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Sta jij als eerste bij de lift of slaap je liever uit? Schrijf het me! Tschüss!",
+   "y": 0.975,
+   "van": 28.976,
+   "tot": 36.94
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Een nieuwe lift op de Glungezer?",
+  "duur": 3.0
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\de-ski-schnitzel-3.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+1 {'gevoel': 'groet', 'toon': 235, 'melodie': 3.12, 'doel': 5.0, 'kracht': 7.4, 'tempo': 5.8, 'doeltempo': 5.0, 'pauzes': 1, 'langste_pauze': 0.31}
+2 {'gevoel': 'blij', 'toon': 216, 'melodie': 4.06, 'doel': 5.2, 'kracht': 7.5, 'tempo': 5.5, 'doeltempo': 5.2, 'pauzes': 0, 'langste_pauze': 0.09}
+3 {'gevoel': 'blij', 'toon': 216, 'melodie': 3.5, 'doel': 5.2, 'kracht': 7.4, 'tempo': 5.5, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.22}
+4 {'gevoel': 'blij', 'toon': 240, 'melodie': 3.37, 'doel': 5.2, 'kracht': 7.6, 'tempo': 6.3, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.35}
+5 {'gevoel': 'feit', 'toon': 184, 'melodie': 4.14, 'doel': 4.0, 'kracht': 7.8, 'tempo': 5.3, 'doeltempo': 4.9, 'pauzes': 1, 'langste_pauze': 0.35}
+6 {'gevoel': 'blij', 'toon': 200, 'melodie': 4.35, 'doel': 5.2, 'kracht': 8.4, 'tempo': 5.1, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.21}
+7 {'gevoel': 'feit', 'toon': 200, 'melodie': 3.69, 'doel': 4.0, 'kracht': 7.3, 'tempo': 4.7, 'doeltempo': 4.9, 'pauzes': 1, 'langste_pauze': 0.24}
+8 {'gevoel': 'blij', 'toon': 208, 'melodie': 3.48, 'doel': 5.2, 'kracht': 7.3, 'tempo': 5.8, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.32}
+9 {'gevoel': 'blij', 'toon': 230, 'melodie': 3.09, 'doel': 5.2, 'kracht': 7.8, 'tempo': 5.0, 'doeltempo': 5.2, 'pauzes': 1, 'langste_pauze': 0.31}
+mimiek {'houdingen': 6, 'langst_zelfde': 4.5, 'knippert': 26, 'blikken': 23, 'wenkbrauwen': 0.28, 'onveilige_armen': 0}
+- zin 1 (groet) klinkt vlak: melodie 3.12 waar 5.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 2 (blij) klinkt vlak: melodie 4.06 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 3 (blij) klinkt vlak: melodie 3.5 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 4 (blij) klinkt vlak: melodie 3.37 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 6 (blij) klinkt vlak: melodie 4.35 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 8 (blij) klinkt vlak: melodie 3.48 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 9 (blij) klinkt vlak: melodie 3.09 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel

@@ -69,6 +69,14 @@ def scene(q, sp):
     v, f = bol((0, 0, 0), (1, 1, 1), 56, 34)
     v = [q * (1 + .035 * math.sin(5 * q[0] + 2) * math.cos(4 * q[1]) + .025 * math.sin(9 * q[2] + 4 * q[0]) + .018 * math.sin(13 * q[1] - 7 * q[2])) for q in v]
     maak('bal', [(v, f, mat('sneeuwbal', '#f4f6fb'))])
+    # stoel van de lift, klem op 0, voorkant naar -y; zelfde maat als de getekende stoeltjes op de piste (decors3d/skipiste.py), met beugel
+    STAAL2, SNEEUW = mat('lift staal', '#4d6579'), mat('lift sneeuw', '#f7f8fc')
+    bk = lambda x, y, z, p: doos(x / 2, y / 2, z / 2, p)
+    zijde = [q for s in (-1, 1) for q in (buis([(s * .78, .22, -1.75), (s * .78, .12, -2.62), (s * .78, -.42, -2.70)], .032, 10),)]
+    beugel = [buis([(-.76, .16, -2.12), (-.76, -.60, -2.26), (.76, -.60, -2.26), (.76, .16, -2.12)], .026, 10)]
+    maak('stoel', [(*samen(buis([(0, 0, 0), (0, 0, -.5), (0, .22, -1.75)], .040, 12), buis([(-.80, .22, -1.75), (.80, .22, -1.75)], .036, 12), *zijde), STAAL2),
+                   (*samen(bk(1.50, .07, .62, (0, .19, -2.22)), bk(1.50, .56, .08, (0, -.16, -2.66))), ROOD),
+                   (*samen(*beugel), mat('lift beugel', '#f0b429')), (*bol((0, .22, -1.70), (.80, .09, .055), 24, 10), SNEEUW)])
     K.klaar()
     return sc, ar, OB
 

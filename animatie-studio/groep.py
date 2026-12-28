@@ -46,7 +46,7 @@ import val as Vl
 
 FPS = 24
 MAAT = dict(resi=.93, poldi=.87, wastl=.80, skier=.95)
-VERSIE = dict(ski=10, pak=10, skier=8, redder=8, telefoon=7)                                  # ophogen als het model verandert, dan tekent hij opnieuw
+VERSIE = dict(stoel=13, ski=10, pak=10, skier=8, redder=8, telefoon=7)                                  # ophogen als het model verandert, dan tekent hij opnieuw
 BREED = 3.2                                                                    # beweging.py rekent in delen van het beeld; hier 3,2 m
 
 

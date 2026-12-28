@@ -1,0 +1,630 @@
+{
+ "formaat": "reel",
+ "duur": 32.71,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    32.71,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-26-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.0,
+       0.31,
+       "Grüß"
+      ],
+      [
+       0.31,
+       0.22,
+       "euch"
+      ],
+      [
+       1.0324,
+       0.2676,
+       "Was"
+      ],
+      [
+       1.3328,
+       0.2672,
+       "macht"
+      ],
+      [
+       1.6164,
+       0.1036,
+       "ihr"
+      ],
+      [
+       1.76,
+       0.13,
+       "im"
+      ],
+      [
+       1.9294,
+       0.4906,
+       "Snowpark"
+      ],
+      [
+       2.48,
+       0.32,
+       "eigentlich"
+      ],
+      [
+       2.8083,
+       0.2017,
+       "als"
+      ],
+      [
+       3.07,
+       0.72,
+       "Allererstes"
+      ],
+      [
+       3.85,
+       0.09,
+       "noch"
+      ],
+      [
+       4.06,
+       0.21,
+       "bevor"
+      ],
+      [
+       4.351,
+       0.059,
+       "ihr"
+      ],
+      [
+       4.493,
+       0.407,
+       "überhaupt"
+      ],
+      [
+       4.98,
+       0.48,
+       "losfahrt"
+      ]
+     ],
+     "tekst": "Grüß euch! Was macht ihr im Snowpark eigentlich als Allererstes, noch bevor ihr überhaupt losfahrt …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-26-stem\\zin02.wav",
+     "van": 7.084,
+     "woorden": [
+      [
+       0.01,
+       0.2,
+       "Mein"
+      ],
+      [
+       0.21,
+       0.28,
+       "Nachbar"
+      ],
+      [
+       0.5048,
+       0.2652,
+       "sagt"
+      ],
+      [
+       0.84,
+       0.25,
+       "immer"
+      ],
+      [
+       1.55,
+       0.07,
+       "Ich"
+      ],
+      [
+       1.6664,
+       0.1836,
+       "fahr"
+      ],
+      [
+       1.9548,
+       0.3052,
+       "einfach"
+      ],
+      [
+       2.2854,
+       0.6046,
+       "drauflos"
+      ],
+      [
+       3.17,
+       0.09,
+       "weil"
+      ],
+      [
+       3.26,
+       0.13,
+       "ich"
+      ],
+      [
+       3.4131,
+       0.0769,
+       "ja"
+      ],
+      [
+       3.5136,
+       0.1264,
+       "eh"
+      ],
+      [
+       3.7635,
+       0.2665,
+       "alles"
+      ],
+      [
+       4.1009,
+       0.2991,
+       "kenne"
+      ],
+      [
+       4.87,
+       0.17,
+       "Na"
+      ],
+      [
+       5.16,
+       0.04,
+       "der"
+      ],
+      [
+       5.2422,
+       0.1578,
+       "hat"
+      ],
+      [
+       5.4594,
+       0.1606,
+       "wieder"
+      ],
+      [
+       5.668,
+       0.432,
+       "Ideen"
+      ]
+     ],
+     "tekst": "Mein Nachbar sagt immer: „Ich fahr einfach drauflos, weil ich ja eh alles kenne!“ (Na, der hat wieder Ideen.)",
+     "gevoel": "citaat"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-26-stem\\zin03.wav",
+     "van": 13.8,
+     "woorden": [
+      [
+       0.01,
+       0.1,
+       "Die"
+      ],
+      [
+       0.11,
+       0.22,
+       "Regel"
+      ],
+      [
+       0.34,
+       0.33,
+       "drei"
+      ],
+      [
+       0.6921,
+       0.1879,
+       "im"
+      ],
+      [
+       0.89,
+       0.99,
+       "Snowpark-Kodex"
+      ],
+      [
+       1.8986,
+       0.1114,
+       "der"
+      ],
+      [
+       2.0262,
+       0.2138,
+       "FIS"
+      ],
+      [
+       2.24,
+       0.29,
+       "sagt"
+      ],
+      [
+       2.61,
+       0.38,
+       "nämlich"
+      ],
+      [
+       3.29,
+       0.06,
+       "dass"
+      ],
+      [
+       3.4135,
+       0.0365,
+       "ihr"
+      ],
+      [
+       3.5256,
+       0.1244,
+       "euch"
+      ],
+      [
+       3.66,
+       0.12,
+       "das"
+      ],
+      [
+       3.84,
+       0.34,
+       "Gelände"
+      ],
+      [
+       4.2495,
+       0.4405,
+       "anschaut"
+      ],
+      [
+       4.79,
+       0.16,
+       "bevor"
+      ],
+      [
+       5.0313,
+       0.0587,
+       "ihr"
+      ],
+      [
+       5.1089,
+       0.4711,
+       "startet"
+      ]
+     ],
+     "tekst": "Die Regel drei im Snowpark-Kodex der FIS sagt nämlich, dass ihr euch das Gelände anschaut, *bevor* ihr startet,",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-26-stem\\zin04.wav",
+     "van": 20.019,
+     "woorden": [
+      [
+       0.0,
+       0.13,
+       "und"
+      ],
+      [
+       0.15,
+       0.12,
+       "dass"
+      ],
+      [
+       0.3329,
+       0.0371,
+       "ihr"
+      ],
+      [
+       0.4613,
+       0.1587,
+       "alle"
+      ],
+      [
+       0.6885,
+       0.5015,
+       "Hindernisse"
+      ],
+      [
+       1.2272,
+       0.7028,
+       "inspiziert"
+      ],
+      [
+       1.98,
+       0.09,
+       "und"
+      ],
+      [
+       2.08,
+       0.3,
+       "darauf"
+      ],
+      [
+       2.4067,
+       0.4633,
+       "achtet"
+      ],
+      [
+       2.93,
+       0.04,
+       "wie"
+      ],
+      [
+       3.0103,
+       0.0697,
+       "die"
+      ],
+      [
+       3.1201,
+       0.5599,
+       "Hindernisse"
+      ],
+      [
+       3.69,
+       0.08,
+       "und"
+      ],
+      [
+       3.8022,
+       0.0678,
+       "der"
+      ],
+      [
+       3.9154,
+       0.2546,
+       "Schnee"
+      ],
+      [
+       4.22,
+       0.25,
+       "gerade"
+      ],
+      [
+       4.4891,
+       0.3509,
+       "beschaffen"
+      ],
+      [
+       4.9109,
+       0.2591,
+       "sind"
+      ]
+     ],
+     "tekst": "und dass ihr alle Hindernisse inspiziert und darauf achtet, wie die Hindernisse und der Schnee gerade beschaffen sind.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-26-stem\\zin05.wav",
+     "van": 25.807,
+     "woorden": [
+      [
+       0.0,
+       0.21,
+       "Also"
+      ],
+      [
+       0.21,
+       0.22,
+       "erst"
+      ],
+      [
+       0.44,
+       0.36,
+       "schauen"
+      ],
+      [
+       0.8535,
+       0.1365,
+       "und"
+      ],
+      [
+       1.0058,
+       0.1642,
+       "dann"
+      ],
+      [
+       1.1819,
+       0.4281,
+       "fahren"
+      ],
+      [
+       1.95,
+       0.08,
+       "das"
+      ],
+      [
+       2.0541,
+       0.2459,
+       "merkt"
+      ],
+      [
+       2.33,
+       0.04,
+       "ihr"
+      ],
+      [
+       2.4184,
+       0.1316,
+       "euch"
+      ],
+      [
+       2.5634,
+       0.3066,
+       "bitte"
+      ],
+      [
+       3.02,
+       0.05,
+       "und"
+      ],
+      [
+       3.0941,
+       0.2659,
+       "jetzt"
+      ],
+      [
+       3.3793,
+       0.3607,
+       "pfiat"
+      ],
+      [
+       3.8178,
+       0.2122,
+       "enk"
+      ],
+      [
+       4.0557,
+       0.1843,
+       "und"
+      ],
+      [
+       4.2665,
+       0.3335,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also erst schauen und dann fahren, das merkt ihr euch bitte, und jetzt pfiat enk und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Snowpark: kijk eerst",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 7.084
+  },
+  {
+   "soort": "bord",
+   "kop": "Snowpark",
+   "tekst": "FIS-snowparkcode · regel 3",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.084,
+   "tot": 13.8
+  },
+  {
+   "soort": "bord",
+   "kop": "Regel 3",
+   "tekst": "Bekijk het terrein voor je start",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.8,
+   "tot": 20.019
+  },
+  {
+   "soort": "bord",
+   "kop": "Let op",
+   "tekst": "alle obstakels · de sneeuw",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.019,
+   "tot": 25.807
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "fis-ski.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.807,
+   "tot": 32.709
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Wat doe je in het snowpark als allereerste, nog voor je vertrekt?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 7.084
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mijn buurman: \"Ik rij er gewoon op los, ik ken toch alles!\" (Die heeft weer ideeën.)",
+   "y": 0.975,
+   "van": 7.084,
+   "tot": 13.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Regel 3 van de FIS-snowparkcode zegt: bekijk het terrein vóór je start,",
+   "y": 0.975,
+   "van": 13.8,
+   "tot": 20.019
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "inspecteer alle obstakels en let op hoe de obstakels en de sneeuw erbij liggen.",
+   "y": 0.975,
+   "van": 20.019,
+   "tot": 25.807
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus eerst kijken, dan rijden: onthoud dat goed. Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 25.807,
+   "tot": 32.709
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\ski-schnitzel-polka.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

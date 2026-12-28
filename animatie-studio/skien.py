@@ -239,7 +239,7 @@ class Baan:
             q = {k: w[0] for k, w in st.items()}
             hobbel = .010 * gang * math.sin(2 * math.pi * 3.1 * t) + .006 * gang * math.sin(2 * math.pi * 5.3 * t + 1)
             tan = math.tan(abs(L))
-            p = {**Hd.RUST, 'ski': 1, 'draai': 0., 'kantel': 0.}
+            p = {**Hd.RUST, 'ski': 1, 'draai': 0., 'kantel': 0., 'schacht': .55, 'knie': 1}      # skischoen tot onder de knie, ronde knie erboven
             for k, sg in (('L', 1), ('R', -1)):
                 op = 2 * BREED * tan if (binnen == sg) else 0.             # binnenste ski ligt hoger in het schuine lijf
                 p['v' + k] = (sg * BREED, -.09 * min(1, abs(L) * 2.5) * (1 if binnen == sg else -.3), .2 + op)

@@ -22,9 +22,12 @@ Tante Resi, Poldi en Wastl hebben elk een eigen vaste stem in `nieuwe_stem/`, oo
 
 ## Hawidere
 
-Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is het een uitroep van verbazing: "Na hawidere, so viel Schnee!"
-- Hooguit een keer per film, als groet of als uitroep, en niet in elke film. Nooit bij gevaar of een ongeluk.
-- Ondertitel: "Goeiedag" als groet, "Nou zeg" als uitroep.
+Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet.
+- Elke film begint ermee (vanaf 29 december 2026): "Hawidere!" is het allereerste woord. Daarna komt meteen de openingsvraag of het leukste feit, zonder tweede groet.
+- In het weerbericht: "Hawidere, Skifreunde!"
+- Eén keer per film, dus verderop niet nog eens als uitroep ("Na hawidere").
+- Ook bij gevaar of een ongeluk, dan kort en rustig, zonder grapje.
+- Ondertitel: "Goeiedag!"
 - Schrijf in het draaiboek altijd "Hawidere". Zo leest de vaste stem het ook voor (gekozen uit drie opnames). De oude stem zegt "Habe die Ehre".
 
 ## Klank (Obersteiermark en Ennstal)
@@ -48,8 +51,8 @@ Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is 
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
-- De eerste zin: een korte groet en dan meteen het leukste feit of een vraag. Niet: "Skinachrichten aus Österreich".
-  Wel: "Servus! Wisst ihr, wo am ersten Weihnachtstag die Lifte starten?"
+- De eerste zin: "Hawidere!" en dan meteen het leukste feit of een vraag. Niet: "Skinachrichten aus Österreich".
+  Wel: "Hawidere! Wisst ihr, wo am ersten Weihnachtstag die Lifte starten?"
 - Eén gedachte per zin, met een korte reactie ervoor of erna: "Neischnee! Do lacht des Herz."
 - Wissel af: verbazing, trots, gezelligheid, een geheimpje, een knipoog. Niet elke zin een uitroep.
 - Een vraag of drie puntjes geven vanzelf een spanningspauze.
@@ -83,8 +86,16 @@ Voorbeeld: `voorbeelden/verhaal-wolf.json`, met dezelfde feiten als een gewone p
 3. Bewaar de verrassing: eerst de pauze, dan pas het antwoord („und der beißt nicht … Der kocht!“).
 4. Vertel daarna de feiten in één doorlopende zin per onderwerp („und da geht’s von Riebel bis Curry, fast alles frisch gekocht“). Hooguit twee feiten per zin.
 5. Eén grapje over hemzelf, zachtjes tussen haakjes. Nooit een verzonnen bezoek of oordeel.
-6. Eindig met de keuzevraag en Tschüss!
+6. Eindig met de keuzevraag, een uitsmijter en Tschüss! (zie hieronder)
 Een lijst van zeven gebieden wordt geen verhaal: noem er in de stem hooguit drie en zet de rest op de borden.
+
+## De uitsmijter
+Van 24 tot en met 28 december eindigde bijna elke film met "A of B? Schrijf het me! Pfiat enk, und Tschüss!", en het weerbericht vijf dagen met dezelfde zin. Nu heeft Onkel het laatste grapje.
+- `slotzin.keuze(dag, nummer)` achter de keuzevraag, `slotzin.pak('regel', dag)` bij een pisteregel, `slotzin.weer(gebieden, dag)` bij het weerbericht (het weer kiest het grapje).
+- Zelf een grapje bedenken mag, als het over iets uit de film gaat: liever een grapje dat terugkomt op het begin dan een los grapje.
+- Kort: de vraag, het grapje en de groet samen hooguit 20 woorden. Niets erachter, zodat Tschüss! het laatste woord blijft.
+- Alleen over Onkel zelf, nooit over het gebied, het hotel of de zaak. Bij gevaar of een ongeluk `ernst=True`: geen grapje.
+- "Schreibt es mir" hoort in het bijschrift, niet meer in de film.
 
 `gevoel` per scène (mag leeg): groet, blij, trots, feit, vraag, gezellig, spanning, pasop, afscheid, terzijde, citaat.
 

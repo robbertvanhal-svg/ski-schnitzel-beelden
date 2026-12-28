@@ -11,6 +11,8 @@ x naar rechts; de hoogte van de sneeuw hoort bij y, dus een lid op de piste hoef
   bord        borden langs de rand: blauw (nummer 3), rood (7) of zwart (9); standaard geen        zaad      ander bos, andere glooiing
   vrij        zoveel meter voor de camera staan er geen bomen in de weg (standaard 1.2)
   spoor       oude sporen van andere skiërs (0..1, standaard .5)
+  strook      [binnen, buiten] zoveel meter zonder bomen links en rechts van de lift (2.4, 2.4)
+  stoel_weg   [[kant, nummer], ...] stoeltjes die de laag zelf in 3D zet (kant -1 gaat omhoog; plek y = nummer * 14 + kant * 2.2 * t)
   schans      [[y, hoog, lang], ...] een sneeuwschans dwars over de piste     plas      [[x, y, rx, ry, [t, x, y]], ...] smeltwater (kringen vanaf t)
 "camera" bij een piste mag ook meerijden:
   {"volg": naam, "kant": "voor" of "achter", "afstand": 6, "hoog": 2.3, "hoogte": 5.4, "mee": .8, "kijk": 1.05, "rust": .5}
@@ -339,7 +341,7 @@ class Piste:
                         continue
                     y = (j + q[1]) * cel
                     x = self.midden(y) + kant * (self.hb + 1.25 + 2.3 * rij_ + 2.0 * q[2] ** 1.5)
-                    if kant == self.s.get('liftkant', 1) and self.s.get('lift', True) and abs(abs(x - self.midden(y)) - self.hb - 4.4) < 2.4:
+                    if kant == self.s.get('liftkant', 1) and self.s.get('lift', True) and -self.s.get('strook', (2.4, 2.4))[0] < abs(x - self.midden(y)) - self.hb - 4.4 < self.s.get('strook', (2.4, 2.4))[1]:
                         continue                                                      # strook vrij onder de lift
                     if any(abs(y - w[1]) < 5 and kant == (1 if w[2] in ('rechts', 1) else -1) and w[0] == 'hooihut' for w in self.s.get('dingen', [])):
                         continue
@@ -456,6 +458,8 @@ class Piste:
             loop = 2.2 * t * s                                                            # stoeltjes: de ene kant omhoog, de andere omlaag
             a, b = sorted((oy + ri * 2.5, oy + ri * 100))
             for j in range(int((a - loop) // 14.) + 1, int((b - loop) // 14.) + 1):
+                if [s, j] in self.s.get('stoel_weg', ()):                              # deze stoel is een echt 3D-ding in de groep
+                    continue
                 y = j * 14. + loop
                 x, z = self.kabel(y, s)
                 k, r, d = V.punt(x, y, z + .15)

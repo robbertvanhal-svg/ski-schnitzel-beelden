@@ -24,11 +24,17 @@ import numpy as np
 
 import beweging as Bw
 import groep as Gr
+import doorlopen
 import houdingen as Hd
 import leefdecor as Ld
+import maatje as Mj
+import weerbeeld as Wb
 import maatslag
+import slotzin
+from plekken import plekken
 import stem
 import klanken
+import prent as Pr
 import teken as T
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -36,6 +42,7 @@ CACHE = os.environ.get('STUDIO_CACHE') or os.path.join(HIER, '.cache')
 FORMATEN = dict(post=(1080, 1350), vierkant=(1080, 1080), story=(1080, 1920), reel=(1080, 1920))
 FPS, TEKENINGEN = 24, 12          # Onkel krijgt 12 tekeningen per seconde, zoals oude tekenfilms
 LENGTE = 2.1                      # meter, van zool tot hoed
+MAATJE_OP = .20                    # meter van de hoedrand tot de deuk waar het maatje op zit
 KRAAI_VLUCHT = ('vl0', 'vl1', 'vl2', 'vl3', 'vl2', 'vl1')
 
 
@@ -163,6 +170,8 @@ def _onkel_houding(spec, laag, t, film):
         p = Hd.op_moment(h, t, aanloop=film and spec.get('stijl') == 'jaren50', vloeiend=bool(spec.get('vloeiend')))
     else:
         p = {**Hd.RUST, **Hd.houding(h)}
+    if laag.get('bezoek'):                   # het maatje op zijn hoed
+        p = Mj.invloed(p, laag['bezoek'], t)
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0),
                      None if 'tempo' in laag else spec.get('_tellen'), zwiep=not veert_mee(spec, film))
@@ -350,7 +359,7 @@ def regie(spec):
     x, y, h = o.get('x', .5), o.get('y', .95), o.get('hoogte', .62)
     if isinstance(x, list) or isinstance(y, list) or isinstance(h, list) or o.get('van') or o.get('vast'):
         return spec                                    # Onkel loopt of houdt iets vast: één vast standpunt
-    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart')]
+    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart', 'prent')]
     hd = o.get('houding', 'sta')
     H_ = [[0, hd]] if not isinstance(hd, list) else hd
     naam = lambda p: p if isinstance(p, str) else p.get('basis', 'eigen')
@@ -362,11 +371,13 @@ def regie(spec):
     for i, (t0, t1) in enumerate(zip(grenzen, grenzen[1:] + [spec['duur']])):
         P = {naam(p) for j, (t, p) in enumerate(H_) if t < t1 - .05 and (H_[j + 1][0] if j + 1 < len(H_) else 1e9) > t0 + .05}
         bord = any(l.get('van', 0) < t1 - .05 and (l.get('tot') or 1e9) > t0 + .05 for l in borden)
-        kaart_ = any(l['soort'] == 'kaart' and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
-        z = min(1.36 if bord else 1.5, .80 / h)
+        kaart_ = any(l['soort'] in ('kaart', 'prent') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
+        c = spec.get('titel') or {}
+        vraag = c.get('vorm') == 'vraag' and t0 < c.get('duur', 3.) - .1
+        z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h)
         kan = z >= 1.12 and not kaart_ and not P & set(BREED) and 'eigen' not in P
         if dicht and kan:                              # hoed net onder het bord, Onkel blijft op zijn plek in beeld
-            top = .30 if bord else .17
+            top = .335 if vraag else .30 if bord else .17
             shots.append(dict(van=t0, zoom=round(z, 3), x=round(x + (.5 - x) / z, 4), y=round(y - h - (top - .5) / z, 4)))
         else:
             shots.append(dict(van=t0, zoom=1.))
@@ -643,6 +654,7 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
             T.leg(fr, d, (ax * d.shape[1], ay * d.shape[0]), px, py, b / d.shape[1], nu(v.get('draai', 0), t) + mee, v.get('spiegel', False))
     vast(True)
     T.leg(fr, l, info['voet'], x, y, z)
+    spec['_hoed'] = *((np.array(info['hoed']) - info['voet']) * z + (x, y)), m      # daar kan het maatje op zitten
     ademwolkjes(fr, spec, laag, t, info, x, y, z, film)
     vast(False)
 
@@ -842,7 +854,7 @@ def lichtjes(fr, x, top, onder, halve_breedte, aantal, t, ster, ballen=0, slinge
 
 
 def s_in_decor(l):
-    return l['soort'] not in SCHERM + ('onkel', 'sneeuw', 'raam', 'vuurgloed', 'wimpels')
+    return l['soort'] not in SCHERM + ('onkel', 'maatje', 'sneeuw', 'raam', 'vuurgloed', 'wimpels')
 
 
 def voorgrond(fr, d, x, y, breedte, wazig, donker):
@@ -864,10 +876,12 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     if film or spec.get('_moment') is not None:
         if t < van or (tot is not None and t >= tot):
             return
-        if van > 0 and l['soort'] not in ('onkel', 'sneeuw', 'schaduw'):      # springt in beeld
+        if van > 0 and l['soort'] not in ('onkel', 'sneeuw', 'schaduw', 'maatje'):      # springt in beeld
             pop = .72 + .28 * Hd.terug((t - van) / .3)      # begint al bijna op maat, dus geen piepklein bordje
     if l['soort'] == 'groep':
         return teken_groep(fr, spec, l, t, film, kwaliteit)
+    if l['soort'] == 'prent':     # standaard rechts naast Onkel, tussen bord en ondertitel
+        l = {'x': .755, 'y': .455, **l}
     if s_in_decor(l):
         l = in_shot(l, spec, t)
     x, y, r = nu(l.get('x', .5), t) * W, nu(l.get('y', .5), t) * H, nu(l.get('draai', 0), t)
@@ -878,6 +892,10 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         p = l.get('pose', 'zit0')
         p = KRAAI_VLUCHT[int(t * 12 + 1e-6) % 6] if p == 'vlieg' else p
         T.kraai(fr, p, x, y, nu(l.get('hoogte', .12), t) * H * pop, l.get('spiegel', False), r)
+    elif s == 'maatje':
+        if spec.get('_hoed'):
+            hx, hy, m = spec['_hoed']
+            Mj.teken(fr, l, t, hx, hy - MAATJE_OP * m, Mj.HOOGTE * H * spec.get('_shot', (1.,))[0], lambda d, a, b, w: ding_in_licht(d, a, b, w, spec, t))
     elif s == 'ding':
         d, b = T.ding(l['naam']), nu(l.get('breedte', .3), t) * W
         g = ding_in_licht(d, x, y, b, spec, t) if l.get('belicht', True) else d
@@ -931,7 +949,10 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     elif s == 'wimpels':
         T.wimpels(fr, l.get('y', .02) * H, l.get('aantal', 9), t)
     elif s == 'sneeuw':
-        T.sneeuw(fr, t, l.get('aantal', 200), tekeningen(spec))
+        if spec.get('_weerbeeld'):
+            Wb.lucht(fr, spec['_weerbeeld'], t, tekeningen(spec))
+        else:
+            T.sneeuw(fr, t, l.get('aantal', 200), tekeningen(spec))
     elif s == 'schaduw':
         T.schaduw(fr, x, y, l.get('breedte', .3) * W / 2)
     elif s == 'raam':             # raam met nachtlucht en vallende sneeuw: x, y (midden), breedte, hoogte
@@ -949,6 +970,11 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         cv2.circle(fr, (int(x), int(y)), max(3, int(l.get('straal', .05) * W * .18)), (200, 245, 255), -1, cv2.LINE_AA)
     elif s == 'kaart':            # kaart van Oostenrijk met weer-pins: x, y (midden), breedte, pins, licht
         kaart(fr, l, t, x, y, nu(l.get('breedte', .86), t) * W * pop)
+    elif s == 'clip':             # vult het hele beeld, zie clip_op
+        pass
+    elif s == 'prent':            # getekend kaartje bij de zin: prent, waarde, bij (zie prent.py)
+        u = (t - van - .15) / 1.1 if film else 1.
+        T.plak(fr, Pr.kaartje(l, u), x, y, nu(l.get('breedte', .42), t) * W / Pr.B * pop, r - 1.5)
     else:
         raise SystemExit(f"Onbekende soort laag '{s}'")
 
@@ -1000,9 +1026,12 @@ def _kaart_basis(bw):
 
 def _weer_icoon(fr, soort, x, y, r):
     if soort in ('zon', 'zonwolk'):
-        cv2.circle(fr, (int(x - r * .25), int(y - r * .2)), int(r * .62), (80, 212, 254), -1, cv2.LINE_AA)
-        cv2.circle(fr, (int(x - r * .25), int(y - r * .2)), int(r * .62), T.INKT, max(2, int(r / 9)), cv2.LINE_AA)
-    if soort != 'zon':
+        zx, zy, zr = (x, y + r * .3, r * .74) if soort == 'zon' else (x - r * .42, y - r * .30, r * .66)     # bij zonwolk steekt de zon boven de wolk uit
+        cv2.circle(fr, (int(zx), int(zy)), int(zr), (80, 212, 254), -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(zx), int(zy)), int(zr), T.INKT, max(2, int(r / 9)), cv2.LINE_AA)
+    if soort == 'zonwolk':
+        T.wolk(fr, x + r * .32, y + r * .42, r / 160, (250, 250, 248))
+    elif soort != 'zon':
         T.wolk(fr, x + r * .1, y + r * .1, r / 120, (250, 250, 248) if soort != 'regen' else (215, 215, 220))
     if soort == 'sneeuw':
         for k in (-1, 0, 1):
@@ -1128,7 +1157,7 @@ def kaart(fr, l, t, x, y, bw):
 
 
 # ---------- stijl "jaren50": oude kersttekenfilm. Onkel zelf wordt niet anders getekend.
-SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart')          # liggen op het filmbeeld, bewegen niet mee met de camera
+SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart', 'prent')          # liggen op het filmbeeld, bewegen niet mee met de camera
 
 
 def raam(fr, x, y, w, h, t):
@@ -1224,7 +1253,7 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     lagen = spec.get('lagen', [])
     ACHTER, LICHT = ('raam', 'vuurgloed'), ('lantaarn', 'sneeuw')
     if spec.get('nacht') and lichtspec(spec):      # met een lichtbron houdt Onkel 's nachts zijn eigen kleuren
-        LICHT += ('onkel',)
+        LICHT += ('onkel', 'maatje')
     for l in lagen:                                # achterste vlak: decor + ramen + vuurgloed
         if l['soort'] in ACHTER:
             teken_laag(fr, spec, l, t, film, kwaliteit)
@@ -1266,6 +1295,8 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     for l in lagen:                                # voorste vlak beweegt het meest
         if l['soort'] == 'voorgrond':
             teken_laag(fr, spec, {**l, 'x': nu(l.get('x', .5), t) + 2.2 * dx / fr.shape[1], 'y': nu(l.get('y', .5), t) + 2.2 * dy / fr.shape[0]}, t, film, kwaliteit)
+    if spec.get('_weerbeeld'):                     # sneeuwbui, zon of kou van de plaats die op de kaart oplicht
+        fr = Wb.ervoor(fr, spec['_weerbeeld'], t, tekeningen(spec))
     fr = hoeken_en_raster(fr)
     for l in lagen:
         if l['soort'] in SCHERM:
@@ -1304,7 +1335,7 @@ def titelkaart(spec, t):
 def titelduur(spec):
     """Seconden die de openingstitel vóór de eerste scène inneemt; een titel als band ligt over de scène heen en kost geen tijd."""
     c = spec.get('titel')
-    return c.get('duur', 2.4) if c and c.get('vorm') != 'band' else 0
+    return c.get('duur', 2.4) if c and c.get('vorm') not in ('band', 'vraag') else 0
 
 
 def titelband(fr, spec, t):
@@ -1343,6 +1374,69 @@ def titelband(fr, spec, t):
     return fr
 
 
+def vraagbord(fr, spec, t):
+    """Titel met "vorm": "vraag": de film begint meteen met Onkel en een korte vraag groot op een rood bord, dus ook op de omslag.
+    De camera veert in het eerste halve seconde naar achteren; na "duur" seconden (standaard 3) gaat het bord omhoog en komt het gewone bord."""
+    W, H = spec['_maat']
+    c = spec['titel']
+    weg = c.get('duur', 3.)
+    if t < .5:
+        z = 1 + .16 * (1 - Hd.zacht(t / .5))
+        fr = cv2.warpAffine(fr, np.float32([[z, 0, W * .36 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    if t >= weg:
+        return fr
+
+    def bord():
+        b, sz = int(W * .90), int(W * .098)
+        woorden, regels = c.get('tekst', '').split(), []
+        n = 1 if len(c.get('tekst', '')) <= 15 else 2 if len(c.get('tekst', '')) <= 34 else 3                  # regels ongeveer even lang
+        while woorden:
+            doel = len(' '.join(woorden)) / max(1, n - len(regels))
+            k = min(range(1, len(woorden) + 1), key=lambda q: abs(len(' '.join(woorden[:q])) - doel)) if len(regels) < n - 1 else len(woorden)
+            regels.append(' '.join(woorden[:k]))
+            woorden = woorden[k:]
+        L = [T.letters(r, T.TEKST, sz, (255, 246, 222), 9, 0) for r in regels]
+        z = min(1., .86 * b / max(g.shape[1] for g in L))
+        L = [T.letters(c.get('naam', 'De Ski-Schnitzel'), T.GOTISCH, int(W * .046), (250, 214, 120), 5, 0)] + [cv2.resize(g, None, fx=z, fy=z, interpolation=cv2.INTER_AREA) for g in L]
+        stap = int(sz * z * 1.16)
+        h, rand = int(W * .098) + stap * len(regels) + int(W * .035), 12
+        p = np.zeros((h + 24, b + 24, 4), np.uint8)
+        y, x = np.mgrid[0:h, 0:b].astype(np.float32)
+        doek = np.array((30, 24, 120), np.float32) * np.clip(1.22 - .75 * np.hypot((x - b / 2) / b, (y - h / 2) / h), .4, 1.2)[..., None]
+        p[rand:rand + h, rand:rand + b, :3], p[rand:rand + h, rand:rand + b, 3] = doek.astype(np.uint8), 255
+        cv2.rectangle(p, (rand, rand), (rand + b, rand + h), (*T.INKT[:3], 255), 9, cv2.LINE_AA)
+        for d, dik in ((16, 7), (30, 3)):
+            cv2.rectangle(p, (rand + d, rand + d), (rand + b - d, rand + h - d), (60, 170, 225, 255), dik, cv2.LINE_AA)
+        for i, g in enumerate(L):
+            m = rand + (int(W * .062) if i == 0 else int(W * .098) + stap * (i - 1) + stap // 2)
+            y0, x0 = max(0, m - g.shape[0] // 2), (p.shape[1] - g.shape[1]) // 2
+            deel = p[y0:y0 + g.shape[0], x0:x0 + g.shape[1], :3]
+            g = g[:deel.shape[0]]
+            deel[:] = (g[..., :3] + deel * (1 - g[..., 3:] / 255.)).clip(0, 255).astype(np.uint8)
+        return p
+    l = T.onthoud(('vraagbord', W, H, c.get('tekst'), c.get('naam')), bord)
+    h = l.shape[0]
+    u = max(0., (t - weg + .42) / .42)
+    y = H * .066 + h / 2 + H * (.018 * math.sin(math.pi * min(1, u / .4)) - .42 * max(0, (u - .3) / .7) ** 2)
+    draai = 1.3 * math.sin(2 * math.pi * .7 * t) * math.exp(-.8 * t)
+    for k in (-.3, .3):
+        for kleur, dik in ((T.INKT, 13), ((92, 142, 190), 7)):
+            cv2.line(fr, (int(W * (.5 + k)), 0), (int(W * (.5 + k)), int(max(0, y - h * .45))), kleur, dik, cv2.LINE_AA)
+    T.plak(fr, l, W / 2, y, 1., draai)
+    return fr
+
+
+def met_vraag(spec):
+    """Bij een titel met "vorm": "vraag" wacht het eerste gewone bord tot het vraagbord weg is."""
+    c = spec.get('titel')
+    if c and c.get('vorm') == 'vraag':
+        weg = c.get('duur', 3.)
+        for l in spec.get('lagen', []):
+            if l['soort'] in ('bord', 'prent') and l.get('van', 0) < weg and (l.get('tot') or 1e9) > weg + 1.5:
+                l['van'] = weg
+    return spec
+
+
 def voorduur(spec):
     """Seconden vóór de hoofdscène: openingstitel + voorshots."""
     return titelduur(spec) + sum(v['duur'] for v in spec.get('voorshots', []))
@@ -1368,12 +1462,27 @@ def eerste_beeld(spec, t, film, kwaliteit):
     return beeld(spec, t, film, kwaliteit)
 
 
+def rondje(fr, spec, t, film, kwaliteit):
+    """"rondje": true bij een film die met een vraag begint: in de laatste halve seconde waait het slotbeeld weg en staat het allereerste beeld er weer.
+    Speelt de film opnieuw af, dan zie je geen harde overgang. Praat Onkel tot vlak voor het eind, dan gebeurt er niets."""
+    begin = spec.get('duur', 0) - 1 / FPS - VEEG
+    if not spec.get('rondje') or not film or spec.get('voorshots') or t <= begin:
+        return fr
+    laatste = max((s['van'] + w[-1][0] + w[-1][1] for l in spec['lagen'] if l['soort'] == 'onkel' for s in stemmen(spec, l) for w in [woordtijden(s)] if w), default=None)
+    if laatste is None or laatste > begin - .8:
+        return fr
+    eerste = T.onthoud(('rondje', id(spec)), lambda: vraagbord(eerste_beeld(spec, 0., film, kwaliteit), spec, 0.))
+    return sneeuwveeg(fr, eerste, min(1., (t - begin) / VEEG))
+
+
 def met_titel(spec, t, film, kwaliteit):
     """Beeld op tijd t van de hele film, inclusief openingstitel en iris naar de eerste scène."""
     td = titelduur(spec)
     if t >= td:
         fr = eerste_beeld(spec, t - td, film, kwaliteit)
-        return titelband(fr, spec, t) if spec.get('titel') and not td else fr
+        if spec.get('titel') and not td:
+            return rondje(vraagbord(fr, spec, t), spec, t, film, kwaliteit) if spec['titel'].get('vorm') == 'vraag' else titelband(fr, spec, t)
+        return fr
     fr = titelkaart(spec, t)
     iris = .6
     if t > td - iris:                              # iris gaat open naar de eerste scène
@@ -1387,8 +1496,62 @@ def met_titel(spec, t, film, kwaliteit):
     return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film)
 
 
+CLIPS = os.path.join(T.BEELDEN, 'clips')
+_band = {}                        # per proces: het open clipje en het nummer van het volgende beeld
+
+
+def clip_op(spec, t):
+    """De laag "clip" die op tijd t het hele beeld vult (een vooraf getekend shot, zoals Onkel op ski's), of None."""
+    for l in spec.get('lagen', []):
+        if l['soort'] == 'clip':
+            eind = min(l.get('tot') or 1e9, l.get('van', 0) + (clip_beelden(l['naam']) / FPS - l.get('begin', 0)) / clip_tempo(l))
+            if l.get('van', 0) - 1e-6 <= t < eind - 1e-6:
+                return l
+
+
+def clip_beelden(naam):
+    pad = os.path.join(CLIPS, naam + '.mp4')
+    if not os.path.exists(pad):
+        raise SystemExit(f"Onbekend clipje '{naam}'. Kies uit: {', '.join(sorted(f[:-4] for f in os.listdir(CLIPS) if f.endswith('.mp4')))}")
+    return T.onthoud(('clip', naam), lambda: int(cv2.VideoCapture(pad).get(cv2.CAP_PROP_FRAME_COUNT)))
+
+
+def clip_tempo(l):
+    """Is een clipje net iets te kort voor de zin (tot 15%), dan speelt het iets rustiger; anders flitst Onkel aan het eind nog even in beeld."""
+    lang = clip_beelden(l['naam']) / FPS - l.get('begin', 0)
+    k = lang / max(.1, (l.get('tot') or l.get('van', 0) + lang) - l.get('van', 0))
+    return k if .85 <= k < 1 else 1.
+
+
+def clip_beeld(l, t, W, H):
+    # 27 dec 2026: afronden gaf op het laatste moment van een clip beeld n (bestaat niet); dat liet de film vastlopen.
+    i = min(max(0, int(round(((t - l.get('van', 0)) * clip_tempo(l) + l.get('begin', 0)) * FPS))), clip_beelden(l['naam']) - 1)
+    if l['naam'] in _band and _band[l['naam']][1] == i + 1:              # hetzelfde beeld nog een keer (rustiger tempo)
+        return _band[l['naam']][2].copy()
+    if l['naam'] not in _band or _band[l['naam']][1] != i:
+        c = _band.get(l['naam'], (None,))[0] or cv2.VideoCapture(os.path.join(CLIPS, l['naam'] + '.mp4'))
+        c.set(cv2.CAP_PROP_POS_FRAMES, i)
+        _band[l['naam']] = [c, i, None]
+    goed, fr = _band[l['naam']][0].read()
+    if not goed:
+        raise SystemExit(f"Beeld {i} van clipje '{l['naam']}' is niet te lezen")
+    h, w = fr.shape[:2]
+    z = max(W / w, H / h)
+    if (w, h) != (W, H):
+        fr = cv2.warpAffine(fr, np.float32([[z, 0, (W - w * z) / 2], [0, z, (H - h * z) / 2]]), (W, H), flags=cv2.INTER_LINEAR)
+    _band[l['naam']][1:] = [i + 1, fr]
+    return fr.copy()
+
+
 def beeld(spec, t, film, kwaliteit):
     W, H = spec['_maat']
+    c = clip_op(spec, t)
+    if c:                         # het clipje heeft zijn licht en korrel al; alleen borden en ondertitels komen erover
+        fr = clip_beeld(c, t, W, H)
+        for l in spec['lagen']:
+            if l['soort'] in SCHERM:
+                teken_laag(fr, spec, l, t, film, kwaliteit)
+        return fr
     if spec.get('_decors'):
         D = spec['_decors']
         i = max(k for k in range(len(D)) if k == 0 or t + 1e-6 >= D[k][0] - VEEG / 2)
@@ -1444,6 +1607,30 @@ def met_houdingen(spec):
     return spec
 
 
+def met_doorlopen(spec):
+    """Muziek die aan het eind moet uitvloeien maar korter is dan de film, loopt door. "herhaal": false bij het geluid zet dat uit."""
+    if 'duur' not in spec or not any(g.get('uitvloeien') and g.get('herhaal', True) for g in spec.get('geluid', [])):
+        return spec
+    lijst_ = []
+    for g in spec['geluid']:
+        nodig = spec['duur'] + voorduur(spec) - g.get('van', 0)
+        try:
+            pad = pad_van(spec, g['bestand'])
+            if g.get('uitvloeien') and g.get('herhaal', True) and nodig > 3:
+                lang = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', pad], capture_output=True, check=True, text=True).stdout)
+                if lang < nodig - .1:
+                    os.makedirs(CACHE, exist_ok=True)
+                    sleutel = json.dumps([os.path.basename(pad), os.path.getsize(pad), round(nodig, 2), 1])
+                    uit = os.path.join(CACHE, 'lied-' + hashlib.sha1(sleutel.encode()).hexdigest()[:16] + '.wav')
+                    if os.path.exists(uit) or doorlopen.doorlopen(pad, nodig + .05, uit):
+                        g = {**g, 'bestand': uit}
+        except Exception as e:                                       # nooit een film laten mislukken om de muziek
+            print('muziek loopt niet door:', e)
+        lijst_.append(g)
+    spec['geluid'] = lijst_
+    return spec
+
+
 def met_maat(spec):
     """Bij jaren50 veert Onkel op de maat van de muziek. Het lied komt uit "maat" (een bestand) of anders uit het eerste geluid; "maat": false zet het uit."""
     m = spec.get('maat', True)
@@ -1469,16 +1656,24 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return met_decors(regie(opgeruimd(met_maat(met_houdingen(spec)))))
+    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, plekken,
+                 lambda s: slotzin.ondertitels(s, woordtijden), regie, met_decors, Mj.maatje):
+        spec = stap(spec)
+    return spec
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
     spec['_moment'] = moment
+    for _, sub in spec.get('_decors', []):
+        sub['_moment'] = moment
     t = moment or 0.
     render_onkel([onkel_opdracht(spec, l, t, False, kwaliteit) for l in spec.get('lagen', []) if l['soort'] == 'onkel'] +
                  [o for l in spec.get('lagen', []) if l['soort'] == 'groep' for _, o in groep_opdrachten(spec, l, t, kwaliteit)], werkers)
     opties = [cv2.IMWRITE_JPEG_QUALITY, 94] if uit.lower().endswith(('.jpg', '.jpeg')) else []
-    if not cv2.imwrite(uit, beeld(spec, t, False, kwaliteit), opties):
+    fr = beeld(spec, t, False, kwaliteit)
+    if (spec.get('titel') or {}).get('vorm') == 'vraag':
+        fr = vraagbord(fr, spec, t)
+    if not cv2.imwrite(uit, fr, opties):
         raise SystemExit('Kon niet schrijven: ' + uit)
 
 
@@ -1490,7 +1685,10 @@ def montage_start(spec, kwaliteit):
 
 def montage_stuk(i, j):
     spec, kwaliteit = _werk
-    return b''.join(met_titel(spec, k / FPS, True, kwaliteit).tobytes() for k in range(i, j))
+    try:
+        return b''.join(met_titel(spec, k / FPS, True, kwaliteit).tobytes() for k in range(i, j))
+    except SystemExit as e:       # 27 dec 2026: SystemExit in een werker liet de pool eeuwig wachten; nu een gewone fout
+        raise RuntimeError(f'beeld {i}-{j}: {e}') from None
 
 
 def montage(spec, n, kwaliteit, stuk=8):
@@ -1523,7 +1721,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     onkels = [l for l in spec.get('lagen', []) if l['soort'] == 'onkel']
     groepen = [l for l in spec.get('lagen', []) if l['soort'] == 'groep']
     klok = [time.time()]
-    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) and in_beeld(spec, l, i / FPS)] +
+    render_onkel([onkel_opdracht(spec, l, i / FPS, True, kwaliteit) for l in onkels for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) and in_beeld(spec, l, i / FPS) and not clip_op(spec, i / FPS)] +
                  [o for l in groepen for i in range(n - int(round(td * FPS))) if zin(l, i / FPS) for _, o in groep_opdrachten(spec, l, i / FPS, kwaliteit)], werkers)
     klok.append(time.time())
     geluid = [{**z, 'van': z['van'] + td} for l in onkels + [m for g in groepen for m in g['leden'].values()] for z in stemmen(spec, l)]   # stemmen na de titel

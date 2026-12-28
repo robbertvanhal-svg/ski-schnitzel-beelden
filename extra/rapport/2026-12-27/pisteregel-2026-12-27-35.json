@@ -1,0 +1,606 @@
+{
+ "formaat": "reel",
+ "duur": 29.89,
+ "achtergrond": {
+  "naam": "dalstation_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    29.89,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-27-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.015,
+       0.315,
+       "Grüß"
+      ],
+      [
+       0.33,
+       0.24,
+       "euch"
+      ],
+      [
+       1.18,
+       0.18,
+       "Wisst"
+      ],
+      [
+       1.38,
+       0.09,
+       "ihr"
+      ],
+      [
+       1.5008,
+       0.4792,
+       "eigentlich"
+      ],
+      [
+       2.0,
+       0.21,
+       "welche"
+      ],
+      [
+       2.2407,
+       0.2093,
+       "Nummer"
+      ],
+      [
+       2.5086,
+       0.0914,
+       "ihr"
+      ],
+      [
+       2.6367,
+       0.3433,
+       "wählt"
+      ],
+      [
+       3.08,
+       0.04,
+       "wenn"
+      ],
+      [
+       3.1818,
+       0.0382,
+       "ihr"
+      ],
+      [
+       3.2724,
+       0.0576,
+       "am"
+      ],
+      [
+       3.37,
+       0.27,
+       "Berg"
+      ],
+      [
+       3.6637,
+       0.0863,
+       "in"
+      ],
+      [
+       3.75,
+       0.52,
+       "Österreich"
+      ],
+      [
+       4.29,
+       0.08,
+       "die"
+      ],
+      [
+       4.3877,
+       0.4323,
+       "Bergrettung"
+      ],
+      [
+       4.8752,
+       0.3248,
+       "braucht"
+      ]
+     ],
+     "tekst": "Grüß euch! Wisst ihr eigentlich, welche Nummer ihr wählt, wenn ihr am Berg in Österreich die Bergrettung braucht …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-27-stem\\zin02.wav",
+     "van": 6.853,
+     "woorden": [
+      [
+       0.0,
+       0.28,
+       "Das"
+      ],
+      [
+       0.28,
+       0.04,
+       "ist"
+      ],
+      [
+       0.32,
+       0.06,
+       "der"
+      ],
+      [
+       0.4658,
+       0.4142,
+       "alpine"
+      ],
+      [
+       0.9057,
+       0.5243,
+       "Notruf"
+      ],
+      [
+       1.63,
+       0.06,
+       "und"
+      ],
+      [
+       1.7097,
+       0.0503,
+       "der"
+      ],
+      [
+       1.7999,
+       0.2001,
+       "hat"
+      ],
+      [
+       2.0119,
+       0.1481,
+       "nur"
+      ],
+      [
+       2.211,
+       0.219,
+       "drei"
+      ],
+      [
+       2.4977,
+       0.4923,
+       "Ziffern"
+      ],
+      [
+       3.27,
+       0.29,
+       "nämlich"
+      ],
+      [
+       3.5993,
+       0.4507,
+       "eins"
+      ],
+      [
+       4.34,
+       0.16,
+       "vier"
+      ],
+      [
+       4.77,
+       0.24,
+       "null"
+      ],
+      [
+       5.34,
+       0.78,
+       "Hundertvierzig"
+      ]
+     ],
+     "tekst": "Das ist der alpine Notruf, und der hat nur drei Ziffern, nämlich eins, vier, null. *Hundertvierzig*!",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-27-stem\\zin03.wav",
+     "van": 13.569,
+     "woorden": [
+      [
+       0.0,
+       0.18,
+       "Und"
+      ],
+      [
+       0.18,
+       0.4,
+       "alarmieren"
+      ],
+      [
+       0.6776,
+       0.2024,
+       "könnt"
+      ],
+      [
+       0.9589,
+       0.0311,
+       "ihr"
+      ],
+      [
+       1.0773,
+       0.1527,
+       "auch"
+      ],
+      [
+       1.25,
+       0.12,
+       "über"
+      ],
+      [
+       1.38,
+       0.1,
+       "den"
+      ],
+      [
+       1.5229,
+       0.5471,
+       "europäischen"
+      ],
+      [
+       2.094,
+       0.476,
+       "Notruf"
+      ],
+      [
+       2.93,
+       0.08,
+       "das"
+      ],
+      [
+       3.0353,
+       0.0947,
+       "ist"
+      ],
+      [
+       3.1593,
+       0.1007,
+       "die"
+      ],
+      [
+       3.2954,
+       0.1846,
+       "Nummer"
+      ],
+      [
+       3.6,
+       0.26,
+       "eins"
+      ],
+      [
+       4.02,
+       0.28,
+       "eins"
+      ],
+      [
+       4.42,
+       0.24,
+       "zwei"
+      ]
+     ],
+     "tekst": "Und alarmieren könnt ihr auch über den europäischen Notruf, das ist die Nummer eins, eins, zwei.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-27-stem\\zin04.wav",
+     "van": 18.894,
+     "woorden": [
+      [
+       0.0,
+       0.25,
+       "Also"
+      ],
+      [
+       0.25,
+       0.21,
+       "merkt"
+      ],
+      [
+       0.52,
+       0.13,
+       "euch"
+      ],
+      [
+       0.6792,
+       0.0808,
+       "die"
+      ],
+      [
+       0.8183,
+       0.2117,
+       "zwei"
+      ],
+      [
+       1.0721,
+       0.1679,
+       "Nummern"
+      ],
+      [
+       1.3117,
+       0.2183,
+       "gut"
+      ],
+      [
+       1.85,
+       0.21,
+       "bevor"
+      ],
+      [
+       2.1257,
+       0.0543,
+       "ihr"
+      ],
+      [
+       2.2247,
+       0.5053,
+       "losfahrt"
+      ],
+      [
+       3.08,
+       0.08,
+       "weil"
+      ],
+      [
+       3.17,
+       0.08,
+       "man"
+      ],
+      [
+       3.2639,
+       0.0861,
+       "sie"
+      ],
+      [
+       3.3915,
+       0.1585,
+       "dann"
+      ],
+      [
+       3.6236,
+       0.4164,
+       "parat"
+      ],
+      [
+       4.0461,
+       0.1939,
+       "hat"
+      ],
+      [
+       4.49,
+       0.04,
+       "wenn"
+      ],
+      [
+       4.5437,
+       0.0863,
+       "es"
+      ],
+      [
+       4.6512,
+       0.2888,
+       "darauf"
+      ],
+      [
+       4.98,
+       0.41,
+       "ankommt"
+      ]
+     ],
+     "tekst": "Also merkt euch die zwei Nummern gut, bevor ihr losfahrt, weil man sie dann parat hat, wenn es darauf ankommt.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\pisteregel\\film-2026-12-27-stem\\zin05.wav",
+     "van": 24.966,
+     "woorden": [
+      [
+       0.01,
+       0.2,
+       "Passt"
+      ],
+      [
+       0.3,
+       0.07,
+       "gut"
+      ],
+      [
+       0.3964,
+       0.2436,
+       "auf"
+      ],
+      [
+       0.67,
+       0.15,
+       "euch"
+      ],
+      [
+       0.8534,
+       0.2366,
+       "auf"
+      ],
+      [
+       1.55,
+       0.25,
+       "Pfiat"
+      ],
+      [
+       1.88,
+       0.17,
+       "enk"
+      ],
+      [
+       2.32,
+       0.06,
+       "und"
+      ],
+      [
+       2.4079,
+       0.2521,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Passt gut auf euch auf! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Noodnummer",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.853
+  },
+  {
+   "soort": "bord",
+   "kop": "Alpine noodnummer",
+   "tekst": "Bergredding Oostenrijk: 140",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.853,
+   "tot": 13.569
+  },
+  {
+   "soort": "bord",
+   "kop": "Kan ook",
+   "tekst": "Europees noodnummer: 112",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.569,
+   "tot": 18.894
+  },
+  {
+   "soort": "bord",
+   "kop": "Onthoud",
+   "tekst": "140 · 112",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.894,
+   "tot": 24.966
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "bergrettung.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 24.966,
+   "tot": 29.89
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "140",
+   "bij": "alpine noodnummer",
+   "van": 6.853,
+   "tot": 13.569
+  },
+  {
+   "soort": "prent",
+   "prent": "getal",
+   "waarde": "112",
+   "bij": "Europees noodnummer",
+   "van": 13.569,
+   "tot": 18.894
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Weet je welk nummer je belt als je in Oostenrijk de bergredding nodig hebt?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.853
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dat is het alpine noodnummer, en dat heeft maar drie cijfers: 140!",
+   "y": 0.975,
+   "van": 6.853,
+   "tot": 13.569
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Alarmeren kan ook via het Europese noodnummer: 112.",
+   "y": 0.975,
+   "van": 13.569,
+   "tot": 18.894
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Onthoud die twee nummers dus goed voor je vertrekt, dan heb je ze paraat.",
+   "y": 0.975,
+   "van": 18.894,
+   "tot": 24.966
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Pas goed op jezelf! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 24.966,
+   "tot": 29.89
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\abendrot-zirland.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

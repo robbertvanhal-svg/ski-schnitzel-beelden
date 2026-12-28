@@ -1,0 +1,18 @@
+1 {'gevoel': 'vraag', 'toon': 193, 'melodie': 3.45, 'doel': 4.8, 'kracht': 7.8, 'tempo': 6.2, 'doeltempo': 4.7, 'pauzes': 2, 'langste_pauze': 0.46}
+2 {'gevoel': 'spanning', 'toon': 200, 'melodie': 3.8, 'doel': 3.8, 'kracht': 8.2, 'tempo': 6.4, 'doeltempo': 3.9, 'pauzes': 4, 'langste_pauze': 0.74}
+3 {'gevoel': 'trots', 'toon': 208, 'melodie': 3.57, 'doel': 4.6, 'kracht': 7.4, 'tempo': 6.4, 'doeltempo': 4.6, 'pauzes': 2, 'langste_pauze': 0.3}
+4 {'gevoel': 'citaat', 'toon': 204, 'melodie': 3.45, 'doel': 5.4, 'kracht': 8.4, 'tempo': 5.3, 'doeltempo': 5.1, 'pauzes': 2, 'langste_pauze': 0.42}
+5 {'gevoel': 'pasop', 'toon': 181, 'melodie': 3.51, 'doel': 4.4, 'kracht': 7.8, 'tempo': 6.1, 'doeltempo': 4.2, 'pauzes': 1, 'langste_pauze': 0.43}
+6 {'gevoel': 'afscheid', 'toon': 204, 'melodie': 2.79, 'doel': 5.0, 'kracht': 8.2, 'tempo': 6.2, 'doeltempo': 4.4, 'pauzes': 3, 'langste_pauze': 0.34}
+mimiek {'houdingen': 8, 'langst_zelfde': 6.1, 'knippert': 30, 'blikken': 28, 'wenkbrauwen': 0.46, 'onveilige_armen': 0}
+- zin 1 (vraag) klinkt vlak: melodie 3.45 waar 4.8 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 1 (vraag) is te snel: 6.2 lettergrepen per seconde, 4.7 past beter
+- zin 2 (spanning) is te snel: 6.4 lettergrepen per seconde, 3.9 past beter
+- zin 3 (trots) klinkt vlak: melodie 3.57 waar 4.6 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 3 (trots) is te snel: 6.4 lettergrepen per seconde, 4.6 past beter
+- zin 4 (citaat) klinkt vlak: melodie 3.45 waar 5.4 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 5 (pasop) klinkt vlak: melodie 3.51 waar 4.4 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 5 (pasop) is te snel: 6.1 lettergrepen per seconde, 4.2 past beter
+- zin 6 (afscheid) klinkt vlak: melodie 2.79 waar 5.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 6 (afscheid) is te snel: 6.2 lettergrepen per seconde, 4.4 past beter
+- een houding blijft 6.1 s staan; zet "houding": "auto" of voeg er een toe

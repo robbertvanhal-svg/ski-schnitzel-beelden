@@ -1,0 +1,661 @@
+{
+ "formaat": "reel",
+ "duur": 36.78,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    36.78,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-19-za-26dec-lawinegevaar-stem\\zin01.wav",
+     "van": 1.0,
+     "woorden": [
+      [
+       0.015,
+       0.345,
+       "Grüß"
+      ],
+      [
+       0.36,
+       0.29,
+       "euch"
+      ],
+      [
+       1.01,
+       0.34,
+       "Endlich"
+      ],
+      [
+       1.36,
+       0.15,
+       "wieder"
+      ],
+      [
+       1.5811,
+       0.3189,
+       "Sonne"
+      ],
+      [
+       2.03,
+       0.1,
+       "aber"
+      ],
+      [
+       2.16,
+       0.26,
+       "wisst"
+      ],
+      [
+       2.5,
+       0.09,
+       "ihr"
+      ],
+      [
+       2.63,
+       0.05,
+       "wie"
+      ],
+      [
+       2.7141,
+       0.5259,
+       "gefährlich"
+      ],
+      [
+       3.2487,
+       0.1613,
+       "es"
+      ],
+      [
+       3.4738,
+       0.4362,
+       "abseits"
+      ],
+      [
+       3.95,
+       0.04,
+       "der"
+      ],
+      [
+       4.0736,
+       0.3064,
+       "Pisten"
+      ],
+      [
+       4.4469,
+       0.3631,
+       "gerade"
+      ],
+      [
+       4.8309,
+       0.3091,
+       "ist"
+      ]
+     ],
+     "tekst": "Grüß euch! Endlich wieder Sonne, aber wisst ihr, wie gefährlich es abseits der Pisten gerade ist …?",
+     "gevoel": "vraag"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-19-za-26dec-lawinegevaar-stem\\zin02.wav",
+     "van": 6.754,
+     "woorden": [
+      [
+       0.0,
+       0.13,
+       "In"
+      ],
+      [
+       0.13,
+       0.33,
+       "großen"
+      ],
+      [
+       0.5612,
+       0.2888,
+       "Teilen"
+      ],
+      [
+       0.8862,
+       0.1538,
+       "von"
+      ],
+      [
+       1.09,
+       0.36,
+       "Tirol"
+      ],
+      [
+       1.4942,
+       0.1658,
+       "gilt"
+      ],
+      [
+       1.72,
+       0.43,
+       "oberhalb"
+      ],
+      [
+       2.1763,
+       0.1437,
+       "von"
+      ],
+      [
+       2.3547,
+       0.1953,
+       "rund"
+      ],
+      [
+       2.552,
+       0.678,
+       "zweitausend"
+      ],
+      [
+       3.24,
+       0.31,
+       "Metern"
+      ],
+      [
+       3.5887,
+       0.0513,
+       "die"
+      ],
+      [
+       3.7019,
+       0.9081,
+       "Lawinenwarnstufe"
+      ],
+      [
+       4.6664,
+       0.2836,
+       "vier"
+      ],
+      [
+       5.39,
+       0.04,
+       "und"
+      ],
+      [
+       5.4615,
+       0.1285,
+       "das"
+      ],
+      [
+       5.6092,
+       0.3408,
+       "heißt"
+      ],
+      [
+       6.33,
+       0.32,
+       "große"
+      ],
+      [
+       6.6705,
+       0.3995,
+       "Gefahr"
+      ]
+     ],
+     "tekst": "In großen Teilen von Tirol gilt oberhalb von rund zweitausend Metern die Lawinenwarnstufe vier, und das heißt: *große* Gefahr.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-19-za-26dec-lawinegevaar-stem\\zin03.wav",
+     "van": 14.516,
+     "woorden": [
+      [
+       0.0,
+       0.22,
+       "Dort"
+      ],
+      [
+       0.25,
+       0.12,
+       "sind"
+      ],
+      [
+       0.4012,
+       0.3088,
+       "nämlich"
+      ],
+      [
+       0.7353,
+       0.1347,
+       "bis"
+      ],
+      [
+       0.9244,
+       0.7256,
+       "Freitagabend"
+      ],
+      [
+       1.6715,
+       0.4485,
+       "vierzig"
+      ],
+      [
+       2.1538,
+       0.1062,
+       "bis"
+      ],
+      [
+       2.2685,
+       0.4415,
+       "sechzig"
+      ],
+      [
+       2.7528,
+       0.5072,
+       "Zentimeter"
+      ],
+      [
+       3.2989,
+       0.2211,
+       "Schnee"
+      ],
+      [
+       3.5382,
+       0.4818,
+       "gefallen"
+      ],
+      [
+       4.33,
+       0.04,
+       "bei"
+      ],
+      [
+       4.395,
+       0.395,
+       "starkem"
+      ],
+      [
+       4.7977,
+       0.2723,
+       "Wind"
+      ]
+     ],
+     "tekst": "Dort sind nämlich bis Freitagabend vierzig bis sechzig Zentimeter Schnee gefallen, bei starkem Wind.",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-19-za-26dec-lawinegevaar-stem\\zin04.wav",
+     "van": 20.286,
+     "woorden": [
+      [
+       0.0,
+       0.22,
+       "Auch"
+      ],
+      [
+       0.22,
+       0.04,
+       "in"
+      ],
+      [
+       0.2741,
+       0.5859,
+       "Salzburg"
+      ],
+      [
+       1.16,
+       0.04,
+       "im"
+      ],
+      [
+       1.2397,
+       0.3103,
+       "Norden"
+      ],
+      [
+       1.6019,
+       0.0381,
+       "der"
+      ],
+      [
+       1.6795,
+       0.6405,
+       "Steiermark"
+      ],
+      [
+       2.38,
+       0.32,
+       "und"
+      ],
+      [
+       2.7182,
+       0.1818,
+       "in"
+      ],
+      [
+       2.9268,
+       0.0632,
+       "den"
+      ],
+      [
+       3.0844,
+       0.3456,
+       "Kärntner"
+      ],
+      [
+       3.4887,
+       0.2813,
+       "Tauern"
+      ],
+      [
+       3.8357,
+       0.2043,
+       "gilt"
+      ],
+      [
+       4.0607,
+       0.0393,
+       "die"
+      ],
+      [
+       4.1486,
+       0.3214,
+       "Stufe"
+      ],
+      [
+       4.4979,
+       0.2421,
+       "vier"
+      ]
+     ],
+     "tekst": "Auch in Salzburg, im Norden der Steiermark und in den Kärntner Tauern gilt die Stufe vier.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-19-za-26dec-lawinegevaar-stem\\zin05.wav",
+     "van": 25.731,
+     "woorden": [
+      [
+       0.01,
+       0.06,
+       "Die"
+      ],
+      [
+       0.07,
+       0.36,
+       "Gefahr"
+      ],
+      [
+       0.4461,
+       0.1939,
+       "nimmt"
+      ],
+      [
+       0.65,
+       0.53,
+       "allmählich"
+      ],
+      [
+       1.2268,
+       0.1832,
+       "ab"
+      ],
+      [
+       2.03,
+       0.11,
+       "Aber"
+      ],
+      [
+       2.2071,
+       0.3229,
+       "heute"
+      ],
+      [
+       2.5494,
+       0.3206,
+       "bleibt"
+      ],
+      [
+       2.95,
+       0.04,
+       "ihr"
+      ],
+      [
+       3.0327,
+       0.2373,
+       "bitte"
+      ],
+      [
+       3.3218,
+       0.2382,
+       "auf"
+      ],
+      [
+       3.6048,
+       0.0352,
+       "den"
+      ],
+      [
+       3.7527,
+       0.4673,
+       "gesicherten"
+      ],
+      [
+       4.3058,
+       0.3242,
+       "Pisten"
+      ]
+     ],
+     "tekst": "Die Gefahr nimmt allmählich ab … Aber heute bleibt ihr bitte auf den gesicherten Pisten!",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\week4-alpen\\reels\\reel-19-za-26dec-lawinegevaar-stem\\zin06.wav",
+     "van": 31.117,
+     "woorden": [
+      [
+       0.01,
+       0.37,
+       "Schaut"
+      ],
+      [
+       0.38,
+       0.26,
+       "vorher"
+      ],
+      [
+       0.6625,
+       0.1475,
+       "in"
+      ],
+      [
+       0.83,
+       0.11,
+       "den"
+      ],
+      [
+       0.95,
+       0.84,
+       "Lawinenbericht"
+      ],
+      [
+       2.15,
+       0.25,
+       "Pfiat"
+      ],
+      [
+       2.55,
+       0.16,
+       "enk"
+      ],
+      [
+       2.98,
+       0.06,
+       "und"
+      ],
+      [
+       3.0666,
+       0.3834,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Schaut vorher in den Lawinenbericht! Pfiat enk, und Tschüss!",
+     "gevoel": "afscheid"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Sneeuwbericht · za 26 dec",
+   "tekst": "Lawinegevaar: niveau 4 van 5",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 1.0,
+   "tot": 6.754
+  },
+  {
+   "soort": "bord",
+   "kop": "Tirol",
+   "tekst": "niveau 4 boven 2.000 m",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.754,
+   "tot": 14.516
+  },
+  {
+   "soort": "bord",
+   "kop": "Verse sneeuw",
+   "tekst": "40 tot 60 cm · harde wind",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.516,
+   "tot": 20.286
+  },
+  {
+   "soort": "bord",
+   "kop": "Ook hier niveau 4",
+   "tekst": "Salzburg · Stiermarken · Karinthië",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.286,
+   "tot": 25.731
+  },
+  {
+   "soort": "bord",
+   "kop": "Vandaag",
+   "tekst": "Blijf op de geopende pistes",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.731,
+   "tot": 31.117
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "lawinen.report",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 31.117,
+   "tot": 36.777
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hallo! Eindelijk weer zon, maar weet je hoe gevaarlijk het nu buiten de pistes is?",
+   "y": 0.975,
+   "van": 1.0,
+   "tot": 6.754
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In grote delen van Tirol geldt boven zo'n 2.000 meter niveau 4: groot gevaar.",
+   "y": 0.975,
+   "van": 6.754,
+   "tot": 14.516
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar viel tot vrijdagavond 40 tot 60 cm sneeuw, bij harde wind.",
+   "y": 0.975,
+   "van": 14.516,
+   "tot": 20.286
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Niveau 4 ook in Salzburg, Noord-Stiermarken en de Karinthische Tauern.",
+   "y": 0.975,
+   "van": 20.286,
+   "tot": 25.731
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het gevaar neemt geleidelijk af. Maar blijf vandaag op de beveiligde pistes!",
+   "y": 0.975,
+   "van": 25.731,
+   "tot": 31.117
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Lees eerst het lawinebericht! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 31.117,
+   "tot": 36.777
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "duur": 1.4,
+  "regels": [
+   [
+    "De Ski-Schnitzel",
+    0.13,
+    "gotisch"
+   ],
+   [
+    "presenteert",
+    0.06,
+    "gewoon"
+   ]
+  ]
+ },
+ "geluid": [
+  {
+   "bestand": "<HOME>\\Documents\\De-Ski-Schnitzel\\kit\\muziek\\ski-schnitzel-polka.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

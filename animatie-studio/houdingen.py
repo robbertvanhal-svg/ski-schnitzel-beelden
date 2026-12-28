@@ -40,6 +40,7 @@ HOUDINGEN = {
                  rL=(25, 0, 0), mond=LACH),
     'schrik': dict(L=(.60, -.20, 1.45), R=(-.60, -.20, 1.45), mond=OO, verr=1, rek=1.05, hoofd=(-6, 0, 0), hoedop=.10),
     'kou': dict(L=(.16, -.34, 1.20), R=(-.16, -.34, 1.20), mond=(.1, 0, .55), ijs=1, hoofd=(4, 0, 0)),
+    'rillen': dict(L=(.16, -.34, 1.20), R=(-.16, -.34, 1.20), mond=(.1, 0, .55), hoofd=(4, 0, 0)),     # als kou, maar zonder bevroren snor: Onkel blijft er zelf hetzelfde uitzien
     'vertel': dict(L=(.44, -.30, 1.16), R=(-.44, -.30, 1.16), mond=(0, .6, .3)),
     'pasop': dict(L=(.40, -.30, 1.34), wL=1, tL=-60, R=(-.34, -.06, .97), mond=(0, .7, 0), frons=1, romp=(5, 0, 0), hoofd=(4, 0, 8)),
     'trots': dict(knip=.5, L=(.20, -.30, 1.14), R=(-.20, -.30, 1.14), mond=LACH, romp=(-5, 0, 0), hoofd=(-7, 0, 0), rek=1.02),
@@ -92,7 +93,7 @@ NAIJL = dict(romp=0., draai=0., kantel=0., rek=0., pos=0., hoofd=.04, L=.05, R=.
 BIJ_GEVOEL = {        # welke houdingen passen bij het gevoel van een zin (zie GEVOEL in stem.py)
     'groet': ['zwaai'], 'afscheid': ['zwaai'], 'blij': ['armen_wijd', 'verliefd', 'vertel'], 'trots': ['trots', 'armen_wijd'],
     'feit': ['vertel', 'wijs_rechts', 'sta'], 'vraag': ['denk', 'vertel'], 'gezellig': ['verliefd', 'knipoog', 'sta'],
-    'spanning': ['geheim', 'denk'], 'terzijde': ['geheim'], 'citaat': ['schouders', 'armen_wijd'], 'pasop': ['pasop', 'vertel'],
+    'spanning': ['geheim', 'denk'], 'terzijde': ['geheim'], 'citaat': ['schouders', 'armen_wijd'], 'pasop': ['pasop', 'vertel'], 'grap': ['schouders', 'knipoog'],
 }
 WISSEL = 2.8          # een houding blijft ongeveer zo lang staan
 
@@ -106,6 +107,9 @@ def uit_gevoel(zinnen, wijs='wijs_rechts'):
             praat = next(h for h in ('vertel', 'armen_wijd') if not uit or h != uit[-1][1])
             stuk = [(van - .1, keuze[0]), (van + 2.2, praat)] if g == 'groet' else [(van - .1, praat), (tot - 2.6, keuze[0])]
             uit += [[round(max(0, t), 2) if uit or i else 0, h] for i, (t, h) in enumerate(stuk)]
+            continue
+        if g == 'grap' and tot - van > 1.6:                                       # eerst onschuldig kijken, op het laatste woord een knipoog
+            uit += [[round(max(0, van - .1), 2) if uit else 0, keuze[0]], [round(max(van + .8, tot - 1.), 2), keuze[1]]]
             continue
         n = 1 if len(keuze) == 1 else max(1, round((tot - van) / WISSEL))
         for i in range(n):
