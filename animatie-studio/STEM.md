@@ -22,10 +22,12 @@ Tante Resi, Poldi en Wastl hebben elk een eigen vaste stem in `nieuwe_stem/`, oo
 
 ## Hawidere
 
-Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is het een uitroep van verbazing: "Na hawidere, so viel Schnee!"
-- Elke dag gebruiken: altijd in het weerbericht ("Hawidere, Skifreunde!") en in minstens twee andere films van die dag.
-- Een keer per film, afwisselend als groet of als uitroep. Nooit bij gevaar of een ongeluk.
-- Ondertitel: "Goeiedag" als groet, "Nou zeg" als uitroep.
+Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet.
+- Elke film begint ermee (vanaf 29 december 2026): "Hawidere!" is het allereerste woord. Daarna komt meteen de openingsvraag of het leukste feit, zonder tweede groet.
+- In het weerbericht: "Hawidere, Skifreunde!"
+- Eén keer per film, dus verderop niet nog eens als uitroep ("Na hawidere").
+- Ook bij gevaar of een ongeluk, dan kort en rustig, zonder grapje.
+- Ondertitel: "Goeiedag!"
 - Schrijf in het draaiboek altijd "Hawidere". Zo leest de vaste stem het ook voor (gekozen uit drie opnames). De oude stem zegt "Habe die Ehre".
 
 ## Klank (Obersteiermark en Ennstal)
@@ -49,8 +51,8 @@ Van "Habe die Ehre": een wat ouderwetse, vriendelijke groet. Met "na" ervoor is 
 - Alleen met uitleg in de ondertitel: Schandi (politie), bamstig (papperig), kotig sein (iemand iets schuldig zijn).
 
 ## Zo schrijf je een zin met gevoel
-- De eerste zin: een korte groet en dan meteen het leukste feit of een vraag. Niet: "Skinachrichten aus Österreich".
-  Wel: "Servus! Wisst ihr, wo am ersten Weihnachtstag die Lifte starten?"
+- De eerste zin: "Hawidere!" en dan meteen het leukste feit of een vraag. Niet: "Skinachrichten aus Österreich".
+  Wel: "Hawidere! Wisst ihr, wo am ersten Weihnachtstag die Lifte starten?"
 - Eén gedachte per zin, met een korte reactie ervoor of erna: "Neischnee! Do lacht des Herz."
 - Wissel af: verbazing, trots, gezelligheid, een geheimpje, een knipoog. Niet elke zin een uitroep.
 - Een vraag of drie puntjes geven vanzelf een spanningspauze.
