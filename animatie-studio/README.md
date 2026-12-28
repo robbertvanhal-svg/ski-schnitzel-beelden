@@ -127,6 +127,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Meerdere decors in één film: `"decors": [{"van": 0, "naam": "bergtop"}, {"van": 11, "naam": "berghut_kachel"}]`. Een vlaag
   stuifsneeuw waait het ene decor weg en het andere binnen. Elk decor krijgt zijn eigen licht; zon, sneeuw en voorgrond
   verdwijnen binnen. `"alleen": ["bergtop"]` bij een laag laat hem alleen in dat decor zien.
+- Rond: `"rondje": true` bij een film met een vraag als titel. In de laatste halve seconde waait het slotbeeld weg en staat het eerste beeld er weer,
+  zodat een film die opnieuw begint geen harde overgang heeft.
 - Een vast maatje: `"maatje": "auto"`. Een alpenkauw met een geruit halsdoekje landt halverwege op Onkels hoed en haalt een streek uit
   (`veer`, `napraten`, `dans` of `dutje`, te kiezen in plaats van `auto`). Onkels hoed wiebelt mee, de veer buigt en hij kijkt even omhoog.
   Bij "Tschüss" zit de vogel er weer en maakt hij een buiging. Hij vraagt `woorden` bij de stem en slaat films over gevaar of ongevallen, de

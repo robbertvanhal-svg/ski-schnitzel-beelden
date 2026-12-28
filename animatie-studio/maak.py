@@ -1312,13 +1312,26 @@ def eerste_beeld(spec, t, film, kwaliteit):
     return beeld(spec, t, film, kwaliteit)
 
 
+def rondje(fr, spec, t, film, kwaliteit):
+    """"rondje": true bij een film die met een vraag begint: in de laatste halve seconde waait het slotbeeld weg en staat het allereerste beeld er weer.
+    Speelt de film opnieuw af, dan zie je geen harde overgang. Praat Onkel tot vlak voor het eind, dan gebeurt er niets."""
+    begin = spec.get('duur', 0) - 1 / FPS - VEEG
+    if not spec.get('rondje') or not film or spec.get('voorshots') or t <= begin:
+        return fr
+    laatste = max((s['van'] + w[-1][0] + w[-1][1] for l in spec['lagen'] if l['soort'] == 'onkel' for s in stemmen(spec, l) for w in [woordtijden(s)] if w), default=None)
+    if laatste is None or laatste > begin - .8:
+        return fr
+    eerste = T.onthoud(('rondje', id(spec)), lambda: vraagbord(eerste_beeld(spec, 0., film, kwaliteit), spec, 0.))
+    return sneeuwveeg(fr, eerste, min(1., (t - begin) / VEEG))
+
+
 def met_titel(spec, t, film, kwaliteit):
     """Beeld op tijd t van de hele film, inclusief openingstitel en iris naar de eerste scène."""
     td = titelduur(spec)
     if t >= td:
         fr = eerste_beeld(spec, t - td, film, kwaliteit)
         if spec.get('titel') and not td:
-            return vraagbord(fr, spec, t) if spec['titel'].get('vorm') == 'vraag' else titelband(fr, spec, t)
+            return rondje(vraagbord(fr, spec, t), spec, t, film, kwaliteit) if spec['titel'].get('vorm') == 'vraag' else titelband(fr, spec, t)
         return fr
     fr = titelkaart(spec, t)
     iris = .6
