@@ -95,20 +95,21 @@ def steirisch(tekst, sterkte=1, vast=()):
 GEVOEL = {
     'groet': (6, 14, 14, .28), 'blij': (8, 11, 14, .28), 'trots': (-1, 5, 12, .34), 'feit': (3, 1, 10, .28), 'vraag': (1, 9, 10, .46),
     'gezellig': (-5, -4, 8, .34), 'spanning': (-9, -8, 8, .55), 'pasop': (-6, -3, 16, .42), 'terzijde': (-2, -11, 4, .24), 'citaat': (6, 17, 13, .28), 'afscheid': (-2, 10, 14, .28),
+    'grap': (4, 9, 14, .40),                         # de uitsmijter vlak voor de groet, zie slotzin.py
 }
 # de bergstem: Hz lager laten inspreken, hoe groot zijn borst en keel klinken (1 = zoals de computerstem) en hoeveel % rustiger
 # en zijn vaste middentoon in Hz: daar komt elk stukje bij terug, zodat hij de hele film dezelfde man blijft
 BERGSTEM = {'gewoon': (0, 1., 0, 160), 'midden': (-10, .98, -6, 144), 'warm': (-13, .955, 2, 145), 'laag': (-20, .93, 3, 134), 'extra': (-32, .88, 5, 117)}
 # halve tonen die een heel stuk hoger of lager ligt dan zijn vaste middentoon: een enthousiaste verteller tilt hele zinnen op en laat een geheimpje zakken
 GOLF = float(os.environ.get('ONKEL_GOLF', '0'))         # 1 = hele zinnen optillen en laten zakken (opname 17), 0 = zoals de gekozen stem (opname 15)
-HOOGTE = {'blij': 1.8, 'trots': 1.6, 'citaat': 1.4, 'groet': .8, 'vraag': .9, 'afscheid': .7, 'feit': 0., 'pasop': -.4, 'gezellig': -1.2, 'spanning': -1.3, 'terzijde': -1.9}
+HOOGTE = {'blij': 1.8, 'trots': 1.6, 'citaat': 1.4, 'groet': .8, 'vraag': .9, 'afscheid': .7, 'grap': .9, 'feit': 0., 'pasop': -.4, 'gezellig': -1.2, 'spanning': -1.3, 'terzijde': -1.9}
 VUUR = float(os.environ.get('ONKEL_VUUR', '1'))         # 0 = rustige verteller, 1 = enthousiast
 HARDER = {'groet': 1.5, 'blij': 2., 'trots': 1.2, 'citaat': 1.5, 'afscheid': 1.5, 'vraag': .5}      # dB harder als hij enthousiast is
 LUID = -20.                                            # dB: zo luid spreekt hij elk stukje in
 DIEP, GROOT, RUSTIG, ANKER = BERGSTEM.get(os.environ.get('ONKEL_BERGSTEM', ''), BERGSTEM['midden'])
 ZACHTER = {'terzijde': 3., 'spanning': 2., 'gezellig': 1.5, 'feit': 1.}      # dB zachter na het inspreken: het volume van edge-tts maakt bijna geen verschil, en de eindmix van maak.py haalt er nog ongeveer een kwart af
 TEMPO = {'groet': 5.0, 'blij': 5.2, 'trots': 4.6, 'feit': 4.9, 'vraag': 4.7, 'gezellig': 4.2, 'spanning': 3.9, 'pasop': 4.2, 'afscheid': 4.4,
-         'terzijde': 4.6, 'citaat': 5.1}                      # lettergrepen per seconde
+         'terzijde': 4.6, 'citaat': 5.1, 'grap': 5.0}                      # lettergrepen per seconde
 WOORDEN = [
     ('afscheid', r'\b(tschüss|pfiat|baba|auf wiedersehen)\b'), ('groet', r'^\W*(servus|hawidere|habedere|habe die ehre|hallo|griaß|grüß|guten morgen)\b'),
     ('blij', r'\b(endlich|vorbei|aufgehört)\b.*!'),
