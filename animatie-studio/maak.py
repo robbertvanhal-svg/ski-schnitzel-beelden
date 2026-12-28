@@ -1364,8 +1364,7 @@ def clip_op(spec, t):
     """De laag "clip" die op tijd t het hele beeld vult (een vooraf getekend shot, zoals Onkel op ski's), of None."""
     for l in spec.get('lagen', []):
         if l['soort'] == 'clip':
-            n = clip_beelden(l['naam'])
-            eind = min(l.get('tot') or 1e9, l.get('van', 0) + n / FPS - l.get('begin', 0))
+            eind = min(l.get('tot') or 1e9, l.get('van', 0) + (clip_beelden(l['naam']) / FPS - l.get('begin', 0)) / clip_tempo(l))
             if l.get('van', 0) - 1e-6 <= t < eind - 1e-6:
                 return l
 
@@ -1377,20 +1376,31 @@ def clip_beelden(naam):
     return T.onthoud(('clip', naam), lambda: int(cv2.VideoCapture(pad).get(cv2.CAP_PROP_FRAME_COUNT)))
 
 
+def clip_tempo(l):
+    """Is een clipje net iets te kort voor de zin (tot 15%), dan speelt het iets rustiger; anders flitst Onkel aan het eind nog even in beeld."""
+    lang = clip_beelden(l['naam']) / FPS - l.get('begin', 0)
+    k = lang / max(.1, (l.get('tot') or l.get('van', 0) + lang) - l.get('van', 0))
+    return k if .85 <= k < 1 else 1.
+
+
 def clip_beeld(l, t, W, H):
     # 27 dec 2026: afronden gaf op het laatste moment van een clip beeld n (bestaat niet); dat liet de film vastlopen.
-    i = min(max(0, int(round((t - l.get('van', 0) + l.get('begin', 0)) * FPS))), clip_beelden(l['naam']) - 1)
+    i = min(max(0, int(round(((t - l.get('van', 0)) * clip_tempo(l) + l.get('begin', 0)) * FPS))), clip_beelden(l['naam']) - 1)
+    if l['naam'] in _band and _band[l['naam']][1] == i + 1:              # hetzelfde beeld nog een keer (rustiger tempo)
+        return _band[l['naam']][2].copy()
     if l['naam'] not in _band or _band[l['naam']][1] != i:
         c = _band.get(l['naam'], (None,))[0] or cv2.VideoCapture(os.path.join(CLIPS, l['naam'] + '.mp4'))
         c.set(cv2.CAP_PROP_POS_FRAMES, i)
-        _band[l['naam']] = [c, i]
+        _band[l['naam']] = [c, i, None]
     goed, fr = _band[l['naam']][0].read()
     if not goed:
         raise SystemExit(f"Beeld {i} van clipje '{l['naam']}' is niet te lezen")
-    _band[l['naam']][1] = i + 1
     h, w = fr.shape[:2]
     z = max(W / w, H / h)
-    return fr if (w, h) == (W, H) else cv2.warpAffine(fr, np.float32([[z, 0, (W - w * z) / 2], [0, z, (H - h * z) / 2]]), (W, H), flags=cv2.INTER_LINEAR)
+    if (w, h) != (W, H):
+        fr = cv2.warpAffine(fr, np.float32([[z, 0, (W - w * z) / 2], [0, z, (H - h * z) / 2]]), (W, H), flags=cv2.INTER_LINEAR)
+    _band[l['naam']][1:] = [i + 1, fr]
+    return fr.copy()
 
 
 def beeld(spec, t, film, kwaliteit):
