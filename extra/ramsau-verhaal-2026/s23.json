@@ -40,7 +40,7 @@
   },
   {
    "soort": "onkel",
-   "x": 0.745,
+   "x": 0.69,
    "y": 0.772,
    "hoogte": 0.385,
    "houding": [
@@ -209,13 +209,24 @@
   },
   {
    "soort": "bord",
+   "kop": "4. Hutten",
+   "tekst": "",
+   "x": 0.5,
+   "y": 0.125,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.2,
+   "tot": 1.96
+  },
+  {
+   "soort": "bord",
    "kop": "Rittisstadl",
    "tekst": "zonneterras aan de hoge loipe",
    "x": 0.5,
    "y": 0.125,
    "breedte": 0.82,
    "touw": true,
-   "van": 0.2,
+   "van": 1.96,
    "tot": 6.57
   },
   {
@@ -245,7 +256,7 @@
   {
    "van": 2.61,
    "zoom": 1.32,
-   "x": 0.66,
+   "x": 0.65,
    "y": 0.53,
    "naar": 1.3900000000000001,
    "tot": 5.57

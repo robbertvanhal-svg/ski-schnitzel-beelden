@@ -73,7 +73,7 @@
      }
     ],
     [
-     1.34,
+     3.14,
      {
       "helm": 0,
       "hoedaan": 1,
@@ -165,13 +165,13 @@
       0.7
      ],
      [
-      1.34,
+      3.14,
       null
      ]
     ],
     "acties": [
      [
-      1.44,
+      3.24,
       "hop",
       0.05
      ],
@@ -214,8 +214,8 @@
   },
   {
    "soort": "bord",
-   "kop": "4. Hutten",
-   "tekst": "langs de loipes",
+   "kop": "Eten langs de loipes",
+   "tekst": "",
    "x": 0.5,
    "y": 0.125,
    "breedte": 0.82,

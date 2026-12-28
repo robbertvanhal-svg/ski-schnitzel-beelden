@@ -305,7 +305,7 @@ t = zin(.25, '02')
 duur = t + .45
 h_ = [T('02', w, -.1) for w in ('Geschichte', 'Lifte', 'Langlaufen', 'Hütten')]
 on = wiener(.34, Y + .03, .41, [[0, wijd(verr=1)], [T('02', 'Und', -.1), praat()], [T('02', 'Ich', -.1), hart()], [h_[0], toonL()], [h_[1], toonL(L=[.48, -.32, 1.14])], [h_[2], toonL()], [h_[3], wijd(verr=1)]], ids, acties=[(V['02'] + .2, 'hop', .06), (T('02', 'Ramsau'), 'knik', 1), (h_[3] + .2, 'hop', .06)], zaad=2)
-lijst = [bord(k, '', a, duur + 1, x=.735, y=.300 + .085 * i, breedte=.42, touw=False) for i, (k, a) in enumerate(zip(('1. Geschiedenis', '2. Liften', '3. Langlaufen', '4. Hutten'), h_))]
+lijst = [bord(k, '', a, duur + 1, x=.715, y=.295 + .092 * i, breedte=.54, touw=False) for i, (k, a) in enumerate(zip(('1. Geschiedenis', '2. Liften', '3. Langlaufen', '4. Hutten'), h_))]
 schrijf('s02', ids, duur, achtergrond=decor('ramsau_dorp', duur, 1.0, 1.07, .5, .5), **DAG, lagen=[SNEEUW, on, prent('beker', V['02'], h_[0], None, 'goud!', y=.40, x=.75), bord('Ramsau am Dachstein', 'Stiermarken, Oostenrijk', T('02', 'Und', -.1), duur + 1, y=.120), *lijst, *ondertitels(ids, duur)], geluid=[[V['02'] + .1, 'tring', .5]])
 
 # ================================================================ 3. de weddenschap met Resi
@@ -340,7 +340,7 @@ schrijf('s05', ids, duur, achtergrond=decor('ramsau_walke', duur, 1.0, 1.06, .55
 ids = ['06']
 t = zin(.25, '06')
 duur = t + .45
-fa, bi = T('06', 'Fast', -.1), T('06', 'Ihre', -.1)
+fa, bi = T('06', 'Fast', -.1), T('06', 'Ihre', -.1, 1)
 on = figuur('onkel', .72, Y + .03, .40, [[0, praat()], [T('06', 'eigenen', -.1), dict(basis='trots')], [fa, toonR(mond=[0, .4, .2])], [bi, hart(mond=[0, .4, .2])]], ids, kijk=[(fa, .3), (bi, None)], acties=[(T('06', 'Kopf'), 'knik', .8), (bi + .5, 'knik', .6)], zaad=6)
 schrijf('s06', ids, duur, achtergrond=decor('ramsau_kerk', duur, 1.0, 1.06, .4, .5), **DAG, lagen=[SNEEUW, on, bord('De mensen van Ramsau', 'een eigen wil', V['06'] + .1, fa, y=.125), bord('Protestants in het geheim', '1599 tot 1781', fa, bi, y=.125), bord('Verstopte bijbels', 'over de bergen gedragen', bi, duur + 1, y=.125), *ondertitels(ids, duur)])
 
@@ -363,7 +363,7 @@ schrijf('s08', ids, duur, achtergrond=decor('ramsau_kerk', duur, 1.35, 1.42, .75
 ids = ['09']
 t = zin(.20, '09')
 duur = t + .35
-er, ve, au = T('09', 'Der', -.1), T('09', 'Und', -.1), T('09', 'Auf', -.1)
+er, ve, au = T('09', 'Der', -.1), T('09', 'Und', -.1), T('09', 'Auf', -.1, 1)
 on = wiener(.34, Y + .03, .41, [[0, dict(BUIK, mond=[0, .3, .6])], [er, toonL()], [ve, praat(verr=1, frons=-.4)], [au, toonL(L=[.48, -.34, 1.18], verr=1, mond=[0, .8, .2], **hoofdop)]], ids, kijk=[(er, .7), (ve, None), (au + .3, .7)], acties=[(er + .2, 'knik', 1), (au + .2, 'hop', .06)], zaad=9)
 schrijf('s09', ids, duur, achtergrond=decor('ramsau_top', duur, 1.0, 1.08, .5, .4), **DAG, lagen=[SNEEUW, on, bord('2. Liften', '', V['09'], er, y=.125), prent('lift', er, ve, '1953', 'eerste lift, op de Kulm', x=.75, y=.40), bord('Kabelbaan?', 'naar 2700 meter hoogte', au, duur + 1, y=.125), *ondertitels(ids, duur)])
 
@@ -401,7 +401,8 @@ on = figuur('onkel', lijn3(lambda x, y, b: x - .17 * b), lijn3(lambda x, y, b: y
 x0, y0, h0 = cabine(ho)[0] - .17 * cabine(ho)[2], cabine(ho)[1] + .075 * cabine(ho)[2] - .93 * HOOG(ho) * 1., HOOG(ho)
 vl = [i / 12 for i in range(int((duur - ho) * 12) + 2)]
 hoed = ding('hoed', L(*[(ho + a, x0 - .23 * a + .05 * math.sin(3.2 * a)) for a in vl]), L(*[(ho + a, y0 - .10 * math.sin(min(a, 1.4) * 1.5) + .055 * a * a) for a in vl]), round(h0 * .50, 3), draai=L(*[(ho + a, 190 * a) for a in vl]), van=round(ho, 2), tot=round(duur + 1, 2))
-schrijf('s11', ids, duur, achtergrond=dict(naam='ramsau_baan', zoom=1.0), **DAG, lagen=[SNEEUW, on, ding('ramsau_cabine', cx, cy, B_, belicht=False), hoed, bord('Gletscherbahn', 'met een balkon op het dak', V['11'], ho, tag='@dachstein_gletscher', y=.125), *ondertitels(ids, duur)], geluid=[[ho - .1, 'zoef', .9], [ho + .2, 'fluit_neer', .6]])
+schrijf('s11', ids, duur, achtergrond=dict(naam='ramsau_baan', zoom=1.0), **DAG, lagen=[SNEEUW, on, ding('ramsau_cabine', cx, cy, B_, belicht=False), hoed, bord('Gletscherbahn', 'met een balkon op het dak', V['11'], ho, tag='@dachstein_gletscher', y=.125), *ondertitels(ids, duur)],
+        shots=[shot(0, ho - .15, 1., .5, .5, 1.0), shot(ho - .15, wo + .55, 1.7, .42, .335, 1.75), shot(wo + .55, duur, 1., .5, .5, 1.0)], geluid=[[ho - .1, 'zoef', .9], [ho + .2, 'fluit_neer', .6]])
 
 # ================================================================ 12. de Rittisberg
 ids = ['12']
@@ -415,12 +416,20 @@ schrijf('s12', ids, duur, achtergrond=decor('ramsau_rittisstadl', duur, 1.30, 1.
 ids = ['13']
 t = zin(.25, '13')
 duur = t + .6
-le, un, je = T('13', 'Hier', -.1), T('13', 'Und', -.1), T('13', 'Jedes', -.1)
+le, un, je = T('13', 'Hier', -.1), T('13', 'Und', -.1, 1), T('13', 'Jedes', -.1)
 kind = lambda x, y, v, f: dict(van=[x, y], snelheid=v, bocht=1.0, hoek=20, fase=f, gezicht=[[0, dict(mond=[0, .3, 1], verr=1)]], wolk=.8)
 g13 = rit(duur, ids, zaad=6, van=(.1, 4), snelheid=4.6, bocht=1.9, hoek=26, fase=.1, wolk=.7, afstand=L((0, 7.6), (un, 7.4), (duur, 6.6)), hoog=2.4, hoogte=L((0, 6.0), (un, 6.0), (duur, 5.4)), kijk=.95, piste=dict(helling=.17, lift=True, bos=.9, dingen=[['bord_blauw', 22, 'links'], ['hooihut', 60, 'rechts']]),
           gezicht=[[0, dict(mond=[0, .1, .9])], [un, dict(mond=[.3, .2, 0], verr=1, frons=-1)], [je, dict(mond=[.3, .3, 0], frons=.7, hoofd=[0, 8, 0])]])
-Y0 = lambda t_, v: 4 + 4.2 * t_ - v * t_                                      # zo is hij op tijd t_ naast Onkel
-g13['leden'].update(poldi=dict(uitrusting='poldi', skien=kind(-1.7, Y0(un + .5, 7.2), 7.2, .2)), wastl=dict(uitrusting='wastl', skien=kind(1.8, Y0(je + .3, 7.4), 7.4, .6)))
+on13 = Rit(g13['piste'], g13['leden']['onkel']['skien'], duur)
+
+
+def naast(x, v, f, t_, maat):
+    """Kind dat op tijd t_ precies naast Onkel is."""
+    weg = Rit(g13['piste'], kind(x, 0, v, f), duur, maat).op(t_)['y']
+    return kind(x, round(on13.op(t_)['y'] - weg, 2), v, f)
+
+
+g13['leden'].update(poldi=dict(uitrusting='poldi', skien=naast(-1.7, 7.2, .2, un + .6, .87)), wastl=dict(uitrusting='wastl', skien=naast(1.8, 7.4, .6, je + .3, .80)))
 schrijf('s13', ids, duur, lagen=[g13, bord('Rittisberg', 'bijna 13 km piste, vooral makkelijk', V['13'], le, y=.125), *ondertitels(ids, duur)], geluid=[[un + .3, 'zoef', .6], [je + .1, 'zoef', .6]])
 
 # ================================================================ 14. 220 kilometer loipe
@@ -450,7 +459,7 @@ ids = ['16']
 t = zin(.20, '16')
 duur = t + .9
 gl, im, ds, um = T('16', 'Am', -.1, 1), T('16', 'Und', -.1), T('16', 'Da', -.1), T('16', 'umfalle', -.15)
-on = wiener(.815, lijn((-2, Y + .03), (um + .25, Y + .03), (um + .6, .635), (60, .635)), .385, [[0, toonR()], [gl, toonR(R=[-.48, -.32, 1.16], verr=1, **hoofdop)], [im, toonR()], [ds, praat()], [um, dict(L=[.44, -.34, 1.10], R=[-.44, -.34, 1.10], mond=[.2, .8, 0], verr=1, kantel=-12, vaart=1.5)], [um + .30, dict(L=[.44, -.34, 1.10], R=[-.44, -.34, 1.10], mond=[.2, .8, 0], verr=1, kantel=-84, vaart=2.2)]], ids, kijk=[(.2, .3), (ds, None)], acties=[(gl + .3, 'hop', .04)], zaad=17)
+on = wiener(.815, lijn((-2, Y + .03), (um + .20, Y + .03), (um + .46, .635), (60, .635)), .385, [[0, toonR()], [gl, toonR(R=[-.48, -.32, 1.16], verr=1, **hoofdop)], [im, toonR()], [ds, praat()], [um, dict(L=[.44, -.34, 1.10], R=[-.44, -.34, 1.10], mond=[.2, .8, 0], verr=1, kantel=-12, vaart=1.5)], [um + .30, dict(L=[.44, -.34, 1.10], R=[-.44, -.34, 1.10], mond=[.2, .8, 0], verr=1, kantel=-84, vaart=2.2)]], ids, kijk=[(.2, .3), (ds, None)], acties=[(gl + .3, 'hop', .04)], zaad=17)
 schrijf('s17', ids, duur, achtergrond=decor('loipe', duur, 1.10, 1.16, .5, .6), **DAG, lagen=[SNEEUW, poster('hoog_1', V['16'] - .1, gl, in_=True), poster('hoog_2', gl, im), poster('hoog_3', im, duur + 1), on, *ondertitels(ids, duur)], geluid=[[um + .1, 'fluit_neer', .4], [um + .75, 'plof', 1.2]])
 
 # ================================================================ 17. sneeuw onder houtsnippers
@@ -498,7 +507,7 @@ schrijf('s22', ids, duur, achtergrond=decor('ramsau_stadion', duur, 1.30, 1.36, 
 
 
 # ================================================================ 21 tot 23. de hutten, en een buik die meegroeit
-def eet(naam, id_, hut_, van, dik, kop, sub_, hapje, wanneer, breedte, houd2, slot=.45, zaad=1, tag='', anker=(.5, .72), fx=.745, zoom=1.32, vlam=None, extra=(), geluid=()):
+def eet(naam, id_, hut_, van, dik, kop, sub_, hapje, wanneer, breedte, houd2, slot=.45, zaad=1, tag='', anker=(.5, .72), fx=.69, zoom=1.32, vlam=None, extra=(), geluid=(), eerst=None):
     ids = [id_]
     t = zin(.20, id_)
     duur = t + slot
@@ -513,11 +522,11 @@ def eet(naam, id_, hut_, van, dik, kop, sub_, hapje, wanneer, breedte, houd2, sl
             vlam, k = vlam + .125, k + 1
     on = wiener(fx, Y + .05, .385, [[0, dict(L=[.36, -.30, 1.02], R=[-.50, -.28, 1.06], mond=[0, .4, .5], hoofd=[0, 0, -12])], [w, draag], *houd2()], ids, kijk=[(.2, .3), (w, None)], acties=[*(() if vlam else [(w + .6, 'kauw', 1)]), (E(id_, .05), 'lach', .5)], vast=vast, zaad=zaad,
                 dik=lijn((0, van), (groei, van), (groei + .14, dik + .18), (groei + .30, dik - .06), (groei + .44, dik)))
-    schrijf(naam, ids, duur, achtergrond=decor(hut_, duur, 1.0, 1.05, .5, .6), **DAG, lagen=[SNEEUW, on, *extra, bord(kop, sub_, V[id_], duur + 1, y=.125, tag=tag), *ondertitels(ids, duur)],
-            shots=[shot(0, w - .05, 1., .5, .5, 1.04), shot(w, duur, zoom, .66, .53, zoom + .07)], geluid=geluid)
+    schrijf(naam, ids, duur, achtergrond=decor(hut_, duur, 1.0, 1.05, .5, .6), **DAG, lagen=[SNEEUW, on, *extra, *([bord(eerst[0], '', V[id_], eerst[1](), y=.125)] if eerst else []), bord(kop, sub_, eerst[1]() if eerst else V[id_], duur + 1, y=.125, tag=tag), *ondertitels(ids, duur)],
+            shots=[shot(0, w - .05, 1., .5, .5, 1.04), shot(w, duur, zoom, .65, .53, zoom + .07)], geluid=geluid)
 
 
-eet('s23', '21', 'ramsau_rittisstadl', 0, .30, 'Rittisstadl', 'zonneterras aan de hoge loipe', 'soep', lambda: T('21', 'Beim', .55), .30, lambda: [(T('21', 'gleich', -.1), dict(DR, mond=[0, .3, .6], knip=[1, 0]))], zaad=23)
+eet('s23', '21', 'ramsau_rittisstadl', 0, .30, 'Rittisstadl', 'zonneterras aan de hoge loipe', 'soep', lambda: T('21', 'Beim', .55), .30, lambda: [(T('21', 'gleich', -.1), dict(DR, mond=[0, .3, .6], knip=[1, 0]))], zaad=23, eerst=('4. Hutten', lambda: T('21', 'Beim', -.1)))
 zin(.20, '22')
 an_ = T('22', 'angezündet', -.05)
 eet('s24', '22', 'ramsau_halseralm', .30, .65, 'Halseralm', 'varkensgebraad uit de houtoven', 'schmarrn', lambda: T('22', 'Und', -.1), .34, lambda: [(an_, dict(L=[.44, -.44, 1.06], R=[-.36, -.34, 1.10], mond=[.2, .7, 0], verr=1, frons=-1, hoofd=[-6, 0, -8], kijk=[.5, -.7])), (T('22', 'Mit', -.1), dict(DR, L=[.44, -.44, 1.06], mond=[0, .3, .9], knip=[1, 0]))], zaad=24, vlam=an_ + .05, slot=.7, geluid=[[an_ + .02, 'zoef', 1.], [an_ + .1, 'plof', .4]])
@@ -527,9 +536,9 @@ eet('s25', '23', 'ramsau_brandalm', .65, 1.0, 'Brandalm', 'Kasnocken met Steirer
 ids = ['24']
 t = zin(.20, '24')
 duur = t + .55
-ac, ich = T('24', 'Achtzig', -.1), T('24', 'Ich', -.1)
+ac, ich = T('24', 'Achtzig', -.1, 1), T('24', 'Ich', -.1)
 on = wiener(.34, Y + .05, .41, [[0, toonL()], [ac, wijd(verr=1, mond=[0, .8, .3])], [ich, dict(BUIK, mond=[0, .4, .3])], [E('24', -.1), dict(BUIK, mond=[.2, 0, .3], kijk=[0, -1], hoofd=[8, 0, 0])]], ids, kijk=[(.2, .7), (ac, None)], acties=[(ac + .1, 'hop', .05), (ich + .5, 'knik', .8)], zaad=26, dik=1.0)
-schrijf('s26', ids, duur, achtergrond=decor('ramsau_dorp', duur, 1.10, 1.16, .5, .55), **DAG, lagen=[SNEEUW, on, prent('getal', V['24'] + .3, ich, '80', 'plekken om te eten', x=.75, y=.40), prent('getal', ich, duur + 1, '3', 'vandaag gehaald', x=.75, y=.40), bord('4. Hutten', 'langs de loipes', V['24'], duur + 1, y=.125), *ondertitels(ids, duur)])
+schrijf('s26', ids, duur, achtergrond=decor('ramsau_dorp', duur, 1.10, 1.16, .5, .55), **DAG, lagen=[SNEEUW, on, prent('getal', V['24'] + .3, ich, '80', 'plekken om te eten', x=.75, y=.40), prent('getal', ich, duur + 1, '3', 'vandaag gehaald', x=.75, y=.40), bord('Eten langs de loipes', '', V['24'], duur + 1, y=.125), *ondertitels(ids, duur)])
 
 # ================================================================ 25. de start
 ids = ['25']
@@ -549,7 +558,7 @@ schrijf('s27', ids, duur, lagen=[loipe(camera(P, [L((0, .5), (duur, 0)), 14.5, 1
 ids = ['26a']
 t = zin(.15, '26a')
 duur = t + .55
-wi = T('26a', 'Wie', -.1)
+wi = T('26a', 'Wie', -.1, 1)
 schrijf('s28', ids, duur, lagen=[loipe(dict(volg='onkel', kant='voor', afstand=6.0, hoog=1.7, hoogte=L((0, 6.0), (duur, 5.4)), kijk=.62), piste=dict(zaad=12),
         onkel=loper(.75, 0, ids=ids, snelheid=2.8, pas=2.0, gezicht=[[0, dict(DIKO, mond=[0, .3, .9])], [wi, dict(DIKO, mond=[0, .1, 1], knip=1)]]),
         resi=loper(-.95, -4.2, 'resi', snelheid=5.4, pas=1.0, gezicht=[[0, dict(mond=[0, 0, 1])]])), bord('Als een zwaan', '', wi, duur + 1, y=.115), *ondertitels(ids, duur)], geluid=[[1.0, 'zoef', .5]])

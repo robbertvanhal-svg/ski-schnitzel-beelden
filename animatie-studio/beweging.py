@@ -22,7 +22,7 @@ HOEVEEL = 8                            # rekenstappen per beeld
 VEER = dict(romp=(1.9, .72, 0), heup=(1.7, .85, 0), draai=(1.35, .82, 0), kantel=(1.8, .7, 0), hoofd=(2.3, .60, .05), rek=(2.6, .5, 0), pos=(2.2, .8, 0), hoedop=(3.2, .45, 0),
             L=(2.15, .68, .05), R=(2.15, .68, .09), pL=(2.4, .5, .08), pR=(2.4, .5, .12), tL=(3., .9, .03), tR=(3., .9, .03), wL=(4., 1., 0), wR=(4., 1., 0), verr=(4., .9, 0), frons=(4., .9, 0),
             mond=(5., 1., 0), golf=(2.5, 1., 0), buik=(1.5, 1., 0), sjaal=None, knip=None, kijk=None)
-VAST = ('schn', 'soort', 'ski', 'sL', 'sR', 'srot', 'sjaal', 'hoedaan', 'ijs', 'hoed', 'veer', 'vL', 'vR', 'rL', 'rR', 'knip', 'kijk')
+VAST = ('schn', 'soort', 'ski', 'sL', 'sR', 'srot', 'sjaal', 'hoedaan', 'helm', 'bril', 'want', 'ijs', 'hoed', 'veer', 'vL', 'vR', 'rL', 'rR', 'knip', 'kijk')
 
 
 def rij(v):
