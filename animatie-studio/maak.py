@@ -22,6 +22,7 @@ import wave
 import cv2
 import numpy as np
 
+import doorlopen
 import houdingen as Hd
 import leefdecor as Ld
 import maatje as Mj
@@ -1431,6 +1432,30 @@ def met_houdingen(spec):
     return spec
 
 
+def met_doorlopen(spec):
+    """Muziek die aan het eind moet uitvloeien maar korter is dan de film, loopt door. "herhaal": false bij het geluid zet dat uit."""
+    if 'duur' not in spec or not any(g.get('uitvloeien') and g.get('herhaal', True) for g in spec.get('geluid', [])):
+        return spec
+    lijst_ = []
+    for g in spec['geluid']:
+        nodig = spec['duur'] + voorduur(spec) - g.get('van', 0)
+        try:
+            pad = pad_van(spec, g['bestand'])
+            if g.get('uitvloeien') and g.get('herhaal', True) and nodig > 3:
+                lang = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', pad], capture_output=True, check=True, text=True).stdout)
+                if lang < nodig - .1:
+                    os.makedirs(CACHE, exist_ok=True)
+                    sleutel = json.dumps([os.path.basename(pad), os.path.getsize(pad), round(nodig, 2), 1])
+                    uit = os.path.join(CACHE, 'lied-' + hashlib.sha1(sleutel.encode()).hexdigest()[:16] + '.wav')
+                    if os.path.exists(uit) or doorlopen.doorlopen(pad, nodig + .05, uit):
+                        g = {**g, 'bestand': uit}
+        except Exception as e:                                       # nooit een film laten mislukken om de muziek
+            print('muziek loopt niet door:', e)
+        lijst_.append(g)
+    spec['geluid'] = lijst_
+    return spec
+
+
 def met_maat(spec):
     """Bij jaren50 veert Onkel op de maat van de muziek. Het lied komt uit "maat" (een bestand) of anders uit het eerste geluid; "maat": false zet het uit."""
     m = spec.get('maat', True)
@@ -1456,7 +1481,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    return Mj.maatje(met_decors(regie(plekken(opgeruimd(met_maat(met_houdingen(met_vraag(spec))))))))
+    return Mj.maatje(met_decors(regie(plekken(opgeruimd(met_maat(met_doorlopen(met_houdingen(met_vraag(spec)))))))))
 
 
 def maak_beeld(spec, uit, moment, kwaliteit, werkers):
