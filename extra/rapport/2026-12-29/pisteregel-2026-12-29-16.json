@@ -1,0 +1,527 @@
+{
+ "formaat": "reel",
+ "duur": 25.78,
+ "achtergrond": {
+  "naam": "dalstation_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    25.78,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-29-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.2,
+       "Habe"
+      ],
+      [
+       0.21,
+       0.04,
+       "die"
+      ],
+      [
+       0.25,
+       0.3,
+       "Ehre"
+      ],
+      [
+       0.8,
+       0.04,
+       "Die"
+      ],
+      [
+       0.8683,
+       0.3017,
+       "Piste"
+      ],
+      [
+       1.218,
+       0.132,
+       "ist"
+      ],
+      [
+       1.42,
+       0.59,
+       "abgesperrt"
+      ],
+      [
+       2.05,
+       0.16,
+       "aber"
+      ],
+      [
+       2.231,
+       0.119,
+       "da"
+      ],
+      [
+       2.3612,
+       0.3788,
+       "drüben"
+      ],
+      [
+       2.75,
+       0.18,
+       "liegt"
+      ],
+      [
+       3.01,
+       0.12,
+       "so"
+      ],
+      [
+       3.1527,
+       0.3573,
+       "schöner"
+      ],
+      [
+       3.5319,
+       0.3381,
+       "Schnee"
+      ],
+      [
+       4.25,
+       0.12,
+       "darf"
+      ],
+      [
+       4.3858,
+       0.1142,
+       "man"
+      ],
+      [
+       4.5663,
+       0.0737,
+       "da"
+      ],
+      [
+       4.72,
+       0.2,
+       "kurz"
+      ],
+      [
+       4.967,
+       0.433,
+       "runter"
+      ]
+     ],
+     "tekst": "Hawidere! Die Piste ist abgesperrt, aber da drüben liegt so schöner Schnee … darf man da kurz runter?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-29-stem/zin02.wav",
+     "van": 6.412,
+     "woorden": [
+      [
+       0.015,
+       0.325,
+       "Nein"
+      ],
+      [
+       0.88,
+       0.11,
+       "Eine"
+      ],
+      [
+       0.996,
+       0.444,
+       "gesperrte"
+      ],
+      [
+       1.5504,
+       0.2796,
+       "Piste"
+      ],
+      [
+       1.9,
+       0.13,
+       "oder"
+      ],
+      [
+       2.0696,
+       0.5204,
+       "Skiroute"
+      ],
+      [
+       2.6083,
+       0.1617,
+       "ist"
+      ],
+      [
+       2.7895,
+       0.4005,
+       "wirklich"
+      ],
+      [
+       3.23,
+       0.28,
+       "zu"
+      ],
+      [
+       3.86,
+       0.05,
+       "und"
+      ],
+      [
+       3.9107,
+       0.1793,
+       "zwar"
+      ],
+      [
+       4.1101,
+       0.1099,
+       "für"
+      ],
+      [
+       4.2973,
+       0.2627,
+       "alle"
+      ]
+     ],
+     "tekst": "Nein! Eine gesperrte Piste oder Skiroute ist wirklich zu, und zwar für alle.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-29-stem/zin03.wav",
+     "van": 11.642,
+     "woorden": [
+      [
+       0.0,
+       0.55,
+       "Abfahren"
+      ],
+      [
+       0.55,
+       0.06,
+       "ist"
+      ],
+      [
+       0.6222,
+       0.2078,
+       "dort"
+      ],
+      [
+       0.83,
+       0.28,
+       "streng"
+      ],
+      [
+       1.1451,
+       0.5549,
+       "verboten"
+      ],
+      [
+       2.09,
+       0.15,
+       "auch"
+      ],
+      [
+       2.274,
+       0.206,
+       "auf"
+      ],
+      [
+       2.55,
+       0.36,
+       "eigenes"
+      ],
+      [
+       2.9561,
+       0.4739,
+       "Risiko"
+      ]
+     ],
+     "tekst": "Abfahren ist dort streng verboten … auch auf eigenes Risiko.",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-29-stem/zin04.wav",
+     "van": 15.754,
+     "woorden": [
+      [
+       0.0,
+       0.33,
+       "Also"
+      ],
+      [
+       0.33,
+       0.24,
+       "haltet"
+      ],
+      [
+       0.6138,
+       0.1862,
+       "euch"
+      ],
+      [
+       0.84,
+       0.21,
+       "immer"
+      ],
+      [
+       1.096,
+       0.094,
+       "an"
+      ],
+      [
+       1.2292,
+       0.0608,
+       "die"
+      ],
+      [
+       1.3324,
+       0.6076,
+       "Warnschilder"
+      ],
+      [
+       2.0,
+       0.08,
+       "und"
+      ],
+      [
+       2.082,
+       0.098,
+       "an"
+      ],
+      [
+       2.2282,
+       0.0618,
+       "die"
+      ],
+      [
+       2.34,
+       0.64,
+       "Absperrungen"
+      ]
+     ],
+     "tekst": "Also haltet euch immer an die Warnschilder und an die Absperrungen.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-29-stem/zin05.wav",
+     "van": 19.382,
+     "woorden": [
+      [
+       0.01,
+       0.25,
+       "Brav"
+      ],
+      [
+       0.26,
+       0.22,
+       "sein"
+      ],
+      [
+       0.78,
+       0.06,
+       "dann"
+      ],
+      [
+       0.8681,
+       0.3219,
+       "schmeckt"
+      ],
+      [
+       1.25,
+       0.04,
+       "der"
+      ],
+      [
+       1.3717,
+       0.3583,
+       "Kakao"
+      ],
+      [
+       1.8015,
+       0.4085,
+       "doppelt"
+      ],
+      [
+       2.2196,
+       0.1404,
+       "so"
+      ],
+      [
+       2.4246,
+       0.1654,
+       "gut"
+      ],
+      [
+       2.96,
+       0.19,
+       "Pfiat"
+      ],
+      [
+       3.2257,
+       0.1943,
+       "enk"
+      ],
+      [
+       3.75,
+       0.06,
+       "und"
+      ],
+      [
+       3.8561,
+       0.3139,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Brav sein, dann schmeckt der Kakao doppelt so gut! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Afzettingen",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.412
+  },
+  {
+   "soort": "bord",
+   "kop": "Gesloten = dicht",
+   "tekst": "gesloten piste of skiroute",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.412,
+   "tot": 11.642
+  },
+  {
+   "soort": "bord",
+   "kop": "Streng verboden",
+   "tekst": "ook op eigen risico",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 11.642,
+   "tot": 15.754
+  },
+  {
+   "soort": "bord",
+   "kop": "Volg de borden",
+   "tekst": "waarschuwingsborden · afzettingen",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.754,
+   "tot": 19.382
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "soelden.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.382,
+   "tot": 25.782
+  },
+  {
+   "soort": "prent",
+   "prent": "status",
+   "waarde": "gesloten",
+   "bij": "echt dicht",
+   "van": 6.412,
+   "tot": 11.642
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! De piste is afgezet, maar daar ligt zo'n mooie sneeuw … mag je er even af?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.412
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Nee! Een gesloten piste of skiroute is echt dicht, voor iedereen.",
+   "y": 0.975,
+   "van": 6.412,
+   "tot": 11.642
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Afdalen is daar streng verboden, ook op eigen risico.",
+   "y": 0.975,
+   "van": 11.642,
+   "tot": 15.754
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Volg dus altijd de waarschuwingsborden en afzettingen.",
+   "y": 0.975,
+   "van": 15.754,
+   "tot": 19.382
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Doe het netjes, dan smaakt de chocolademelk dubbel zo lekker! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 19.382,
+   "tot": 25.782
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Gesloten piste? Toch even erop?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/almhuettn-liacht.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

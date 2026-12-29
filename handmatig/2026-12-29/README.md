@@ -5,7 +5,16 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 08:30 · reel (muziek zit al in het filmpje)
+## 1. 08:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-29-16.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/0815-story-pisteregel-2026-12-29-16/01-pisteregel-2026-12-29-16.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 2. 08:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [weerbericht-2026-12-29.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/0830-reel-weerbericht-2026-12-29/01-weerbericht-2026-12-29.mp4)
 - Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
@@ -34,7 +43,7 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (29 dec 2026).
 
 ---
 
-## 2. 08:31 · story (muziek zit al in het filmpje)
+## 3. 08:31 · story (muziek zit al in het filmpje)
 
 - Filmpje: [weerbericht-2026-12-29.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/0831-story-weerbericht-2026-12-29/01-weerbericht-2026-12-29.mp4)
 - Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
@@ -45,7 +54,7 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1400-reel-reel-01-di-29dec-skihotel-theresia/01-reel-01-di-29dec-skihotel-theresia.mp4)
 - Tags: @gartenhoteltheresia @saalbach_com
@@ -67,7 +76,7 @@ Bron: hotel-theresia.com, gelezen op 28 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1405-story-story-01-di-29dec-skihotel-theresia/01-story-01-di-29dec-skihotel-theresia.mp4)
 - Tags: @gartenhoteltheresia @saalbach_com
