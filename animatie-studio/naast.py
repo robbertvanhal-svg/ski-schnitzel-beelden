@@ -2,8 +2,9 @@
 
 Onkel gaat iets naar links en de zin staat rechts van hem, onder het bord of de prent, in hooguit vier korte regels.
 Tijdens een clipje (dan is Onkel zelf niet in beeld) blijft de zin gewoon in het midden staan. Heeft een zin een woord dat
-te lang is voor de smalle kolom, dan blijft die zin ook in het midden. Zonder de sleutel verandert er niets."""
+te lang is voor de smalle kolom (en geen koppelteken om af te breken), dan blijft die zin ook in het midden. Zonder de sleutel verandert er niets."""
 import os
+import re
 
 from PIL import ImageFont
 
@@ -19,6 +20,11 @@ def _past(tekst, sz, breed):
     """Geen regel met een woord dat breder is dan de kolom."""
     f = ImageFont.truetype(os.path.join(T.FONTS, T.TEKST), sz)
     return all(f.getlength(r) <= breed for r in T.regels(tekst, T.TEKST, sz, breed))
+
+
+def _splits(tekst, sz, breed):
+    """Een te breed woord met een koppelteken mag daar afbreken: "Schartenkogel-" / "Express"."""
+    return ' '.join(w if _past(w, sz, breed) else re.sub(r'(?<=[^\W\d_])-(?=[^\W\d_])', '- ', w) for w in tekst.split(' '))
 
 
 def plan(spec):
@@ -37,9 +43,10 @@ def plan(spec):
         van, tot = l.get('van', 0), l.get('tot') or spec.get('duur', 1e9)
         if sum(max(0, min(tot, b) - max(van, a)) for a, b in clips) > .5 * (tot - van):
             continue
-        maat = next((m for m in MATEN if _past(l['tekst'], int(m * W), KOLOM['breedte'] * W)), None)
-        if maat:
-            l.update(KOLOM, grootte=maat)
+        breed = KOLOM['breedte'] * W
+        kan = next(((m, x) for m in MATEN for x in [_splits(l['tekst'], int(m * W), breed)] if _past(x, int(m * W), breed)), None)
+        if kan:
+            l.update(KOLOM, grootte=kan[0], tekst=kan[1])
             raak = True
     if raak:
         O[0]['x'] = min(O[0].get('x', .5), ONKEL_X)
