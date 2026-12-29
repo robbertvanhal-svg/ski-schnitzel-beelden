@@ -26,6 +26,7 @@ import doorlopen
 import houdingen as Hd
 import leefdecor as Ld
 import maatje as Mj
+import vuurwerk as Vw
 import weerbeeld as Wb
 import maatslag
 import naast
@@ -1159,6 +1160,8 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     if spec.get('nacht'):                          # buitenshot in de blauwe nacht; lantaarn en sneeuw daarna
         n_ = spec['nacht']
         fr = nacht(fr, n_.get('ramen_vanaf', .45) if isinstance(n_, dict) else .45)
+        if film and spec.get('_vuurwerk') and Vw.buiten(spec):
+            fr = Vw.teken(fr, spec, t, tekeningen(spec))
         for l in lagen:
             if l['soort'] in LICHT:
                 teken_laag(fr, spec, l, t, film, kwaliteit)
@@ -1444,6 +1447,7 @@ def beeld(spec, t, film, kwaliteit):
         naam = a['naam'] if os.path.exists(os.path.join(T.BEELDEN, 'achtergronden', a['naam'] + '.jpg')) else pad_van(spec, a['naam'])
         stand = nu(a.get('zoom', 1.), t), nu(a.get('x', .5), t), nu(a.get('y', .5), t)
         fr = T.achtergrond(W, H, naam, *stand, a.get('wazig', 0))
+        spec['_plek'] = T.decor_plek(W, H, naam, *stand)
         if spec.get('stijl') == 'jaren50' and spec.get('leefdecor', True) and not a.get('wazig'):
             Ld.decor(fr, naam, int(t * tekeningen(spec) + 1e-6) / tekeningen(spec), T.decor_plek(W, H, naam, *stand))
     if spec.get('stijl') == 'jaren50':
@@ -1532,7 +1536,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, plekken,
+    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, Vw.plan, plekken,
                  lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec

@@ -26,6 +26,7 @@ mensen        "40" of niets           skiërs op een rij
 lift          niets                   stoeltjeslift
 sauna         niets                   houten sauna met damp
 pizza         niets                   pizza op een houten plank, dampend
+vuurwerk      "0:00" of niets         vuurwerk boven een besneeuwde berg, het tijdstip eronder
 
 Neem liever een echt beeld dan getal: een getal staat al op het bord.
 
@@ -43,7 +44,7 @@ INKT_, ROOD_ = (44, 26, 22), (179, 38, 43)                # letters gaan als roo
 ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 44, 40)
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
-           'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza')
+           'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk')
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
 
@@ -459,6 +460,21 @@ def _pizza(v, w, u, l):
     for i, x in enumerate((150, 206, 262)):
         q = [(x + 8 * math.sin(j / 3 + 5 * u + i), 60 - j * 4 * (.3 + .7 * u)) for j in range(12)]
         streep(v, q, (244, 246, 250), 10)
+
+
+def _vuurwerk(v, w, u, l):
+    vlak(v, 22, 22, 438, 306, NACHT, 5)
+    vorm(v, [(22, 306), (22, 256), (96, 206), (150, 240), (232, 170), (318, 246), (366, 214), (438, 262), (438, 306)], (206, 164, 128), 5)
+    vorm(v, [(196, 201), (232, 170), (274, 207), (250, 214), (232, 200), (214, 216)], SNEEUW, 3)
+    for i, (x, y, r, k1, k2) in enumerate(((132, 112, 74, (70, 196, 255), (60, 60, 236)), (322, 96, 60, (84, 214, 112), (120, 236, 255)), (238, 78, 34, (190, 110, 250), SNEEUW))):
+        g = min(1., max(0., u * 1.5 - .25 * i))
+        for n in range(16):
+            a = 2 * math.pi * n / 16
+            c, s = math.cos(a), math.sin(a)
+            streep(v, [(x + c * r * .42 * g, y + s * r * .42 * g), (x + c * r * g, y + s * r * g)], k1 if n % 2 else k2, 6)
+            rond(v, x + c * r * g, y + s * r * g, 4, SNEEUW, 0)
+    if w:
+        schrift(v, w, 230, 268, 62, (255, 250, 236), 300, 5)
 
 
 def kaartje(l, u):
