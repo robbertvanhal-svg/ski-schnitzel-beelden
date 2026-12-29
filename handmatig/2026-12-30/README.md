@@ -24,3 +24,13 @@ Bron: hotel-sportalm.at, gelezen op 29 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #kitzbuehel
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1405-story-story-04-wo-30dec-skihotel-sportalm/01-story-04-wo-30dec-skihotel-sportalm.mp4)
+- Tags: @minglerssportalm_hotel @kitzski
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
