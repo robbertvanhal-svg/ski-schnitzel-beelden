@@ -28,6 +28,7 @@ import leefdecor as Ld
 import maatje as Mj
 import weerbeeld as Wb
 import maatslag
+import naast
 import slotzin
 from plekken import plekken
 import stem
@@ -357,7 +358,7 @@ def regie(spec):
         kaart_ = any(l['soort'] in ('kaart', 'prent') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
         c = spec.get('titel') or {}
         vraag = c.get('vorm') == 'vraag' and t0 < c.get('duur', 3.) - .1
-        z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h)
+        z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h, spec.get('_naast', 9))
         kan = z >= 1.12 and not kaart_ and not P & set(BREED) and 'eigen' not in P
         if dicht and kan:                              # hoed net onder het bord, Onkel blijft op zijn plek in beeld
             top = .335 if vraag else .30 if bord else .17
@@ -794,7 +795,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         if film or spec.get('_moment') is not None:
             tekst = T.ondertitel_deel(tekst, sz, breed, max_regels=l.get('regels', 2), voortgang=(t - van) / max(.1, (tot or spec.get('duur', t + 1)) - van))
             if H / W > 1.6 and not l.get('vrij'):
-                yb = min(yb, .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
+                yb = min(yb, .83 if spec.get('_naast') and 'x' in l else .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
         T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
         g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''))
@@ -1532,7 +1533,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), regie, met_decors, Mj.maatje):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec
 
