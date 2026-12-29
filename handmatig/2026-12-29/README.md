@@ -54,7 +54,31 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-02-di-29dec-silvester-tirol.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1200-reel-reel-02-di-29dec-silvester-tirol/01-reel-02-di-29dec-silvester-tirol.mp4)
+- Tags: @ischgl_com @stantonamarlberg @kitzbuehel_tirol
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: zo vier je oud en nieuw in drie Tiroolse skidorpen 🎆
+🎆 Ischgl (@ischgl_com): op 31 december om middernacht het traditionele klankvuurwerk aan de kant van de Silvretta Therme, en vlak voor middernacht een droneshow op de Prennerhang bij de 3S-Pardatschgratbahn. Beide shows met muziek, die je via een QR-code live kunt meeluisteren.
+🚁 St. Anton am Arlberg (@stantonamarlberg): droneshow om 23:55, samenkomen vanaf 23:30. Het beste zicht heb je tussen de Rendlbahn, de rotonde en de ingang van de voetgangerszone.
+✨ Kitzbühel (@kitzbuehel_tirol): van 30 december tot 1 januari lichtinstallaties en straatkunst in het centrum, om middernacht de Weense wals. De toegang is gratis.
+
+Jij om middernacht: vuurwerk 🅰 of drones 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+oud en nieuw in de sneeuw · Silvester Tirol · Ischgl · St. Anton am Arlberg · Kitzbühel · skivakantie Oostenrijk
+
+Bron: ischgl.com, stantonamarlberg.com en kitzbuehel.com, gelezen op 29 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #tirol
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1400-reel-reel-01-di-29dec-skihotel-theresia/01-reel-01-di-29dec-skihotel-theresia.mp4)
 - Tags: @gartenhoteltheresia @saalbach_com
@@ -76,7 +100,7 @@ Bron: hotel-theresia.com, gelezen op 28 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1405-story-story-01-di-29dec-skihotel-theresia/01-story-01-di-29dec-skihotel-theresia.mp4)
 - Tags: @gartenhoteltheresia @saalbach_com
@@ -87,7 +111,7 @@ Geen caption (story).
 
 ---
 
-## 6. 17:30 · reel (muziek zit al in het filmpje)
+## 7. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-di-29dec-hotspot-goona.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1730-reel-reel-03-di-29dec-hotspot-goona/01-reel-03-di-29dec-hotspot-goona.mp4)
 - Tags: @restaurant_goona
@@ -95,7 +119,7 @@ Geen caption (story).
 Caption:
 
 ```text
-Culinaire hotspot Oostenrijk: Goona in Brand, Brandnertal in Vorarlberg (@restaurant_goona, @brandnertal) 🍕 Het restaurant ligt bij het bergstation van de Palüdbahn, midden in het skigebied: je stapt zo uit de 8-persoonsgondel. De specialiteit zijn Italiaanse houtovenpizza's van de Napolitaanse pizzaiolo Alessandro. Daarnaast skihutklassiekers, verse salades, een pastatoog en ook vegetarische en veganistische gerechten. Deze winter is Goona open van 23 december tot 9 maart, elke dag van 8.45 tot 16.15 uur.
+Culinaire hotspot Oostenrijk: Goona in Brand, Brandnertal in Vorarlberg (@restaurant_goona) 🍕 Het restaurant ligt bij het bergstation van de Palüdbahn, midden in het skigebied: je stapt zo uit de 8-persoonsgondel. De specialiteit zijn Italiaanse houtovenpizza's van de Napolitaanse pizzaiolo Alessandro. Daarnaast skihutklassiekers, verse salades, een pastatoog en ook vegetarische en veganistische gerechten. Deze winter is Goona open van 23 december tot 9 maart, elke dag van 8.45 tot 16.15 uur.
 
 Jij op de piste: houtovenpizza 🅰 of pasta 🅱? Zet het in de reacties!
 Stuur dit naar je skimaatje 👇
@@ -108,7 +132,7 @@ Bron: goona.at, gelezen op 29 dec 2026.
 
 ---
 
-## 7. 17:35 · story (muziek zit al in het filmpje)
+## 8. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-di-29dec-hotspot-goona.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1735-story-story-03-di-29dec-hotspot-goona/01-story-03-di-29dec-hotspot-goona.mp4)
 - Tags: @restaurant_goona
