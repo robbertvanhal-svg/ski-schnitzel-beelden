@@ -1604,6 +1604,14 @@ def maak_film(spec, uit, kwaliteit, werkers):
         import geluiden
         omgeving = geluiden.maak_spoor(spec, os.path.splitext(uit)[0] + '.omgeving.wav', n / FPS, td)
         geluid.append({'bestand': omgeving, 'van': 0, 'volume': float(spec['geluiden'])})
+    tikjes = None
+    if spec.get('geluidjes') and geluid:
+        import geluidjes
+        groet = next((g for g in (groet_op(spec, l) for l in onkels) if g), None)
+        tikjes = geluidjes.maak_spoor(spec, [{**z, 'woorden': woordtijden(z)} for l in onkels for z in stemmen(spec, l)],
+                                      os.path.splitext(uit)[0] + '.geluidjes.wav', n / FPS, td, groet)
+        if tikjes:
+            geluid.append({'bestand': tikjes, 'van': 0})
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
     if geluid:
         # Eerst het geluid apart mengen tot één wav van precies de filmduur. Alle stemmen als losse ingangen naast de
@@ -1629,7 +1637,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     if p.wait():
         raise SystemExit('ffmpeg gaf een fout')
     print(f'tijd: tekenen {klok[1] - klok[0]:.0f} s, geluid en montage {time.time() - klok[1]:.0f} s, {os.cpu_count()} processorkernen', flush=True)
-    for f in (mix, omgeving):
+    for f in (mix, omgeving, tikjes):
         if f and os.path.exists(f):
             os.remove(f)
 
