@@ -131,7 +131,7 @@ def veert_mee(spec, film):
 
 def groet_op(spec, laag):
     """(tijdstip, rustig) van "Hawidere" als de film daarmee begint, anders None. Uit te zetten met "hoedgroet": false bij Onkel."""
-    if laag.get('hoedgroet') is False or spec.get('stijl') != 'jaren50' or laag.get('uitrusting', 'dracht') in ('ski', 'pak'):
+    if laag.get('hoedgroet') is False or spec.get('stijl') != 'jaren50' or laag.get('uitrusting', 'dracht') not in ('dracht', 'pak'):
         return None
     z = min(stemmen(spec, laag), key=lambda z: z['van'], default=None)
     if not z or not re.match(r'\W*hawidere\b', z.get('tekst') or '', re.I):
