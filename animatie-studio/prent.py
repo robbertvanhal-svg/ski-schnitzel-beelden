@@ -14,7 +14,7 @@ snowpark      niets                   schans en rail
 ding          naam uit beelden/dingen gondel, schnitzel, strudel, soep, pint ...
 telefoon      "140"                   telefoon die overgaat, het nummer op het scherm
 klok          "18-21"                 klok met het stuk tussen die uren gekleurd (hele of halve uren, 18.30)
-kalender      "2 jan"                 scheurkalender met de dag en de maand
+kalender      "2 jan"                 scheurkalender met de dag en de maand; ook "3-7 jan" of "30 dec - 1 jan"
 huis          "1507" of niets         oud houten huis, het jaartal boven de deur
 ski           "1947" of niets         een paar ski's
 racket        niets                   tennisracket en bal
@@ -25,6 +25,7 @@ beker         "1" of niets            wedstrijdbeker
 mensen        "40" of niets           skiërs op een rij
 lift          niets                   stoeltjeslift
 sauna         niets                   houten sauna met damp
+pizza         niets                   pizza op een houten plank, dampend
 
 Neem liever een echt beeld dan getal: een getal staat al op het bord.
 
@@ -42,7 +43,7 @@ INKT_, ROOD_ = (44, 26, 22), (179, 38, 43)                # letters gaan als roo
 ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 44, 40)
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
-           'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna')
+           'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza')
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
 
@@ -224,12 +225,20 @@ def _klok(v, w, u, l):
 
 
 def _kalender(v, w, u, l):
-    dag, _, maand = str(w).partition(' ')
+    # "3 – 7 jan" is één blaadje met "3–7"; loopt het over twee maanden ("30 dec – 1 jan"), dan staan beide dagen er voluit op
+    w = re.sub(r'\s*(?:[-–—]|t/m|tot)\s*', '–', str(w).strip())
+    twee = re.fullmatch(r'(\d+ [^\W\d]+)\.?–(\d+ [^\W\d]+)\.?', w)
+    dag, _, maand = w.partition(' ')
     vlak(v, 128, 66, 344, 304, (206, 214, 222))
     vlak(v, 118, 54, 334, 294, SNEEUW, 6)
     vlak(v, 118, 54, 334, 116, ROOD, 6)
-    schrift(v, maand.upper(), 226, 84, 46, (255, 255, 255), 196)
-    schrift(v, dag, 226, 206, 146, INKT_, 190)
+    if twee:
+        schrift(v, 'VAN – T/M', 226, 88, 36, (255, 255, 255), 196)
+        schrift(v, twee[1], 226, 164, 74, INKT_, 190)
+        schrift(v, twee[2], 226, 242, 74, INKT_, 190)
+    else:
+        schrift(v, maand.upper(), 226, 84, 46, (255, 255, 255), 196)
+        schrift(v, dag, 226, 206, 146, INKT_, 190)
     for x in (166, 286):
         streep(v, [(x, 34), (x, 70)], T.INKT, 13)
         streep(v, [(x, 36), (x, 68)], (196, 200, 206), 6)
@@ -419,6 +428,37 @@ def _sauna(v, w, u, l):
     for i, x in enumerate((322, 350, 378)):
         q = [(x + 10 * math.sin(j / 3 + 5 * u + i), 166 - j * 7 * (.3 + .7 * u)) for j in range(15)]
         streep(v, q, (244, 246, 250), 12)
+
+
+def _pizza(v, w, u, l):
+    """Pizza op een houten plank; één punt schuift eruit en trekt kaasdraden."""
+    vorm(v, [(330, 246), (356, 222), (438, 282), (418, 306)], HOUTD, 5)
+    rond(v, 214, 176, 150, HOUT, 6)
+    cx, cy, a0, a1 = 206, 174, .02, .80
+    schuif = 44 * u
+    dx, dy = schuif * math.cos((a0 + a1) / 2), schuif * math.sin((a0 + a1) / 2)
+    op = lambda r, a, x=0., y=0.: (cx + x + r * math.cos(a), cy + y + r * math.sin(a))
+    boog = lambda r, van, tot, x=0., y=0.: [op(r, van + (tot - van) * i / 40, x, y) for i in range(41)]
+    KORST, KAAS, SAUS = (92, 158, 214), (128, 216, 250), (52, 62, 196)
+    BELEG = [(66, 1.35), (88, 2.15), (52, 2.95), (92, 3.55), (60, 4.35), (90, 5.05), (72, 5.85)]
+
+    def stuk(van, tot, x=0., y=0.):
+        for r, kleur, lijn in ((126, KORST, 5), (106, SAUS, 0), (99, KAAS, 0)):
+            vorm(v, [(cx + x, cy + y)] + boog(r, van, tot, x, y), kleur, lijn)
+    stuk(a1, a0 + 2 * math.pi)
+    for r, a in BELEG:
+        rond(v, *op(r, a), 15, (58, 66, 188), 3)
+    for r, a in ((30, 2.3), (84, 2.85), (40, 5.3), (82, 4.35), (76, 1.75)):
+        x, y = op(r, a)
+        vorm(v, [(x - 13, y), (x, y - 7), (x + 13, y), (x, y + 7)], GROEN, 2)
+    for f, d in ((.45, 6), (.75, 5)):                      # kaasdraden tussen de punt en de rest
+        for a in (a0, a1):
+            streep(v, [op(99 * f, a), op(99 * f, a, dx, dy)], KAAS, d)
+    stuk(a0, a1, dx, dy)
+    rond(v, *op(70, (a0 + a1) / 2, dx, dy), 15, (58, 66, 188), 3)
+    for i, x in enumerate((150, 206, 262)):
+        q = [(x + 8 * math.sin(j / 3 + 5 * u + i), 60 - j * 4 * (.3 + .7 * u)) for j in range(12)]
+        streep(v, q, (244, 246, 250), 10)
 
 
 def kaartje(l, u):

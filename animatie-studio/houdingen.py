@@ -45,7 +45,7 @@ HOUDINGEN = {
     'pasop': dict(L=(.40, -.30, 1.34), wL=1, tL=-60, R=(-.34, -.06, .97), mond=(0, .7, 0), frons=1, romp=(5, 0, 0), hoofd=(4, 0, 8)),
     'trots': dict(knip=.5, L=(.20, -.30, 1.14), R=(-.20, -.30, 1.14), mond=LACH, romp=(-5, 0, 0), hoofd=(-7, 0, 0), rek=1.02),
     'schouders': dict(L=(.46, -.30, 1.10), R=(-.46, -.30, 1.10), mond=(.3, 0, .1), verr=1, frons=-1, hoedop=.04, kijk=(.5, .8), hoofd=(-2, 9, 0)),
-    'geheim': dict(L=(.27, -.33, 1.40), tL=-90, R=(-.34, -.06, .97), mond=(.5, 0, .3), knip=.5, kijk=(1, 0), romp=(6, -5, 0), hoofd=(3, -7, -12)),
+    'geheim': dict(L=(.34, -.31, 1.36), tL=-90, R=(-.34, -.06, .97), mond=(.5, 0, .3), knip=.5, kijk=(1, 0), romp=(6, -5, 0), hoofd=(3, -7, -12)),
     'denk': dict(L=(.15, -.36, 1.31), wL=1, R=(-.10, -.32, 1.02), mond=(.2, 0, 0), verr=.6, hoedop=.03, kijk=(-.6, 1), hoofd=(-6, 7, 10)),
     'verliefd': dict(L=(.12, -.36, 1.17), R=(-.08, -.37, 1.12), mond=LACH, knip=1, romp=(0, 4, 0), hoofd=(-3, 9, 0)),
     'knipoog': dict(mond=LACH, knip=(1, 0), hoofd=(0, 6, 0), **HEUP),

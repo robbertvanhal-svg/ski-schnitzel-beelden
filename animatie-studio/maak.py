@@ -28,6 +28,7 @@ import leefdecor as Ld
 import maatje as Mj
 import weerbeeld as Wb
 import maatslag
+import naast
 import slotzin
 from plekken import plekken
 import stem
@@ -130,7 +131,7 @@ def veert_mee(spec, film):
 
 def groet_op(spec, laag):
     """(tijdstip, rustig) van "Hawidere" als de film daarmee begint, anders None. Uit te zetten met "hoedgroet": false bij Onkel."""
-    if laag.get('hoedgroet') is False or spec.get('stijl') != 'jaren50' or laag.get('uitrusting', 'dracht') in ('ski', 'pak'):
+    if laag.get('hoedgroet') is False or spec.get('stijl') != 'jaren50' or laag.get('uitrusting', 'dracht') not in ('dracht', 'pak'):
         return None
     z = min(stemmen(spec, laag), key=lambda z: z['van'], default=None)
     if not z or not re.match(r'\W*hawidere\b', z.get('tekst') or '', re.I):
@@ -357,7 +358,7 @@ def regie(spec):
         kaart_ = any(l['soort'] in ('kaart', 'prent') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
         c = spec.get('titel') or {}
         vraag = c.get('vorm') == 'vraag' and t0 < c.get('duur', 3.) - .1
-        z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h)
+        z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h, spec.get('_naast', 9))
         kan = z >= 1.12 and not kaart_ and not P & set(BREED) and 'eigen' not in P
         if dicht and kan:                              # hoed net onder het bord, Onkel blijft op zijn plek in beeld
             top = .335 if vraag else .30 if bord else .17
@@ -794,7 +795,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         if film or spec.get('_moment') is not None:
             tekst = T.ondertitel_deel(tekst, sz, breed, max_regels=l.get('regels', 2), voortgang=(t - van) / max(.1, (tot or spec.get('duur', t + 1)) - van))
             if H / W > 1.6 and not l.get('vrij'):
-                yb = min(yb, .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
+                yb = min(yb, .83 if spec.get('_naast') and 'x' in l else .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
         T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
         g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''))
@@ -1532,7 +1533,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), regie, met_decors, Mj.maatje):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec
 
@@ -1603,6 +1604,14 @@ def maak_film(spec, uit, kwaliteit, werkers):
         import geluiden
         omgeving = geluiden.maak_spoor(spec, os.path.splitext(uit)[0] + '.omgeving.wav', n / FPS, td)
         geluid.append({'bestand': omgeving, 'van': 0, 'volume': float(spec['geluiden'])})
+    tikjes = None
+    if spec.get('geluidjes') and geluid:
+        import geluidjes
+        groet = next((g for g in (groet_op(spec, l) for l in onkels) if g), None)
+        tikjes = geluidjes.maak_spoor(spec, [{**z, 'woorden': woordtijden(z)} for l in onkels for z in stemmen(spec, l)],
+                                      os.path.splitext(uit)[0] + '.geluidjes.wav', n / FPS, td, groet)
+        if tikjes:
+            geluid.append({'bestand': tikjes, 'van': 0})
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-']
     if geluid:
         # Eerst het geluid apart mengen tot één wav van precies de filmduur. Alle stemmen als losse ingangen naast de
@@ -1628,7 +1637,7 @@ def maak_film(spec, uit, kwaliteit, werkers):
     if p.wait():
         raise SystemExit('ffmpeg gaf een fout')
     print(f'tijd: tekenen {klok[1] - klok[0]:.0f} s, geluid en montage {time.time() - klok[1]:.0f} s, {os.cpu_count()} processorkernen', flush=True)
-    for f in (mix, omgeving):
+    for f in (mix, omgeving, tikjes):
         if f and os.path.exists(f):
             os.remove(f)
 

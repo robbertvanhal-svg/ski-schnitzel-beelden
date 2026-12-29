@@ -119,9 +119,13 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   `"tekst"`. De lijst staat in `BIJ_GEVOEL` in `houdingen.py`.
 - Begint de eerste zin (`"tekst"` van zijn stem) met "Hawidere", dan groet hij vanzelf: hand op het hart, een buiging en de hoed wipt
   even op (`hoedgroet` in `houdingen.py`). In een film over gevaar alleen de buiging. Uitzetten: `"hoedgroet": false` bij Onkel.
+- `"ondertitelplek": "naast"`: de ondertitel staat rechts naast Onkel in korte regels, niet meer over zijn handen en broek (`naast.py`).
+  Bij een clipje of een heel lang woord blijft de zin in het midden.
 - Mimiek: `kijk` (waar hij heen kijkt, de ogen gaan voor het hoofd uit), `frons` (1 streng, -1 bezorgd), `knip` .5 = ogen half dicht.
   Hij knippert vanzelf en kijkt na een seconde weer naar de kijker.
 - Losse dingen (pint, boom, bord eten) krijgen hetzelfde licht als Onkel; `"belicht": false` zet dat uit.
+- `"geluidjes": true` zet kleine, zelf uitgerekende tekenfilmgeluidjes op de beweging: de hoed wipt op, een bord tikt, een prent plopt, de vogel
+  fladdert en tjiept (`geluidjes.py`). Ze blijven onder de stem; een getal maakt ze zachter (`.5`). Stil in films over gevaar.
 - `"geluiden": true` legt zelfgemaakte omgevingsgeluiden zacht onder de stem: wind buiten, knapperend vuur binnen, de sneeuwvlaag en
   het tikken van een bord. Een getal zoals .5 maakt ze zachter. Staat standaard uit.
 - `python rapport.py film.json logboek.jsonl` meet na afloop tempo, melodie, pauzes, houdingen, knipperen en veilige armen en
