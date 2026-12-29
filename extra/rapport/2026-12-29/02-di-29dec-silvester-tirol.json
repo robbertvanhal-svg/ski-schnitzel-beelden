@@ -1,0 +1,726 @@
+{
+ "formaat": "reel",
+ "duur": 40.52,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    40.52,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.27,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.3287,
+       0.3113,
+       "Ehre"
+      ],
+      [
+       1.3,
+       0.45,
+       "Silvester"
+      ],
+      [
+       1.8124,
+       0.2676,
+       "steht"
+      ],
+      [
+       2.0855,
+       0.1445,
+       "vor"
+      ],
+      [
+       2.2469,
+       0.0831,
+       "der"
+      ],
+      [
+       2.4122,
+       0.2478,
+       "Tür"
+      ],
+      [
+       3.16,
+       0.04,
+       "und"
+      ],
+      [
+       3.2189,
+       0.1111,
+       "in"
+      ],
+      [
+       3.395,
+       0.275,
+       "drei"
+      ],
+      [
+       3.7387,
+       0.4513,
+       "Tiroler"
+      ],
+      [
+       4.2346,
+       0.5354,
+       "Skiorten"
+      ],
+      [
+       4.8508,
+       0.2092,
+       "wird"
+      ],
+      [
+       5.0779,
+       0.0321,
+       "der"
+      ],
+      [
+       5.1785,
+       0.2415,
+       "Himmel"
+      ],
+      [
+       5.4722,
+       0.2578,
+       "ganz"
+      ],
+      [
+       5.7631,
+       0.5969,
+       "besonders"
+      ]
+     ],
+     "tekst": "Hawidere! Silvester steht vor der Tür … und in drei Tiroler Skiorten wird der Himmel ganz besonders.",
+     "gevoel": [
+      "groet",
+      "spanning"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin02.wav",
+     "van": 7.316,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "In"
+      ],
+      [
+       0.14,
+       0.28,
+       "Ischgl"
+      ],
+      [
+       0.5239,
+       0.2561,
+       "gibt's"
+      ],
+      [
+       0.81,
+       0.16,
+       "zu"
+      ],
+      [
+       0.9964,
+       0.4736,
+       "Mitternacht"
+      ],
+      [
+       1.47,
+       0.2,
+       "das"
+      ],
+      [
+       1.6843,
+       0.6957,
+       "traditionelle"
+      ],
+      [
+       2.4689,
+       0.8011,
+       "Klangfeuerwerk"
+      ],
+      [
+       3.39,
+       0.04,
+       "bei"
+      ],
+      [
+       3.4361,
+       0.0839,
+       "der"
+      ],
+      [
+       3.5554,
+       0.4646,
+       "Silvretta"
+      ],
+      [
+       4.0885,
+       0.3715,
+       "Therme"
+      ],
+      [
+       4.83,
+       0.04,
+       "und"
+      ],
+      [
+       4.9724,
+       0.2276,
+       "kurz"
+      ],
+      [
+       5.2222,
+       0.2778,
+       "davor"
+      ],
+      [
+       5.566,
+       0.164,
+       "eine"
+      ],
+      [
+       5.7823,
+       0.6077,
+       "Drohnenshow"
+      ],
+      [
+       6.4691,
+       0.1209,
+       "am"
+      ],
+      [
+       6.6404,
+       0.4896,
+       "Prennerhang"
+      ]
+     ],
+     "tekst": "In Ischgl gibt's zu Mitternacht das traditionelle Klangfeuerwerk bei der Silvretta Therme, und kurz davor eine Drohnenshow am Prennerhang.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin03.wav",
+     "van": 15.091,
+     "woorden": [
+      [
+       0.0,
+       0.19,
+       "In"
+      ],
+      [
+       0.19,
+       0.22,
+       "St."
+      ],
+      [
+       0.45,
+       0.32,
+       "Anton"
+      ],
+      [
+       0.7921,
+       0.3479,
+       "steigen"
+      ],
+      [
+       1.19,
+       0.03,
+       "die"
+      ],
+      [
+       1.3131,
+       0.3669,
+       "Drohnen"
+      ],
+      [
+       1.71,
+       0.12,
+       "um"
+      ],
+      [
+       1.8447,
+       0.2753,
+       "fünf"
+      ],
+      [
+       2.1285,
+       0.1415,
+       "vor"
+      ],
+      [
+       2.3349,
+       0.3051,
+       "zwölf"
+      ],
+      [
+       2.6704,
+       0.2796,
+       "auf"
+      ],
+      [
+       3.28,
+       0.04,
+       "und"
+      ],
+      [
+       3.3282,
+       0.2218,
+       "schon"
+      ],
+      [
+       3.5797,
+       0.1403,
+       "ab"
+      ],
+      [
+       3.7256,
+       0.2944,
+       "halb"
+      ],
+      [
+       4.13,
+       0.25,
+       "zwölf"
+      ],
+      [
+       4.4186,
+       0.2314,
+       "trifft"
+      ],
+      [
+       4.6653,
+       0.1047,
+       "man"
+      ],
+      [
+       4.7899,
+       0.1601,
+       "sich"
+      ],
+      [
+       4.99,
+       0.24,
+       "zwischen"
+      ],
+      [
+       5.2601,
+       0.6299,
+       "Rendlbahn"
+      ],
+      [
+       5.9391,
+       0.0809,
+       "und"
+      ],
+      [
+       6.0397,
+       0.8603,
+       "Fußgängerzone"
+      ]
+     ],
+     "tekst": "In St. Anton steigen die Drohnen um fünf vor zwölf auf, und schon ab halb zwölf trifft man sich zwischen Rendlbahn und Fußgängerzone.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin04.wav",
+     "van": 22.626,
+     "woorden": [
+      [
+       0.0,
+       0.15,
+       "Und"
+      ],
+      [
+       0.15,
+       0.49,
+       "Kitzbühel"
+      ],
+      [
+       0.6583,
+       0.4317,
+       "leuchtet"
+      ],
+      [
+       1.1092,
+       0.1608,
+       "vom"
+      ],
+      [
+       1.2927,
+       0.5773,
+       "dreißigsten"
+      ],
+      [
+       1.9846,
+       0.4354,
+       "Dezember"
+      ],
+      [
+       2.4245,
+       0.4055,
+       "bis"
+      ],
+      [
+       2.8321,
+       0.1979,
+       "zum"
+      ],
+      [
+       3.0829,
+       0.3071,
+       "ersten"
+      ],
+      [
+       3.4755,
+       0.2545,
+       "Jänner"
+      ],
+      [
+       3.7395,
+       0.1405,
+       "mit"
+      ],
+      [
+       3.8969,
+       0.4031,
+       "Lichtern"
+      ],
+      [
+       4.3124,
+       0.0776,
+       "und"
+      ],
+      [
+       4.3915,
+       0.7785,
+       "Straßenkunst"
+      ],
+      [
+       5.48,
+       0.04,
+       "um"
+      ],
+      [
+       5.5336,
+       0.5364,
+       "Mitternacht"
+      ],
+      [
+       6.14,
+       0.17,
+       "gibt's"
+      ],
+      [
+       6.38,
+       0.13,
+       "den"
+      ],
+      [
+       6.5208,
+       0.2692,
+       "Wiener"
+      ],
+      [
+       6.8146,
+       0.4754,
+       "Walzer"
+      ],
+      [
+       7.62,
+       0.05,
+       "und"
+      ],
+      [
+       7.7049,
+       0.0351,
+       "der"
+      ],
+      [
+       7.8375,
+       0.3225,
+       "Eintritt"
+      ],
+      [
+       8.1716,
+       0.1584,
+       "ist"
+      ],
+      [
+       8.33,
+       0.28,
+       "frei"
+      ]
+     ],
+     "tekst": "Und Kitzbühel leuchtet vom dreißigsten Dezember bis zum ersten Jänner mit Lichtern und Straßenkunst, um Mitternacht gibt's den Wiener Walzer … und der Eintritt ist frei!",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin05.wav",
+     "van": 31.969,
+     "woorden": [
+      [
+       0.0,
+       0.37,
+       "Also"
+      ],
+      [
+       0.66,
+       0.5,
+       "Feuerwerk"
+      ],
+      [
+       1.21,
+       0.15,
+       "oder"
+      ],
+      [
+       1.4292,
+       0.4808,
+       "Drohnen"
+      ],
+      [
+       2.35,
+       0.17,
+       "Sagt"
+      ],
+      [
+       2.5218,
+       0.1382,
+       "es"
+      ],
+      [
+       2.7092,
+       0.3308,
+       "laut"
+      ],
+      [
+       3.2,
+       0.06,
+       "ich"
+      ],
+      [
+       3.3132,
+       0.1168,
+       "hör"
+      ],
+      [
+       3.5075,
+       0.1925,
+       "euch"
+      ],
+      [
+       3.7154,
+       0.1646,
+       "bis"
+      ],
+      [
+       3.8845,
+       0.1655,
+       "auf"
+      ],
+      [
+       4.0936,
+       0.0864,
+       "den"
+      ],
+      [
+       4.2382,
+       0.3418,
+       "Berg"
+      ],
+      [
+       4.97,
+       0.21,
+       "Pfiat"
+      ],
+      [
+       5.2479,
+       0.2121,
+       "enk"
+      ],
+      [
+       5.78,
+       0.06,
+       "und"
+      ],
+      [
+       5.8725,
+       0.3675,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, Feuerwerk oder Drohnen? Sagt es laut, ich hör euch bis auf den Berg! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Oud en nieuw in Tirol",
+   "tekst": "Ischgl · St. Anton · Kitzbühel",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 7.316
+  },
+  {
+   "soort": "bord",
+   "kop": "Ischgl · @ischgl_com",
+   "tekst": "vuurwerk om 00:00 · droneshow",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.316,
+   "tot": 15.091
+  },
+  {
+   "soort": "bord",
+   "kop": "St. Anton · @stantonamarlberg",
+   "tekst": "droneshow 23:55 · vanaf 23:30",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.091,
+   "tot": 22.626
+  },
+  {
+   "soort": "bord",
+   "kop": "Kitzbühel · @kitzbuehel_tirol",
+   "tekst": "licht · straatkunst · gratis",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 22.626,
+   "tot": 31.969
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "ischgl.com · stantonamarlberg.com · kitzbuehel.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 31.969,
+   "tot": 40.515
+  },
+  {
+   "soort": "prent",
+   "prent": "klok",
+   "waarde": "00:00",
+   "bij": "klankvuurwerk",
+   "van": 7.316,
+   "tot": 15.091
+  },
+  {
+   "soort": "prent",
+   "prent": "kalender",
+   "waarde": "30 dec – 1 jan",
+   "bij": "gratis",
+   "van": 22.626,
+   "tot": 31.969
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Oud en nieuw komt eraan, en drie Tiroolse skidorpen maken er een feest van.",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 7.316
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ischgl: om middernacht klankvuurwerk, vlak ervoor een droneshow op de Prennerhang.",
+   "y": 0.975,
+   "van": 7.316,
+   "tot": 15.091
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "St. Anton: droneshow om 23:55, samenkomen vanaf 23:30 bij de Rendlbahn.",
+   "y": 0.975,
+   "van": 15.091,
+   "tot": 22.626
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Kitzbühel: van 30 dec tot 1 jan licht en straatkunst, om 0 uur de wals. Gratis!",
+   "y": 0.975,
+   "van": 22.626,
+   "tot": 31.969
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: vuurwerk of drones? Zeg het hardop, ik hoor je tot boven op de berg! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 31.969,
+   "tot": 40.515
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Oud en nieuw in de bergen?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/stubenlichtlied.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

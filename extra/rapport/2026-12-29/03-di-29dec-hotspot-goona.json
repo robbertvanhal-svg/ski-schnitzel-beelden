@@ -1,0 +1,596 @@
+{
+ "formaat": "reel",
+ "duur": 36.0,
+ "achtergrond": {
+  "naam": "berghut_bar",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    36.0,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-03-di-29dec-hotspot-goona-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.02,
+       0.25,
+       "Habe"
+      ],
+      [
+       0.27,
+       0.04,
+       "die"
+      ],
+      [
+       0.31,
+       0.32,
+       "Ehre"
+      ],
+      [
+       1.16,
+       0.24,
+       "Pizza"
+      ],
+      [
+       1.43,
+       0.17,
+       "aus"
+      ],
+      [
+       1.603,
+       0.147,
+       "dem"
+      ],
+      [
+       1.7635,
+       0.6165,
+       "Holzofen"
+      ],
+      [
+       2.68,
+       0.14,
+       "mitten"
+      ],
+      [
+       2.92,
+       0.09,
+       "im"
+      ],
+      [
+       3.0429,
+       0.5671,
+       "Skigebiet"
+      ],
+      [
+       4.22,
+       0.11,
+       "gibt's"
+      ],
+      [
+       4.3638,
+       0.2062,
+       "das"
+      ],
+      [
+       4.6112,
+       0.4488,
+       "wirklich"
+      ]
+     ],
+     "tekst": "Hawidere! Pizza aus dem Holzofen, mitten im Skigebiet … gibt's das wirklich?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-03-di-29dec-hotspot-goona-stem/zin02.wav",
+     "van": 6.036,
+     "woorden": [
+      [
+       0.015,
+       0.425,
+       "Ja"
+      ],
+      [
+       0.62,
+       0.08,
+       "Das"
+      ],
+      [
+       0.77,
+       0.28,
+       "Goona"
+      ],
+      [
+       1.06,
+       0.28,
+       "liegt"
+      ],
+      [
+       1.37,
+       0.04,
+       "bei"
+      ],
+      [
+       1.42,
+       0.12,
+       "der"
+      ],
+      [
+       1.5806,
+       0.6994,
+       "Bergstation"
+      ],
+      [
+       2.28,
+       0.11,
+       "der"
+      ],
+      [
+       2.46,
+       0.57,
+       "Palüdbahn"
+      ],
+      [
+       3.0387,
+       0.0713,
+       "in"
+      ],
+      [
+       3.1504,
+       0.3496,
+       "Brand"
+      ],
+      [
+       3.84,
+       0.04,
+       "man"
+      ],
+      [
+       3.8923,
+       0.3877,
+       "steigt"
+      ],
+      [
+       4.32,
+       0.34,
+       "einfach"
+      ],
+      [
+       4.67,
+       0.1,
+       "aus"
+      ],
+      [
+       4.8132,
+       0.0668,
+       "der"
+      ],
+      [
+       5.0171,
+       0.6429,
+       "Achter-Gondel"
+      ],
+      [
+       5.66,
+       0.31,
+       "aus"
+      ]
+     ],
+     "tekst": "Ja! Das Goona liegt bei der Bergstation der Palüdbahn in Brand, man steigt einfach aus der Achter-Gondel aus.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-03-di-29dec-hotspot-goona-stem/zin03.wav",
+     "van": 12.705,
+     "woorden": [
+      [
+       0.0,
+       0.16,
+       "Und"
+      ],
+      [
+       0.24,
+       0.19,
+       "dort"
+      ],
+      [
+       0.59,
+       0.14,
+       "backt"
+      ],
+      [
+       0.81,
+       0.04,
+       "der"
+      ],
+      [
+       0.9001,
+       0.9299,
+       "neapolitanische"
+      ],
+      [
+       1.8875,
+       0.8225,
+       "Pizzaiolo"
+      ],
+      [
+       2.74,
+       0.7,
+       "Alessandro"
+      ],
+      [
+       3.4513,
+       0.6587,
+       "italienische"
+      ],
+      [
+       4.17,
+       0.92,
+       "Holzofenpizzen"
+      ],
+      [
+       5.49,
+       0.42,
+       "Herrlich"
+      ]
+     ],
+     "tekst": "Und dort backt der neapolitanische Pizzaiolo Alessandro italienische Holzofenpizzen … Herrlich!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-03-di-29dec-hotspot-goona-stem/zin04.wav",
+     "van": 19.204,
+     "woorden": [
+      [
+       0.0,
+       0.32,
+       "Dazu"
+      ],
+      [
+       0.32,
+       0.18,
+       "gibt's"
+      ],
+      [
+       0.5708,
+       0.7492,
+       "Hüttenklassiker"
+      ],
+      [
+       1.58,
+       0.23,
+       "frische"
+      ],
+      [
+       1.8465,
+       0.5035,
+       "Salate"
+      ],
+      [
+       2.3623,
+       0.3777,
+       "und"
+      ],
+      [
+       2.7543,
+       0.2157,
+       "eine"
+      ],
+      [
+       3.0,
+       0.71,
+       "Nudeltheke"
+      ],
+      [
+       4.01,
+       0.04,
+       "und"
+      ],
+      [
+       4.13,
+       0.46,
+       "geöffnet"
+      ],
+      [
+       4.6093,
+       0.1107,
+       "ist"
+      ],
+      [
+       4.7362,
+       0.4438,
+       "täglich"
+      ],
+      [
+       5.2146,
+       0.1054,
+       "von"
+      ],
+      [
+       5.3352,
+       0.2448,
+       "Viertel"
+      ],
+      [
+       5.6292,
+       0.1708,
+       "vor"
+      ],
+      [
+       5.8183,
+       0.2917,
+       "neun"
+      ],
+      [
+       6.12,
+       0.18,
+       "bis"
+      ],
+      [
+       6.35,
+       0.22,
+       "Viertel"
+      ],
+      [
+       6.5793,
+       0.2207,
+       "nach"
+      ],
+      [
+       6.83,
+       0.25,
+       "vier"
+      ]
+     ],
+     "tekst": "Dazu gibt's Hüttenklassiker, frische Salate und eine Nudeltheke, und geöffnet ist täglich von Viertel vor neun bis Viertel nach vier.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-03-di-29dec-hotspot-goona-stem/zin05.wav",
+     "van": 26.989,
+     "woorden": [
+      [
+       0.0,
+       0.43,
+       "Also"
+      ],
+      [
+       0.43,
+       0.83,
+       "Holzofenpizza"
+      ],
+      [
+       1.364,
+       0.156,
+       "oder"
+      ],
+      [
+       1.5584,
+       0.4516,
+       "Nudeln"
+      ],
+      [
+       2.35,
+       0.23,
+       "Ich"
+      ],
+      [
+       3.03,
+       0.04,
+       "Ich"
+      ],
+      [
+       3.1428,
+       0.1272,
+       "nehm"
+      ],
+      [
+       3.3148,
+       0.4252,
+       "beides"
+      ],
+      [
+       4.04,
+       0.04,
+       "und"
+      ],
+      [
+       4.102,
+       0.348,
+       "danach"
+      ],
+      [
+       4.4508,
+       0.1392,
+       "ein"
+      ],
+      [
+       4.607,
+       0.513,
+       "Schnitzel"
+      ],
+      [
+       5.46,
+       0.26,
+       "Pfiat"
+      ],
+      [
+       5.7783,
+       0.2217,
+       "enk"
+      ],
+      [
+       6.33,
+       0.06,
+       "und"
+      ],
+      [
+       6.4188,
+       0.3512,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, Holzofenpizza oder Nudeln? Ich? Ich nehm beides, und danach ein Schnitzel! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Culinaire hotspot",
+   "tekst": "Goona · Brandnertal",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.036
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging",
+   "tekst": "bergstation Palüdbahn · Brand",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.036,
+   "tot": 12.705
+  },
+  {
+   "soort": "bord",
+   "kop": "Specialiteit",
+   "tekst": "houtovenpizza van Alessandro",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.705,
+   "tot": 19.204
+  },
+  {
+   "soort": "bord",
+   "kop": "Open",
+   "tekst": "dagelijks 8.45–16.15 · t/m 9 maart",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.204,
+   "tot": 26.989
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "goona.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 26.989,
+   "tot": 36.001
+  },
+  {
+   "soort": "prent",
+   "prent": "ding",
+   "naam": "gondel",
+   "bij": "Palüdbahn",
+   "van": 6.036,
+   "tot": 12.705
+  },
+  {
+   "soort": "prent",
+   "prent": "klok",
+   "waarde": "8.45–16.15",
+   "bij": "elke dag",
+   "van": 19.204,
+   "tot": 26.989
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@restaurant_goona",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Pizza uit de houtoven, midden in het skigebied … bestaat dat echt?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.036
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ja! Goona ligt bij het bergstation van de Palüdbahn in Brand, je stapt zo uit de gondel.",
+   "y": 0.975,
+   "van": 6.036,
+   "tot": 12.705
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daar bakt de Napolitaanse pizzaiolo Alessandro Italiaanse houtovenpizza's.",
+   "y": 0.975,
+   "van": 12.705,
+   "tot": 19.204
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ook hutklassiekers, salades en een pastatoog. Elke dag open van 8.45 tot 16.15 uur.",
+   "y": 0.975,
+   "van": 19.204,
+   "tot": 26.989
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: houtovenpizza of pasta? Ik? Ik neem allebei, en daarna een schnitzel! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 26.989,
+   "tot": 36.001
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Houtovenpizza op de piste?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/abendrot-zirland.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

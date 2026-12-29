@@ -1,0 +1,598 @@
+{
+ "formaat": "reel",
+ "duur": 33.09,
+ "achtergrond": {
+  "naam": "skihut_buiten_leeg",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    33.09,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.02,
+       0.26,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.34,
+       0.29,
+       "Ehre"
+      ],
+      [
+       1.28,
+       0.24,
+       "Schuhe"
+      ],
+      [
+       1.5842,
+       0.2158,
+       "zu"
+      ],
+      [
+       2.05,
+       0.14,
+       "Tür"
+      ],
+      [
+       2.3268,
+       0.2032,
+       "auf"
+      ],
+      [
+       2.88,
+       0.04,
+       "und"
+      ],
+      [
+       2.9209,
+       0.2091,
+       "schon"
+      ],
+      [
+       3.1489,
+       0.2211,
+       "steht"
+      ],
+      [
+       3.3826,
+       0.1174,
+       "man"
+      ],
+      [
+       3.5117,
+       0.1183,
+       "auf"
+      ],
+      [
+       3.6593,
+       0.0307,
+       "der"
+      ],
+      [
+       3.7825,
+       0.3775,
+       "Piste"
+      ],
+      [
+       4.68,
+       0.07,
+       "Wo"
+      ],
+      [
+       4.77,
+       0.17,
+       "gibt's"
+      ],
+      [
+       5.0127,
+       0.1373,
+       "denn"
+      ],
+      [
+       5.1818,
+       0.4482,
+       "sowas"
+      ]
+     ],
+     "tekst": "Hawidere! Schuhe zu, Tür auf … und schon steht man auf der Piste. Wo gibt's denn sowas?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin02.wav",
+     "van": 6.596,
+     "woorden": [
+      [
+       0.005,
+       0.135,
+       "In"
+      ],
+      [
+       0.14,
+       0.04,
+       "der"
+      ],
+      [
+       0.1816,
+       0.6584,
+       "Sportalm"
+      ],
+      [
+       0.8532,
+       0.1168,
+       "am"
+      ],
+      [
+       1.06,
+       0.42,
+       "Ortsrand"
+      ],
+      [
+       1.5071,
+       0.0429,
+       "von"
+      ],
+      [
+       1.713,
+       0.527,
+       "Kirchberg"
+      ],
+      [
+       2.55,
+       0.07,
+       "weil"
+      ],
+      [
+       2.6331,
+       0.1069,
+       "die"
+      ],
+      [
+       2.75,
+       0.3,
+       "Piste"
+      ],
+      [
+       3.0727,
+       0.0873,
+       "der"
+      ],
+      [
+       3.183,
+       0.577,
+       "Fleckalmbahn"
+      ],
+      [
+       3.7834,
+       0.1766,
+       "nur"
+      ],
+      [
+       3.9619,
+       0.3381,
+       "wenige"
+      ],
+      [
+       4.3174,
+       0.2426,
+       "Meter"
+      ],
+      [
+       4.68,
+       0.03,
+       "am"
+      ],
+      [
+       4.7347,
+       0.3153,
+       "Hotel"
+      ],
+      [
+       5.0658,
+       0.5942,
+       "vorbeiführt"
+      ]
+     ],
+     "tekst": "In der Sportalm am Ortsrand von Kirchberg, weil die Piste der Fleckalmbahn nur wenige Meter am Hotel vorbeiführt.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin03.wav",
+     "van": 12.875,
+     "woorden": [
+      [
+       0.0,
+       0.15,
+       "Und"
+      ],
+      [
+       0.22,
+       0.23,
+       "dort"
+      ],
+      [
+       0.61,
+       0.05,
+       "im"
+      ],
+      [
+       0.6986,
+       0.5614,
+       "Skigebiet"
+      ],
+      [
+       1.3061,
+       0.4439,
+       "KitzSki"
+      ],
+      [
+       2.16,
+       0.17,
+       "liegt"
+      ],
+      [
+       2.4,
+       0.15,
+       "auch"
+      ],
+      [
+       2.5796,
+       0.0304,
+       "die"
+      ],
+      [
+       2.6843,
+       0.3257,
+       "Piste"
+      ],
+      [
+       3.0225,
+       0.2975,
+       "Maierl"
+      ],
+      [
+       3.34,
+       0.26,
+       "gleich"
+      ],
+      [
+       3.6132,
+       0.5068,
+       "daneben"
+      ],
+      [
+       4.43,
+       0.04,
+       "Geh"
+      ],
+      [
+       4.5441,
+       0.4659,
+       "weida"
+      ]
+     ],
+     "tekst": "Und dort, im Skigebiet KitzSki, liegt auch die Piste Maierl gleich daneben … Geh weida!",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin04.wav",
+     "van": 18.548,
+     "woorden": [
+      [
+       0.0,
+       0.23,
+       "Das"
+      ],
+      [
+       0.23,
+       1.51,
+       "Vier-Sterne-Superior-Hotel"
+      ],
+      [
+       1.7518,
+       0.1782,
+       "hat"
+      ],
+      [
+       1.9773,
+       0.2427,
+       "einen"
+      ],
+      [
+       2.2752,
+       0.6948,
+       "Infinity-Pool"
+      ],
+      [
+       3.0359,
+       0.3541,
+       "drinnen"
+      ],
+      [
+       3.79,
+       0.1,
+       "eine"
+      ],
+      [
+       3.934,
+       0.866,
+       "Saunalandschaft"
+      ],
+      [
+       4.86,
+       0.07,
+       "und"
+      ],
+      [
+       5.01,
+       0.39,
+       "gekocht"
+      ],
+      [
+       5.4163,
+       0.1937,
+       "wird"
+      ],
+      [
+       5.6298,
+       0.1502,
+       "auf"
+      ],
+      [
+       5.88,
+       0.57,
+       "Haubenniveau"
+      ]
+     ],
+     "tekst": "Das Vier-Sterne-Superior-Hotel hat einen Infinity-Pool drinnen, eine Saunalandschaft, und gekocht wird auf Haubenniveau.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin05.wav",
+     "van": 25.677,
+     "woorden": [
+      [
+       0.0,
+       0.44,
+       "Also"
+      ],
+      [
+       0.55,
+       0.58,
+       "Gondeldinner"
+      ],
+      [
+       1.3123,
+       0.1177,
+       "oder"
+      ],
+      [
+       1.4806,
+       0.4194,
+       "Spa"
+      ],
+      [
+       2.35,
+       0.12,
+       "Mein"
+      ],
+      [
+       2.5133,
+       0.3167,
+       "Bauch"
+      ],
+      [
+       2.8345,
+       0.1155,
+       "hat"
+      ],
+      [
+       2.9621,
+       0.1679,
+       "schon"
+      ],
+      [
+       3.13,
+       0.54,
+       "entschieden"
+      ],
+      [
+       3.93,
+       0.18,
+       "Pfiat"
+      ],
+      [
+       4.18,
+       0.19,
+       "enk"
+      ],
+      [
+       4.67,
+       0.07,
+       "und"
+      ],
+      [
+       4.7692,
+       0.4008,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, Gondeldinner oder Spa? Mein Bauch hat schon entschieden! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Minglers Sportalm · Kirchberg in Tirol",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.596
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging",
+   "tekst": "ski in & ski out · piste Fleckalmbahn",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.596,
+   "tot": 12.875
+  },
+  {
+   "soort": "bord",
+   "kop": "Skigebied",
+   "tekst": "KitzSki · piste Maierl",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.875,
+   "tot": 18.548
+  },
+  {
+   "soort": "bord",
+   "kop": "Hotel",
+   "tekst": "4*S · infinity-pool · sauna · gourmet",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.548,
+   "tot": 25.677
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "hotel-sportalm.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.677,
+   "tot": 33.09
+  },
+  {
+   "soort": "prent",
+   "prent": "huis",
+   "bij": "ski in & ski out",
+   "van": 6.596,
+   "tot": 12.875
+  },
+  {
+   "soort": "prent",
+   "prent": "bad",
+   "bij": "infinity-pool",
+   "van": 18.548,
+   "tot": 25.677
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@minglerssportalm_hotel",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Schoenen vast, deur open, en je staat al op de piste. Waar kan dat?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.596
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In de Sportalm in Kirchberg: de piste van de Fleckalmbahn loopt op een paar meter langs het hotel.",
+   "y": 0.975,
+   "van": 6.596,
+   "tot": 12.875
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In skigebied KitzSki ligt ook de piste Maierl er vlakbij.",
+   "y": 0.975,
+   "van": 12.875,
+   "tot": 18.548
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een hotel met 4 sterren superior, infinity-binnenzwembad, sauna's en een keuken op Hauben-niveau.",
+   "y": 0.975,
+   "van": 18.548,
+   "tot": 25.677
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: diner in de gondel of de spa? Mijn buik heeft al gekozen! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 25.677,
+   "tot": 33.09
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Ski in, ski out in Kirchberg?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/auf-die-planai.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
