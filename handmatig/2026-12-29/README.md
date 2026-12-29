@@ -106,3 +106,13 @@ Bron: goona.at, gelezen op 29 dec 2026.
 #wintersport #skivakantie #oostenrijk #berghut #brandnertal
 ```
 
+---
+
+## 7. 17:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-03-di-29dec-hotspot-goona.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1735-story-story-03-di-29dec-hotspot-goona/01-story-03-di-29dec-hotspot-goona.mp4)
+- Tags: @restaurant_goona
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
