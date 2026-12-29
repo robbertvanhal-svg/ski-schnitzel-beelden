@@ -78,7 +78,17 @@ Bron: ischgl.com, stantonamarlberg.com en kitzbuehel.com, gelezen op 29 dec 2026
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-02-di-29dec-silvester-tirol.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1205-story-story-02-di-29dec-silvester-tirol/01-story-02-di-29dec-silvester-tirol.mp4)
+- Tags: @ischgl_com @stantonamarlberg @kitzbuehel_tirol
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1400-reel-reel-01-di-29dec-skihotel-theresia/01-reel-01-di-29dec-skihotel-theresia.mp4)
 - Tags: @gartenhoteltheresia @saalbach_com
@@ -100,7 +110,7 @@ Bron: hotel-theresia.com, gelezen op 28 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-01-di-29dec-skihotel-theresia.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1405-story-story-01-di-29dec-skihotel-theresia/01-story-01-di-29dec-skihotel-theresia.mp4)
 - Tags: @gartenhoteltheresia @saalbach_com
@@ -111,7 +121,7 @@ Geen caption (story).
 
 ---
 
-## 7. 17:30 · reel (muziek zit al in het filmpje)
+## 8. 17:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-03-di-29dec-hotspot-goona.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1730-reel-reel-03-di-29dec-hotspot-goona/01-reel-03-di-29dec-hotspot-goona.mp4)
 - Tags: @restaurant_goona
@@ -132,7 +142,7 @@ Bron: goona.at, gelezen op 29 dec 2026.
 
 ---
 
-## 8. 17:35 · story (muziek zit al in het filmpje)
+## 9. 17:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-03-di-29dec-hotspot-goona.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1735-story-story-03-di-29dec-hotspot-goona/01-story-03-di-29dec-hotspot-goona.mp4)
 - Tags: @restaurant_goona
