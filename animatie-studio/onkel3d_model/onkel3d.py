@@ -187,9 +187,9 @@ def bouw(coll):
         # ooglid met vormsleutel
         lid=bol(p,(.054,.034,.071),24,16,rz)[0];lf=f;base=[p+Vector((0,.035,.055))+(q-p)*.25 for q in lid];o=obj('ooglid.'+s,base,lf,huid,'hoofd');o.shape_key_add(name='open');k=o.shape_key_add(name='Knipper')
         for i,q in enumerate(lid):k.data[i].co=q
-        k=o.shape_key_add(name='Half')                                                                # bovenste helft dicht: loom, sluw of tevreden
+        k=o.shape_key_add(name='Half')                                                                # bovenste deel dicht, bol en buiten lager: loom of tevreden, nooit boos
         for i,q in enumerate(lid):
-            a=rz.transposed()@(q-p);z_=max(a.z,.014-.10*a.x*a.x*4)
+            a=rz.transposed()@(q-p);z_=max(a.z,.024-.34*sg*a.x-5.5*a.x*a.x)
             k.data[i].co=p+rz@Vector((a.x,a.y,z_))
         wp=[]
         for i in range(13):
@@ -270,7 +270,7 @@ def stel(ar,OB,mond=(0,0,0),knip=0,verr=0,frons=0):
         k=knip if not isinstance(knip,tuple) else knip['LR'.index(s)]                               # open, half of dicht, zoals op een tekenvel
         for n in('ooglid.','wimper.'):OB[n+s].data.shape_keys.key_blocks['Knipper'].value=float(k>.75)
         OB['ooglid.'+s].data.shape_keys.key_blocks['Half'].value=float(.25<k<=.75)
-        b=OB['wenkbrauw.'+s].data.shape_keys.key_blocks;b['Verrast'].value=verr;b['Frons'].value=max(0,frons);b['Zorg'].value=max(0,-frons)
+        b=OB['wenkbrauw.'+s].data.shape_keys.key_blocks;b['Verrast'].value=verr;b['Frons'].value=max(0,frons);b['Zorg'].value=max(0,-frons,.45*(.25<k<=.75 and frons<=0))
 def licht(sc,coll):
     for n,e,r,c in(('hoofdlicht',3.2,(50,0,35),(1,.93,.82)),('vullicht',.9,(65,0,-70),(.8,.85,1))):
         l=bpy.data.lights.new(n,'SUN');l.energy=e;l.color=c;l.angle=.05;o=bpy.data.objects.new(n,l);o.rotation_euler=[math.radians(a) for a in r];coll.objects.link(o)

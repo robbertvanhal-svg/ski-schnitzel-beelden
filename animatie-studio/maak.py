@@ -38,6 +38,7 @@ import prent as Pr
 import teken as T
 
 HIER = os.path.dirname(os.path.abspath(__file__))
+LID = 'lid2'          # versie van de halfdichte ogen: ophogen als ze anders getekend worden, dan maakt hij alleen die tekeningen opnieuw
 CACHE = os.environ.get('STUDIO_CACHE') or os.path.join(HIER, '.cache')
 FORMATEN = dict(post=(1080, 1350), vierkant=(1080, 1080), story=(1080, 1920), reel=(1080, 1920))
 FPS, TEKENINGEN = 24, 12          # Onkel krijgt 12 tekeningen per seconde, zoals oude tekenfilms
@@ -184,7 +185,9 @@ def onkel_tekening(spec, laag, t, film, kwaliteit):
         o['maat'], o['lijn'] = int(round(o['maat'] * zs)), round(o['lijn'] * zs, 3)
     if o['uitrusting'] not in ('dracht', 'pak', 'ski', 'resi', 'poldi', 'wastl'):
         raise SystemExit(f"Onbekende uitrusting '{o['uitrusting']}'. Keuze: dracht, pak, ski, resi, poldi, wastl")
-    o['uit'] = os.path.join(CACHE, hashlib.sha1(json.dumps(o, sort_keys=True).encode()).hexdigest()[:20])
+    knip = o['houding'].get('knip', 0)
+    half = any(.25 < k <= .75 for k in (knip if isinstance(knip, (tuple, list)) else (knip,)))
+    o['uit'] = os.path.join(CACHE, hashlib.sha1((json.dumps(o, sort_keys=True) + LID * half).encode()).hexdigest()[:20])
     return o
 
 
