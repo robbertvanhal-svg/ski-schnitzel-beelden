@@ -3,7 +3,9 @@
 Bij elk bord kijkt dit naar kop, tekst, prentje en ondertitel en kiest het geschilderde decor dat erbij past: eten = binnen in de hut,
 lift = dalstation, afdaling = piste. Past er niets, dan blijft Onkel waar hij is;
 past er in de hele film niets, dan gaat hij halverwege naar een plek in de buurt. De film begint en eindigt op de plek uit
-"achtergrond". Staat er al "decors" in het bestand, of is er een kaart in beeld, dan verandert er niets.
+"achtergrond". Staat er al "decors" in het bestand, dan verandert er niets.
+In het weerbericht ("weerbeeld": true met een kaart) loopt hij vanzelf rond: om de twee plaatsen een ander decor, begin en slot op de plek uit
+"achtergrond"; "plekken": false zet dat uit. Het zijn getekende plekken in het algemeen, geen beeld van die plaats zelf.
 "plekken": ["bergtop", null, "piste"] zegt per bord zelf waar hij staat (null = blijf staan).
 """
 import re
@@ -39,11 +41,40 @@ def past(tekst):
     return next((naam for naam, w in WOORDEN if re.search(w, tekst, re.I)), None)
 
 
+ROND = ('bergdorp', 'loipe', 'dalstation_leeg', 'bergtop', 'piste')          # het weerrondje, alles buiten
+
+
+def weerrondje(spec, basis):
+    """Om de twee plaatsen op de kaart een ander decor."""
+    kaart = next((l for l in spec['lagen'] if l['soort'] == 'kaart' and l.get('licht') and l.get('pins')), None)
+    if not kaart or basis.get('naam') not in ROND or spec.get('nacht'):
+        return spec
+    L = sorted(kaart['licht'])
+    plaats = [t for t, i in L if 0 <= i < len(kaart['pins'])]
+    if len(plaats) < 4:
+        return spec
+    D, keus = [dict(basis, van=0)], [n for n in ROND if n != basis['naam']]
+    for n, t in enumerate(plaats[::2]):
+        if n == 0 or t - D[-1]['van'] >= KORTST:
+            D.append(dict(basis, naam=keus[(len(D) - 1) % len(keus)], van=t))
+    slot = next((t for t, i in L if i < 0 and t > plaats[-1]), None)
+    if slot is not None:
+        if slot - D[-1]['van'] < KORTST and len(D) > 2:
+            D.pop()
+        D.append(dict(basis, van=slot))
+    spec['decors'] = D
+    return spec
+
+
 def plekken(spec):
     wens = spec.get('plekken')
     lagen, a = spec.get('lagen', []), spec.get('achtergrond', '')
     basis = {'naam': a} if isinstance(a, str) else dict(a)
-    if not wens or spec.get('decors') or spec.get('stijl') != 'jaren50' or any(l['soort'] == 'kaart' for l in lagen):
+    if spec.get('decors') or spec.get('stijl') != 'jaren50':
+        return spec
+    if any(l['soort'] == 'kaart' for l in lagen):
+        return weerrondje(spec, basis) if spec.get('weerbeeld') and wens is not False else spec
+    if not wens:
         return spec
     borden = sorted((l for l in lagen if l['soort'] == 'bord' and l.get('tot')), key=lambda l: l.get('van', 0))
     if len(borden) < 3 or not basis.get('naam') or basis['naam'] == 'stralen':
