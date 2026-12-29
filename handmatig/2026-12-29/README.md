@@ -85,3 +85,24 @@ Bron: hotel-theresia.com, gelezen op 28 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 6. 17:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-03-di-29dec-hotspot-goona.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-29/1730-reel-reel-03-di-29dec-hotspot-goona/01-reel-03-di-29dec-hotspot-goona.mp4)
+- Tags: @restaurant_goona
+
+Caption:
+
+```text
+Culinaire hotspot Oostenrijk: Goona in Brand, Brandnertal in Vorarlberg (@restaurant_goona) 🍕 Het restaurant ligt bij het bergstation van de Palüdbahn, midden in het skigebied: je stapt zo uit de 8-persoonsgondel. De specialiteit zijn Italiaanse houtovenpizza's van de Napolitaanse pizzaiolo Alessandro. Daarnaast skihutklassiekers, verse salades, een pastatoog en ook vegetarische en veganistische gerechten. Deze winter is Goona open van 23 december tot 9 maart, elke dag van 8.45 tot 16.15 uur.
+
+Jij op de piste: houtovenpizza 🅰 of pasta 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+eten op de piste · Brandnertal · pizza op de berg · skiën in Vorarlberg · skivakantie Oostenrijk
+
+Bron: goona.at, gelezen op 29 dec 2026.
+
+#wintersport #skivakantie #oostenrijk #berghut #brandnertal
+```
+
