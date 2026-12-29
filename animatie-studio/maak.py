@@ -377,6 +377,27 @@ def regie(spec):
     return spec
 
 
+def weerborden(spec):
+    """Weerbericht met kaart: elke kop op één regel, alle borden even hoog en de kaart er vlak onder, zodat hij geen bord en geen hoed bedekt."""
+    kaarten = [l for l in spec.get('lagen', []) if l['soort'] == 'kaart' and isinstance(l.get('y', .5), (int, float))]
+    if not spec.get('weerbeeld') or not kaarten:
+        return spec
+    W, H = spec['_maat']
+    borden = [l for l in spec['lagen'] if l['soort'] == 'bord' and isinstance(l.get('y', .5), (int, float))]
+    for l in borden:
+        l['plat'] = True
+    for k in kaarten:
+        bij = [l for l in borden if l.get('van', 0) < (k.get('tot') or 1e9) and (l.get('tot') or 1e9) > k.get('van', 0)]
+        if bij:
+            onder = max(l.get('y', .5) * H + T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), True).shape[0] / 2 for l in bij)
+            hoog = _kaart_proj(int(k.get('breedte', .86) * W))[1] / H
+            k['y'] = min(k.get('y', .5), round((onder + 14) / H + hoog / 2, 4))
+            for o in spec['lagen']:                    # zijn hoed blijft net onder de kaart
+                if o['soort'] == 'onkel' and all(isinstance(o.get(q), (int, float)) for q in ('y', 'hoogte')) and k['y'] < .45:
+                    o['hoogte'] = round(max(.9 * o['hoogte'], min(o['hoogte'], o['y'] - k['y'] - hoog / 2 + .008)), 4)
+    return spec
+
+
 # ---------- licht op de figuur en in het decor
 def lichtspec(spec):
     """Lichtbron van de scène, bv. {"x": .53, "y": .62, "straal": .5}: vuur, lamp of maan."""
@@ -802,7 +823,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
                 yb = min(yb, .83 if spec.get('_naast') and 'x' in l else .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
         T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
-        g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''))
+        g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), bool(l.get('plat')))
         zwaai = 0.
         if l.get('touw') and spec.get('vloeiend') and film:      # zakt aan zijn touwen naar beneden, schommelt uit en gaat weer omhoog
             pop, weg = 1., y + g.shape[0] / 2 + 30
@@ -1540,7 +1561,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, Vw.plan, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, regie, met_decors, Mj.maatje):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec
 

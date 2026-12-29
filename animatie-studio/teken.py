@@ -244,16 +244,29 @@ def bord_regels(tekst, breed):
     return regels(tekst, TEKST, int(breed * .062), breed - 2 * int(breed * .07)) if tekst else []
 
 
-def bord(kop, tekst, breed, stijl='papier', tag=''):
-    """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. tag: een @naam, in het rood onderaan. Geeft een laag terug."""
+def op_een_regel(tekst, font, sz, breed, kleinst=.74):
+    """Lettermaat waarbij de tekst net op één regel past; past dat pas onder kleinst x sz, dan gewoon sz (en dus twee regels)."""
+    if not tekst or '\n' in tekst:
+        return sz
+    for k in range(sz, int(sz * kleinst) - 1, -1):
+        if len(regels(tekst, font, k, breed)) == 1:
+            return k
+    return sz
+
+
+def bord(kop, tekst, breed, stijl='papier', tag='', plat=False):
+    """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. tag: een @naam, in het rood onderaan. plat: kop en tekst liever iets kleiner dan op
+    twee regels, en altijd even hoog als een bord met gewone letters. Geeft een laag terug."""
     def maak():
         sk, st, rand = int(breed * .098), int(breed * .062), int(breed * .07)
-        K = regels(kop, GOTISCH, sk, breed - 2.6 * rand) if kop else []
-        T = bord_regels(tekst, breed) + ([tag] if tag else [])
-        hk, ht = int(sk * 1.12), int(st * 1.32)
-        balk = len(K) * hk + int(sk * .5) if K else 0
+        hk, ht, sk0 = int(sk * 1.12), int(st * 1.32), sk
+        if plat:
+            sk, st = op_een_regel(kop, GOTISCH, sk, breed - 2.0 * rand), op_een_regel(tekst, TEKST, st, breed - 1.6 * rand)
+        K = regels(kop, GOTISCH, sk, breed - (2.0 if plat else 2.6) * rand) if kop else []
+        T = (regels(tekst, TEKST, st, breed - 1.6 * rand) if plat and tekst else bord_regels(tekst, breed)) + ([tag] if tag else [])
+        balk = len(K) * hk + int(sk0 * .5) if K else 0
         ruit_h = int(breed * .04)
-        h = balk + (len(T) * ht + int(st * 1.05) if T else 0) + ruit_h + 12
+        h = balk + (len(T) * ht + int(int(breed * .062) * 1.05) if T else 0) + ruit_h + 12
         g = np.zeros((h, breed, 3), np.float32)
         rng = np.random.default_rng(5)
         if stijl == 'hout':
@@ -273,12 +286,12 @@ def bord(kop, tekst, breed, stijl='papier', tag=''):
         ruit = cv2.resize(ruit.astype(np.uint8), (breed, ruit_h), interpolation=cv2.INTER_NEAREST)[..., None]
         g[-ruit_h:] = np.where(ruit, (52, 48, 214), (240, 248, 252))
         cv2.line(g, (0, h - ruit_h), (breed, h - ruit_h), INKT, 6)
-        y = int(sk * .25)
+        y = int(sk0 * .25)
         for r in K:
             l = letters(r, GOTISCH, sk, KLEUR['creme'], 5, 5)
             plak(g, l, breed / 2, y + hk / 2, min(1., (breed - rand) / l.shape[1]))
             y += hk
-        y = balk + int(st * .45)
+        y = balk + int(int(breed * .062) * .45)
         im = Image.fromarray(g[..., ::-1])
         d, f = ImageDraw.Draw(im), ImageFont.truetype(os.path.join(FONTS, TEKST), st)
         for i, r in enumerate(T):
@@ -288,7 +301,7 @@ def bord(kop, tekst, breed, stijl='papier', tag=''):
         g = np.array(im)[..., ::-1].copy()
         cv2.rectangle(g, (0, 0), (breed - 1, h - 1), INKT, 14)
         return np.dstack([g, np.full(g.shape[:2], 255, np.uint8)])
-    return onthoud(('bord', kop, tekst, breed, stijl, tag), maak)
+    return onthoud(('bord', kop, tekst, breed, stijl, tag, plat), maak)
 
 
 def foto(pad, breed, hoog=None):
