@@ -124,6 +124,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Mimiek: `kijk` (waar hij heen kijkt, de ogen gaan voor het hoofd uit), `frons` (1 streng, -1 bezorgd), `knip` .5 = ogen half dicht.
   Hij knippert vanzelf en kijkt na een seconde weer naar de kijker.
 - Losse dingen (pint, boom, bord eten) krijgen hetzelfde licht als Onkel; `"belicht": false` zet dat uit.
+- `"vuurwerk": "auto"` tekent vuurwerk boven de bergen in een nachtfilm die minstens twee keer over oud en nieuw of vuurwerk gaat (`vuurwerk.py`), achter bomen, huizen,
+  borden en Onkel, met een hartje bij het slot. Nooit bij een vuurwerkverbod of een ernstig bericht. `true` = in elke nachtfilm. Er is ook een prent `vuurwerk` ("0:00" of niets).
 - `"geluidjes": true` zet kleine, zelf uitgerekende tekenfilmgeluidjes op de beweging: de hoed wipt op, een bord tikt, een prent plopt, de vogel
   fladdert en tjiept (`geluidjes.py`). Ze blijven onder de stem; een getal maakt ze zachter (`.5`). Stil in films over gevaar.
 - `"geluiden": true` legt zelfgemaakte omgevingsgeluiden zacht onder de stem: wind buiten, knapperend vuur binnen, de sneeuwvlaag en
