@@ -1458,11 +1458,15 @@ def beeld(spec, t, film, kwaliteit):
     if spec.get('_decors'):
         D = spec['_decors']
         i = max(k for k in range(len(D)) if k == 0 or t + 1e-6 >= D[k][0] - VEEG / 2)
-        fr = beeld(D[i][1], t, film, kwaliteit)
         u = (t - D[i][0]) / VEEG + .5
-        if i and u < 1 and film:
-            fr = sneeuwveeg(beeld(D[i - 1][1], t, film, kwaliteit), fr, u)
-        return fr
+        if not (i and u < 1 and film):
+            return beeld(D[i][1], t, film, kwaliteit)
+        zonder = lambda q: {**q, 'oude_film': False, 'lagen': [l for l in q['lagen'] if l['soort'] != 'ondertitel']}      # de sneeuw waait achter de ondertitel langs
+        fr = sneeuwveeg(beeld(zonder(D[i - 1][1]), t, film, kwaliteit), beeld(zonder(D[i][1]), t, film, kwaliteit), u)
+        for l in D[i][1]['lagen']:
+            if l['soort'] == 'ondertitel':
+                teken_laag(fr, D[i][1], l, t, film, kwaliteit)
+        return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film) if spec.get('oude_film', True) else fr
     a = spec.get('achtergrond', 'berghut_buiten')
     a = {'naam': a} if isinstance(a, str) else a
     if a['naam'] == 'stralen':
