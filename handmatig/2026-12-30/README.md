@@ -77,7 +77,17 @@ Bron: zellamsee-kaprun.com en serfaus-fiss-ladis.at, gelezen op 30 dec 2026.
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-05-wo-30dec-silvester-zell-ladis.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1205-story-story-05-wo-30dec-silvester-zell-ladis/01-story-05-wo-30dec-silvester-zell-ladis.mp4)
+- Tags: @zellamseekaprun @serfausfissladis
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1400-reel-reel-04-wo-30dec-skihotel-sportalm/01-reel-04-wo-30dec-skihotel-sportalm.mp4)
 - Tags: @minglerssportalm_hotel @kitzski
@@ -98,7 +108,7 @@ Bron: hotel-sportalm.at, gelezen op 29 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1405-story-story-04-wo-30dec-skihotel-sportalm/01-story-04-wo-30dec-skihotel-sportalm.mp4)
 - Tags: @minglerssportalm_hotel @kitzski
