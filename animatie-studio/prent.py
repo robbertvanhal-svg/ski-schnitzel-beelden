@@ -624,12 +624,13 @@ def _burger(v, w, u, l):
     vorm(v, [(98, 194 - 3 * d), (362, 194 - 3 * d), (362, 212 - 3 * d), (98, 212 - 3 * d)], (60, 66, 214), 4)
     sla = [(76 + 308 * i / 14, 184 - 4 * d + (12 if i % 2 else 0)) for i in range(15)]
     vorm(v, [(80, 172 - 4 * d)] + [(380, 172 - 4 * d)] + sla[::-1], (90, 190, 120), 4)
-    y = 8 - 5 * d
+    y = -2 - 5 * d
     kap = [(230 + 146 * math.cos(a), 176 + y - 92 * math.sin(a)) for a in [math.pi * i / 24 for i in range(25)]]
     vorm(v, kap, BROOD, 6)
     for x, h in ((160, 120), (206, 100), (262, 104), (306, 126), (184, 144), (236, 134), (286, 150)):
         streep(v, [(x - 5, h + y), (x + 5, h + y - 3)], (206, 238, 250), 8)
-    streep(v, [(230, 88 + y), (230, 26 + y)], T.INKT, 6)
+    y += 14                                                # vlaggetje, blijft binnen het kaartje
+    streep(v, [(230, 74 + y), (230, 26 + y)], T.INKT, 6)
     k = 5 * math.sin(F)
     vorm(v, [(230, 24 + y), (268, 28 + y + k), (304, 24 + y - k), (304, 40 + y - k), (268, 44 + y + k), (230, 40 + y)], ROOD, 4)
     vorm(v, [(230, 40 + y), (268, 44 + y + k), (304, 40 + y - k), (304, 56 + y - k), (268, 60 + y + k), (230, 56 + y)], SNEEUW, 4)
