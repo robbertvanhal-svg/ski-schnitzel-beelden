@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (30 dec 2026).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-30.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/0831-story-weerbericht-2026-12-30/01-weerbericht-2026-12-30.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1400-reel-reel-04-wo-30dec-skihotel-sportalm/01-reel-04-wo-30dec-skihotel-sportalm.mp4)
 - Tags: @minglerssportalm_hotel @kitzski
@@ -55,7 +66,7 @@ Bron: hotel-sportalm.at, gelezen op 29 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1405-story-story-04-wo-30dec-skihotel-sportalm/01-story-04-wo-30dec-skihotel-sportalm.mp4)
 - Tags: @minglerssportalm_hotel @kitzski
