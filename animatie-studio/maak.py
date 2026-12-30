@@ -28,6 +28,7 @@ import leefdecor as Ld
 import maatje as Mj
 import vuurwerk as Vw
 import zonlucht as Zl
+import skishot
 import weerbeeld as Wb
 import maatslag
 import naast
@@ -790,6 +791,8 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
     if l['soort'] == 'zon' and Zl.past(spec, l):      # in de lucht, achter de bergen en de bomen
         dx, dy, _ = kamera(t, spec.get('duur', 10))
         return Zl.teken(fr, spec, l, Zl.past(spec, l), t, (-.55 * dx, -.55 * dy))
+    if '_buiten_clip' in l and not clip_op(spec, t):
+        l = {**l, **l['_buiten_clip']}
     if s_in_decor(l):
         l = in_shot(l, spec, t)
     x, y, r = nu(l.get('x', .5), t) * W, nu(l.get('y', .5), t) * H, nu(l.get('draai', 0), t)
@@ -1568,7 +1571,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, Vw.plan, plekken,
+    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, skishot.plan, Vw.plan, plekken,
                  lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec

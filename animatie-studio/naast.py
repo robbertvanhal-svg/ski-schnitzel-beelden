@@ -41,12 +41,14 @@ def plan(spec):
         if l['soort'] != 'ondertitel' or 'x' in l or l.get('vrij'):
             continue
         van, tot = l.get('van', 0), l.get('tot') or spec.get('duur', 1e9)
-        if sum(max(0, min(tot, b) - max(van, a)) for a, b in clips) > .5 * (tot - van):
+        ski = sum(max(0, min(tot, b) - max(van, a)) for a, b in clips)
+        if ski > tot - van - .3:
             continue
         breed = KOLOM['breedte'] * W
         kan = next(((m, x) for m in MATEN for x in [_splits(l['tekst'], int(m * W), breed)] if _past(x, int(m * W), breed)), None)
         if kan:
-            l.update(KOLOM, grootte=kan[0], tekst=kan[1])
+            kolom = dict(KOLOM, grootte=kan[0], tekst=kan[1])
+            l.update({'_buiten_clip': kolom} if ski > .1 else kolom)          # deels tijdens een clipje: daar in het midden, daarna naast Onkel
             raak = True
     if raak:
         O[0]['x'] = min(O[0].get('x', .5), ONKEL_X)
