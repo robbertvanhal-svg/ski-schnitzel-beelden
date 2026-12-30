@@ -29,6 +29,10 @@ VERSIE = f'vrolijk-1-{LEVENDIG}'                                   # verandert a
 _loopt = None
 
 
+class GeenAntwoord(RuntimeError):
+    pass
+
+
 class Spreker:
     def __init__(self):
         py = os.environ.get('ONKEL_QWEN_PYTHON')
@@ -40,27 +44,35 @@ class Spreker:
         self.q = queue.Queue()
         threading.Thread(target=self._lees, daemon=True).start()
         atexit.register(self.stop)
-        self._antwoord(float(os.environ.get('ONKEL_QWEN_START', '180')))
+        self._antwoord(float(os.environ.get('ONKEL_QWEN_START', '420')), 'bij het laden')
 
     def _lees(self):
         for r in self.p.stdout:
             self.q.put(r)
         self.q.put(None)
 
-    def _antwoord(self, wacht):
+    def _antwoord(self, wacht, waar):
         try:
             r = self.q.get(timeout=wacht)
         except queue.Empty:
             r = None
         if r is None:
+            try:
+                code = self.p.wait(2)                   # is hij gestopt, of alleen te traag?
+            except subprocess.TimeoutExpired:
+                code = None
             self.stop()
-            raise RuntimeError('de stemmaker geeft geen antwoord')
+            raise GeenAntwoord(f'de stemmaker geeft geen antwoord {waar} (' + (f'na {wacht:.0f} s' if code is None else f'gestopt met code {code}') + ')')
         return json.loads(r.decode('utf-8'))
 
     def maak(self, tekst, wav, zaad, wie='vrolijk'):
+        if self.p.poll() is not None:
+            code = self.p.returncode
+            self.stop()
+            raise GeenAntwoord(f'de stemmaker is gestopt met code {code}')
         self.p.stdin.write((json.dumps({'tekst': tekst, 'wav': os.path.abspath(wav), 'zaad': zaad, 'wie': wie}) + '\n').encode('utf-8'))
         self.p.stdin.flush()
-        a = self._antwoord(40 + 6 * len(tekst.split()))
+        a = self._antwoord(90 + 10 * len(tekst.split()), 'bij een zin')      # in de cloud duurt een zin een minuut, de eerste langer
         if not a.get('goed'):
             raise RuntimeError(a.get('fout'))
 
@@ -75,6 +87,24 @@ def _spreker():
     global _loopt
     _loopt = _loopt or Spreker()
     return _loopt
+
+
+_herstart = 0
+
+
+def _maak(*wat):
+    """Eén keer opnieuw beginnen als de stemmaker blijft hangen of stopt: anders kreeg de hele film de oude stem (30 december 2026)."""
+    global _herstart
+    try:
+        return _spreker().maak(*wat)
+    except (GeenAntwoord, OSError) as e:
+        if _loopt:
+            _loopt.stop()
+        if _herstart:
+            raise
+        _herstart += 1
+        print('stemmaker opnieuw gestart:', e, flush=True)
+        return _spreker().maak(*wat)
 
 
 def _lees_wav(f):
@@ -155,7 +185,7 @@ def spreek(jonas, tekst, wav, kortere_rust, even_luid, lettergrepen, wie='vrolij
     beste = None
     for beurt in range(BEURTEN):
         ruw = f'{wav[:-4]}-ruw.wav'
-        _spreker().maak(tekst, ruw, 1 + beurt, wie)
+        _maak(tekst, ruw, 1 + beurt, wie)
         try:
             a, _ = _knip(_lees_wav(ruw))
         except RuntimeError as e:
