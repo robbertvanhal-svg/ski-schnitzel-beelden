@@ -16,6 +16,7 @@ import re
 import subprocess
 import sys
 import wave
+import begroet
 
 try:
     import voordracht                          # laat de zinnen doorlopen en legt nadruk; heeft numpy nodig
@@ -33,7 +34,7 @@ HZ = 44100
 # ---------- Steirisch. Bron: teksten in dialect uit het Ennstal en beschrijvingen van de steirische klanken (zie STEM.md).
 ZINSDEEL = [                                   # eerst hele uitdrukkingen; een hoofdletter aan het begin blijft
     (r'(?:hawidere|habidere|habedere|hawedere|habediehre)', 'habe die Ehre'),
-    (r'baba und tschüss', 'pfiat enk und Tschüss'), (r'grüß euch', 'griaß enk'), (r'grüß gott', 'griaß Gott'),
+    (r'baba und tschüss', 'pfiat enk und Tschüss'),
     (r'schauen wir uns', 'schau ma uns'), (r'schauen wir', 'schau ma'), (r'gehen wir', 'gemma'), (r'haben wir', 'hamma'),
     (r'sind wir', 'samma'), (r'habt ihr', 'habts'), (r'seid ihr', 'seids'), (r'ihr schreibt', 'es schreibts'), (r'ein bisschen', 'a bissl'),
     (r'ein wenig', 'a weng'), (r'zu Hause', 'dahoam'), (r'nach Hause', 'hoam'), (r'(ist|wird) (?:es )?(?:sehr |eis|spiegel)?glatt', lambda m: ('is' if m.group(1).lower() == 'ist' else 'wird') + (' es' if ' es ' in m.group(0) else '') + ' hal'), (r'schreibt es', 'schreibts es'), (r'kommt gut', 'kemmts guat'), (r'gibt es', "gibt's"), (r'mit dem', 'mitm'), (r'ich weiß', 'i woaß'),
@@ -317,6 +318,7 @@ def spreek(tts_python, tekst, wav, gevoel=None, sterkte=1, vast=(), wie='onkel')
     Een woord tussen *sterretjes* krijgt nadruk: hoger, iets langer en iets harder.
     vast: namen die letterlijk blijven, zoals de naam van het hotel of het gebied.
     wie: onkel, resi, poldi of wastl. Het gezin spreekt alleen met de nieuwe stemmaker (ONKEL_STEM=vrolijk)."""
+    tekst = begroet.zonder_griass(tekst)
     if wie not in ('onkel', 'resi', 'poldi', 'wastl'):
         raise ValueError('onbekende spreker: ' + str(wie))
     if wie != 'onkel' and os.environ.get('ONKEL_STEM', '') != 'vrolijk':

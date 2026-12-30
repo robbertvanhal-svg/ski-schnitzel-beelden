@@ -15,8 +15,24 @@ _groet = lambda woorden: re.compile(rf'^\W*(?:na\s+)?(?:{woorden})(?=\s*[!,.…]
 _AL = re.compile(r'^\W*hawidere\b', re.I)
 
 
+_GRIASS = r"gr(?:ia|üa|ie|i|ü)(?:ß|ss|s)\s*(?:di|dich|enk|eich|euch|eng|god|gott)\b(?:\s+(?:mitananda|miteinander|beinand|beinander|alle|olle))?"
+
+
+def zonder_griass(de):
+    """Laat "Griaß di" (ook Griaß enk, Grüß euch, Grüß Gott) weg: de stem spreekt het niet goed uit (30 december 2026). De rest van de zin blijft staan."""
+    if not re.search(rf'\b{_GRIASS}', de, re.I):
+        return de
+    uit = re.sub(rf'(?:\s*[,–-])?\s*\bund\s+{_GRIASS}', '', de, flags=re.I)                       # "Hawidere und griaß di!"
+    uit = re.sub(rf'(^|[.!?…]\s*|:\s*)[„"»]?{_GRIASS}\s*[,.!?…]*\s*', r'\1', uit, flags=re.I)       # vooraan in een zin, met het leesteken erna
+    uit = re.sub(rf'\s*,?\s*\b{_GRIASS}', '', uit, flags=re.I).strip()
+    uit = re.sub(r'(^|[.!?…]\s+)([a-zäöü])', lambda m: m.group(1) + m.group(2).upper(), uit) if uit[:1] != de.strip()[:1] else uit
+    return uit if re.search(r'\w', uit) else 'Servus!'
+
+
 def begin(de, nl):
     de, nl = de.strip(), nl.strip()
+    if not _groet(DE).match(de) or _AL.match(de):                      # staat hij vooraan, dan wordt hij hieronder Hawidere
+        de = zonder_griass(de)
     de = re.sub(r'^\W*na\s+hawidere\b', 'Hawidere', de, flags=re.I)      # de uitroep wordt de groet
     erbij = False
     if not _AL.match(de):
