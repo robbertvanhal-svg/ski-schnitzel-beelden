@@ -134,7 +134,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,
   een naadloos rondje van 2 seconden).
 - `"geluidjes": true` zet kleine, zelf uitgerekende tekenfilmgeluidjes op de beweging: de hoed wipt op, een bord tikt, een prent plopt, de vogel
-  fladdert en tjiept (`geluidjes.py`). Ze blijven onder de stem; een getal maakt ze zachter (`.5`). Stil in films over gevaar.
+  fladdert en tjiept, de ski's ruisen in elke bocht van een clipje en de kaartjes A en B ploppen (`geluidjes.py`). Ze blijven onder de stem; een getal maakt ze zachter (`.5`). Stil in films over gevaar.
 - `"geluiden": true` legt zelfgemaakte omgevingsgeluiden zacht onder de stem: wind buiten, knapperend vuur binnen, de sneeuwvlaag en
   het tikken van een bord. Een getal zoals .5 maakt ze zachter. Staat standaard uit.
 - `python rapport.py film.json logboek.jsonl` meet na afloop tempo, melodie, pauzes, houdingen, knipperen en veilige armen en

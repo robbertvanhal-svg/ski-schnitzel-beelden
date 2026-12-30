@@ -1,4 +1,5 @@
-"""Kleine tekenfilmgeluidjes op de beweging, zoals in oude tekenfilms: de hoed wipt op, een bord valt op zijn plek, de vogel fladdert.
+"""Kleine tekenfilmgeluidjes op de beweging, zoals in oude tekenfilms: de hoed wipt op, een bord valt op zijn plek, de vogel fladdert,
+de ski's ruisen door de bocht.
 
 Helemaal uitgerekend, dus geen opnames van anderen en geen muziek. Aan met "geluidjes": true (of een getal: 1 = gewoon, .5 = half zo hard).
 Ze blijven onder de stem en onder een woord nog iets zachter. In een film over gevaar of een ongeval klinkt er niets.
@@ -55,10 +56,10 @@ def hout(g, d=.13, hoog=1.):
     return _rand(x + .25 * _ruis(len(t), 500, 4000, g) * np.exp(-t / .006), .001)
 
 
-def plop(g, d=.10):
+def plop(g, d=.10, hoog=1.):
     """Een prent springt in beeld: een kurkje."""
     t = _t(d)
-    return _rand(_toon(330 + 620 * (t / d) ** 1.4) * np.exp(-t / .035), .003)
+    return _rand(_toon(hoog * (330 + 620 * (t / d) ** 1.4)) * np.exp(-t / .035), .003)
 
 
 def fladder(g, d=.8, slagen=9.):
@@ -74,8 +75,45 @@ def tjiep(g, d=.12, hoog=1.):
     return _rand((_toon(f) + .15 * _toon(1.5 * f)) * np.sin(np.pi * t / d), .01, .04) * .5
 
 
+def bocht(g, d=.9, deel=None, top=.62):
+    """Ski's in een bocht: zachte ruis die aanzwelt tot de bocht op zijn diepst is en daarna wegsterft. deel = (van, tot): alleen dat stuk."""
+    t = _t(d)
+    u = t / d
+    vorm = np.where(u < top, np.sin(np.pi / 2 * u / top) ** 2, np.cos(np.pi / 2 * (u - top) / (1 - top)) ** 2)
+    n = len(t)
+    x = (_ruis(n, 500, 2200, g) * (1 - .5 * vorm) + _ruis(n, 1200, 5200, g) * .8 * vorm) * vorm
+    return _rand(x[slice(*(int(q * HZ) for q in deel))] if deel else x, .06, .08)
+
+
+# De bochten in de clipjes: (duur van het clipje, seconden per bocht, waar hij in een bocht begint, moment van remmen, sterkte).
+# Zo zijn ze getekend (skien.py): het diepst is hij als een bocht voor twee derde om is.
+BOCHTEN = dict(ski_voor=(6., 1.4, .55, None, 1.), ski_achter=(6., 1.35, .2, None, 1.), ski_stop=(110 / 24, 1.35, .35, 2.3, 1.), ski_steil=(6., 1.15, .1, None, 1.15),
+               ski_bos=(6., 1.4, .7, None, 1.), ski_rustig=(6., 1.8, .3, None, .75), ski_nacht=(6., 1.45, .0, None, 1.))
+
+
+def in_bochten(l):
+    """[(tijd waarop het ruisen begint, sterkte, {d, deel})] in filmtijd bij een laag "clip"; leeg als hij niet skiet (de lift)."""
+    if l['naam'] not in BOCHTEN:
+        return []
+    lang, T, fase, rem, sterk = BOCHTEN[l['naam']]
+    van, begin = l.get('van', 0), l.get('begin', 0)
+    tot = l.get('tot') or van + lang - begin
+    k = (lang - begin) / max(.1, tot - van)
+    k = k if .85 <= k < 1 else 1.                                         # zoals maak.clip_tempo: soms speelt het clipje iets rustiger
+    tot, uit = min(tot, van + (lang - begin) / k), []
+    for n in range(-1, int(lang / T) + 3):
+        top = T * (2 / 3 - .5 - fase + n)                                 # hier is de bocht op zijn diepst
+        if rem is None or top < rem - .1:
+            uit.append((top - .62 * .8 * T, .8 * T, sterk))
+    if rem is not None:
+        uit.append((rem - .15, 1.1, 1.3 * sterk))
+    uit = [(van + (a - begin) / k, d / k, s) for a, d, s in uit]
+    # begint of eindigt het clipje midden in een bocht, dan klinkt alleen dat stuk; een staartje zonder het diepste punt valt weg
+    return [(max(a, van), s, dict(d=d, deel=(max(0., van - a), min(d, tot - a)))) for a, d, s in uit if van + .1 < a + .62 * d < tot - .1]
+
+
 # sterkte van elk geluidje; 1 = piek even hoog als die van de stem
-STERK = dict(wip=.17, plof=.42, hout=.34, plop=.30, fladder=.34, tjiep=.19)
+STERK = dict(wip=.17, plof=.42, hout=.34, plop=.30, fladder=.34, tjiep=.19, bocht=.32)
 
 
 def momenten(spec, groet=None):
@@ -95,6 +133,10 @@ def momenten(spec, groet=None):
             uit += [(t + .02, hout, 1., dict(hoog=h))] + [(t + .19, hout, .4, dict(hoog=1.12 * h))] * (not met_prent(t))
         elif l['soort'] == 'prent':
             uit.append((t + .20 if any(b['soort'] == 'bord' and abs(b.get('van', 0) - t) < .3 for b in lagen) else t + .06, plop, 1., {}))
+        elif l['soort'] == 'keuze':
+            uit.append((t + .06, plop, 1., dict(hoog=.9 if l['letter'] == 'A' else 1.12)))      # B net iets hoger dan A
+        elif l['soort'] == 'clip':
+            uit += [(a, bocht, s, extra) for a, s, extra in in_bochten(l)]
         elif l['soort'] == 'maatje':
             uit += [(t + .05, fladder, 1., {}), (t + maatje.VLUCHT, plof, .45, {})]
             for b, act in maatje.verloop(l):
