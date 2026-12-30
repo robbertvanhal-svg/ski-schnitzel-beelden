@@ -29,6 +29,7 @@ import maatje as Mj
 import vuurwerk as Vw
 import zonlucht as Zl
 import skishot
+import keuze as Kz
 import weerbeeld as Wb
 import maatslag
 import naast
@@ -349,7 +350,7 @@ def regie(spec):
     x, y, h = o.get('x', .5), o.get('y', .95), o.get('hoogte', .62)
     if isinstance(x, list) or isinstance(y, list) or isinstance(h, list) or o.get('van') or o.get('vast'):
         return spec                                    # Onkel loopt of houdt iets vast: één vast standpunt
-    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart', 'prent')]
+    borden = [l for l in lagen if l['soort'] in ('bord', 'kaart', 'prent', 'keuze')]
     hd = o.get('houding', 'sta')
     H_ = [[0, hd]] if not isinstance(hd, list) else hd
     naam = lambda p: p if isinstance(p, str) else p.get('basis', 'eigen')
@@ -361,7 +362,7 @@ def regie(spec):
     for i, (t0, t1) in enumerate(zip(grenzen, grenzen[1:] + [spec['duur']])):
         P = {naam(p) for j, (t, p) in enumerate(H_) if t < t1 - .05 and (H_[j + 1][0] if j + 1 < len(H_) else 1e9) > t0 + .05}
         bord = any(l.get('van', 0) < t1 - .05 and (l.get('tot') or 1e9) > t0 + .05 for l in borden)
-        kaart_ = any(l['soort'] in ('kaart', 'prent') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
+        kaart_ = any(l['soort'] in ('kaart', 'prent', 'keuze') and l.get('van', 0) < t1 and (l.get('tot') or 1e9) > t0 for l in borden)
         c = spec.get('titel') or {}
         vraag = c.get('vorm') == 'vraag' and t0 < c.get('duur', 3.) - .1
         z = min(1.24 if vraag else 1.36 if bord else 1.5, .80 / h, spec.get('_naast', 9))
@@ -883,6 +884,8 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         kaart(fr, l, t, x, y, nu(l.get('breedte', .86), t) * W * pop)
     elif s == 'clip':             # vult het hele beeld, zie clip_op
         pass
+    elif s == 'keuze':            # A of B bij de vraag aan het eind, zie keuze.py
+        Kz.teken(fr, l, t, x, y, W, pop, film)
     elif s == 'prent':            # getekend kaartje bij de zin: prent, waarde, bij (zie prent.py)
         u = (t - van - .15) / 1.1 if film else 1.
         T.plak(fr, Pr.kaartje(l, u, t - van - 1.25 if film else 0.), x, y, nu(l.get('breedte', .42), t) * W / Pr.B * pop, r - 1.5)
@@ -1068,7 +1071,7 @@ def kaart(fr, l, t, x, y, bw):
 
 
 # ---------- stijl "jaren50": oude kersttekenfilm. Onkel zelf wordt niet anders getekend.
-SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart', 'prent')          # liggen op het filmbeeld, bewegen niet mee met de camera
+SCHERM = ('ondertitel', 'bord', 'tekst', 'kaart', 'prent', 'keuze')          # liggen op het filmbeeld, bewegen niet mee met de camera
 
 
 def raam(fr, x, y, w, h, t):
@@ -1571,7 +1574,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, skishot.plan, Vw.plan, plekken,
+    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, skishot.plan, Kz.plan, Vw.plan, plekken,
                  lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec

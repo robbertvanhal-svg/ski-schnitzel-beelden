@@ -199,7 +199,7 @@ def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
             for c in combinations(range(2, len(w) - 1), n - 1) if len(w) < 40 else ():
                 S = [' '.join(w[a:b]) for a, b in zip((0,) + c, c + (len(w),))]
                 L = [len(x) for x in S]
-                straf = max(L) / len(tekst) - .16 * sum(x[-1] in '.!?' for x in S[:-1]) - .10 * sum(x[-1] in ',:;' for x in S[:-1])
+                straf = max(L) / len(tekst) - .24 * sum(x[-1] in '.!?' for x in S[:-1]) - .10 * sum(x[-1] in ',:;' for x in S[:-1])
                 straf += .12 * sum(x.split()[-1].lower() in KLEEF or x.split()[-1][0].isdigit() for x in S[:-1])
                 straf += .18 * sum(a.split()[-1][:1].isupper() and a[-1].isalnum() and b[:1].isupper() for a, b in zip(S, S[1:]))     # namen heel laten
                 straf += .25 * sum(x[-1] == '-' for x in S[:-1])      # een woord met een koppelteken niet over twee ondertitels

@@ -52,7 +52,8 @@ def plan(spec):
         t += OM_DE * (.65 + .7 * toeval(n, 4))
         n += 1
     slot = spec['duur'] - 1.9
-    P = [p for p in P if abs(p[0] - slot) > .8] + [(slot, .72 if links else .28, .385 if _bord(lagen, slot) else .22, .21, 'hart', 1)]
+    if not any(l['soort'] == 'keuze' for l in lagen):                  # daar hangen dan de kaartjes A en B
+        P = [p for p in P if abs(p[0] - slot) > .8] + [(slot, .72 if links else .28, .385 if _bord(lagen, slot) else .22, .21, 'hart', 1)]
     spec['_vuurwerk'] = sorted(P)
     return spec
 
