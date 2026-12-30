@@ -126,6 +126,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Losse dingen (pint, boom, bord eten) krijgen hetzelfde licht als Onkel; `"belicht": false` zet dat uit.
 - `"vuurwerk": "auto"` tekent vuurwerk boven de bergen in een nachtfilm die minstens twee keer over oud en nieuw of vuurwerk gaat (`vuurwerk.py`), achter bomen, huizen,
   borden en Onkel, met een hartje bij het slot. Nooit bij een vuurwerkverbod of een ernstig bericht. `true` = in elke nachtfilm. Er is ook een prent `vuurwerk` ("0:00" of niets).
+- De laag `zon` staat bij de gewone buitendecors overdag vanzelf in de lucht: achter bergen, bomen en daken, net boven het bord (`zonlucht.py`). Zelf een plek kiezen: `"vast": true`.
 - Met `"weerbeeld": true` en een kaart staan de koppen op één regel, zijn alle borden even hoog en hangt de kaart er vlak onder, zonder bord of hoed te bedekken
   (`weerborden` in `maak.py`). Past een kop ook iets kleiner niet op één regel, dan krijgt hij twee regels en blijft de kaart op zijn gewone plek.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,

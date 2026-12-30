@@ -148,7 +148,7 @@ def letters(t, font, sz, kleur, rand=10, diep=12, golf=0):
     return onthoud(('letters', t, font, sz, tuple(kleur), rand, diep, golf), maak)
 
 
-_EENHEID = re.compile(r'(\d[\d.,]*)\s+(m|km|cm|mm|uur|u|min|s|°C|°|%|€|euro|liften|lift|pistes?|km/u|januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december|jan|feb|mrt|apr|aug|sep|okt|nov|dec)(?=\W|$)')
+_EENHEID = re.compile(r'(\d[\d.,]*)\s+(m²|m2|m³|m|km²|km|cm|mm|uur|u|min|s|°C|°|%|€|euro|liften|lift|pistes?|km/u|januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december|jan|feb|mrt|apr|aug|sep|okt|nov|dec)(?=\W|$)')
 
 
 def _breek(stukken, f, breed):
@@ -202,6 +202,7 @@ def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
                 straf = max(L) / len(tekst) - .16 * sum(x[-1] in '.!?' for x in S[:-1]) - .10 * sum(x[-1] in ',:;' for x in S[:-1])
                 straf += .12 * sum(x.split()[-1].lower() in KLEEF or x.split()[-1][0].isdigit() for x in S[:-1])
                 straf += .18 * sum(a.split()[-1][:1].isupper() and a[-1].isalnum() and b[:1].isupper() for a, b in zip(S, S[1:]))     # namen heel laten
+                straf += .25 * sum(x[-1] == '-' for x in S[:-1])      # een woord met een koppelteken niet over twee ondertitels
                 if (beste is None or straf < beste[0]) and all(past(x) for x in S):
                     beste = (straf, S)
             if beste:

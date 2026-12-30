@@ -27,6 +27,7 @@ import houdingen as Hd
 import leefdecor as Ld
 import maatje as Mj
 import vuurwerk as Vw
+import zonlucht as Zl
 import weerbeeld as Wb
 import maatslag
 import naast
@@ -786,6 +787,9 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
             pop = .72 + .28 * Hd.terug((t - van) / .3)      # begint al bijna op maat, dus geen piepklein bordje
     if l['soort'] == 'prent':     # standaard rechts naast Onkel, tussen bord en ondertitel
         l = {'x': .755, 'y': .455, **l}
+    if l['soort'] == 'zon' and Zl.past(spec, l):      # in de lucht, achter de bergen en de bomen
+        dx, dy, _ = kamera(t, spec.get('duur', 10))
+        return Zl.teken(fr, spec, l, Zl.past(spec, l), t, (-.55 * dx, -.55 * dy))
     if s_in_decor(l):
         l = in_shot(l, spec, t)
     x, y, r = nu(l.get('x', .5), t) * W, nu(l.get('y', .5), t) * H, nu(l.get('draai', 0), t)
