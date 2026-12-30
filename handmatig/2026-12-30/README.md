@@ -54,7 +54,30 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-05-wo-30dec-silvester-zell-ladis.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1200-reel-reel-05-wo-30dec-silvester-zell-ladis/01-reel-05-wo-30dec-silvester-zell-ladis.mp4)
+- Tags: @zellamseekaprun @serfausfissladis
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: morgen is het oudejaarsavond, en in twee skidorpen vier je het aan het water 🎆
+🎆 Zell am See (@zellamseekaprun): op 31 december vanaf 21 uur een Silvesterparty in het Stadtpark aan de Esplanade. Een Italiaanse dj draait van 21 tot 1 uur, vanaf ongeveer 22.30 uur is er acrobatiek en een lichtgevende eenhoorn-dansshow, en je kijkt zo op het grote vuurwerk boven het meer. De toegang is gratis.
+🔥 Ladis in Serfaus-Fiss-Ladis (@serfausfissladis): Silvesterparty aan de Lader Schlossweiher, voor de burcht Laudeck. Vanaf 17.30 uur een wassershow voor gezinnen, vanaf 22 uur partymuziek, om 23 uur een gezamenlijke fakkeltocht naar de vijver, en om middernacht de Pummerin, de Donauwalzer en dansende waterfonteinen.
+
+Jij om middernacht: vuurwerk boven het meer 🅰 of fakkels bij de burcht 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+oud en nieuw in de sneeuw · Silvester Oostenrijk · Zell am See · Serfaus-Fiss-Ladis · skivakantie Oostenrijk
+
+Bron: zellamsee-kaprun.com en serfaus-fiss-ladis.at, gelezen op 30 dec 2026.
+
+#apresski #wintersport #oostenrijk #skivakantie #silvester
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1400-reel-reel-04-wo-30dec-skihotel-sportalm/01-reel-04-wo-30dec-skihotel-sportalm.mp4)
 - Tags: @minglerssportalm_hotel @kitzski
@@ -75,7 +98,7 @@ Bron: hotel-sportalm.at, gelezen op 29 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-04-wo-30dec-skihotel-sportalm.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-30/1405-story-story-04-wo-30dec-skihotel-sportalm/01-story-04-wo-30dec-skihotel-sportalm.mp4)
 - Tags: @minglerssportalm_hotel @kitzski
