@@ -616,7 +616,7 @@ def _pan(v, w, u, l):
 
 
 def _burger(v, w, u, l):
-    d = 12 * (1 - u) + 3 * max(0., math.sin(F))              # de lagen veren even op
+    d = 4 * (1 - u) + 1.4 * max(0., math.sin(F))              # de lagen veren even op
     BROOD = (96, 168, 228)
     vorm(v, [(96, 254), (364, 254), (352, 292), (326, 302), (134, 302), (108, 292)], BROOD, 6)
     vorm(v, [(88, 226 - d), (372, 226 - d), (378, 242 - d), (368, 258 - d), (92, 258 - d), (82, 242 - d)], (44, 62, 104), 5)
@@ -624,7 +624,7 @@ def _burger(v, w, u, l):
     vorm(v, [(98, 194 - 3 * d), (362, 194 - 3 * d), (362, 212 - 3 * d), (98, 212 - 3 * d)], (60, 66, 214), 4)
     sla = [(76 + 308 * i / 14, 184 - 4 * d + (12 if i % 2 else 0)) for i in range(15)]
     vorm(v, [(80, 172 - 4 * d)] + [(380, 172 - 4 * d)] + sla[::-1], (90, 190, 120), 4)
-    y = -5 * d
+    y = 8 - 5 * d
     kap = [(230 + 146 * math.cos(a), 176 + y - 92 * math.sin(a)) for a in [math.pi * i / 24 for i in range(25)]]
     vorm(v, kap, BROOD, 6)
     for x, h in ((160, 120), (206, 100), (262, 104), (306, 126), (184, 144), (236, 134), (286, 150)):
