@@ -17,8 +17,8 @@ GIER = dict(BUIK, mond=OPEN, knip=1, hoofd=[-16, 6, 0], romp=[-9, 0, 0])
 
 # begin van elk deel als stuk van de zin; de woordtijden komen uit de opname van de stem
 S = {
-    0: ([(0, 'Hallo allemaal!'), (.36, 'Vandaag nieuwe valpartijen,'), (.80, 'nog wilder!')],
-        [(0, dict(WIJD, mond=LACH, knip=.3)), (.36, dict(RUST, mond=LACH, verr=.4)), (.80, dict(WANG, mond=OPEN, verr=1, hoofd=[-4, 6, 0]))], [('knik', .05, .7)], (1.18, .55)),
+    0: ([(0, 'Goeiedag!'), (.29, 'Vandaag nieuwe valpartijen,'), (.75, 'nog wilder!')],
+        [(0, dict(WIJD, mond=LACH, knip=.3)), (.29, dict(RUST, mond=LACH, verr=.4)), (.75, dict(WANG, mond=OPEN, verr=1, hoofd=[-4, 6, 0]))], [('knik', .05, .7)], (1.18, .55)),
     1: ([(0, 'Hahaha!'), (.26, 'De tafel was net gedekt!'), (.76, 'Nu is hij kapot!')],
         [(0, dict(BUIK, mond=OPEN, knip=.8, hoofd=[-12, 5, 0], romp=[-5, 0, 0])), (.26, dict(WIJD, mond=LACH, verr=.7)), (.76, dict(BUIK, mond=OPEN, knip=.9, hoofd=[-10, -6, 0]))], [('lach', 0, 1.2), ('lach', .76, 1.2)], (1.75, .47)),
     2: ([(0, 'Hahaha! Hij vliegt!'), (.44, 'En de ski\'s blijven thuis!')],

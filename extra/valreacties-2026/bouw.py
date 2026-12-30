@@ -15,8 +15,8 @@ WIJD = dict(L=[.46, -.32, 1.08], R=[-.46, -.32, 1.08])
 
 # naam: (ondertitels met deel van de zin, houdingen, acties, camera)
 S = {
-    0: ([(0, 'Hallo allemaal!'), (.29, 'Vandaag kijken we naar valpartijen.'), (.66, 'Eens zien wie er omvalt!')],
-        [(0, dict(WIJD, mond=LACH, knip=.3)), (.29, dict(RUST, mond=LACH)), (.66, dict(WANG, mond=LACH, verr=.8, hoofd=[-4, 6, 0]))], [('knik', .05, .7)], (1.18, .55)),
+    0: ([(0, 'Goeiedag!'), (.25, 'Vandaag kijken we naar valpartijen.'), (.65, 'Eens zien wie er omvalt!')],
+        [(0, dict(WIJD, mond=LACH, knip=.3)), (.25, dict(RUST, mond=LACH)), (.65, dict(WANG, mond=LACH, verr=.8, hoofd=[-4, 6, 0]))], [('knik', .05, .7)], (1.18, .55)),
     1: ([(0, 'Hahaha! Strike!'), (.63, 'Alle ski\'s om!')],
         [(0, dict(BUIK, mond=OPEN, knip=.8, hoofd=[-12, 5, 0], romp=[-5, 0, 0])), (.63, dict(WIJD, mond=LACH, verr=.8))], [('lach', 0, 1.3)], (1.75, .47)),
     2: ([(0, 'O jee, o jee!'), (.37, 'Die strooit al zijn spullen\nover de berg!')],

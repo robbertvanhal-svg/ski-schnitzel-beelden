@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 4.43,
+ "duur": 3.81,
  "stijl": "jaren50",
  "vloeiend": true,
  "crf": 14,
@@ -60,7 +60,7 @@
      }
     ],
     [
-     1.42,
+     0.98,
      {
       "L": [
        0.34,
@@ -81,7 +81,7 @@
      }
     ],
     [
-     3.03,
+     2.38,
      {
       "L": [
        0.24,
@@ -111,7 +111,7 @@
     "zaad": 20,
     "acties": [
      [
-      0.4,
+      0.37,
       "knik",
       0.7
      ]
@@ -135,23 +135,23 @@
   },
   {
    "soort": "ondertitel",
-   "tekst": "Hallo allemaal!",
+   "tekst": "Goeiedag!",
    "van": 0.17,
-   "tot": 1.49,
+   "tot": 1.05,
    "y": 0.82
   },
   {
    "soort": "ondertitel",
    "tekst": "Vandaag nieuwe valpartijen,",
-   "van": 1.49,
-   "tot": 3.1,
+   "van": 1.05,
+   "tot": 2.45,
    "y": 0.82
   },
   {
    "soort": "ondertitel",
    "tekst": "nog wilder!",
-   "van": 3.1,
-   "tot": 4.43,
+   "van": 2.45,
+   "tot": 3.81,
    "y": 0.82
   }
  ]

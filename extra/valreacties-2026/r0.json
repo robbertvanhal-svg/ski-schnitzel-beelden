@@ -1,6 +1,6 @@
 {
  "formaat": "reel",
- "duur": 5.25,
+ "duur": 4.37,
  "stijl": "jaren50",
  "vloeiend": true,
  "crf": 14,
@@ -60,7 +60,7 @@
      }
     ],
     [
-     1.4,
+     1.0,
      {
       "L": [
        0.34,
@@ -80,7 +80,7 @@
      }
     ],
     [
-     3.06,
+     2.44,
      {
       "L": [
        0.24,
@@ -110,7 +110,7 @@
     "zaad": 20,
     "acties": [
      [
-      0.44,
+      0.4,
       "knik",
       0.7
      ]
@@ -134,23 +134,23 @@
   },
   {
    "soort": "ondertitel",
-   "tekst": "Hallo allemaal!",
+   "tekst": "Goeiedag!",
    "van": 0.17,
-   "tot": 1.47,
+   "tot": 1.07,
    "y": 0.82
   },
   {
    "soort": "ondertitel",
    "tekst": "Vandaag kijken we naar valpartijen.",
-   "van": 1.47,
-   "tot": 3.13,
+   "van": 1.07,
+   "tot": 2.51,
    "y": 0.82
   },
   {
    "soort": "ondertitel",
    "tekst": "Eens zien wie er omvalt!",
-   "van": 3.13,
-   "tot": 5.25,
+   "van": 2.51,
+   "tot": 4.37,
    "y": 0.82
   }
  ]
