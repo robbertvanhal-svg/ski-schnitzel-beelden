@@ -35,7 +35,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin01.wav",
+     "bestand": "/tmp/claude-0/test/silvester-vuurwerk-stem/zin01.wav",
      "van": 0.35,
      "woorden": [
       [
@@ -136,7 +136,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin02.wav",
+     "bestand": "/tmp/claude-0/test/silvester-vuurwerk-stem/zin02.wav",
      "van": 7.316,
      "woorden": [
       [
@@ -239,7 +239,7 @@
      "gevoel": "blij"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin03.wav",
+     "bestand": "/tmp/claude-0/test/silvester-vuurwerk-stem/zin03.wav",
      "van": 15.091,
      "woorden": [
       [
@@ -362,7 +362,7 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin04.wav",
+     "bestand": "/tmp/claude-0/test/silvester-vuurwerk-stem/zin04.wav",
      "van": 22.626,
      "woorden": [
       [
@@ -495,7 +495,7 @@
      "gevoel": "gezellig"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-02-di-29dec-silvester-tirol-stem/zin05.wav",
+     "bestand": "/tmp/claude-0/test/silvester-vuurwerk-stem/zin05.wav",
      "van": 31.969,
      "woorden": [
       [
@@ -655,8 +655,8 @@
   },
   {
    "soort": "prent",
-   "prent": "klok",
-   "waarde": "00:00",
+   "prent": "vuurwerk",
+   "waarde": "0:00",
    "bij": "klankvuurwerk",
    "van": 7.316,
    "tot": 15.091
@@ -709,6 +709,8 @@
  "regie": "auto",
  "plekken": "auto",
  "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
  "vloeiend": "licht",
  "titel": {
   "vorm": "vraag",
@@ -718,7 +720,7 @@
  "rondje": true,
  "geluid": [
   {
-   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/stubenlichtlied.mp3",
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/almhuettn-liacht.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }

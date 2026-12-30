@@ -35,7 +35,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin01.wav",
+     "bestand": "/tmp/claude-0/test/sportalm-vw-stem/zin01.wav",
      "van": 0.35,
      "woorden": [
       [
@@ -136,7 +136,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin02.wav",
+     "bestand": "/tmp/claude-0/test/sportalm-vw-stem/zin02.wav",
      "van": 6.596,
      "woorden": [
       [
@@ -234,7 +234,7 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin03.wav",
+     "bestand": "/tmp/claude-0/test/sportalm-vw-stem/zin03.wav",
      "van": 12.875,
      "woorden": [
       [
@@ -312,7 +312,7 @@
      "gevoel": "blij"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin04.wav",
+     "bestand": "/tmp/claude-0/test/sportalm-vw-stem/zin04.wav",
      "van": 18.548,
      "woorden": [
       [
@@ -385,7 +385,7 @@
      "gevoel": "gezellig"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-04-wo-30dec-skihotel-sportalm-stem/zin05.wav",
+     "bestand": "/tmp/claude-0/test/sportalm-vw-stem/zin05.wav",
      "van": 25.677,
      "woorden": [
       [
@@ -581,6 +581,8 @@
  "regie": "auto",
  "plekken": "auto",
  "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
  "vloeiend": "licht",
  "titel": {
   "vorm": "vraag",
@@ -590,7 +592,7 @@
  "rondje": true,
  "geluid": [
   {
-   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/auf-die-planai.mp3",
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel-3.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }

@@ -29,7 +29,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin01.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin01.wav",
      "van": 0.35,
      "woorden": [
       [
@@ -96,7 +96,7 @@
      "tekst": "Hawidere, Skifreunde! Der Onkel Wiener mit dem Bergwetter von heute!"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin02.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin02.wav",
      "van": 4.901,
      "woorden": [
       [
@@ -133,7 +133,7 @@
      "tekst": "Schauen wir uns ganz Österreich an!"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin03.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin03.wav",
      "van": 7.202,
      "woorden": [
       [
@@ -213,7 +213,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin04.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin04.wav",
      "van": 11.692,
      "woorden": [
       [
@@ -253,7 +253,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin05.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin05.wav",
      "van": 14.06,
      "woorden": [
       [
@@ -294,7 +294,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin06.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin06.wav",
      "van": 16.834,
      "woorden": [
       [
@@ -354,7 +354,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin07.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin07.wav",
      "van": 19.968,
      "woorden": [
       [
@@ -409,7 +409,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin08.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin08.wav",
      "van": 24.231,
      "woorden": [
       [
@@ -454,7 +454,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/concept-studio/weerbericht/vandaag/onkel/weerbericht-2026-12-29-stem/zin09.wav",
+     "bestand": "/tmp/claude-0/test/wb-test3-stem/zin09.wav",
      "van": 27.81,
      "woorden": [
       [
@@ -837,7 +837,7 @@
  "rondje": true,
  "geluid": [
   {
-   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel-3.mp3",
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }
