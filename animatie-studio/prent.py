@@ -45,6 +45,9 @@ ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 4
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
            'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk')
+STAPPEN = 24                                              # tekeningen in een rondje leven, 12 per seconde: een rondje duurt 2 tellen
+LEVEND = ('lawine', 'status', 'getal', 'bad', 'ding', 'telefoon', 'huis', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk')
+F = 0.                                                    # waar we in dat rondje zijn (0 tot 2 pi); 0 = het prentje zoals het stilstaat
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
 
@@ -79,6 +82,19 @@ def golf(x0, x1, y, h, n, fase=0.):
     return [(x0 + (x1 - x0) * i / 40, y + h * math.sin(i / 40 * n * 2 * math.pi + fase)) for i in range(41)]
 
 
+def draai(q, x, y, a):
+    c, s = math.cos(a), math.sin(a)
+    return [(x + c * (p[0] - x) - s * (p[1] - y), y + s * (p[0] - x) + c * (p[1] - y)) for p in q]
+
+
+def vlokken(v, x0, y0, x1, y1, banen=6, op_baan=4):
+    """Rustig vallende sneeuw: elke vlok schuift in een rondje op naar de plek van de volgende, dus het loopt naadloos door."""
+    for b in range(banen):
+        for i in range(op_baan):
+            k = ((i + F / (2 * math.pi)) / op_baan + .618 * b) % 1
+            rond(v, x0 + (x1 - x0) * (b + .5) / banen + 9 * math.sin(4 * math.pi * k + b), y0 + (y1 - y0) * k, 5.5 if b % 2 else 4.2, (236, 206, 170), 0)
+
+
 def _lawine(v, w, u, l):
     n = int(w)
     for i in range(5):
@@ -88,7 +104,7 @@ def _lawine(v, w, u, l):
         vorm(v, [(x, 292), (x, 292 - h), (x + dik, 292 - h), (x + dik, 292)], SCHAAL[i] if aan else (206, 222, 230), 7 if i == n - 1 and aan else 4)
         schrift(v, i + 1, x + dik / 2, 292 - min(h - 22, h / 2 + 8), 40 if i == n - 1 else 30, (255, 255, 255) if aan and i > 2 else INKT_)
     if u >= .95:                                          # pijltje boven het geldende niveau
-        x, y = 42 + (n - 1) * 77 + 34, 292 - 44 - 38 * (n - 1) - 12
+        x, y = 42 + (n - 1) * 77 + 34, 292 - 44 - 38 * (n - 1) - 12 - 7 * abs(math.sin(F))
         if y > 48:
             vorm(v, [(x, y), (x - 20, y - 28), (x + 20, y - 28)], T.INKT, 0)
 
@@ -139,7 +155,7 @@ def _piste(v, w, u, l):
 
 def _status(v, w, u, l):
     dicht = str(w).lower() != 'open'
-    a = math.radians(7 * (1 - u) * math.cos(u * 9))
+    a = math.radians(7 * (1 - u) * math.cos(u * 9) + 2.4 * math.sin(F))
     d = lambda x, y: (230 + math.cos(a) * (x - 230) - math.sin(a) * (y - 30), 30 + math.sin(a) * (x - 230) + math.cos(a) * (y - 30))
     streep(v, [d(86, 130), (230, 34), d(374, 130)], (96, 150, 190), 9)
     rond(v, 230, 34, 11, (150, 170, 180), 4)
@@ -149,7 +165,7 @@ def _status(v, w, u, l):
 
 def _getal(v, w, u, l):
     schrift(v, w, 230, 168, 128 * (.86 + .14 * u), ROOD_, 392)
-    streep(v, golf(230 - 150 * u, 230 + 150 * u, 262, 5, 3), GROEN, 8)
+    streep(v, golf(230 - 150 * u, 230 + 150 * u, 262, 5, 3, -F), GROEN, 8)
 
 
 def _bad(v, w, u, l):
@@ -157,9 +173,9 @@ def _bad(v, w, u, l):
     vorm(v, [(20, 190), (110, 74), (170, 140), (262, 48), (360, 160), (400, 122), (440, 170), (440, 190)], SNEEUW)
     vorm(v, [(46, 196), (414, 196), (442, 306), (18, 306)], (206, 176, 78), 6)
     for i, y in enumerate((222, 250, 280)):
-        streep(v, golf(62 - i * 9, 398 + i * 9, y, 5, 4, i + 5 * u), (246, 232, 190), 6)
+        streep(v, golf(62 - i * 9, 398 + i * 9, y, 5, 4, i + 5 * u + F), (246, 232, 190), 6)
     for x in (130, 230, 330):                             # damp
-        q = [(x + 11 * math.sin(i / 3 + 4 * u + x), 188 - i * 6 * (.4 + .6 * u)) for i in range(16)]
+        q = [(x + 11 * math.sin(i / 3 + 4 * u + x - F), 188 - i * 6 * (.4 + .6 * u)) for i in range(16)]
         streep(v, q, (255, 255, 255), 13)
 
 
@@ -180,7 +196,9 @@ def _snowpark(v, w, u, l):
 def _ding(v, w, u, l):
     d = T.ding(l.get('naam', w))
     z = min(370 * S / d.shape[1], 262 * S / d.shape[0]) * (.9 + .1 * u)
-    T.plak(v, d, 230 * S, 166 * S, z)
+    a = 3.2 * math.sin(F) if l.get('naam', w) == 'gondel' else 0.       # de gondel schommelt aan zijn kabel, het eten wipt even op
+    k = math.radians(a) * d.shape[0] * z / 2
+    T.plak(v, d, 230 * S + k, 166 * S - (0 if a else 5 * S * max(0., math.sin(F))), z, a)
 
 
 HOUT, HOUTD, GEEL, HUID, NACHT = (86, 134, 190), (52, 84, 128), (90, 205, 250), (150, 190, 236), (112, 62, 38)
@@ -191,7 +209,7 @@ def vlak(v, x0, y0, x1, y1, kleur, lijn=5):
 
 
 def _telefoon(v, w, u, l):
-    s = 5 * math.sin(u * 40) * (1 - u)                    # trilt terwijl hij overgaat
+    s = 5 * math.sin(u * 40) * (1 - u) + (4 * math.sin(6 * F) if F < 3.2 else 0)                    # trilt terwijl hij overgaat
     vorm(v, [(150 + s, 26), (310 + s, 26), (318 + s, 34), (318 + s, 292), (310 + s, 300), (150 + s, 300), (142 + s, 292), (142 + s, 34)], (74, 60, 54), 6)
     vlak(v, 156 + s, 50, 304 + s, 262, (244, 232, 206), 3)
     schrift(v, w, 230 + s, 122, 74, ROOD_, 132)
@@ -250,6 +268,7 @@ def _kalender(v, w, u, l):
 
 
 def _huis(v, w, u, l):
+    vlokken(v, 24, 24, 436, 276)
     vorm(v, [(18, 306), (18, 284), (160, 276), (300, 282), (442, 276), (442, 306)], SNEEUW)
     vlak(v, 96, 204, 364, 286, (214, 230, 240))
     vlak(v, 96, 132, 364, 206, HOUT)
@@ -319,8 +338,8 @@ def _schans(v, w, u, l):
 
 def _nacht(v, w, u, l):
     vlak(v, 20, 24, 440, 306, NACHT, 0)
-    for x, y in ((60, 60), (130, 44), (212, 84), (300, 46), (404, 118), (90, 120)):
-        rond(v, x, y, 4, (255, 255, 255), 0)
+    for i, (x, y) in enumerate(((60, 60), (130, 44), (212, 84), (300, 46), (404, 118), (90, 120))):
+        rond(v, x, y, 4 + 2.6 * math.sin(F + 2 * i) * bool(F), (255, 255, 255), 0)
     rond(v, 368, 76, 32, GEEL, 0)
     rond(v, 354, 68, 27, NACHT, 0)
     aan = u > .35
@@ -341,7 +360,7 @@ def _nacht(v, w, u, l):
 
 def _slee(v, w, u, l):
     vorm(v, [(20, 306), (20, 172), (440, 268), (440, 306)], SNEEUW)
-    dx, dy = -60 + 80 * u, (-60 + 80 * u) * .2286
+    dx, dy = -60 + 80 * u, (-60 + 80 * u) * .2286 - 5 * abs(math.sin(2 * F))
     d = lambda x, y: (230 + dx + .974 * x - .223 * y, 214 + dy + .223 * x + .974 * y)
     streep(v, [d(-104, -4), d(84, -4), d(112, -22), d(108, -48)], T.INKT, 16)
     streep(v, [d(-104, -4), d(84, -4), d(112, -22), d(108, -48)], HOUT, 7)
@@ -355,7 +374,11 @@ def _slee(v, w, u, l):
     streep(v, [d(56, -98), d(106, -48)], (70, 90, 110), 4)
     rond(v, *d(-28, -168), 24, HUID, 4)
     vorm(v, [d(-54, -174), d(-50, -196), d(-28, -206), d(-6, -196), d(-2, -174)], GROEN, 4)
-    streep(v, golf(230 + dx - 150, 230 + dx - 112, 190 + dy, 6, 1.5), LUCHT, 10)
+    streep(v, golf(230 + dx - 150, 230 + dx - 112, 190 + dy, 6, 1.5, -F), LUCHT, 10)
+    if F:                                                 # opstuivende sneeuw achter de slee
+        for i in range(6):
+            k = (i / 6 + F / math.pi) % 1
+            rond(v, 118 + dx - 74 * k, 186 - 60 * math.sin(math.pi * k) * (.5 + .1 * i), 11 * (1 - k) + 2, SNEEUW, 2)
 
 
 def _beker(v, w, u, l):
@@ -372,8 +395,9 @@ def _beker(v, w, u, l):
         schrift(v, w, 236, 112, 78, INKT_, 110)
     for i, (x, y) in enumerate(((78, 60), (386, 56), (356, 216), (92, 210))):
         if u * 5 > i + 1:
-            streep(v, [(x - 15, y), (x + 15, y)], ROOD, 6)
-            streep(v, [(x, y - 15), (x, y + 15)], ROOD, 6)
+            k = 15 + 6 * math.sin(F + 1.6 * i) * bool(F)
+            streep(v, [(x - k, y), (x + k, y)], ROOD, 6)
+            streep(v, [(x, y - k), (x, y + k)], ROOD, 6)
 
 
 def _mensen(v, w, u, l):
@@ -382,7 +406,7 @@ def _mensen(v, w, u, l):
         k = min(1., max(0., u * 6 - i))
         if not k:
             continue
-        y = 284 - 24 * math.sin(k * math.pi)
+        y = 284 - 24 * math.sin(k * math.pi) - (13 * max(0., math.sin(2 * F - .9 * i)) if F else 0)
         vorm(v, [(x - 30, y), (x - 26, y - 66), (x - 12, y - 80), (x + 12, y - 80), (x + 26, y - 66), (x + 30, y)], kl)
         rond(v, x, y - 100, 23, HUID, 4)
         vorm(v, [(x - 24, y - 104), (x - 20, y - 124), (x, y - 134), (x + 20, y - 124), (x + 24, y - 104)], hoed, 4)
@@ -400,16 +424,17 @@ def _lift(v, w, u, l):
     streep(v, [(392, 48), (392, 258)], (176, 170, 164), 11)
     x = 130 + 90 * u
     y = 92 - (x - 20) * 52 / 420
-    streep(v, [(x, y), (x, y + 60), (x - 74, y + 66), (x - 74, y + 128)], T.INKT, 8)
-    vlak(v, x - 84, y + 82, x + 78, y + 136, ROOD, 5)
+    zw = lambda q: draai(q, x, y, math.radians(3.6 * math.sin(F)))              # het stoeltje schommelt aan de kabel
+    streep(v, zw([(x, y), (x, y + 60), (x - 74, y + 66), (x - 74, y + 128)]), T.INKT, 8)
+    vorm(v, zw([(x - 84, y + 82), (x + 78, y + 82), (x + 78, y + 136), (x - 84, y + 136)]), ROOD, 5)
     for i, kl in enumerate((BLAUW, GROEN, (60, 150, 240))):
         a = x - 50 + i * 48
-        streep(v, [(a, y + 126), (a, y + 92)], kl, 30)
-        rond(v, a, y + 68, 14, HUID, 3)
-        streep(v, [(a - 13, y + 60), (a + 13, y + 60)], ROOD if i != 1 else GEEL, 9)
-        streep(v, [(a + 2, y + 138), (a + 10, y + 172)], T.INKT, 11)
-        streep(v, [(a - 14, y + 180), (a + 34, y + 172)], GEEL, 6)
-    vlak(v, x - 90, y + 132, x + 84, y + 146, HOUTD, 4)
+        streep(v, zw([(a, y + 126), (a, y + 92)]), kl, 30)
+        rond(v, *zw([(a, y + 68)])[0], 14, HUID, 3)
+        streep(v, zw([(a - 13, y + 60), (a + 13, y + 60)]), ROOD if i != 1 else GEEL, 9)
+        streep(v, zw([(a + 2, y + 138), (a + 10, y + 172)]), T.INKT, 11)
+        streep(v, zw([(a - 14, y + 180), (a + 34, y + 172)]), GEEL, 6)
+    vorm(v, zw([(x - 90, y + 132), (x + 84, y + 132), (x + 84, y + 146), (x - 90, y + 146)]), HOUTD, 4)
 
 
 def _sauna(v, w, u, l):
@@ -427,7 +452,7 @@ def _sauna(v, w, u, l):
     for x, y in ((322, 202), (350, 196), (378, 202), (338, 184), (364, 182)):
         rond(v, x, y, 16, (140, 132, 128), 4)
     for i, x in enumerate((322, 350, 378)):
-        q = [(x + 10 * math.sin(j / 3 + 5 * u + i), 166 - j * 7 * (.3 + .7 * u)) for j in range(15)]
+        q = [(x + 10 * math.sin(j / 3 + 5 * u + i - F), 166 - j * 7 * (.3 + .7 * u)) for j in range(15)]
         streep(v, q, (244, 246, 250), 12)
 
 
@@ -458,7 +483,7 @@ def _pizza(v, w, u, l):
     stuk(a0, a1, dx, dy)
     rond(v, *op(70, (a0 + a1) / 2, dx, dy), 15, (58, 66, 188), 3)
     for i, x in enumerate((150, 206, 262)):
-        q = [(x + 8 * math.sin(j / 3 + 5 * u + i), 60 - j * 4 * (.3 + .7 * u)) for j in range(12)]
+        q = [(x + 8 * math.sin(j / 3 + 5 * u + i - F), 60 - j * 4 * (.3 + .7 * u)) for j in range(12)]
         streep(v, q, (244, 246, 250), 10)
 
 
@@ -468,6 +493,8 @@ def _vuurwerk(v, w, u, l):
     vorm(v, [(196, 201), (232, 170), (274, 207), (250, 214), (232, 200), (214, 216)], SNEEUW, 3)
     for i, (x, y, r, k1, k2) in enumerate(((132, 112, 74, (70, 196, 255), (60, 60, 236)), (322, 96, 60, (84, 214, 112), (120, 236, 255)), (238, 78, 34, (190, 110, 250), SNEEUW))):
         g = min(1., max(0., u * 1.5 - .25 * i))
+        k = (F / (2 * math.pi) + .33 * i) % 1                # na elkaar opnieuw open
+        g = g if not F else 1 - (1 - min(1., k * 2.2)) ** 3
         for n in range(16):
             a = 2 * math.pi * n / 16
             c, s = math.cos(a), math.sin(a)
@@ -477,16 +504,22 @@ def _vuurwerk(v, w, u, l):
         schrift(v, w, 230, 268, 62, (255, 250, 236), 300, 5)
 
 
-def kaartje(l, u):
-    """Het hele kaartje (b, g, r, dekking); u loopt van 0 naar 1 terwijl het prentje tot leven komt."""
+def kaartje(l, u, na=0.):
+    """Het hele kaartje (b, g, r, dekking); u loopt van 0 naar 1 terwijl het prentje tot leven komt.
+    na = seconden sinds het klaar is: dan blijft het zachtjes bewegen (damp, schommelen, sneeuw)."""
     soort, w, bij = l['prent'], l.get('waarde', ''), l.get('bij', '')
     if soort not in SOORTEN:
         raise SystemExit(f"Onbekende prent '{soort}'. Kies uit: {', '.join(SOORTEN)}")
     u = round(min(1., max(0., u)) * 12) / 12
 
+    stap = 1 + int(na * 12 + 1e-6) % STAPPEN if na > 0 and u >= 1 and soort in LEVEND else 0        # 1 tot 24; 0 = stil
+
     def maak():
+        global F
+        F = 2 * math.pi * stap / STAPPEN
         v = np.full((HO * S, B * S, 3), PAPIER, np.uint8)
         globals()['_' + soort](v, w, 1 - (1 - u) ** 2, l)
+        F = 0.
         if bij:
             schrift(v, bij, B / 2, 348, 44, INKT_, B - 44)
         cv2.rectangle(v, (0, 0), (B * S - 1, HO * S - 1), T.INKT, 14 * S)
@@ -495,4 +528,4 @@ def kaartje(l, u):
         k[9:, 9:] = (0, 0, 0, 90)
         k[:HO, :B, :3], k[:HO, :B, 3] = v, 255
         return k
-    return T.onthoud(('prent', soort, str(w), bij, l.get('kleur'), l.get('naam'), u), maak)
+    return T.onthoud(('prent', soort, str(w), bij, l.get('kleur'), l.get('naam'), u, stap), maak)

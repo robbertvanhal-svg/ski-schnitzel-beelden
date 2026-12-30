@@ -878,7 +878,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
         pass
     elif s == 'prent':            # getekend kaartje bij de zin: prent, waarde, bij (zie prent.py)
         u = (t - van - .15) / 1.1 if film else 1.
-        T.plak(fr, Pr.kaartje(l, u), x, y, nu(l.get('breedte', .42), t) * W / Pr.B * pop, r - 1.5)
+        T.plak(fr, Pr.kaartje(l, u, t - van - 1.25 if film else 0.), x, y, nu(l.get('breedte', .42), t) * W / Pr.B * pop, r - 1.5)
     else:
         raise SystemExit(f"Onbekende soort laag '{s}'")
 
