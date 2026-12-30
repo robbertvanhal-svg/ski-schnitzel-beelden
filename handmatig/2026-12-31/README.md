@@ -24,3 +24,13 @@ Bron: forsthofgut.at, gelezen op 30 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #leogang
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1405-story-story-06-do-31dec-skihotel-forsthofgut/01-story-06-do-31dec-skihotel-forsthofgut.mp4)
+- Tags: @naturhotelforsthofgut @skicircus
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
