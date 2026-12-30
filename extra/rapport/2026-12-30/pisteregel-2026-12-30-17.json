@@ -1,0 +1,457 @@
+{
+ "formaat": "reel",
+ "duur": 21.93,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    21.93,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-30-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.02,
+       0.26,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.3387,
+       0.3013,
+       "Ehre"
+      ],
+      [
+       1.17,
+       0.04,
+       "Da"
+      ],
+      [
+       1.21,
+       0.22,
+       "neben"
+      ],
+      [
+       1.51,
+       0.04,
+       "der"
+      ],
+      [
+       1.6337,
+       0.2563,
+       "Piste"
+      ],
+      [
+       1.9702,
+       0.1498,
+       "liegt"
+      ],
+      [
+       2.13,
+       0.03,
+       "der"
+      ],
+      [
+       2.2768,
+       0.2332,
+       "Schnee"
+      ],
+      [
+       2.5651,
+       0.1149,
+       "so"
+      ],
+      [
+       2.77,
+       0.48,
+       "unberührt"
+      ],
+      [
+       3.83,
+       0.09,
+       "fahr"
+      ],
+      [
+       3.9462,
+       0.1238,
+       "ich"
+      ],
+      [
+       4.108,
+       0.112,
+       "da"
+      ],
+      [
+       4.2786,
+       0.3014,
+       "einfach"
+      ],
+      [
+       4.5926,
+       0.3174,
+       "rein"
+      ]
+     ],
+     "tekst": "Hawidere! Da neben der Piste liegt der Schnee so unberührt … fahr ich da einfach rein?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-30-stem/zin02.wav",
+     "van": 5.932,
+     "woorden": [
+      [
+       0.03,
+       0.2,
+       "Wer"
+      ],
+      [
+       0.23,
+       0.1,
+       "die"
+      ],
+      [
+       0.372,
+       0.498,
+       "markierte"
+      ],
+      [
+       0.9195,
+       0.2705,
+       "Piste"
+      ],
+      [
+       1.2476,
+       0.4624,
+       "verlässt"
+      ],
+      [
+       2.01,
+       0.04,
+       "der"
+      ],
+      [
+       2.0986,
+       0.3214,
+       "fährt"
+      ],
+      [
+       2.49,
+       0.17,
+       "auf"
+      ],
+      [
+       2.7147,
+       0.4153,
+       "eigenes"
+      ],
+      [
+       3.1531,
+       0.4969,
+       "Risiko"
+      ]
+     ],
+     "tekst": "Wer die markierte Piste verlässt, der fährt auf eigenes Risiko.",
+     "gevoel": "pasop"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-30-stem/zin03.wav",
+     "van": 10.272,
+     "woorden": [
+      [
+       0.0,
+       0.12,
+       "Und"
+      ],
+      [
+       0.15,
+       0.13,
+       "das"
+      ],
+      [
+       0.2957,
+       0.1343,
+       "auf"
+      ],
+      [
+       0.4792,
+       0.2608,
+       "eigene"
+      ],
+      [
+       0.7703,
+       0.6997,
+       "Verantwortung"
+      ]
+     ],
+     "tekst": "Und das auf eigene Verantwortung.",
+     "gevoel": "spanning"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-30-stem/zin04.wav",
+     "van": 12.378,
+     "woorden": [
+      [
+       0.0,
+       0.43,
+       "Also"
+      ],
+      [
+       0.76,
+       0.26,
+       "bleib"
+      ],
+      [
+       1.0393,
+       0.1907,
+       "auf"
+      ],
+      [
+       1.29,
+       0.04,
+       "der"
+      ],
+      [
+       1.3903,
+       0.4097,
+       "markierten"
+      ],
+      [
+       1.9,
+       0.43,
+       "Piste"
+      ]
+     ],
+     "tekst": "Also: bleib auf der markierten Piste!",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-30-stem/zin05.wav",
+     "van": 15.364,
+     "woorden": [
+      [
+       0.01,
+       0.37,
+       "Merkt"
+      ],
+      [
+       0.38,
+       0.14,
+       "euch"
+      ],
+      [
+       0.556,
+       0.334,
+       "das"
+      ],
+      [
+       1.05,
+       0.11,
+       "mein"
+      ],
+      [
+       1.19,
+       0.22,
+       "Hut"
+      ],
+      [
+       1.4465,
+       0.2535,
+       "merkt"
+      ],
+      [
+       1.75,
+       0.09,
+       "sich"
+      ],
+      [
+       1.8633,
+       0.2567,
+       "nämlich"
+      ],
+      [
+       2.1789,
+       0.1911,
+       "gar"
+      ],
+      [
+       2.4082,
+       0.2718,
+       "nix"
+      ],
+      [
+       3.06,
+       0.26,
+       "Pfiat"
+      ],
+      [
+       3.39,
+       0.19,
+       "enk"
+      ],
+      [
+       3.89,
+       0.06,
+       "und"
+      ],
+      [
+       3.9886,
+       0.3614,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Merkt euch das, mein Hut merkt sich nämlich gar nix! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Buiten de piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.932
+  },
+  {
+   "soort": "bord",
+   "kop": "Eigen risico",
+   "tekst": "buiten de gemarkeerde piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.932,
+   "tot": 10.272
+  },
+  {
+   "soort": "bord",
+   "kop": "Eigen verantwoordelijkheid",
+   "tekst": "op eigen verantwoordelijkheid",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 10.272,
+   "tot": 12.378
+  },
+  {
+   "soort": "bord",
+   "kop": "Blijf op de piste",
+   "tekst": "gemarkeerde piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.378,
+   "tot": 15.364
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "soelden.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.364,
+   "tot": 21.931
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Naast de piste ligt de sneeuw zo onaangeroerd … rij ik daar zomaar in?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.932
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wie de gemarkeerde piste verlaat, rijdt op eigen risico.",
+   "y": 0.975,
+   "van": 5.932,
+   "tot": 10.272
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En dat op eigen verantwoordelijkheid.",
+   "y": 0.975,
+   "van": 10.272,
+   "tot": 12.378
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Blijf dus op de gemarkeerde piste!",
+   "y": 0.975,
+   "van": 12.378,
+   "tot": 15.364
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Onthoud het goed, want mijn hoed onthoudt niks! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 15.364,
+   "tot": 21.931
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Even naast de piste?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/vierter-dezember.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
