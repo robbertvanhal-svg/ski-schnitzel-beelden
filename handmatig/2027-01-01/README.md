@@ -24,3 +24,13 @@ Bron: montanara.com, gelezen op 31 dec 2026.
 #wintersport #skivakantie #oostenrijk #skihotel #flachau
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1405-story-story-08-vr-1jan-skihotel-montanara/01-story-08-vr-1jan-skihotel-montanara.mp4)
+- Tags: @hotel.montanara.flachau @snowspacesalzburg
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
