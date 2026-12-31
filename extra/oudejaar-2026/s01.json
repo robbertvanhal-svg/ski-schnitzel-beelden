@@ -1,0 +1,147 @@
+{
+ "formaat": "reel",
+ "duur": 6.39,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "silvesterstube",
+  "zoom": 1.0
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.5,
+   "y": 0.765,
+   "hoogte": 0.5,
+   "houding": [
+    [
+     0,
+     {
+      "basis": "zwaai"
+     }
+    ],
+    [
+     1.46,
+     {
+      "basis": "denk"
+     }
+    ],
+    [
+     2.88,
+     {
+      "basis": "schouders"
+     }
+    ],
+    [
+     4.36,
+     {
+      "basis": "geheim"
+     }
+    ],
+    [
+     5.86,
+     {
+      "basis": "schouders",
+      "mond": [
+       0,
+       0,
+       0.35
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 1,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      0.47,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      3.12,
+      "schud",
+      0.8
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/01.mp3",
+     "van": 0.57,
+     "woorden": "stem/01.json"
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Oudejaarsavond",
+   "tekst": "bij de familie Wiener",
+   "x": 0.5,
+   "y": 0.15,
+   "breedte": 0.82,
+   "touw": true,
+   "van": 0.1,
+   "tot": 4.38
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag!",
+   "van": 0.52,
+   "tot": 1.51,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Weet jij wat mij op oudejaarsavond nog nooit gelukt is?",
+   "van": 1.51,
+   "tot": 4.43,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wakker blijven tot middernacht!",
+   "van": 4.43,
+   "tot": 6.39,
+   "y": 0.8
+  }
+ ],
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.1,
+   "tot": 4.48
+  },
+  {
+   "van": 4.4,
+   "zoom": 1.45,
+   "x": 0.5,
+   "y": 0.43,
+   "naar": 1.58,
+   "tot": 6.39
+  }
+ ]
+}

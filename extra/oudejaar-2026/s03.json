@@ -1,0 +1,503 @@
+{
+ "formaat": "reel",
+ "duur": 6.92,
+ "stijl": "jaren50",
+ "vloeiend": true,
+ "crf": 14,
+ "maat": false,
+ "achtergrond": {
+  "naam": "silvesterstube",
+  "zoom": 1.0
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "x": 0.865,
+   "y": 0.725,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.09,
+       -0.36,
+       1.01
+      ],
+      "R": [
+       -0.09,
+       -0.36,
+       0.99
+      ],
+      "mond": [
+       0,
+       0.3,
+       1
+      ]
+     }
+    ],
+    [
+     3.32,
+     {
+      "basis": "schouders"
+     }
+    ],
+    [
+     5.42,
+     {
+      "basis": "verliefd",
+      "knip": 0
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 2,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.0,
+      0.625
+     ],
+     [
+      3.0,
+      0.375
+     ],
+     [
+      3.5,
+      null
+     ],
+     [
+      7.12,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      2.6,
+      "lach",
+      1.1
+     ],
+     [
+      4.02,
+      "schud",
+      0.8
+     ]
+    ]
+   },
+   "uitrusting": "resi"
+  },
+  {
+   "soort": "onkel",
+   "x": 0.375,
+   "y": 0.725,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ],
+      "R": [
+       -0.37,
+       -0.12,
+       0.92
+      ],
+      "mond": [
+       0,
+       0,
+       0.35
+      ]
+     }
+    ],
+    [
+     2.17,
+     {
+      "basis": "schrik",
+      "L": [
+       0.36,
+       -0.28,
+       1.24
+      ],
+      "R": [
+       -0.36,
+       -0.28,
+       1.24
+      ]
+     }
+    ],
+    [
+     2.72,
+     {
+      "basis": "pasop",
+      "frons": 0.6
+     }
+    ],
+    [
+     2.9,
+     {
+      "basis": "trots",
+      "knip": 0
+     }
+    ],
+    [
+     5.32,
+     {
+      "basis": "wijs_omhoog"
+     }
+    ],
+    [
+     5.74,
+     {
+      "basis": "juich"
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 1,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.06,
+      0.625
+     ],
+     [
+      2.72,
+      null
+     ],
+     [
+      3.5,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      5.86,
+      "hop",
+      0.1
+     ],
+     [
+      3.22,
+      "knik",
+      1
+     ]
+    ]
+   },
+   "stem": [
+    {
+     "bestand": "stem/05.mp3",
+     "van": 2.82,
+     "woorden": "stem/05.json"
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": 0.13,
+   "y": 0.77,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.09,
+       -0.36,
+       1.01
+      ],
+      "R": [
+       -0.09,
+       -0.36,
+       0.99
+      ],
+      "mond": [
+       0,
+       0.3,
+       1
+      ]
+     }
+    ],
+    [
+     3.22,
+     {
+      "L": [
+       0.34,
+       -0.06,
+       0.97
+      ],
+      "R": [
+       -0.37,
+       -0.12,
+       0.92
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     5.94,
+     {
+      "basis": "juich"
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 3,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      2.06,
+      0.625
+     ],
+     [
+      3.06,
+      0.375
+     ],
+     [
+      3.5,
+      null
+     ],
+     [
+      7.12,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      0.1,
+      "lach",
+      1.0
+     ],
+     [
+      5.99,
+      "hop",
+      0.13
+     ]
+    ]
+   },
+   "uitrusting": "poldi",
+   "vast": [
+    {
+     "naam": "feesthoedje",
+     "hand": "hoed",
+     "breedte": 0.2,
+     "anker": [
+      0.5,
+      0.82
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "onkel",
+   "x": 0.625,
+   "y": 0.77,
+   "hoogte": 0.385,
+   "houding": [
+    [
+     0,
+     {
+      "L": [
+       0.09,
+       -0.36,
+       1.01
+      ],
+      "R": [
+       -0.09,
+       -0.36,
+       0.99
+      ],
+      "mond": [
+       0,
+       0.3,
+       1
+      ]
+     }
+    ],
+    [
+     1.57,
+     {
+      "L": [
+       0.4,
+       -0.34,
+       1.16
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.02
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ],
+      "verr": 1
+     }
+    ],
+    [
+     3.02,
+     {
+      "L": [
+       0.36,
+       -0.34,
+       1.06
+      ],
+      "R": [
+       -0.16,
+       -0.38,
+       1.0
+      ],
+      "mond": [
+       0,
+       0,
+       1
+      ]
+     }
+    ]
+   ],
+   "beweging": {
+    "zaad": 4,
+    "pas": 0.42,
+    "aandacht": [
+     [
+      0,
+      null
+     ],
+     [
+      1.72,
+      null
+     ],
+     [
+      3.06,
+      0.375
+     ],
+     [
+      7.12,
+      null
+     ]
+    ],
+    "acties": [
+     [
+      2.7,
+      "lach",
+      1.0
+     ]
+    ]
+   },
+   "uitrusting": "wastl",
+   "vast": [
+    {
+     "naam": "telefoonfoto",
+     "hand": "L",
+     "breedte": 0.32,
+     "anker": [
+      0.22,
+      0.8
+     ],
+     "van": 1.72
+    },
+    {
+     "naam": "feesthoedje",
+     "hand": "hoed",
+     "breedte": 0.2,
+     "anker": [
+      0.5,
+      0.82
+     ]
+    }
+   ],
+   "stem": [
+    {
+     "bestand": "stem/04.mp3",
+     "van": 1.82,
+     "woorden": "stem/04.json"
+    }
+   ]
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ik heb er een foto van.",
+   "van": 1.77,
+   "tot": 2.77,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar vandaag lukt het!",
+   "van": 2.77,
+   "tot": 4.35,
+   "y": 0.8
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vandaag blijf ik wakker tot het knalt!",
+   "van": 4.35,
+   "tot": 6.92,
+   "y": 0.8
+  }
+ ],
+ "licht": {
+  "x": 0.53,
+  "y": 0.37,
+  "straal": 0.8,
+  "kleur": [
+   255,
+   190,
+   110
+  ],
+  "diepte": 0.35,
+  "sterkte": 0.45
+ },
+ "shots": [
+  {
+   "van": 0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.05,
+   "tot": 1.62
+  },
+  {
+   "van": 1.67,
+   "zoom": 1.75,
+   "x": 0.66,
+   "y": 0.56,
+   "naar": 1.95,
+   "tot": 2.52
+  },
+  {
+   "van": 2.67,
+   "zoom": 1.42,
+   "x": 0.375,
+   "y": 0.47,
+   "naar": 1.55,
+   "tot": 5.42
+  },
+  {
+   "van": 5.3,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "naar": 1.06,
+   "tot": 6.92
+  }
+ ]
+}

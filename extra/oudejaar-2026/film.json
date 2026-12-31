@@ -1,0 +1,86 @@
+{
+ "scenes": [
+  {
+   "bestand": "s01.json",
+   "stem": "stem/s01.wav"
+  },
+  {
+   "bestand": "s02.json",
+   "stem": "stem/s02.wav"
+  },
+  {
+   "bestand": "s03.json",
+   "stem": "stem/s03.wav"
+  },
+  {
+   "bestand": "s04.json",
+   "stem": "stem/s04.wav"
+  },
+  {
+   "bestand": "s04w.json"
+  },
+  {
+   "bestand": "s05.json",
+   "stem": "stem/s05.wav"
+  },
+  {
+   "bestand": "s06.json",
+   "stem": "stem/s06.wav"
+  },
+  {
+   "bestand": "s06v.json",
+   "stem": "stem/s06v.wav"
+  },
+  {
+   "bestand": "s07.json",
+   "stem": "stem/s07.wav"
+  },
+  {
+   "bestand": "s08.json",
+   "stem": "stem/s08.wav"
+  },
+  {
+   "bestand": "s09.json",
+   "stem": "stem/s09.wav"
+  },
+  {
+   "bestand": "s10.json",
+   "stem": "stem/s10.wav"
+  },
+  {
+   "bestand": "s11.json",
+   "stem": "stem/s11.wav"
+  },
+  {
+   "bestand": "s12.json",
+   "stem": "stem/s12.wav"
+  },
+  {
+   "bestand": "s12v.json",
+   "stem": "stem/s12v.wav"
+  },
+  {
+   "bestand": "s13.json",
+   "stem": "stem/s13.wav"
+  },
+  {
+   "bestand": "s14.json",
+   "stem": "stem/s14.wav"
+  }
+ ],
+ "overgang": 0.4,
+ "muziek": [
+  {
+   "bestand": "muziek.wav",
+   "volume": 1.0,
+   "invloeien": 0.01,
+   "uitvloeien": 0.05
+  },
+  {
+   "bestand": "geluid.wav",
+   "volume": 1.0,
+   "invloeien": 0.01,
+   "uitvloeien": 0.3
+  }
+ ]
+}
