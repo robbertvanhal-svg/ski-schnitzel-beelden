@@ -1218,6 +1218,8 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
         fr, gloed = technicolor(fr)
     g = np.random.default_rng(int(t * FPS + 1e-6) + 313)
     flikker = 1 + (.022 * g.normal() if film else 0)
+    if film and spec.get('vloeiend'):              # het licht ademt zacht, zonder bij elk beeld te verspringen
+        flikker = 1 + .008 * math.sin(2 * math.pi * t / 2.3) + .005 * math.sin(2 * math.pi * t / 1.07 + 1)
     fr = cv2.convertScaleAbs(fr if gloed is False else cv2.add(fr, gloed), alpha=flikker)
     fr = schuif(fr, dx, dy, z)
     for l in lagen:                                # voorste vlak beweegt het meest
@@ -1491,7 +1493,7 @@ def beeld(spec, t, film, kwaliteit):
         for l in D[i][1]['lagen']:
             if l['soort'] == 'ondertitel':
                 teken_laag(fr, D[i][1], l, t, film, kwaliteit)
-        return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film) if spec.get('oude_film', True) else fr
+        return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film, rustig=bool(spec.get('vloeiend'))) if spec.get('oude_film', True) else fr
     a = spec.get('achtergrond', 'berghut_buiten')
     a = {'naam': a} if isinstance(a, str) else a
     if a['naam'] == 'stralen':
