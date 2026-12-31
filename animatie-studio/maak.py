@@ -305,9 +305,15 @@ def opgeruimd(spec):
     for l in [l for l in lagen if l['soort'] == 'tekst' and re.fullmatch(r'@[\w.]+', l['tekst'].strip()) and 'van' not in l and 'tot' not in l]:
         ruim = [b for b in borden if len(T.bord_regels(b.get('tekst', ''), int(b.get('breedte', .8) * W))) < 2] or borden[-1:]
         for b in ruim:
-            b.setdefault('tag', l['tekst'].strip())
+            if l['tekst'].strip().lower() not in re.findall(r'@[\w.]+', f"{b.get('kop', '')} {b.get('tekst', '')}".lower()):      # geen twee keer dezelfde @naam op één bord
+                b.setdefault('tag', l['tekst'].strip())
         if ruim:
             lagen.remove(l)
+    for p in [l for l in lagen if l['soort'] == 'prent' and (l.get('prent') == 'lift' or l.get('naam') == 'gondel')]:      # praat hij over een gondel, dan ook een gondel op het kaartje
+        bij = ' '.join([str(p.get('bij', ''))] + [f"{l.get('kop', '')} {l.get('tekst', '')}" for l in lagen if l['soort'] in ('bord', 'ondertitel') and abs(l.get('van', 0) - p.get('van', 0)) < .4])
+        if p['prent'] == 'ding' or re.search(r'gondel|cabine|kabine', bij, re.I) and not re.search(r'stoel|zetel|sessel|sleeplift', bij, re.I):
+            p.pop('naam', None)
+            p['prent'] = 'gondel'
     a = spec.get('achtergrond', '')
     decor = a if isinstance(a, str) else a.get('naam', '')
     if 'nacht' not in spec and not spec.get('decors') and decor in Ld.BUITEN and sum(

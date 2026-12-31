@@ -24,6 +24,7 @@ slee          niets                   slee op de rodelbaan
 beker         "1" of niets            wedstrijdbeker
 mensen        "40" of niets           skiërs op een rij
 lift          niets                   stoeltjeslift
+gondel        niets                   gondel aan de kabel, met skiërs erin
 sauna         niets                   houten sauna met damp
 pizza         niets                   pizza op een houten plank, dampend
 vuurwerk      "0:00" of niets         vuurwerk boven een besneeuwde berg, het tijdstip eronder
@@ -35,6 +36,10 @@ burger        niets                   hamburger met een vlaggetje
 skipas        "79 euro" of niets      skipas aan een koord
 skibus        niets                   bus met ski's achterop
 drones        "23:55" of niets        droneshow: lichtjes vormen een ster boven de bergen
+fakkels       "17:00" of niets        fakkeltocht: skiërs met fakkels komen in een slinger de berg af
+noodset       niets                   lawinepieper, schep en sonde: de vaste uitrusting naast de piste
+
+Een kaartje `lift` in een zin over een gondel of cabinelift wordt vanzelf `gondel`, ook `ding` gondel (maak.py, "regie": "auto").
 
 Neem liever een echt beeld dan getal: een getal staat al op het bord.
 
@@ -53,10 +58,10 @@ ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 4
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
            'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones')
+           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel')
 STAPPEN = 24                                              # tekeningen in een rondje leven, 12 per seconde: een rondje duurt 2 tellen
 LEVEND = ('lawine', 'status', 'getal', 'bad', 'ding', 'telefoon', 'huis', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-          'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones')
+          'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel')
 F = 0.                                                    # waar we in dat rondje zijn (0 tot 2 pi); 0 = het prentje zoals het stilstaat
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
@@ -447,6 +452,31 @@ def _lift(v, w, u, l):
     vorm(v, zw([(x - 90, y + 132), (x + 84, y + 132), (x + 84, y + 146), (x - 90, y + 146)]), HOUTD, 4)
 
 
+def _gondel(v, w, u, l):
+    vlak(v, 20, 24, 440, 306, LUCHT, 0)
+    vorm(v, [(20, 306), (20, 236), (110, 150), (186, 214), (300, 108), (440, 226), (440, 306)], SNEEUW)
+    streep(v, [(20, 86), (440, 34)], T.INKT, 7)
+    x = 176 + 60 * u
+    y = 86 - (x - 20) * 52 / 420
+    zw = lambda q: draai(q, x, y, math.radians(3.2 * math.sin(F)))              # de cabine schommelt aan de kabel
+    streep(v, zw([(x - 20, y - 1), (x + 20, y - 5)]), T.INKT, 17)
+    streep(v, zw([(x, y), (x, y + 52)]), T.INKT, 13)
+    kap = [(x + 84 * math.cos(a / 10), y + 84 - 40 * math.sin(a / 10)) for a in range(0, 32)]
+    vorm(v, zw(kap + [(x - 88, y + 100), (x - 88, y + 186), (x - 70, y + 206), (x + 70, y + 206), (x + 88, y + 186), (x + 88, y + 100)]), ROOD)
+    for a, b in ((-74, -8), (8, 74)):
+        vorm(v, zw([(x + a, y + 88), (x + b, y + 88), (x + b, y + 146), (x + a, y + 146)]), (240, 226, 200), 5)
+        m = x + (a + b) / 2                                                     # in elk raam zit iemand
+        kl, muts = ((GROEN, GEEL) if a < 0 else (BLAUW, (60, 150, 240)))
+        vorm(v, zw([(m - 20, y + 143), (m - 14, y + 128), (m + 14, y + 128), (m + 20, y + 143)]), kl, 3)
+        rond(v, *zw([(m, y + 116)])[0], 13, HUID, 3)
+        streep(v, zw([(m - 12, y + 108), (m + 12, y + 108)]), muts, 9)
+    streep(v, zw([(x - 86, y + 166), (x + 86, y + 166)]), SNEEUW, 9)
+    streep(v, zw([(x, y + 88), (x, y + 204)]), T.INKT, 5)
+    for a in (-60, -44, 44, 60):                                                # ski's in de houder buiten op de deur
+        streep(v, zw([(x + a, y + 214), (x + a, y + 156)]), T.INKT, 12)
+        streep(v, zw([(x + a, y + 214), (x + a, y + 156)]), GEEL if a < 0 else (230, 180, 90), 6)
+
+
 def _sauna(v, w, u, l):
     vlak(v, 40, 30, 420, 300, HOUT, 6)
     for y in range(66, 300, 36):
@@ -697,6 +727,74 @@ def _drones(v, w, u, l):
             n += 1
     if w:
         schrift(v, w, 230, 278, 54, (255, 250, 236), 300, 5)
+
+
+def _fakkels(v, w, u, l):
+    vlak(v, 22, 22, 438, 306, NACHT, 5)
+    for x, y in ((70, 60), (140, 40), (300, 52), (392, 78), (356, 40), (96, 104)):
+        rond(v, x, y, 2.6, SNEEUW, 0)
+    vorm(v, [(22, 306), (22, 226), (120, 150), (182, 182), (262, 74), (340, 160), (380, 142), (438, 196), (438, 306)], (214, 176, 142), 5)
+    vorm(v, [(226, 123), (262, 74), (302, 118), (280, 130), (262, 114), (246, 134)], SNEEUW, 3)
+    baan = lambda k: (262 + (26 + 112 * k) * math.sin(1.1 + 1.95 * math.pi * k), 140 + 150 * k ** 1.25)      # een slinger die naar beneden breder wordt
+    streep(v, [baan(i / 60) for i in range(61)], (236, 206, 178), 13)
+    n = 9
+    for i in range(n):
+        k = (i + F / (2 * math.pi)) / n                      # elke skiër schuift op naar de plek van de volgende
+        if k > u or k < .02:
+            continue
+        x, y = baan(k)
+        z = .55 + .75 * k
+        fl = 1 + .16 * math.sin(3 * F + 2.1 * i)
+        for r, m in ((25, .20), (16, .42)):                  # gloed op de sneeuw
+            laag = v.copy()
+            rond(laag, x, y - 9 * z, r * z * fl, (70, 170, 255), 0)
+            cv2.addWeighted(laag, m, v, 1 - m, 0, v)
+        streep(v, [(x, y), (x, y - 15 * z)], T.INKT, 8 * z)
+        rond(v, x, y - 20 * z, 5 * z, T.INKT, 0)
+        streep(v, [(x - 11 * z, y + 2 * z), (x + 12 * z, y + 4 * z)], T.INKT, 3 * z)                 # de ski's
+        streep(v, [(x, y - 11 * z), (x + 10 * z, y - 8 * z)], T.INKT, 4 * z)                         # de hand blijft laag, de fakkel staat rechtop
+        streep(v, [(x + 10 * z, y - 5 * z), (x + 10 * z, y - 21 * z)], HOUTD, 3.4 * z)
+        rond(v, x + 10 * z, y - 26 * z, 6.5 * z * fl, (40, 130, 250), 0)
+        rond(v, x + 10 * z, y - 25 * z, 3.4 * z * fl, (140, 236, 255), 0)
+    if w:
+        schrift(v, w, 98, 268, 54, (255, 250, 236), 140, 5)
+
+
+def _noodset(v, w, u, l):
+    vlak(v, 20, 24, 440, 306, LUCHT, 0)
+    vorm(v, [(20, 306), (20, 268), (120, 246), (250, 264), (360, 244), (440, 262), (440, 306)], SNEEUW, 4)
+    op = lambda i: min(1., max(0., 2.2 * u - .55 * i))       # één voor één komen ze uit de sneeuw omhoog
+    y = 150 * (1 - op(0))                                    # de pieper, met zijn draagband
+    if op(0):
+        streep(v, [(48, 100 + y), (62, 52 + y), (96, 40 + y), (130, 52 + y), (144, 100 + y)], T.INKT, 13)
+        streep(v, [(48, 100 + y), (62, 52 + y), (96, 40 + y), (130, 52 + y), (144, 100 + y)], ROOD, 7)
+        vorm(v, [(50, 92 + y), (142, 92 + y), (150, 102 + y), (150, 222 + y), (140, 234 + y), (52, 234 + y), (42, 222 + y), (42, 102 + y)], GEEL)
+        vlak(v, 58, 110 + y, 134, 168 + y, (206, 226, 206), 4)
+        streep(v, [(96, 156 + y), (96, 124 + y)], DONKER, 7)      # de pijl op het scherm
+        vorm(v, [(82, 134 + y), (96, 116 + y), (110, 134 + y)], DONKER, 0)
+        rond(v, 96, 202 + y, 14, ROOD, 4)
+        g = .5 - .5 * math.cos(2 * F) if F else .5           # hij zendt: boogjes gaan aan en uit
+        for r in (26, 40):
+            kl = tuple(int(a * g + b * (1 - g)) for a, b in zip(ROOD, LUCHT))
+            streep(v, [(148 + r * math.cos(a / 10), 118 + y + r * math.sin(a / 10)) for a in range(-7, 8)], kl, 6)
+    y = 190 * (1 - op(1))                                    # de schep staat in de sneeuw
+    if op(1):
+        streep(v, [(268, 66 + y), (268, 190 + y)], T.INKT, 20)
+        streep(v, [(268, 66 + y), (268, 190 + y)], (176, 170, 164), 11)
+        streep(v, [(240, 58 + y), (296, 58 + y)], T.INKT, 24)
+        streep(v, [(240, 58 + y), (296, 58 + y)], DONKER, 13)
+        vorm(v, [(226, 172 + y), (310, 172 + y), (312, 242 + y), (290, 276 + y), (246, 276 + y), (224, 242 + y)], ROOD)
+        streep(v, [(250, 188 + y), (250, 248 + y)], (30, 24, 130), 6)
+        streep(v, [(286, 188 + y), (286, 248 + y)], (30, 24, 130), 6)
+    y = 240 * (1 - op(2))                                    # de sonde, met streepjes om de diepte af te lezen
+    if op(2):
+        streep(v, [(382, 40 + y), (382, 282 + y)], T.INKT, 17)
+        for i in range(6):
+            streep(v, [(382, 46 + 40 * i + y), (382, 78 + 40 * i + y)], (60, 150, 240) if i % 2 else SNEEUW, 9)
+        rond(v, 382, 38 + y, 9, ROOD, 4)
+    vorm(v, [(22, 304), (22, 284), (90, 272), (200, 280), (300, 268), (438, 280), (438, 304)], SNEEUW, 0)      # sneeuw ervoor
+    vlak(v, 4, 306, 456, 396, PAPIER, 0)                     # wat nog onder de sneeuw zit blijft onzichtbaar
+    streep(v, [(20, 306), (440, 306)], T.INKT, 4)
 
 
 def kaartje(l, u, na=0.):
