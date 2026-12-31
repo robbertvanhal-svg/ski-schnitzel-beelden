@@ -28,6 +28,7 @@ import doorlopen
 import houdingen as Hd
 import leefdecor as Ld
 import maatje as Mj
+import vuurwerk as Vw
 import weerbeeld as Wb
 import maatslag
 import slotzin
@@ -241,8 +242,9 @@ MATEN = ('hoogte', 'breedte', 'straal', 'grootte')
 def in_shot(l, spec, t):
     """De laag zoals het camerastandpunt hem ziet: plek en maat omgerekend."""
     z, cx, cy = spec.get('_shot', (1., .5, .5))
-    if z == 1:
-        return l
+    if z == 1:                                     # alleen maten die over de tijd lopen nog omrekenen
+        loopt = [k for k in MATEN if isinstance(l.get(k), list)]
+        return {**l, **{k: nu(l[k], t) for k in loopt}} if loopt else l
     n = {'hoogte': {'onkel': .62, 'kraai': .12}, 'breedte': {'ding': .3, 'lichtjes': .3, 'pakjes': .25, 'schaduw': .3, 'voorgrond': .8},
          'straal': {'zon': .09, 'vuurgloed': .08, 'lantaarn': .05}, 'grootte': {'wolk': 1.}}
     l = dict(l)
@@ -1275,7 +1277,7 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
             fr, geschilderd = lichtplas(fr, spec, t), True         # lampjes en Onkel komen in het geschilderde licht
         if l['soort'] == 'wimpels' and sz > 1.15 or l['soort'] == 'voorgrond':
             continue
-        if l['soort'] in SCHERM or l['soort'] in ACHTER or (spec.get('nacht') and l['soort'] in LICHT):
+        if l['soort'] in SCHERM or l['soort'] in ACHTER or (spec.get('nacht') and (l['soort'] in LICHT or l.get('helder'))):      # "helder": een ding houdt 's nachts zijn eigen kleuren
             continue
         if l['soort'] in ('onkel', 'groep') and gloed is None:
             fr, gloed = technicolor(fr)            # kleuren van het decor, Onkel zelf blijft zoals hij is
@@ -1285,8 +1287,10 @@ def beeld_jaren50(fr, spec, t, film, kwaliteit):
     if spec.get('nacht'):                          # buitenshot in de blauwe nacht; lantaarn en sneeuw daarna
         n_ = spec['nacht']
         fr = nacht(fr, n_.get('ramen_vanaf', .45) if isinstance(n_, dict) else .45)
+        if (film or spec.get('_moment') is not None) and spec.get('_vuurwerk') and Vw.buiten(spec):
+            fr = Vw.teken(fr, spec, t, tekeningen(spec))
         for l in lagen:
-            if l['soort'] in LICHT:
+            if l['soort'] in LICHT or l.get('helder'):
                 teken_laag(fr, spec, l, t, film, kwaliteit)
     if gloed is None:
         fr, gloed = technicolor(fr)
@@ -1572,6 +1576,7 @@ def beeld(spec, t, film, kwaliteit):
         naam = a['naam'] if os.path.exists(os.path.join(T.BEELDEN, 'achtergronden', a['naam'] + '.jpg')) else pad_van(spec, a['naam'])
         stand = nu(a.get('zoom', 1.), t), nu(a.get('x', .5), t), nu(a.get('y', .5), t)
         fr = T.achtergrond(W, H, naam, *stand, a.get('wazig', 0))
+        spec['_plek'] = T.decor_plek(W, H, naam, *stand)
         if spec.get('stijl') == 'jaren50' and spec.get('leefdecor', True) and not a.get('wazig'):
             Ld.decor(fr, naam, int(t * tekeningen(spec) + 1e-6) / tekeningen(spec), T.decor_plek(W, H, naam, *stand))
     if spec.get('stijl') == 'jaren50':
@@ -1658,7 +1663,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, plekken,
+    for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, Vw.plan, plekken,
                  lambda s: slotzin.ondertitels(s, woordtijden), regie, met_decors, Mj.maatje):
         spec = stap(spec)
     return spec

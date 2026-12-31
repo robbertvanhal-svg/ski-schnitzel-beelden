@@ -170,6 +170,12 @@ Voor grappige valpartijen, zonder verwondingen. Voorbeeld met zeven scènes: `..
 
 Onkel in een eigen telefoonopname zetten, met schaduw, spoor en juiste schaal: zie `echt/README.md`.
 
+### Vuurwerk en avondfeest (`vuurwerk`, `helder`, sinds 31 december 2026)
+
+- `"vuurwerk": [[4.2, .5, .2, .16, "rond"], [6, .5, .2, .4, "tekst:2027"]]`: tijd van de knal, plek, grootte en soort (`rond`, `dubbel`, `wilg`, `hart` of `tekst:...`). Een zesde waarde `[x, y]` is de plek waar de pijl vertrekt. Het licht valt ook op de sneeuw.
+- `"helder": true` bij een `ding`: het houdt zijn kleuren in een nachtscene.
+- Decor `silvesterstube` en dingen als `sektfles`, `klok` met `wijzer_groot` en `wijzer_klein`, `feesthoedje`, `vuurpot`: `decors3d/silvester.py`. Voorbeeld: `extra/oudejaar-2026/`.
+
 ### Leesbaarheid en geluid (alle filmpjes)
 
 - `"vloeiend": true` (staat vanzelf aan bij `"regie": "auto"`, uit te zetten met false): 24 in plaats van 12 tekeningen per
