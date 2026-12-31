@@ -92,6 +92,10 @@ Een lijst van zeven gebieden wordt geen verhaal: noem er in de stem hooguit drie
 ## De uitsmijter
 Van 24 tot en met 28 december eindigde bijna elke film met "A of B? Schrijf het me! Pfiat enk, und Tschüss!", en het weerbericht vijf dagen met dezelfde zin. Nu heeft Onkel het laatste grapje.
 - `slotzin.keuze(dag, nummer)` achter de keuzevraag, `slotzin.pak('regel', dag)` bij een pisteregel, `slotzin.weer(gebieden, dag)` bij het weerbericht (het weer kiest het grapje).
+- Laat hem kiezen met de vraag erbij: `python slotzin.py keuze 2026-12-31 --nummer 0 --over "Sauna oder Pool?" --rapport ../extra/rapport`. Dan past het grapje bij het
+  onderwerp (zwembad, eten, vuurwerk, lift, slee, muziek, piste, kamer) en komt niets terug wat de laatste acht dagen al klonk. Maak je meer films op een dag, geef dan
+  elke film een eigen `--nummer` en de al gekozen grapjes van vandaag met `--al "..."`. Zo ook `python slotzin.py regel ...` bij een pisteregel. De groet wisselt mee.
+  Op 30 december zat hetzelfde grapje ("mein Hut merkt sich nämlich gar nix") in twee films: dat van een pisteregel hoort niet achter een keuzevraag.
 - Zelf een grapje bedenken mag, als het over iets uit de film gaat: liever een grapje dat terugkomt op het begin dan een los grapje.
 - Kort: de vraag, het grapje en de groet samen hooguit 20 woorden. Niets erachter, zodat Tschüss! het laatste woord blijft.
 - Alleen over Onkel zelf, nooit over het gebied, het hotel of de zaak. Bij gevaar of een ongeluk `ernst=True`: geen grapje.
