@@ -79,7 +79,17 @@ Bron: saalbach.com, gelezen op 31 dec 2026.
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-07-do-31dec-silvester-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1205-story-story-07-do-31dec-silvester-saalbach/01-story-07-do-31dec-silvester-saalbach.mp4)
+- Tags: @saalbach_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1400-reel-reel-06-do-31dec-skihotel-forsthofgut/01-reel-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
@@ -100,7 +110,7 @@ Bron: forsthofgut.at, gelezen op 30 dec 2026.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1405-story-story-06-do-31dec-skihotel-forsthofgut/01-story-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
