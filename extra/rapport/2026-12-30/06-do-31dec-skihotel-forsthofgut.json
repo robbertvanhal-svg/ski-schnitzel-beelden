@@ -25,7 +25,7 @@
    "houding": "auto",
    "stem": [
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-06-do-31dec-skihotel-forsthofgut-stem/zin01.wav",
+     "bestand": "/tmp/claude-0/c31b/reel-06-do-31dec-skihotel-forsthofgut-stem/zin01.wav",
      "van": 0.35,
      "woorden": [
       [
@@ -101,7 +101,7 @@
      ]
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-06-do-31dec-skihotel-forsthofgut-stem/zin02.wav",
+     "bestand": "/tmp/claude-0/c31b/reel-06-do-31dec-skihotel-forsthofgut-stem/zin02.wav",
      "van": 5.654,
      "woorden": [
       [
@@ -166,7 +166,7 @@
       ],
       [
        4.28,
-       0.61,
+       0.6,
        "Hoteltür"
       ],
       [
@@ -175,8 +175,8 @@
        "und"
       ],
       [
-       5.3332,
-       0.1468,
+       5.3409,
+       0.1391,
        "zur"
       ],
       [
@@ -209,7 +209,7 @@
      "gevoel": "blij"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-06-do-31dec-skihotel-forsthofgut-stem/zin03.wav",
+     "bestand": "/tmp/claude-0/c31b/reel-06-do-31dec-skihotel-forsthofgut-stem/zin03.wav",
      "van": 13.724,
      "woorden": [
       [
@@ -239,12 +239,12 @@
       ],
       [
        0.8861,
-       0.5239,
+       0.5139,
        "Skicircus"
       ],
       [
-       1.412,
-       0.428,
+       1.408,
+       0.432,
        "Saalbach"
       ],
       [
@@ -282,7 +282,7 @@
      "gevoel": "feit"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-06-do-31dec-skihotel-forsthofgut-stem/zin04.wav",
+     "bestand": "/tmp/claude-0/c31b/reel-06-do-31dec-skihotel-forsthofgut-stem/zin04.wav",
      "van": 19.825,
      "woorden": [
       [
@@ -337,7 +337,7 @@
       ],
       [
        5.8992,
-       0.3108,
+       0.3008,
        "langen"
       ],
       [
@@ -375,7 +375,7 @@
      "gevoel": "gezellig"
     },
     {
-     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-06-do-31dec-skihotel-forsthofgut-stem/zin05.wav",
+     "bestand": "/tmp/claude-0/c31b/reel-06-do-31dec-skihotel-forsthofgut-stem/zin05.wav",
      "van": 29.431,
      "woorden": [
       [
@@ -389,8 +389,8 @@
        "Infinity-Pool"
       ],
       [
-       1.3717,
-       0.2583,
+       1.3775,
+       0.2525,
        "oder"
       ],
       [
@@ -444,8 +444,8 @@
        "gar"
       ],
       [
-       5.1139,
-       0.2661,
+       5.1039,
+       0.3061,
        "nix"
       ],
       [
@@ -550,7 +550,7 @@
   {
    "soort": "prent",
    "prent": "sauna",
-   "bij": "seesauna",
+   "bij": "meersauna",
    "van": 19.825,
    "tot": 29.431
   },
@@ -606,6 +606,8 @@
  "ondertitelplek": "naast",
  "vuurwerk": "auto",
  "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
  "vloeiend": "licht",
  "titel": {
   "vorm": "vraag",
@@ -615,7 +617,7 @@
  "rondje": true,
  "geluid": [
   {
-   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/ski-schnitzel-polka.mp3",
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel-3.mp3",
    "volume": 0.12,
    "uitvloeien": 2.5
   }

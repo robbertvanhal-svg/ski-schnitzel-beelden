@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-31.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/0830-reel-weerbericht-2026-12-31/01-weerbericht-2026-12-31.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, donderdag 31 december, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 7 cm verse sneeuw, -6° op de berg, 2° in het dal
+🌨️ Sölden (@soelden.official): rond de 5 cm verse sneeuw, -8° op de berg, 3° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 6 cm verse sneeuw, -4° op de berg, 4° in het dal
+🌨️ Nassfeld (@nassfeld_presseggersee): rond de 15 cm verse sneeuw, -4° op de berg, 5° in het dal
+🌨️ Obertauern: rond de 9 cm verse sneeuw, -3° op de berg, 1° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 3 cm verse sneeuw, 2° op de berg, 5° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in Nassfeld (15 cm) of 🅱 het mildere Ramsau (2° op de berg)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (31 dec 2026).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1400-reel-reel-06-do-31dec-skihotel-forsthofgut/01-reel-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
@@ -26,7 +55,7 @@ Bron: forsthofgut.at, gelezen op 30 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1405-story-story-06-do-31dec-skihotel-forsthofgut/01-story-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus

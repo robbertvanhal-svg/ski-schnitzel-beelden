@@ -1,0 +1,625 @@
+{
+ "formaat": "reel",
+ "duur": 38.92,
+ "achtergrond": {
+  "naam": "slaapkamer",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    38.92,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/tmp/claude-0/d31z/reel-06-do-31dec-skihotel-forsthofgut-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.27,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.35,
+       0.27,
+       "Ehre"
+      ],
+      [
+       1.32,
+       0.57,
+       "Abschwingen"
+      ],
+      [
+       1.8903,
+       0.1297,
+       "und"
+      ],
+      [
+       2.0738,
+       0.2562,
+       "gleich"
+      ],
+      [
+       2.3581,
+       0.1219,
+       "vor"
+      ],
+      [
+       2.4856,
+       0.0744,
+       "der"
+      ],
+      [
+       2.6154,
+       0.5446,
+       "Hoteltür"
+      ],
+      [
+       3.18,
+       0.36,
+       "stehen"
+      ],
+      [
+       3.9,
+       0.08,
+       "geht"
+      ],
+      [
+       3.9864,
+       0.1636,
+       "das"
+      ],
+      [
+       4.1954,
+       0.5046,
+       "wirklich"
+      ]
+     ],
+     "tekst": "Hawidere! Abschwingen und gleich vor der Hoteltür stehen … geht das wirklich?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/tmp/claude-0/d31z/reel-06-do-31dec-skihotel-forsthofgut-stem/zin02.wav",
+     "van": 5.654,
+     "woorden": [
+      [
+       0.015,
+       0.355,
+       "Ja"
+      ],
+      [
+       0.7,
+       0.09,
+       "Beim"
+      ],
+      [
+       0.7982,
+       0.6718,
+       "Forsthofgut"
+      ],
+      [
+       1.4819,
+       0.0781,
+       "in"
+      ],
+      [
+       1.62,
+       0.44,
+       "Leogang"
+      ],
+      [
+       2.1097,
+       0.2803,
+       "führen"
+      ],
+      [
+       2.4264,
+       0.2136,
+       "zwei"
+      ],
+      [
+       2.6801,
+       0.5899,
+       "Talabfahrten"
+      ],
+      [
+       3.38,
+       0.37,
+       "direkt"
+      ],
+      [
+       3.92,
+       0.05,
+       "bis"
+      ],
+      [
+       4.0384,
+       0.1116,
+       "vor"
+      ],
+      [
+       4.1649,
+       0.0751,
+       "die"
+      ],
+      [
+       4.28,
+       0.6,
+       "Hoteltür"
+      ],
+      [
+       5.27,
+       0.04,
+       "und"
+      ],
+      [
+       5.3409,
+       0.1391,
+       "zur"
+      ],
+      [
+       5.529,
+       0.601,
+       "Asitzbahn"
+      ],
+      [
+       6.1479,
+       0.2221,
+       "sind's"
+      ],
+      [
+       6.4032,
+       0.1068,
+       "nur"
+      ],
+      [
+       6.5381,
+       0.5219,
+       "zweihundert"
+      ],
+      [
+       7.0835,
+       0.3165,
+       "Meter"
+      ]
+     ],
+     "tekst": "Ja! Beim Forsthofgut in Leogang führen zwei Talabfahrten direkt bis vor die Hoteltür, und zur Asitzbahn sind's nur zweihundert Meter.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/tmp/claude-0/d31z/reel-06-do-31dec-skihotel-forsthofgut-stem/zin03.wav",
+     "van": 13.724,
+     "woorden": [
+      [
+       0.0,
+       0.16,
+       "Von"
+      ],
+      [
+       0.16,
+       0.23,
+       "dort"
+      ],
+      [
+       0.49,
+       0.15,
+       "geht's"
+      ],
+      [
+       0.6479,
+       0.0921,
+       "in"
+      ],
+      [
+       0.77,
+       0.09,
+       "den"
+      ],
+      [
+       0.8861,
+       0.5139,
+       "Skicircus"
+      ],
+      [
+       1.408,
+       0.432,
+       "Saalbach"
+      ],
+      [
+       1.85,
+       0.52,
+       "Hinterglemm"
+      ],
+      [
+       2.3996,
+       0.4704,
+       "Leogang"
+      ],
+      [
+       2.9054,
+       0.6446,
+       "Fieberbrunn"
+      ],
+      [
+       3.7,
+       0.04,
+       "mit"
+      ],
+      [
+       3.74,
+       0.81,
+       "zweihundertsiebzig"
+      ],
+      [
+       4.5814,
+       0.8886,
+       "Pistenkilometern"
+      ]
+     ],
+     "tekst": "Von dort geht's in den Skicircus Saalbach Hinterglemm Leogang Fieberbrunn, mit zweihundertsiebzig Pistenkilometern.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/tmp/claude-0/d31z/reel-06-do-31dec-skihotel-forsthofgut-stem/zin04.wav",
+     "van": 19.825,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "Und"
+      ],
+      [
+       0.16,
+       0.31,
+       "danach"
+      ],
+      [
+       0.479,
+       0.191,
+       "das"
+      ],
+      [
+       0.731,
+       0.869,
+       "waldSPA"
+      ],
+      [
+       2.0,
+       1.1,
+       "fünftausendsiebenhundert"
+      ],
+      [
+       3.1632,
+       0.8368,
+       "Quadratmeter"
+      ],
+      [
+       4.32,
+       0.05,
+       "mit"
+      ],
+      [
+       4.44,
+       0.22,
+       "einem"
+      ],
+      [
+       4.6802,
+       0.8798,
+       "fünfundzwanzig"
+      ],
+      [
+       5.59,
+       0.27,
+       "Meter"
+      ],
+      [
+       5.8992,
+       0.3008,
+       "langen"
+      ],
+      [
+       6.2578,
+       1.1822,
+       "Infinity-Pool"
+      ],
+      [
+       7.47,
+       0.04,
+       "und"
+      ],
+      [
+       7.51,
+       0.21,
+       "einer"
+      ],
+      [
+       7.7645,
+       0.3055,
+       "Sauna"
+      ],
+      [
+       8.2029,
+       0.0671,
+       "am"
+      ],
+      [
+       8.3571,
+       0.5929,
+       "Badesee"
+      ]
+     ],
+     "tekst": "Und danach das waldSPA: fünftausendsiebenhundert Quadratmeter, mit einem fünfundzwanzig Meter langen Infinity-Pool und einer Sauna am Badesee.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/tmp/claude-0/d31z/reel-06-do-31dec-skihotel-forsthofgut-stem/zin05.wav",
+     "van": 29.431,
+     "woorden": [
+      [
+       0.0,
+       0.43,
+       "Also"
+      ],
+      [
+       0.52,
+       0.8,
+       "Infinity-Pool"
+      ],
+      [
+       1.3775,
+       0.2525,
+       "oder"
+      ],
+      [
+       1.6622,
+       0.7578,
+       "Seesauna"
+      ],
+      [
+       2.93,
+       0.23,
+       "Merkt"
+      ],
+      [
+       3.1826,
+       0.1374,
+       "euch"
+      ],
+      [
+       3.3579,
+       0.2521,
+       "das"
+      ],
+      [
+       3.73,
+       0.1,
+       "mein"
+      ],
+      [
+       3.8608,
+       0.2292,
+       "Hut"
+      ],
+      [
+       4.1131,
+       0.3169,
+       "merkt"
+      ],
+      [
+       4.4359,
+       0.1541,
+       "sich"
+      ],
+      [
+       4.6159,
+       0.2541,
+       "nämlich"
+      ],
+      [
+       4.94,
+       0.15,
+       "gar"
+      ],
+      [
+       5.1039,
+       0.3061,
+       "nix"
+      ],
+      [
+       5.76,
+       0.27,
+       "Pfiat"
+      ],
+      [
+       6.0987,
+       0.2113,
+       "enk"
+      ],
+      [
+       6.73,
+       0.08,
+       "und"
+      ],
+      [
+       6.8587,
+       0.3913,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also, Infinity-Pool oder Seesauna? Merkt euch das, mein Hut merkt sich nämlich gar nix! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Naturhotel Forsthofgut · Leogang",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.654
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging",
+   "tekst": "ski in & ski out · Asitzbahn 200 m",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.654,
+   "tot": 13.724
+  },
+  {
+   "soort": "bord",
+   "kop": "Skigebied",
+   "tekst": "Skicircus · 270 km piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.724,
+   "tot": 19.825
+  },
+  {
+   "soort": "bord",
+   "kop": "Spa",
+   "tekst": "waldSPA 5.700 m² · infinity-pool 25 m",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.825,
+   "tot": 29.431
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "forsthofgut.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 29.431,
+   "tot": 38.923
+  },
+  {
+   "soort": "prent",
+   "prent": "lift",
+   "bij": "Asitzbahn 200 m",
+   "van": 5.654,
+   "tot": 13.724
+  },
+  {
+   "soort": "prent",
+   "prent": "ski",
+   "bij": "270 km",
+   "van": 13.724,
+   "tot": 19.825
+  },
+  {
+   "soort": "prent",
+   "prent": "sauna",
+   "bij": "meersauna",
+   "van": 19.825,
+   "tot": 29.431
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@naturhotelforsthofgut",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Afzwaaien en meteen voor de hoteldeur staan, kan dat echt?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.654
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ja! Twee dalafdalingen lopen tot aan de hoteldeur, de Asitzbahn ligt op 200 meter.",
+   "y": 0.975,
+   "van": 5.654,
+   "tot": 13.724
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zo zit je in de Skicircus Saalbach Hinterglemm Leogang Fieberbrunn: 270 km piste.",
+   "y": 0.975,
+   "van": 13.724,
+   "tot": 19.825
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daarna de waldSPA: 5.700 m², met een infinity-pool van 25 meter en een sauna aan het zwemmeer.",
+   "y": 0.975,
+   "van": 19.825,
+   "tot": 29.431
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: infinity-pool of meersauna? Mijn hoed onthoudt niks! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 29.431,
+   "tot": 38.923
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Met de ski's tot aan de hoteldeur?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/die-berge-leuchten.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
