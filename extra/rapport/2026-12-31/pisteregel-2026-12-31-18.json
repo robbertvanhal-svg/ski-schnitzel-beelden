@@ -1,0 +1,495 @@
+{
+ "formaat": "reel",
+ "duur": 26.31,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    26.31,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-31-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.27,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.33,
+       0.22,
+       "Ehre"
+      ],
+      [
+       1.3,
+       0.08,
+       "Wer"
+      ],
+      [
+       1.5,
+       0.41,
+       "abseits"
+      ],
+      [
+       1.93,
+       0.07,
+       "der"
+      ],
+      [
+       2.12,
+       0.27,
+       "Piste"
+      ],
+      [
+       2.43,
+       0.14,
+       "auf"
+      ],
+      [
+       2.5964,
+       0.4036,
+       "Skitour"
+      ],
+      [
+       3.0498,
+       0.2302,
+       "geht"
+      ],
+      [
+       3.74,
+       0.13,
+       "was"
+      ],
+      [
+       3.8964,
+       0.3136,
+       "gehört"
+      ],
+      [
+       4.234,
+       0.096,
+       "in"
+      ],
+      [
+       4.3661,
+       0.0739,
+       "den"
+      ],
+      [
+       4.45,
+       0.45,
+       "Rucksack"
+      ]
+     ],
+     "tekst": "Hawidere! Wer abseits der Piste auf Skitour geht: was gehört in den Rucksack?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-31-stem/zin02.wav",
+     "van": 5.864,
+     "woorden": [
+      [
+       0.0,
+       0.06,
+       "Die"
+      ],
+      [
+       0.06,
+       0.58,
+       "Bergrettung"
+      ],
+      [
+       0.66,
+       0.33,
+       "sagt"
+      ],
+      [
+       1.41,
+       0.06,
+       "ein"
+      ],
+      [
+       1.4976,
+       0.8524,
+       "Lawinenpiepser"
+      ],
+      [
+       2.73,
+       0.62,
+       "eingeschaltet"
+      ],
+      [
+       3.43,
+       0.18,
+       "und"
+      ],
+      [
+       3.6789,
+       0.1511,
+       "am"
+      ],
+      [
+       3.9401,
+       0.3599,
+       "Körper"
+      ]
+     ],
+     "tekst": "Die Bergrettung sagt: ein Lawinenpiepser, eingeschaltet und am Körper.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-31-stem/zin03.wav",
+     "van": 10.896,
+     "woorden": [
+      [
+       0.01,
+       0.26,
+       "Dazu"
+      ],
+      [
+       0.27,
+       0.14,
+       "eine"
+      ],
+      [
+       0.4563,
+       0.3637,
+       "Sonde"
+      ],
+      [
+       0.8486,
+       0.1514,
+       "und"
+      ],
+      [
+       1.0177,
+       0.1923,
+       "eine"
+      ],
+      [
+       1.2427,
+       0.4573,
+       "Schaufel"
+      ],
+      [
+       2.14,
+       0.14,
+       "Ohne"
+      ],
+      [
+       2.34,
+       0.11,
+       "die"
+      ],
+      [
+       2.5143,
+       0.2057,
+       "geht"
+      ],
+      [
+       2.7378,
+       0.3322,
+       "nix"
+      ]
+     ],
+     "tekst": "Dazu eine Sonde und eine Schaufel. Ohne die geht nix!",
+     "gevoel": [
+      "feit",
+      "pasop"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-31-stem/zin04.wav",
+     "van": 14.659,
+     "woorden": [
+      [
+       0.0,
+       0.18,
+       "Und"
+      ],
+      [
+       0.18,
+       0.04,
+       "vor"
+      ],
+      [
+       0.285,
+       0.315,
+       "allem"
+      ],
+      [
+       0.9,
+       0.28,
+       "üben"
+      ],
+      [
+       1.33,
+       0.26,
+       "üben"
+      ],
+      [
+       1.76,
+       0.32,
+       "üben"
+      ],
+      [
+       2.56,
+       0.16,
+       "Damit"
+      ],
+      [
+       2.7293,
+       0.0507,
+       "du"
+      ],
+      [
+       2.8415,
+       0.1285,
+       "im"
+      ],
+      [
+       3.0227,
+       0.3973,
+       "Notfall"
+      ],
+      [
+       3.469,
+       0.201,
+       "nicht"
+      ],
+      [
+       3.6835,
+       0.4665,
+       "nachdenken"
+      ],
+      [
+       4.26,
+       0.26,
+       "musst"
+      ]
+     ],
+     "tekst": "Und vor allem: üben, üben, üben. Damit du im Notfall nicht nachdenken musst.",
+     "gevoel": [
+      "pasop",
+      "spanning"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2026-12-31-stem/zin05.wav",
+     "van": 19.794,
+     "woorden": [
+      [
+       0.03,
+       0.27,
+       "Wer"
+      ],
+      [
+       0.3,
+       0.11,
+       "das"
+      ],
+      [
+       0.4883,
+       0.2617,
+       "kann"
+      ],
+      [
+       1.06,
+       0.2,
+       "kriegt"
+      ],
+      [
+       1.3354,
+       0.1046,
+       "von"
+      ],
+      [
+       1.4409,
+       0.1291,
+       "mir"
+      ],
+      [
+       1.6481,
+       0.0919,
+       "ein"
+      ],
+      [
+       1.7786,
+       0.7714,
+       "Extraschnitzel"
+      ],
+      [
+       2.96,
+       0.24,
+       "Pfiat"
+      ],
+      [
+       3.2711,
+       0.2589,
+       "enk"
+      ],
+      [
+       3.74,
+       0.07,
+       "und"
+      ],
+      [
+       3.8616,
+       0.3784,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Wer das kann, kriegt von mir ein Extraschnitzel! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Uitrusting off-piste",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.864
+  },
+  {
+   "soort": "bord",
+   "kop": "Lawinepieper",
+   "tekst": "aan · op het lichaam",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.864,
+   "tot": 10.896
+  },
+  {
+   "soort": "bord",
+   "kop": "Sonde en schep",
+   "tekst": "altijd alle drie mee",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 10.896,
+   "tot": 14.659
+  },
+  {
+   "soort": "bord",
+   "kop": "Oefen ermee",
+   "tekst": "in nood zonder nadenken",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.659,
+   "tot": 19.794
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "bergrettung.at",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.794,
+   "tot": 26.31
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Wie naast de piste op skitocht gaat: wat hoort er in de rugzak?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.864
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De Bergrettung zegt: een lawinepieper, aan en op je lichaam.",
+   "y": 0.975,
+   "van": 5.864,
+   "tot": 10.896
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Daarbij een sonde en een schep. Zonder die drie gaat het niet!",
+   "y": 0.975,
+   "van": 10.896,
+   "tot": 14.659
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En vooral: oefenen, oefenen, oefenen. Zodat je in nood niet hoeft na te denken.",
+   "y": 0.975,
+   "van": 14.659,
+   "tot": 19.794
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Wie dit kan, krijgt van mij een extra schnitzel! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 19.794,
+   "tot": 26.31
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Wat neem je mee naast de piste?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/auf-die-planai.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

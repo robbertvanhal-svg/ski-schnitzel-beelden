@@ -1,0 +1,631 @@
+{
+ "formaat": "reel",
+ "duur": 36.07,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    36.07,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-07-do-31dec-silvester-saalbach-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.02,
+       0.26,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.34,
+       0.25,
+       "Ehre"
+      ],
+      [
+       1.35,
+       0.2,
+       "Heute"
+      ],
+      [
+       1.6081,
+       0.1719,
+       "ist"
+      ],
+      [
+       1.7845,
+       0.6655,
+       "Silvester"
+      ],
+      [
+       2.76,
+       0.04,
+       "und"
+      ],
+      [
+       2.8308,
+       0.1392,
+       "in"
+      ],
+      [
+       3.0151,
+       0.4849,
+       "Saalbach"
+      ],
+      [
+       3.5165,
+       0.4935,
+       "Hinterglemm"
+      ],
+      [
+       4.12,
+       0.25,
+       "kommen"
+      ],
+      [
+       4.39,
+       0.07,
+       "die"
+      ],
+      [
+       4.4922,
+       0.3678,
+       "Fackeln"
+      ],
+      [
+       4.8877,
+       0.1823,
+       "schon"
+      ],
+      [
+       5.1027,
+       0.1173,
+       "am"
+      ],
+      [
+       5.2332,
+       0.3468,
+       "frühen"
+      ],
+      [
+       5.6287,
+       0.2613,
+       "Abend"
+      ],
+      [
+       5.9347,
+       0.1153,
+       "den"
+      ],
+      [
+       6.0559,
+       0.2441,
+       "Berg"
+      ],
+      [
+       6.3267,
+       0.4633,
+       "herunter"
+      ]
+     ],
+     "tekst": "Hawidere! Heute ist Silvester, und in Saalbach Hinterglemm kommen die Fackeln schon am frühen Abend den Berg herunter.",
+     "gevoel": [
+      "groet",
+      "spanning"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-07-do-31dec-silvester-saalbach-stem/zin02.wav",
+     "van": 7.822,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "In"
+      ],
+      [
+       0.14,
+       0.46,
+       "Saalbach"
+      ],
+      [
+       0.62,
+       0.24,
+       "geht's"
+      ],
+      [
+       0.89,
+       0.13,
+       "um"
+      ],
+      [
+       1.03,
+       0.35,
+       "fünf"
+      ],
+      [
+       1.41,
+       0.07,
+       "Uhr"
+      ],
+      [
+       1.5232,
+       0.3368,
+       "los"
+      ],
+      [
+       1.94,
+       0.1,
+       "auf"
+      ],
+      [
+       2.1052,
+       0.0648,
+       "der"
+      ],
+      [
+       2.2314,
+       0.6386,
+       "Turmwiese"
+      ],
+      [
+       3.2,
+       0.05,
+       "mit"
+      ],
+      [
+       3.2703,
+       0.1997,
+       "einer"
+      ],
+      [
+       3.5382,
+       0.8818,
+       "Pistenbully-Show"
+      ],
+      [
+       4.5016,
+       0.1084,
+       "und"
+      ],
+      [
+       4.681,
+       0.159,
+       "einem"
+      ],
+      [
+       4.8567,
+       0.2633,
+       "Wiener"
+      ],
+      [
+       5.1385,
+       0.4115,
+       "Walzer"
+      ]
+     ],
+     "tekst": "In Saalbach geht's um fünf Uhr los, auf der Turmwiese, mit einer Pistenbully-Show und einem Wiener Walzer.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-07-do-31dec-silvester-saalbach-stem/zin03.wav",
+     "van": 14.084,
+     "woorden": [
+      [
+       0.0,
+       0.12,
+       "In"
+      ],
+      [
+       0.12,
+       0.47,
+       "Hinterglemm"
+      ],
+      [
+       0.6203,
+       0.1097,
+       "um"
+      ],
+      [
+       0.7335,
+       0.2565,
+       "halb"
+      ],
+      [
+       1.0043,
+       0.3657,
+       "sechs"
+      ],
+      [
+       1.76,
+       0.04,
+       "bei"
+      ],
+      [
+       1.8006,
+       0.0794,
+       "der"
+      ],
+      [
+       1.9186,
+       1.0314,
+       "Unterschwarzachbahn"
+      ],
+      [
+       3.53,
+       0.28,
+       "Jeweils"
+      ],
+      [
+       3.8341,
+       0.1659,
+       "etwa"
+      ],
+      [
+       4.103,
+       0.667,
+       "fünfundvierzig"
+      ],
+      [
+       4.8067,
+       0.3633,
+       "Minuten"
+      ],
+      [
+       5.3044,
+       0.3156,
+       "Ski"
+      ],
+      [
+       5.66,
+       0.09,
+       "und"
+      ],
+      [
+       5.7556,
+       0.6744,
+       "Snowboardshow"
+      ],
+      [
+       6.4474,
+       0.1426,
+       "mit"
+      ],
+      [
+       6.618,
+       0.362,
+       "Fahnen"
+      ],
+      [
+       7.042,
+       0.278,
+       "und"
+      ],
+      [
+       7.3622,
+       0.5678,
+       "Fackellauf"
+      ]
+     ],
+     "tekst": "In Hinterglemm um halb sechs, bei der Unterschwarzachbahn. Jeweils etwa fünfundvierzig Minuten Ski- und Snowboardshow mit Fahnen und Fackellauf.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-07-do-31dec-silvester-saalbach-stem/zin04.wav",
+     "van": 22.62,
+     "woorden": [
+      [
+       0.0,
+       0.24,
+       "Und"
+      ],
+      [
+       0.24,
+       0.04,
+       "in"
+      ],
+      [
+       0.3364,
+       0.3836,
+       "Jausern"
+      ],
+      [
+       0.812,
+       0.228,
+       "gibt's"
+      ],
+      [
+       1.1,
+       0.08,
+       "um"
+      ],
+      [
+       1.2289,
+       0.5611,
+       "Mitternacht"
+      ],
+      [
+       1.7962,
+       0.1538,
+       "das"
+      ],
+      [
+       2.04,
+       0.33,
+       "große"
+      ],
+      [
+       2.4008,
+       1.0792,
+       "Silvesterfeuerwerk"
+      ],
+      [
+       3.89,
+       0.04,
+       "Der"
+      ],
+      [
+       4.01,
+       0.44,
+       "Eintritt"
+      ],
+      [
+       4.5034,
+       0.2166,
+       "ist"
+      ],
+      [
+       4.7526,
+       0.3574,
+       "überall"
+      ],
+      [
+       5.1436,
+       0.3464,
+       "frei"
+      ]
+     ],
+     "tekst": "Und in Jausern gibt's um Mitternacht das große Silvesterfeuerwerk. Der Eintritt ist überall frei!",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-07-do-31dec-silvester-saalbach-stem/zin05.wav",
+     "van": 28.804,
+     "woorden": [
+      [
+       0.0,
+       0.39,
+       "Also"
+      ],
+      [
+       0.71,
+       0.23,
+       "Fackeln"
+      ],
+      [
+       0.9948,
+       0.1152,
+       "am"
+      ],
+      [
+       1.1296,
+       0.3504,
+       "frühen"
+      ],
+      [
+       1.5126,
+       0.3074,
+       "Abend"
+      ],
+      [
+       1.8606,
+       0.1294,
+       "oder"
+      ],
+      [
+       2.0441,
+       0.5959,
+       "Feuerwerk"
+      ],
+      [
+       2.71,
+       0.06,
+       "um"
+      ],
+      [
+       2.8144,
+       0.4956,
+       "Mitternacht"
+      ],
+      [
+       3.8,
+       0.24,
+       "Pfiat"
+      ],
+      [
+       4.1082,
+       0.2118,
+       "enk"
+      ],
+      [
+       4.54,
+       0.06,
+       "und"
+      ],
+      [
+       4.6487,
+       0.3513,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also: Fackeln am frühen Abend oder Feuerwerk um Mitternacht? Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Oudjaar in Saalbach",
+   "tekst": "Saalbach Hinterglemm",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 7.822
+  },
+  {
+   "soort": "bord",
+   "kop": "Saalbach · @saalbach_com",
+   "tekst": "Turmwiese · 17 uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 7.822,
+   "tot": 14.084
+  },
+  {
+   "soort": "bord",
+   "kop": "Hinterglemm",
+   "tekst": "Unterschwarzachbahn · 17.30 uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.084,
+   "tot": 22.62
+  },
+  {
+   "soort": "bord",
+   "kop": "Vuurwerk · gratis",
+   "tekst": "Jausern · 24 uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 22.62,
+   "tot": 28.804
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "saalbach.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 28.804,
+   "tot": 36.066
+  },
+  {
+   "soort": "prent",
+   "prent": "klok",
+   "waarde": "17 uur",
+   "bij": "Turmwiese",
+   "van": 7.822,
+   "tot": 14.084
+  },
+  {
+   "soort": "prent",
+   "prent": "vuurwerk",
+   "waarde": "0:00",
+   "bij": "Jausern",
+   "van": 22.62,
+   "tot": 28.804
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Vandaag is het oudjaar, en in Saalbach komen de fakkels al vroeg de berg af.",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 7.822
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Saalbach: om 17 uur op de Turmwiese, met een pistenbully-show en een wals.",
+   "y": 0.975,
+   "van": 7.822,
+   "tot": 14.084
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hinterglemm: om 17.30 uur bij de Unterschwarzachbahn, telkens 45 minuten show.",
+   "y": 0.975,
+   "van": 14.084,
+   "tot": 22.62
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En in Jausern om middernacht het grote vuurwerk. De toegang is overal gratis!",
+   "y": 0.975,
+   "van": 22.62,
+   "tot": 28.804
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: fakkels vroeg op de avond of vuurwerk om middernacht? Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 28.804,
+   "tot": 36.066
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Met fakkels het nieuwe jaar in?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/stubenlichtlied.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

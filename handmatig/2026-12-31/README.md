@@ -45,7 +45,16 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 3. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2026-12-31-18.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/0915-story-pisteregel-2026-12-31-18/01-pisteregel-2026-12-31-18.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1400-reel-reel-06-do-31dec-skihotel-forsthofgut/01-reel-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
@@ -66,7 +75,7 @@ Bron: forsthofgut.at, gelezen op 30 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1405-story-story-06-do-31dec-skihotel-forsthofgut/01-story-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
