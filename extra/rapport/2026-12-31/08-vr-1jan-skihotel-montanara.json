@@ -1,0 +1,613 @@
+{
+ "formaat": "reel",
+ "duur": 31.82,
+ "achtergrond": {
+  "naam": "berghut_buiten",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    31.82,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-08-vr-1jan-skihotel-montanara-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.19,
+       "Habe"
+      ],
+      [
+       0.2,
+       0.04,
+       "die"
+      ],
+      [
+       0.26,
+       0.28,
+       "Ehre"
+      ],
+      [
+       0.99,
+       0.05,
+       "Ein"
+      ],
+      [
+       1.1322,
+       0.3578,
+       "gutes"
+      ],
+      [
+       1.5147,
+       0.3053,
+       "neues"
+      ],
+      [
+       1.8457,
+       0.3143,
+       "Jahr"
+      ],
+      [
+       2.58,
+       0.06,
+       "Vom"
+      ],
+      [
+       2.669,
+       0.641,
+       "Hotelzimmer"
+      ],
+      [
+       3.3348,
+       0.1452,
+       "bis"
+      ],
+      [
+       3.4801,
+       0.1699,
+       "zur"
+      ],
+      [
+       3.715,
+       0.365,
+       "Gondel"
+      ],
+      [
+       4.43,
+       0.06,
+       "wie"
+      ],
+      [
+       4.5099,
+       0.1801,
+       "weit"
+      ],
+      [
+       4.6922,
+       0.0878,
+       "ist"
+      ],
+      [
+       4.8296,
+       0.1904,
+       "das"
+      ],
+      [
+       5.0418,
+       0.4982,
+       "eigentlich"
+      ]
+     ],
+     "tekst": "Hawidere! Ein gutes neues Jahr! Vom Hotelzimmer bis zur Gondel, wie weit ist das eigentlich?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-08-vr-1jan-skihotel-montanara-stem/zin02.wav",
+     "van": 6.512,
+     "woorden": [
+      [
+       0.0,
+       0.13,
+       "Im"
+      ],
+      [
+       0.13,
+       0.31,
+       "Hotel"
+      ],
+      [
+       0.44,
+       0.71,
+       "Montanara"
+      ],
+      [
+       1.1517,
+       0.1283,
+       "in"
+      ],
+      [
+       1.2978,
+       0.4722,
+       "Flachau"
+      ],
+      [
+       1.77,
+       0.18,
+       "sind"
+      ],
+      [
+       1.9571,
+       0.1729,
+       "es"
+      ],
+      [
+       2.1562,
+       0.6438,
+       "fünfundvierzig"
+      ],
+      [
+       2.8098,
+       0.3602,
+       "Schritte"
+      ],
+      [
+       3.1786,
+       0.2114,
+       "bis"
+      ],
+      [
+       3.3915,
+       0.1785,
+       "zur"
+      ],
+      [
+       3.6423,
+       0.6977,
+       "Achterjet-Gondel"
+      ],
+      [
+       4.61,
+       0.24,
+       "direkt"
+      ],
+      [
+       4.9,
+       0.04,
+       "an"
+      ],
+      [
+       4.9985,
+       0.0515,
+       "der"
+      ],
+      [
+       5.1131,
+       0.3569,
+       "Piste"
+      ]
+     ],
+     "tekst": "Im Hotel Montanara in Flachau sind es fünfundvierzig Schritte bis zur Achterjet-Gondel, direkt an der Piste.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-08-vr-1jan-skihotel-montanara-stem/zin03.wav",
+     "van": 12.649,
+     "woorden": [
+      [
+       0.0,
+       0.68,
+       "Skiverleih"
+      ],
+      [
+       0.68,
+       0.04,
+       "und"
+      ],
+      [
+       0.72,
+       0.47,
+       "Skipässe"
+      ],
+      [
+       1.23,
+       0.19,
+       "gibt's"
+      ],
+      [
+       1.4952,
+       0.2448,
+       "gleich"
+      ],
+      [
+       1.749,
+       0.101,
+       "im"
+      ],
+      [
+       1.8537,
+       0.2963,
+       "Haus"
+      ],
+      [
+       2.6,
+       0.04,
+       "und"
+      ],
+      [
+       2.662,
+       0.058,
+       "die"
+      ],
+      [
+       2.7568,
+       0.4632,
+       "Skischule"
+      ],
+      [
+       3.2451,
+       0.1749,
+       "ist"
+      ],
+      [
+       3.4201,
+       0.1299,
+       "nur"
+      ],
+      [
+       3.5753,
+       0.0947,
+       "ein"
+      ],
+      [
+       3.7126,
+       0.1874,
+       "paar"
+      ],
+      [
+       3.9032,
+       0.2468,
+       "Meter"
+      ],
+      [
+       4.1655,
+       0.3545,
+       "weiter"
+      ],
+      [
+       4.89,
+       0.18,
+       "Mitten"
+      ],
+      [
+       5.2537,
+       0.1063,
+       "im"
+      ],
+      [
+       5.3798,
+       0.3002,
+       "Snow"
+      ],
+      [
+       5.68,
+       0.34,
+       "Space"
+      ],
+      [
+       6.02,
+       0.55,
+       "Salzburg"
+      ]
+     ],
+     "tekst": "Skiverleih und Skipässe gibt's gleich im Haus, und die Skischule ist nur ein paar Meter weiter. Mitten im Snow Space Salzburg.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-08-vr-1jan-skihotel-montanara-stem/zin04.wav",
+     "van": 19.831,
+     "woorden": [
+      [
+       0.0,
+       0.2,
+       "Am"
+      ],
+      [
+       0.28,
+       0.38,
+       "Abend"
+      ],
+      [
+       1.05,
+       0.11,
+       "vier"
+      ],
+      [
+       1.1979,
+       0.4621,
+       "Sterne"
+      ],
+      [
+       1.92,
+       0.04,
+       "und"
+      ],
+      [
+       1.9762,
+       0.1338,
+       "im"
+      ],
+      [
+       2.1439,
+       0.5561,
+       "Restaurant"
+      ],
+      [
+       2.73,
+       0.58,
+       "Gaumenlust"
+      ],
+      [
+       3.3374,
+       0.2126,
+       "eine"
+      ],
+      [
+       3.6274,
+       0.2626,
+       "Küche"
+      ],
+      [
+       3.965,
+       0.125,
+       "auf"
+      ],
+      [
+       4.1081,
+       0.5719,
+       "Haubenniveau"
+      ]
+     ],
+     "tekst": "Am Abend: vier Sterne, und im Restaurant Gaumenlust eine Küche auf Haubenniveau.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-08-vr-1jan-skihotel-montanara-stem/zin05.wav",
+     "van": 25.206,
+     "woorden": [
+      [
+       0.0,
+       0.39,
+       "Also"
+      ],
+      [
+       0.54,
+       0.28,
+       "zuerst"
+      ],
+      [
+       0.84,
+       0.05,
+       "die"
+      ],
+      [
+       0.9825,
+       0.4975,
+       "Gondel"
+      ],
+      [
+       1.67,
+       0.11,
+       "oder"
+      ],
+      [
+       1.8373,
+       0.3327,
+       "zuerst"
+      ],
+      [
+       2.1828,
+       0.1472,
+       "das"
+      ],
+      [
+       2.3686,
+       0.4514,
+       "Frühstück"
+      ],
+      [
+       3.16,
+       0.23,
+       "Pfiat"
+      ],
+      [
+       3.46,
+       0.22,
+       "enk"
+      ],
+      [
+       3.89,
+       0.07,
+       "und"
+      ],
+      [
+       3.997,
+       0.333,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also: zuerst die Gondel oder zuerst das Frühstück? Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Hotel Montanara · Flachau",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.512
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging · @hotel.montanara.flachau",
+   "tekst": "45 stappen tot de Achterjet",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.512,
+   "tot": 12.649
+  },
+  {
+   "soort": "bord",
+   "kop": "Snow Space Salzburg · @snowspacesalzburg",
+   "tekst": "skiverhuur en skipassen in huis",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.649,
+   "tot": 19.831
+  },
+  {
+   "soort": "bord",
+   "kop": "Keuken",
+   "tekst": "Gaumenlust · Hauben-niveau",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 19.831,
+   "tot": 25.206
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "montanara.com · @hotel.montanara.flachau",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.206,
+   "tot": 31.819
+  },
+  {
+   "soort": "prent",
+   "prent": "lift",
+   "bij": "Achterjet",
+   "van": 6.512,
+   "tot": 12.649
+  },
+  {
+   "soort": "prent",
+   "prent": "skipas",
+   "bij": "in het hotel",
+   "van": 12.649,
+   "tot": 19.831
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@hotel.montanara.flachau",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Gelukkig nieuwjaar! Van je hotelkamer tot de gondel: hoe ver is dat eigenlijk?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.512
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Hotel Montanara in Flachau: 45 stappen tot de Achterjet-gondel, direct aan de piste.",
+   "y": 0.975,
+   "van": 6.512,
+   "tot": 12.649
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Skiverhuur en skipassen in het hotel, de skischool vlakbij. In Snow Space Salzburg.",
+   "y": 0.975,
+   "van": 12.649,
+   "tot": 19.831
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "'s Avonds: vier sterren, en in restaurant Gaumenlust een keuken op Hauben-niveau.",
+   "y": 0.975,
+   "van": 19.831,
+   "tot": 25.206
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: eerst de gondel of eerst het ontbijt? Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 25.206,
+   "tot": 31.819
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "45 stappen naar de gondel?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/die-berge-leuchten.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
