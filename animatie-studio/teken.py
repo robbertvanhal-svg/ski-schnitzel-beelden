@@ -186,12 +186,21 @@ def regels(t, font, sz, breed):
     return uit
 
 
+GETAL = re.compile(r"(?<![\w.,:@#-])(\d{1,3}(?:[.,]\d{1,3})*) ((?!(?:en|of|tot|van|op|in|met|bij|om|is|zijn|was|de|het|een|naar|voor|dan|ook|aan|uit)\b)[a-zà-ÿ][\wà-ÿ-]{2,13})")
+
+
+def bijeen(tekst, sz, breed):
+    """Houdt in een ondertitel een getal en het woord erachter op één regel ("45 stappen", "2 dalafdalingen"), als dat past."""
+    f = ImageFont.truetype(os.path.join(FONTS, TEKST), sz)
+    return GETAL.sub(lambda m: m.group(1) + ('\u00a0' if f.getlength(m.group(0)) <= breed * .9 else ' ') + m.group(2), tekst)
+
+
 def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
     """Een lange zin wordt na elkaar getoond, in stukken van hooguit max_regels regels; voortgang 0..1 kiest het stuk."""
     def maak():
         from itertools import combinations
         w = tekst.split()
-        past = lambda s: len(regels(s, TEKST, sz, breed)) <= max_regels
+        past = lambda s: len(regels(bijeen(s, sz, breed), TEKST, sz, breed)) <= max_regels
         if past(tekst):
             return [tekst]
         for n in range(2, 6):
@@ -201,6 +210,7 @@ def ondertitel_deel(tekst, sz, breed, voortgang, max_regels=2):
                 L = [len(x) for x in S]
                 straf = max(L) / len(tekst) - .24 * sum(x[-1] in '.!?' for x in S[:-1]) - .10 * sum(x[-1] in ',:;' for x in S[:-1])
                 straf += .12 * sum(x.split()[-1].lower() in KLEEF or x.split()[-1][0].isdigit() for x in S[:-1])
+                straf += .14 * sum(bool(GETAL.search(a.split()[-1] + ' ' + b.split()[0])) for a, b in zip(S, S[1:]))      # "45 | stappen"
                 straf += .18 * sum(a.split()[-1][:1].isupper() and a[-1].isalnum() and b[:1].isupper() for a, b in zip(S, S[1:]))     # namen heel laten
                 straf += .25 * sum(x[-1] == '-' for x in S[:-1])      # een woord met een koppelteken niet over twee ondertitels
                 if (beste is None or straf < beste[0]) and all(past(x) for x in S):
@@ -225,7 +235,7 @@ KLEEF = {'de', 'het', 'een', 'en', 'of', 'in', 'op', 'van', 'bij', 'naar', 'met'
 def ondertitel(fr, tekst, sz, y, breed, x=None):
     """Ondertitel met een zachte donkere band erachter; y = onderkant van de laatste regel, x = midden."""
     x = fr.shape[1] / 2 if x is None else x
-    R = regels(tekst, TEKST, sz, breed)
+    R = regels(bijeen(tekst, sz, breed), TEKST, sz, breed)
     G = [letters(r, TEKST, sz, KLEUR['creme'], max(3, sz // 9), 3) for r in R]
     stap = sz * 1.22
     h, w = int(len(R) * stap + sz * .5), int(max(g.shape[1] for g in G) + sz * 1.1)

@@ -10,6 +10,7 @@ import wave
 import numpy as np
 
 import maatje
+import opkomst
 
 HZ = 44100
 
@@ -85,6 +86,13 @@ def bocht(g, d=.9, deel=None, top=.62):
     return _rand(x[slice(*(int(q * HZ) for q in deel))] if deel else x, .06, .08)
 
 
+def pof(g, d=.42):
+    """Onkel springt uit de sneeuwhoop: een zachte, volle plof en sneeuw die wegstuift."""
+    t = _t(d)
+    x = .8 * _toon(70 + 130 * np.exp(-t / .03)) * np.exp(-t / .06) + _ruis(len(t), 250, 1800, g) * np.exp(-t / .07) * .8
+    return _rand(x + _ruis(len(t), 900, 4500, g) * np.minimum(1, t / .06) * np.exp(-t / .13) * .35, .006, .08)
+
+
 # De bochten in de clipjes: (duur van het clipje, seconden per bocht, waar hij in een bocht begint, moment van remmen, sterkte).
 # Zo zijn ze getekend (skien.py): het diepst is hij als een bocht voor twee derde om is.
 BOCHTEN = dict(ski_voor=(6., 1.4, .55, None, 1.), ski_achter=(6., 1.35, .2, None, 1.), ski_stop=(110 / 24, 1.35, .35, 2.3, 1.), ski_steil=(6., 1.15, .1, None, 1.15),
@@ -113,7 +121,7 @@ def in_bochten(l):
 
 
 # sterkte van elk geluidje; 1 = piek even hoog als die van de stem
-STERK = dict(wip=.17, plof=.42, hout=.34, plop=.30, fladder=.34, tjiep=.19, bocht=.32)
+STERK = dict(wip=.17, plof=.42, hout=.34, plop=.30, fladder=.34, tjiep=.19, bocht=.32, pof=.55)
 
 
 def momenten(spec, groet=None):
@@ -125,6 +133,10 @@ def momenten(spec, groet=None):
     in_clip = lambda t: any(a <= t < b for a, b in clips)
     if groet and not groet[1] and not in_clip(groet[0] + .4):
         uit += [(groet[0] + .14, wip, 1., {}), (groet[0] + .74, plof, 1., {})]
+    if spec.get('_opkomst') == 'sneeuw':
+        uit += [(opkomst.OMHOOG[0] + .02, pof, 1., {}), (opkomst.OMHOOG[1] + .15, plof, .5, {})]
+    elif spec.get('_opkomst') == 'hup':
+        uit += [(opkomst.HUP[1], plof, .7, {}), (opkomst.HUP[2], plof, 1., {})]
     met_prent = lambda t: any(p['soort'] == 'prent' and abs(p.get('van', 0) - t) < .3 for p in lagen)
     for i, l in enumerate(lagen):
         t = l.get('van', 0)
