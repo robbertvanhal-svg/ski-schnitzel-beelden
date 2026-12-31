@@ -109,6 +109,10 @@ Lees elk draaiboek na voor het inspreken: `python leesproef.py film.json`, of in
 lange zinnen, reclametaal, te weinig afwisseling in gevoel, te veel uitroepen en de slotgroet. Het zijn tips; een film gaat er niet op stuk.
 
 Voor het weerbericht maakt `weerpraat.zinnen(gebieden, dag)` per gebied een andere zin met dezelfde feiten, plus het gevoel per stuk.
+Liever nog `weerpraat.verhaal(gebieden, dag, ernst=False)`: dan bouwt het weerbericht op naar de winnaar van de dag (de meeste sneeuw, of zonder sneeuw de meeste zon).
+Je krijgt de gebieden in de nieuwe volgorde (gebruik die ook voor borden, kaart en ondertitels), de zinnen, een `aanloop` voor bij de kaart van heel Oostenrijk
+("Und wer gewinnt heute? Ratet mit!") en een `titel` voor het vraagbord. Zolang hij "Und der Gewinner ist …" zegt, houden bord, kaart en ondertitel de naam vanzelf nog geheim (`onthul`). Bij een gelijke stand of gevaarlijk weer zijn die twee leeg en blijft alles zoals het was.
+De winnaar is alleen de winnaar van de gebieden in het filmpje, dus zeg nooit dat het de meeste sneeuw van Oostenrijk is.
 `gevoel` bij een stem mag één naam zijn of een lijst met een naam per stuk zin.
 
 Bronnen: Alois Strimitzer over het Kasermandl in het Ennstal (musis.at, AA23), Franz Eiselt over Steirisch bij Rosegger

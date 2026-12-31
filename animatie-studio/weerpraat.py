@@ -3,11 +3,13 @@
     import weerpraat
     zinnen = weerpraat.zinnen(gebieden, '2026-12-24')
     # [{'de': ..., 'nl': ..., 'gevoel': [een naam per stuk zin]}, ...] in de volgorde van gebieden
+    v = weerpraat.verhaal(gebieden, '2026-12-24')          # met opbouw: de winnaar van de dag komt als laatste
 
 Een gebied is een dict met naam, sneeuw_cm, zon_uur en berg (graden), en als dat nodig is vol (de volledige naam voor de stem).
 Geef ook icoon mee (het icoon van de kaart): staat daar een wolk, dan zegt Onkel "af en toe zon" in plaats van "vaak zon".
 Getallen gaan voluit de stem in. De sneeuw is de verwachting voor vandaag, dus nergens staat dat hij al gevallen is. Elke dag begint de afwisseling ergens anders; dezelfde dag geeft altijd dezelfde zinnen."""
 import datetime
+import re
 
 EEN = ['null', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn',
        'fünfzehn', 'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn']
@@ -108,6 +110,91 @@ def zinnen(gebieden, dag):
                 z = dict(de=z['de'] + KOUDST[0].format(g=graden), nl=z['nl'] + KOUDST[1].format(g=f"{round(g['berg'])}°"), gevoel=z['gevoel'] + [KOUDST[2]])
         uit.append(z)
     return uit
+
+
+# De winnaar van de dag komt als laatste. Alleen feiten: hij heeft echt het meeste van de gebieden in dit filmpje.
+WINNAAR = {
+    'sneeuw': [
+        ('Und am meisten Schnee kriegt heute … {n}! {S}!', 'En de meeste sneeuw krijgt vandaag... {n}! {s}!', ('spanning', 'blij', 'trots')),
+        ('Und der Gewinner ist … {n}! {S} Neuschnee!', 'En de winnaar is... {n}! {s} verse sneeuw!', ('spanning', 'blij', 'trots')),
+        ('Das Beste kommt zum Schluss: {n}, mit {s} Neuschnee!', 'Het beste komt als laatste: {n}, met {s} verse sneeuw!', ('spanning', 'blij')),
+        ('Und Platz eins beim Neuschnee? {n}, mit {s}!', 'En op nummer één met verse sneeuw? {n}, met {s}!', ('vraag', 'blij')),
+    ],
+    'enige': [                                                                                   # nergens anders valt iets
+        ('Von den {N} kriegt heute nur eines Neuschnee … {n}! {S}!', 'Maar één van de {M} krijgt vandaag verse sneeuw... {n}! {s}!', ('spanning', 'blij', 'trots')),
+        ('Und der Gewinner ist … {n}! {S} Neuschnee, sonst hat keiner was.', 'En de winnaar is... {n}! {s} verse sneeuw, de rest krijgt niks.', ('spanning', 'blij', 'feit')),
+    ],
+    'zon': [
+        ('Und am meisten Sonne hat heute … {n}!', 'En de meeste zon heeft vandaag... {n}!', ('spanning', 'blij')),
+        ('Und der Gewinner ist … {n}, mit der meisten Sonne!', 'En de winnaar is... {n}, met de meeste zon!', ('spanning', 'blij')),
+        ('Das Beste kommt zum Schluss: {n}, mit der meisten Sonne!', 'Het beste komt als laatste: {n}, met de meeste zon!', ('spanning', 'blij')),
+        ('Und Platz eins bei der Sonne? {n}!', 'En op nummer één met zon? {n}!', ('vraag', 'blij')),
+    ],
+}
+AANLOOP = [('{N} Skigebiete, ein Gewinner. Ratet mit!', '{N} skigebieden, één winnaar. Raad je mee?', ('spanning', 'blij')),
+           ('Und wer gewinnt heute? Ratet mit!', 'En wie wint er vandaag? Raad je mee?', ('vraag', 'blij'))]
+TITEL = dict(sneeuw='Wie krijgt de meeste sneeuw?', enige='Wie krijgt er sneeuw?', zon='Wie krijgt de meeste zon?')
+TELWOORD = {3: 'Drie', 4: 'Vier', 5: 'Vijf', 6: 'Zes', 7: 'Zeven', 8: 'Acht'}
+
+
+def winnaar(gebieden):
+    """(soort, gebied) van de winnaar van de dag, of None als er geen duidelijke is. Gelijke stand telt niet, ook niet na afronden op hele centimeters."""
+    if len(gebieden) < 3:
+        return None
+    S = sorted(gebieden, key=lambda g: -g['sneeuw_cm'])
+    if round(S[0]['sneeuw_cm']) >= 1:
+        if round(S[0]['sneeuw_cm']) == round(S[1]['sneeuw_cm']):
+            return None
+        return ('enige' if S[1]['sneeuw_cm'] < .1 else 'sneeuw'), S[0]
+    Z = sorted(gebieden, key=lambda g: -g['zon_uur'])
+    return ('zon', Z[0]) if soort(Z[0]) == 'zon' and Z[0]['zon_uur'] >= Z[1]['zon_uur'] + 1 else None
+
+
+def verhaal(gebieden, dag, ernst=False):
+    """Het weerbericht met een opbouw: de winnaar van de dag (de meeste sneeuw, of zonder sneeuw de meeste zon) komt als laatste.
+    Geeft dict(gebieden = de nieuwe volgorde, zinnen = zoals zinnen(), aanloop = zin bij de kaart van heel Oostenrijk, titel = de vraag op het bord).
+    aanloop en titel zijn None als er geen duidelijke winnaar is of bij gevaarlijk weer (ernst=True); dan blijft alles zoals het was."""
+    w = None if ernst else winnaar(gebieden)
+    if not w:
+        return dict(gebieden=list(gebieden), zinnen=zinnen(gebieden, dag), aanloop=None, titel=None)
+    k, g = w
+    rij, n = [q for q in gebieden if q is not g] + [g], datetime.date.fromisoformat(dag).toordinal()
+    Z = zinnen(rij, dag)
+    de, nl, gevoel = WINNAAR[k][n % len(WINNAAR[k])]
+    s = cm(g['sneeuw_cm'])
+    Z[-1] = dict(de=de.format(n=g.get('vol', g['naam']), s=s, S=s[0].upper() + s[1:], N=zahl(len(rij))), nl=nl.format(n=g['naam'], s=f"{round(g['sneeuw_cm'])} cm", M=TELWOORD.get(len(rij), str(len(rij))).lower()), gevoel=list(gevoel))
+    de, nl, gevoel = AANLOOP[n % 2 if len(rij) in TELWOORD else 1]
+    return dict(gebieden=rij, zinnen=Z, titel=TITEL[k],
+                aanloop=dict(de=de.format(N=zahl(len(rij)).capitalize()), nl=nl.format(N=TELWOORD.get(len(rij))), gevoel=list(gevoel)))
+
+
+INLEIDING = re.compile(r'(?:Und am meisten (?:Schnee kriegt|Sonne hat) heute|Und der Gewinner ist|Das Beste kommt zum Schluss|Und Platz eins bei[^?]*|Von den \w+ kriegt heute nur eines Neuschnee)\s*[…:?]')
+
+
+def onthul(spec, woordtijden):
+    """Bij de winnaar verklappen bord, kaart en ondertitel de naam pas als Onkel hem zegt; tot dan staat de kaart van heel Oostenrijk er weer."""
+    if not spec.get('weerbeeld'):
+        return spec
+    L = spec.get('lagen', [])
+    for z in [z for l in L if l['soort'] == 'onkel' and isinstance(l.get('stem'), list) for z in l['stem']]:
+        m, W = INLEIDING.match(z.get('tekst') or ''), woordtijden(z)
+        if not m or not W:
+            continue
+        n, van = len(re.findall(r'\w+', m.group(0))), z.get('van', 0)
+        bij = lambda soort: next((l for l in L if l['soort'] == soort and abs(l.get('van', -9) - van) < .05), None)
+        b, o, k = bij('bord'), bij('ondertitel'), next((l for l in L if l['soort'] == 'kaart' and isinstance(l.get('licht'), list)), None)
+        d = re.match(r'(.+?(?:\.\.\.|:|\?|laatste)),?\s+(.+)', o['tekst']) if o else None
+        if not (b and k and d) or n >= len(W):
+            continue
+        t = round(van + W[n][0] - .08, 3)
+        if t - van < .5:
+            continue
+        zon = 'Sonne' in z['tekst']
+        L.insert(L.index(b), {**b, 'kop': 'De winnaar', 'tekst': TITEL['zon' if zon else 'enige' if 'nur eines' in z['tekst'] or 'sonst hat keiner' in z['tekst'] else 'sneeuw'], 'tot': t})
+        L.insert(L.index(o), {**o, 'tekst': d.group(1), 'tot': t})
+        b['van'], o['van'], o['tekst'] = t, t, d.group(2)[0].upper() + d.group(2)[1:]
+        k['licht'] = [q for a, i in k['licht'] for q in ([[a, -1], [t, i]] if abs(a - van) < .05 else [[a, i]])]
+    return spec
 
 
 if __name__ == '__main__':
