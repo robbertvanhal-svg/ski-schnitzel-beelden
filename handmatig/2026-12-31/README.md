@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (31 dec 2026).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2026-12-31.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/0831-story-weerbericht-2026-12-31/01-weerbericht-2026-12-31.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1400-reel-reel-06-do-31dec-skihotel-forsthofgut/01-reel-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
@@ -55,7 +66,7 @@ Bron: forsthofgut.at, gelezen op 30 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1405-story-story-06-do-31dec-skihotel-forsthofgut/01-story-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
