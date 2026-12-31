@@ -133,6 +133,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   (`weerborden` in `maak.py`). Past een kop ook iets kleiner niet op één regel, dan krijgt hij twee regels en blijft de kaart op zijn gewone plek.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,
   een naadloos rondje van 2 seconden).
+- `"dichtbij": "auto"` (bij `"regie": "auto"`) laat de camera in een lange zin naar Onkels gezicht springen. Een kaartje staat er dan alleen in het deel van de
+  zin waar het over gaat; hooguit twee keer per film (`dichtbij.py`). Staat uit in een weerbericht met kaart.
 - `"geluidjes": true` zet kleine, zelf uitgerekende tekenfilmgeluidjes op de beweging: de hoed wipt op, een bord tikt, een prent plopt, de vogel
   fladdert en tjiept, de ski's ruisen in elke bocht van een clipje en de kaartjes A en B ploppen (`geluidjes.py`). Ze blijven onder de stem; een getal maakt ze zachter (`.5`). Stil in films over gevaar.
 - `"geluiden": true` legt zelfgemaakte omgevingsgeluiden zacht onder de stem: wind buiten, knapperend vuur binnen, de sneeuwvlaag en

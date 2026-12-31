@@ -37,6 +37,7 @@ import slotzin
 from plekken import plekken
 import stem
 import klanken
+import dichtbij as Db
 import prent as Pr
 import teken as T
 
@@ -1575,7 +1576,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, skishot.plan, Kz.plan, Vw.plan, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, met_decors, Mj.maatje):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED)):
         spec = stap(spec)
     return spec
 
