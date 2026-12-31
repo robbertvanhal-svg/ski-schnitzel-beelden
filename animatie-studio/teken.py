@@ -388,13 +388,14 @@ _LUT = np.stack([np.clip(255 * (.055 + .83 * _r), 0, 255), np.clip(255 * (.040 +
                  np.clip(255 * (.050 + .955 * _r ** .95), 0, 255)], -1).astype(np.uint8)[None]
 
 
-def oude_film(fr, i, krassen=True):
-    """Warme kleuren, donkere hoeken en korrel. Met krassen=True ook trilling, stof en krassen (voor film)."""
+def oude_film(fr, i, krassen=True, rustig=False):
+    """Warme kleuren, donkere hoeken en korrel. Met krassen=True ook trilling, stof en krassen (voor film).
+    rustig=True (bij "vloeiend"): het beeld zweeft zacht in plaats van 12 keer per seconde te verspringen, met minder korrel en geen geflikker."""
     H, W = fr.shape[:2]
     g = np.random.default_rng(i // 2 + 900)
     t = i / 24
     if krassen:
-        dx, dy = 1.6 * math.sin(t * 2.3) + g.normal() * .7, 1.8 * math.sin(t * 1.7 + 1) + g.normal() * .9
+        dx, dy = 1.6 * math.sin(t * 2.3) + g.normal() * (0 if rustig else .7), 1.8 * math.sin(t * 1.7 + 1) + g.normal() * (0 if rustig else .9)
         fr = cv2.warpAffine(fr, np.array([[1.012, 0, dx - W * .006], [0, 1.012, dy - H * .006]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
 
     def hoeken():
@@ -406,16 +407,21 @@ def oude_film(fr, i, krassen=True):
         k = np.random.default_rng(i % 6).standard_normal((H * 2 // 3, W * 2 // 3)).astype(np.float32)
         return np.clip(cv2.resize(k, (W, H)) * 5 + 128, 0, 255).astype(np.uint8)
     fr = cv2.LUT(fr, _LUT)
-    fr = cv2.multiply(fr, onthoud(('hoeken', W, H), hoeken), scale=1 / 255 * (1 + (g.normal() * .009 if krassen else 0)))
-    k = np.roll(onthoud(('korrel', W, H, i % 6), korrel), (int(g.integers(0, H)), int(g.integers(0, W))), (0, 1))
-    fr = cv2.addWeighted(fr, 1, cv2.merge([k] * 3), 1, -128)
+    fr = cv2.multiply(fr, onthoud(('hoeken', W, H), hoeken), scale=1 / 255 * (1 + (g.normal() * .009 if krassen and not rustig else 0)))
+    if rustig:                                              # nieuwe korrel op elk beeld, niet om en om
+        g2 = np.random.default_rng(i + 5000)
+    else:
+        g2 = g
+    k = np.roll(onthoud(('korrel', W, H, i % 6), korrel), (int(g2.integers(0, H)), int(g2.integers(0, W))), (0, 1))
+    a = .5 if rustig else 1
+    fr = cv2.addWeighted(fr, 1, cv2.merge([k] * 3), a, -128 * a)
     if krassen:
-        for _ in range(g.poisson(1.6)):
+        for _ in range(g.poisson(.5 if rustig else 1.6)):
             x, y, r = int(g.integers(0, W)), int(g.integers(0, H)), int(g.integers(2, 6))
             kl = (225, 238, 244) if g.random() < .4 else (22, 24, 34)
             cv2.ellipse(fr, (x, y), (r, int(r * g.uniform(.4, 1.4)) + 1), g.uniform(0, 180), 0, 360, kl, -1, cv2.LINE_AA)
         h = np.random.default_rng(i // 20 + 77)
         if h.random() < .35:
-            x = int(h.integers(60, W - 60) + 2 * math.sin(i))
+            x = int(h.integers(60, W - 60) + 2 * math.sin(i / (9 if rustig else 1)))
             fr[:, x:x + 2] = np.clip(fr[:, x:x + 2].astype(np.int16) + 26, 0, 255)
     return fr
