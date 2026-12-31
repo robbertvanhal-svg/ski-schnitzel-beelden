@@ -183,6 +183,8 @@ def schrijf(naam, ids, duur, **spec):
     return s
 
 
+# juichen aan een volle tafel: handen samen voor de borst; van een halve 'juich' aan de beeldrand blijft een gestrekte arm over
+JUBEL = dict(L=[.15, -.42, 1.20], R=[-.15, -.42, 1.20], mond=[0, 1, .6], verr=1)
 LACH, STIL = [0, 0, 1], [0, 0, .35]                                    # luisteren met een glimlach
 LOS = dict(L=[.36, -.12, .93], R=[-.36, -.12, .93])
 VOUW = dict(L=[.09, -.36, 1.01], R=[-.09, -.36, .99])
@@ -259,7 +261,7 @@ wastl = figuur('wastl', P, Y2, HG, [[0, vouw(mond=[0, .3, 1])], [V['04'] - .25, 
 onkel = figuur('onkel', P, Y1, HG, [[0, zij(mond=STIL)], [V['04'] + .35, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24])], [V['05'] - .1, dict(basis='pasop', frons=.6)], [T('05', 'Heute', -.1), dict(basis='trots', knip=0)], [T('05', 'bis', -.1), dict(basis='wijs_omhoog')], [T('05', 'kracht', -.1), dict(basis='juich')]], ids,
                acties=[(T('05', 'kracht', .02), 'hop', .10), (V['05'] + .4, 'knik', 1)])
 resi = figuur('resi', P, Y1, HG, [[0, vouw(mond=[0, .3, 1])], [V['05'] + .5, dict(basis='schouders')], [T('05', 'bis'), dict(basis='verliefd', knip=0)]], ids, acties=[(E('04'), 'lach', 1.1), (V['05'] + 1.2, 'schud', .8)])
-poldi = figuur('poldi', P, Y2, HG, [[0, vouw(mond=[0, .3, 1])], [V['05'] + .4, zij()], [T('05', 'kracht', .1), dict(basis='juich')]], ids, acties=[(.1, 'lach', 1.0), (T('05', 'kracht', .15), 'hop', .13)], vast=[hoedje()])
+poldi = figuur('poldi', P, Y2, HG, [[0, vouw(mond=[0, .3, 1])], [V['05'] + .4, zij()], [T('05', 'kracht', .1), dict(JUBEL)]], ids, acties=[(.1, 'lach', 1.0), (T('05', 'kracht', .15), 'hop', .13)], vast=[hoedje()])
 lagen = [resi, onkel, poldi, wastl, *ondertitels(ids, duur)]
 scenes.append(schrijf('s03', ids, duur, achtergrond=STUBE, lagen=lagen, licht=BINNEN, shots=[shot(0, V['04'] - .2, 1.0, .5, .5, 1.05), shot(V['04'] - .15, V['05'] - .3, 1.75, .66, .56, 1.95), shot(V['05'] - .15, T('05', 'bis'), 1.42, .375, .47, 1.55), shot(T('05', 'bis', -.12), duur, 1.0, .5, .5, 1.06)]))
 
@@ -302,9 +304,9 @@ onkel = figuur('onkel', P, Y1, HG, [[0, vouw(verr=1)], [T('06', 'Es', -.1), dict
                vast=[vork('schnitzel', V['08'] + .3, dip + .28, draai=lijn((0, 0), (dip - .1, 0), (dip + .28, -118), (dip + 9, -118))), vork('leeg', weg + .05, None)], kijk=[(dip - .1, weg + .8, .5)])
 resi = figuur('resi', P, Y1, HG, [[0, dict(basis='armen_wijd')], [T('06', 'Es', -.1), vertel()], [E('06', .1), vouw()], *F2, [V['09'], vouw(verr=1)], [weg + .05, dict(basis='schrik', L=[.30, -.32, 1.26], R=[-.30, -.32, 1.26])], [weg + .9, zij(mond=[0, .3, 1])], [V['11'] - .05, dict(basis='vertel', knip=0)], [T('11', 'du', -.1), dict(basis='knipoog', kijk=[-1, 0])]], ids, schaduw=False,
               acties=[*A2, (weg + .7, 'lach', .8)], vast=[vork('brood', T('07', 'muss'), V['09'])], kijk=[(weg, V['11'], 'onkel')])
-wastl = figuur('wastl', P, Y2, HG, [[0, dict(basis='juich')], [.9, vouw(verr=1)], *F3, [V['09'] - .1, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24], kijk=[1, 0])], [T('09', 'Das', -.1), dict(basis='vertel', kijk=[1, 0])], [V['10'], zij()], [weg + .1, dict(basis='juich')], [weg + 1.0, vouw(mond=[0, .4, 1])]], ids, schaduw=False,
+wastl = figuur('wastl', P, Y2, HG, [[0, dict(JUBEL)], [.9, vouw(verr=1)], *F3, [V['09'] - .1, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24], kijk=[1, 0])], [T('09', 'Das', -.1), dict(basis='vertel', kijk=[1, 0])], [V['10'], zij()], [weg + .1, dict(JUBEL)], [weg + 1.0, vouw(mond=[0, .4, 1])]], ids, schaduw=False,
                acties=[(.05, 'hop', .10), *A3, (weg + .1, 'hop', .13), (weg + .8, 'lach', 1.3), (E('11'), 'lach', .8)], vast=[vork('brood', V['07'], V['08'] + .9), hoedje()])
-poldi = figuur('poldi', P, Y2, HG, [[0, dict(basis='juich')], [1.0, vouw(verr=1)], [V['07'] - .1, dict(basis='pasop', frons=.3, mond=[0, .6, .6])], [E('07', .1), vouw()], *F4, [weg + .15, dict(basis='juich')], [weg + 1.0, zij(mond=[0, .4, 1])]], ids, schaduw=False,
+poldi = figuur('poldi', P, Y2, HG, [[0, dict(JUBEL)], [1.0, vouw(verr=1)], [V['07'] - .1, dict(basis='pasop', frons=.3, mond=[0, .6, .6])], [E('07', .1), vouw()], *F4, [weg + .15, dict(JUBEL)], [weg + 1.0, zij(mond=[0, .4, 1])]], ids, schaduw=False,
                acties=[(.12, 'hop', .10), *A4, (weg + .15, 'hop', .14), (weg + .9, 'lach', 1.2)], vast=[vork('brood', V['08'], V['10'] + .6), hoedje()])
 lagen = [resi, onkel, wastl, poldi, *TAFEL, *KAARS, *spatten('kaasspat', weg, .5, .555, 14, 7, (.018, .036), 1.0, .62), knal('PLOP!', weg, weg + .95, .5, .45, .13, 'rood', draai=6),
          bord('Käsefondue', 'met brood ... en iets beters', .15, V['07'] - .15), *ondertitels(ids, duur)]
@@ -322,7 +324,7 @@ for k in range(8):
     z = 1 if k % 2 else -1
     K.append([k * .40, dict(L=[.20 + .05 * z, -.44, 1.02 + .04 * z], R=[-.12 + .05 * z, -.44, 1.02 - .04 * z], romp=[11, 0, 5 * z], mond=[.3, 0, .5], kijk=[0, -1], hoofd=[5, 0, 5 * z])])
 onkel = figuur('onkel', P, Y1, HG, [*K, [gaap, dict(L=[.16, -.36, 1.30], R=[-.24, -.42, 1.02], romp=[-4, 0, 0], hoofd=[-12, 4, 0], mond=[.5, .9, 0], knip=1)], [gaap + 1.3, dict(L=[.24, -.42, 1.04], R=[-.24, -.42, 1.04], mond=STIL, knip=.5)]], [], schaduw=False)
-poldi = figuur('poldi', P, Y2, .44, [[0, vouw(mond=[0, .4, 1])], [1.4, dict(basis='juich')], [2.4, vouw(mond=[0, .3, 1])], [gaap + .6, dict(basis='geheim', kijk=[-1, 0])]], [], schaduw=False, acties=[(.3, 'lach', 1.0), (1.45, 'hop', .12)], vast=[hoedje()], kijk=[(0, duur, 'onkel')])
+poldi = figuur('poldi', P, Y2, .44, [[0, vouw(mond=[0, .4, 1])], [1.4, dict(basis='geheim', kijk=[-1, 0], mond=LACH)], [2.4, vouw(mond=[0, .3, 1])], [gaap + .6, dict(basis='geheim', kijk=[-1, 0])]], [], schaduw=False, acties=[(.3, 'lach', 1.0), (1.45, 'hop', .12)], vast=[hoedje()], kijk=[(0, duur, 'onkel')])
 SX, SY = .5, .575
 r_ = random.Random(8)
 berg = [ding('sneeuwbal', SX + dx, SY + dy, w, belicht=False) for dx, dy, w in ((-.085, .012, .075), (.085, .012, .078), (-.04, -.010, .088), (.045, -.012, .090), (0, -.030, .080), (0, .014, .085))]
@@ -346,7 +348,7 @@ VARK = dict(L=[.16, -.40, 1.12], R=[-.16, -.40, 1.12])
 geef = T('12', 'Marzipan', -.2)
 pig = lambda a=None, b=None: pak('glueckspig', 'L', .30, [.72, .62], a, b)
 resi = figuur('resi', P, Y1, HG, [[0, {**VARK, 'mond': LACH, 'eigen_armen': 1}], [geef, dict(basis='armen_wijd')], [T('12', 'Das', -.1), vertel()], [E('12', .1), vouw()], [V['13'] + .3, zij()], [E('14', -.2), dict(basis='schrik', L=[.30, -.32, 1.26], R=[-.30, -.32, 1.26])], [E('14', .6), vouw(mond=[0, .4, 1])]], ids, acties=[(E('14', .6), 'lach', .8)], vast=[pig(None, geef)])
-kind = lambda wie, d: [[0, los(verr=1)], [.5 + d, dict(basis='juich')], [geef + d - .1, {**VARK, 'mond': [0, .5, 1], 'verr': 1}], [geef + 1.2 + d, {**VARK, 'L': [.15, -.38, 1.18], 'R': [-.17, -.38, 1.16], 'mond': LACH, 'knip': .5, 'hoofd': [0, 8, 0]}]]
+kind = lambda wie, d: [[0, los(verr=1)], [.5 + d, dict(JUBEL)], [geef + d - .1, {**VARK, 'mond': [0, .5, 1], 'verr': 1}], [geef + 1.2 + d, {**VARK, 'L': [.15, -.38, 1.18], 'R': [-.17, -.38, 1.16], 'mond': LACH, 'knip': .5, 'hoofd': [0, 8, 0]}]]
 poldi = figuur('poldi', P, Y2, HG, [*kind('poldi', .1), [V['13'], {**VARK, 'mond': LACH}], [E('14', .1), {**VARK, 'mond': [0, .4, 1]}]], ids, acties=[(.6, 'hop', .11), (geef + .2, 'hop', .10), (E('14', .2), 'lach', 1.0)], vast=[pig(geef + .05), hoedje()])
 wastl = figuur('wastl', P, Y2, HG, [*kind('wastl', .0), [V['13'] - .15, {**VARK, 'mond': [0, .4, .2], 'verr': 1, 'kijk': [1, 0]}], [E('13', .2), {**VARK, 'mond': STIL, 'verr': 1}], [E('14', .1), {**VARK, 'mond': [0, .4, 1]}]], ids, acties=[(.5, 'hop', .12), (geef + .1, 'hop', .09), (E('14', .25), 'lach', 1.0)], vast=[pig(geef), hoedje()])
 onkel = figuur('onkel', P, Y1, HG, [[0, dict(L=[.10, -.38, 1.30], R=[-.12, -.36, 1.08], mond=[0, .2, .5], kijk=[-.3, 1])], [V['13'] + .5, dict(basis='schrik', L=[.24, -.34, 1.20], R=[-.24, -.34, 1.20], mond=[.3, 0, .2])], [V['14'] - .1, dict(basis='schouders')], [T('14', 'Das', -.1), dict(L=[.13, -.42, 1.02], R=[-.13, -.42, 1.02], mond=LACH, knip=.5, romp=[-5, 0, 0], buik=1)],
@@ -374,7 +376,7 @@ poldi = figuur('poldi', P, Y2, HG, [[0, dict(L=[.26, -.40, 1.12], R=[-.26, -.34,
                vast=[pak('gietlepel', 'L', .30, [.85, .38], None, T('15', 'Die', -.05), draai=lijn((-1, 0), (giet - .1, 0), (giet + .2, 32), (giet + 9, 32)), spiegel=True), hoedje()], kijk=[(0, giet + .6, .5)])
 resi = figuur('resi', P, Y1, HG, [[0, vouw()], [giet, dict(basis='schrik', L=[.28, -.32, 1.24], R=[-.28, -.32, 1.24])], [giet + .8, vouw()], [V['16'] - .3, {**toon, 'mond': [0, .5, .8], 'verr': 1}], [T('16', 'Das', -.1), {**toon, 'mond': LACH, 'knip': .5, 'hoofd': [0, 7, 0]}], [V['17'] + .4, {**toon, 'L': [.34, -.38, 1.08], 'mond': LACH}], [V['19'], vouw(mond=[0, .3, 1])]], ids, schaduw=False,
               acties=[(E('19', .1), 'lach', .8)])
-wastl = figuur('wastl', P, Y2, HG, [[0, vouw(verr=1)], [giet, dict(basis='juich')], [giet + .9, vouw()], [V['17'] - .3, {**toon, 'mond': [0, .8, .4], 'verr': 1}], [E('17', .1), {**toon, 'L': [.30, -.38, 1.08], 'mond': LACH}], [V['19'], vouw(mond=[0, .3, 1])]], ids, schaduw=False,
+wastl = figuur('wastl', P, Y2, HG, [[0, vouw(verr=1)], [giet, dict(basis='schrik', L=[.28, -.32, 1.22], R=[-.28, -.32, 1.22])], [giet + .9, vouw()], [V['17'] - .3, {**toon, 'mond': [0, .8, .4], 'verr': 1}], [E('17', .1), {**toon, 'L': [.30, -.38, 1.08], 'mond': LACH}], [V['19'], vouw(mond=[0, .3, 1])]], ids, schaduw=False,
                acties=[(giet + .05, 'hop', .10), (T('17', 'Ski'), 'hop', .10), (E('19', .1), 'lach', .9)], vast=[hoedje()])
 onkel = figuur('onkel', P, Y1, HG, [[0, zij()], [giet, dict(basis='schrik', L=[.30, -.32, 1.24], R=[-.30, -.32, 1.24])], [giet + .9, vouw(verr=1)], [V['18'] - .35, {**toon, 'mond': LACH, 'verr': 1}], [T('18', 'Schnitzel', -.15), {**toon, 'L': [.38, -.34, 1.24], 'R': [-.24, -.36, 1.10], 'mond': [0, 1, .4], 'verr': 1}], [V['19'] + .3, {**toon, 'mond': [.2, 0, .3], 'frons': -1}],
                                     [E('19', .05), {**toon, 'mond': LACH, 'knip': 1, 'L': [.24, -.38, 1.10], 'R': [-.15, -.38, 1.10], 'hoofd': [3, 9, 0]}]], ids, schaduw=False, acties=[(T('18', 'Schnitzel'), 'hop', .09)])
@@ -396,7 +398,7 @@ eet = T('39', 'Nur', -.1)
 onkel = figuur('onkel', P, Y1, HG, [[0, vouw()], [V['38'] + 1.0, dict(basis='denk')], [V['39'] - .1, dict(basis='trots', knip=0)], [T('39', 'Schnitzel', -.1), dict(basis='armen_wijd')], [eet, dict(L=[.24, -.40, 1.20], wL=1, tL=0, R=[-.20, -.36, 1.04], mond=[0, .6, .3], verr=1)], [T('39', 'zu', -.1), dict(L=[.24, -.36, 1.06], R=[-.24, -.40, 1.20], wR=1, tR=0, mond=[0, .6, .3], verr=1)],
                                     [T('39', 'am', -.1), dict(basis='vertel')], [E('39', .1), dict(basis='trots', knip=1)], [E('40', -.2), dict(basis='denk', knip=0)], [V['41'] - .1, dict(basis='verliefd', knip=.5)], [T('41', 'träume', -.1), dict(basis='verliefd')]], ids, acties=[(T('39', 'Schnitzel'), 'hop', .08), (E('39', .1), 'knik', 1)])
 resi = figuur('resi', P, Y1, HG, [[0, vertel()], [E('38', .1), vouw(verr=1)], [T('39', 'Schnitzel', .3), dict(basis='schrik', L=[.28, -.32, 1.22], R=[-.28, -.32, 1.22])], [eet + .4, dict(basis='schouders', mond=STIL)], [E('39', .1), zij(mond=[0, .3, 1])], [V['41'] + .5, dict(basis='verliefd', knip=0)]], ids, acties=[(eet + .9, 'schud', .9), (E('39', .2), 'lach', .8)])
-wastl = figuur('wastl', P, Y2, HG, [[0, los(verr=1)], [eet + .3, vouw(mond=[0, .3, 1])], [V['40'] - .15, dict(basis='geheim', kijk=[-1, 0])], [E('40', .15), vouw(verr=1)], [T('41', 'träume', .2), dict(basis='juich')]], ids, acties=[(eet + .6, 'lach', 1.1), (T('41', 'träume', .2), 'hop', .13)], vast=[hoedje()])
+wastl = figuur('wastl', P, Y2, HG, [[0, los(verr=1)], [eet + .3, vouw(mond=[0, .3, 1])], [V['40'] - .15, dict(basis='geheim', kijk=[-1, 0])], [E('40', .15), vouw(verr=1)], [T('41', 'träume', .2), vouw(mond=[0, .8, .5], verr=1, kijk=[-.6, 1])]], ids, acties=[(eet + .6, 'lach', 1.1), (T('41', 'träume', .2), 'hop', .13)], vast=[hoedje()])
 droom = [ding('schnitzel', lijn(*((T('41', 'träume') + d + .2 * q, x + .02 * math.sin(q + d * 4)) for q in range(9))), lijn(*((T('41', 'träume') + d + .2 * q, .36 - .020 * q) for q in range(9))), w, T('41', 'träume') + d, duur + 1, belicht=False) for d, x, w in ((0, .42, .12), (.3, .62, .10), (.65, .50, .14))]
 lagen = [resi, onkel, wastl, *droom, bord('Goede voornemens', 'voor 2027', .1, V['39'] - .1), *ondertitels(ids, duur)]
 scenes.append(schrijf('s06v', ids, duur, achtergrond=STUBE, lagen=lagen, licht=BINNEN, shots=[shot(0, V['39'] - .15, 1.0, .5, .5, 1.05), shot(V['39'] - .12, V['40'] - .2, 1.45, .5, .46, 1.60), shot(V['40'] - .17, V['41'] - .15, 1.55, .80, .53, 1.62), shot(V['41'] - .12, duur, 1.15, .5, .49, 1.05)]))
@@ -442,12 +444,12 @@ duur = t + .85
 KF['s08'] = dict(plop=plop, raak=raak)
 FLES = dict(L=[.31, -.40, 1.12], R=[.02, -.42, 1.06])
 onkel = figuur('onkel', P, Y1, HG, [[0, slaap()], [1.0, slaap(rek=1.03)], [2.0, slaap()], [raak, dict(basis='schrik', vaart=1.5)], [V['23'] - .05, dict(basis='schrik', L=[.36, -.28, 1.22], R=[-.36, -.28, 1.22], kijk=[-1, 0], hoofd=[0, 0, -20])], [T('23', 'Wo', -.05), dict(basis='schrik', L=[.36, -.28, 1.22], R=[-.36, -.28, 1.22], kijk=[1, 0], hoofd=[0, 0, 20])],
-                                    [T('23', 'Ist', -.1), dict(basis='denk', knip=[.5, 0])], [V['24'] + .3, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24])], [hup + .3, dict(basis='juich')]], ids, schaduw=False, acties=[(raak, 'klap', 1.), (raak + .02, 'hop', .16), (hup + .3, 'hop', .12)],
+                                    [T('23', 'Ist', -.1), dict(basis='denk', knip=[.5, 0])], [V['24'] + .3, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24])], [hup + .3, dict(JUBEL)]], ids, schaduw=False, acties=[(raak, 'klap', 1.), (raak + .02, 'hop', .16), (hup + .3, 'hop', .12)],
                vast=[pak('glueckspig', 'hoed', .26, [.52, .90], None, raak)], kijk=[(0, V['24'], None)])
 resi = figuur('resi', P, Y1, HG, [[0, {**FLES, 'mond': LACH, 'verr': 1}], [T('22', 'Jetzt', -.1), {**FLES, 'mond': [0, .4, .8], 'knip': [0, 1]}], [plop - .35, dict(L=[.30, -.44, 1.06], R=[.04, -.44, 1.06], romp=[8, 0, 0], mond=[.4, 0, 0], frons=1, knip=.5)], [plop, dict(L=[.34, -.38, 1.20], R=[-.20, -.38, 1.12], romp=[-6, 0, 0], mond=[0, 1, .4], verr=1, vaart=1.4)],
                                   [raak + .4, {**FLES, 'mond': [0, .4, 1]}], [hup, {**FLES, 'mond': LACH}]], ids, schaduw=False, acties=[(raak + .5, 'lach', 1.4)], vast=[pak('sektfles', 'L', .15, [.5, .62], draai=-9)], kijk=[(0, raak, None), (raak, V['24'], 'onkel')])
-wastl = figuur('wastl', P, Y2, HG, [[0, vouw(verr=1)], [plop, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24])], [raak + .1, dict(basis='juich')], [V['23'] + .6, vouw(mond=[0, .4, 1])], [hup + .2, dict(basis='juich')]], ids, schaduw=False, acties=[(raak + .1, 'hop', .12), (V['23'] + .5, 'lach', 1.3), (hup + .2, 'hop', .13)], vast=[hoedje()])
-poldi = figuur('poldi', P, Y2, HG, [[0, vouw(verr=1)], [plop - .4, dict(L=[.17, -.33, 1.40], R=[-.17, -.33, 1.40], knip=1, mond=STIL)], [raak + .1, dict(basis='juich')], [V['23'] + .6, vouw(mond=[0, .4, 1])], [V['24'] - .1, dict(basis='vertel', kijk=[-1, 0])], [hup, dict(basis='juich')]], ids, schaduw=False, acties=[(raak + .15, 'hop', .12), (hup + .05, 'hop', .14), (V['23'] + .7, 'lach', 1.0)], vast=[hoedje()])
+wastl = figuur('wastl', P, Y2, HG, [[0, vouw(verr=1)], [plop, dict(basis='schrik', L=[.36, -.28, 1.24], R=[-.36, -.28, 1.24])], [raak + .1, dict(JUBEL)], [V['23'] + .6, vouw(mond=[0, .4, 1])], [hup + .2, dict(JUBEL)]], ids, schaduw=False, acties=[(raak + .1, 'hop', .12), (V['23'] + .5, 'lach', 1.3), (hup + .2, 'hop', .13)], vast=[hoedje()])
+poldi = figuur('poldi', P, Y2, HG, [[0, vouw(verr=1)], [plop - .4, dict(L=[.17, -.33, 1.40], R=[-.17, -.33, 1.40], knip=1, mond=STIL)], [raak + .1, dict(JUBEL)], [V['23'] + .6, vouw(mond=[0, .4, 1])], [V['24'] - .1, dict(basis='vertel', kijk=[-1, 0])], [hup, dict(JUBEL)]], ids, schaduw=False, acties=[(raak + .15, 'hop', .12), (hup + .05, 'hop', .14), (V['23'] + .7, 'lach', 1.0)], vast=[hoedje()])
 FX, FY = .765, .360                                                    # hals van de fles
 kx, ky = boog(plop, raak, (FX, FY), (.385, .30), .10)
 kx2, ky2 = boog(raak, raak + .75, (.385, .30), (.06, .50), .12)
