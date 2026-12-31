@@ -132,8 +132,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Met `"weerbeeld": true` en een kaart staan de koppen op één regel, zijn alle borden even hoog en hangt de kaart er vlak onder, zonder bord of hoed te bedekken
   (`weerborden` in `maak.py`). Past een kop ook iets kleiner niet op één regel, dan krijgt hij twee regels en blijft de kaart op zijn gewone plek.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,
-- Prentjes `gondel` (vanzelf als de zin over een gondel of cabinelift gaat), `fakkels` ("17:00" of niets) en `noodset` (lawinepieper, schep en sonde). Dezelfde `@naam` komt nooit twee keer op één bord.
   een naadloos rondje van 2 seconden).
+- Prentjes `gondel` (vanzelf als de zin over een gondel of cabinelift gaat), `fakkels` ("17:00" of niets) en `noodset` (lawinepieper, schep en sonde). Dezelfde `@naam` komt nooit twee keer op één bord.
 - `"dichtbij": "auto"` (bij `"regie": "auto"`) laat de camera in een lange zin naar Onkels gezicht springen. Een kaartje staat er dan alleen in het deel van de
   zin waar het over gaat; hooguit twee keer per film (`dichtbij.py`). Staat uit in een weerbericht met kaart.
 - `"geluidjes": true` zet kleine, zelf uitgerekende tekenfilmgeluidjes op de beweging: de hoed wipt op, een bord tikt, een prent plopt, de vogel
