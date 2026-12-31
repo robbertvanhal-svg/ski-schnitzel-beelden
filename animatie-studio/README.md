@@ -109,6 +109,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   Zonder `woorden` volgt de mond het volume, zoals eerst. De Steirische stem met gevoel staat in `stem.py`, uitleg in `STEM.md`.
 - Met `vloeiend` en `woorden` samen zet hij vanzelf kracht bij de langste woorden: een knikje, wenkbrauwen, veer en een kleine
   handbeweging. De armen blijven daarbij altijd laag en gebogen.
+- Bij `vloeiend` zweeft het oude-filmbeeld zacht (`rustig` in `teken.oude_film`). Zonder dat versprong het hele beeld 12 keer per
+  seconde een beeldpunt, en dat zag eruit als haperen.
 - `"vloeiend": "licht"`: rustige beweging vloeiend, snelle beweging op 12 tekeningen per seconde. Vraagt minder tekeningen dan `false`
   (245 tegen 286 voor 24 s) en is dus de goede keuze voor de dagelijkse films.
 - Op de maat (alleen bij `jaren50`): Onkel veert op de tellen van het eerste bestand in `geluid`. Zit daar al stem in gemengd, geef dan het lied zelf als

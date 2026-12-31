@@ -1421,7 +1421,7 @@ def met_titel(spec, t, film, kwaliteit):
         a = (m.astype(np.float32) / 255)[..., None]
         fr = (eerste_beeld(spec, 0, film, kwaliteit) * a + fr * (1 - a)).astype(np.uint8)
         return fr
-    return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film)
+    return T.oude_film(fr, int(t * FPS + 1e-6), krassen=film, rustig=bool(spec.get('vloeiend')))
 
 
 CLIPS = os.path.join(T.BEELDEN, 'clips')
@@ -1509,7 +1509,7 @@ def beeld(spec, t, film, kwaliteit):
         for l in spec.get('lagen', []):
             teken_laag(fr, spec, l, t, film, kwaliteit)
     if spec.get('oude_film', True):
-        fr = T.oude_film(fr, int(t * FPS + 1e-6), krassen=film)
+        fr = T.oude_film(fr, int(t * FPS + 1e-6), krassen=film, rustig=bool(spec.get('vloeiend')))
     return fr
 
 
