@@ -54,7 +54,32 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-07-do-31dec-silvester-saalbach.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1200-reel-reel-07-do-31dec-silvester-saalbach/01-reel-07-do-31dec-silvester-saalbach.mp4)
+- Tags: @saalbach_com
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: vandaag is het oudejaarsavond, en in Saalbach Hinterglemm (@saalbach_com) komen de fakkels al vroeg op de avond de berg af 🔥
+🔥 Saalbach: om 17 uur op de Turmwiese, met een pistenbully-show met een Weense wals, een ski- en snowboardshow met vlaggenparade en formaties en de traditionele fakkelafdaling.
+🔥 Hinterglemm: om 17.30 uur bij de Unterschwarzachbahn. Beide shows duren ongeveer 45 minuten.
+🎆 Jausern: om 17.30 uur een fakkelafdaling op de Jausernabfahrt, en om middernacht het grote Silvester-vuurwerk.
+De toegang is gratis. Wijzigingen voorbehouden.
+
+Jij vanavond: fakkels vroeg op de avond 🅰 of vuurwerk om middernacht 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+oudejaarsavond in de sneeuw · Silvester Oostenrijk · Saalbach Hinterglemm · fakkelafdaling · skivakantie Oostenrijk
+
+Bron: saalbach.com, gelezen op 31 dec 2026.
+
+#wintersport #oostenrijk #skivakantie #silvester #saalbach
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1400-reel-reel-06-do-31dec-skihotel-forsthofgut/01-reel-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
@@ -75,7 +100,7 @@ Bron: forsthofgut.at, gelezen op 30 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-06-do-31dec-skihotel-forsthofgut.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2026-12-31/1405-story-story-06-do-31dec-skihotel-forsthofgut/01-story-06-do-31dec-skihotel-forsthofgut.mp4)
 - Tags: @naturhotelforsthofgut @skicircus
