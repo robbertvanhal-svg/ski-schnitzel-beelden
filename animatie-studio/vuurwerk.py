@@ -23,7 +23,7 @@ KLEUREN = [((40, 176, 255), (60, 60, 236)), ((66, 58, 240), (90, 220, 255)), ((8
 SKIHUT = [[(0, .425), (.485, .215), (1, .435), (1, .75), (0, .75)]]
 STATION = [[(.40, .37), (1, .37), (1, .70), (.47, .70)], [(0, .33), (.16, .33), (.28, .46), (.28, .60), (0, .60)]]
 # Gebouwen die voor de lucht staan, in delen van de decortekening. Alleen in deze decors is er genoeg lucht voor vuurwerk.
-GEBOUWEN = {'bergtop': [], 'loipe': [], 'piste': [], 'skihut_buiten': SKIHUT, 'skihut_buiten_leeg': SKIHUT, 'dalstation': STATION, 'dalstation_leeg': STATION,
+GEBOUWEN = {'bergtop': [], 'feestveld': [], 'loipe': [], 'piste': [], 'skihut_buiten': SKIHUT, 'skihut_buiten_leeg': SKIHUT, 'dalstation': STATION, 'dalstation_leeg': STATION,
             'kerstpad': [[(.515, .445), (.575, .335), (.635, .445), (.62, .60), (.545, .60)], [(.10, .60), (.10, .51), (.24, .452), (.40, .52), (.46, .475), (.52, .52), (.60, .52), (.73, .452), (.87, .52), (.87, .62)],
                          [(-.02, .69), (.06, .345), (.13, .55), (.15, .355), (.24, .52), (.24, .69)], [(.84, .69), (.84, .52), (.905, .36), (.94, .50), (.965, .345), (1.02, .60), (1.02, .69)]],
             'berghut_buiten': [[(.03, .55), (.10, .475), (.86, .505), (.95, .59), (.95, .75), (.03, .75)]],

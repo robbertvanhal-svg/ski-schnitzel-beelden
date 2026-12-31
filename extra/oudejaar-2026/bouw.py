@@ -246,7 +246,7 @@ onkel = figuur('onkel', P, .845, .50, [[0, slaap()], [1.4, slaap(rek=1.03)], [2.
 onkel['beweging']['aandacht'] = [[0, None]]
 lagen = [onkel, *TAFEL, ding('soep', .5, .575, .30), *KAARS, *zzz(.2, duur - .3, .60, .34), bord('Vorig jaar', 'negen uur in de avond', .1, duur + 1), *ondertitels(ids, duur)]
 lagen += spatten('kaasspat', V['03'] + .5, .5, .55, 6, 3, (.012, .022), .7)
-scenes.append(schrijf('s02', ids, duur, achtergrond=STUBE, lagen=lagen, licht=BINNEN, shots=[shot(0, V['03'], 1.05, .5, .48, 1.12), shot(V['03'] - .1, duur, 1.62, .5, .49, 1.78)]))
+scenes.append(schrijf('s02', ids, duur, achtergrond=dict(naam='kerststube', zoom=1.0), lagen=lagen, licht=BINNEN, shots=[shot(0, V['03'], 1.05, .5, .48, 1.12), shot(V['03'] - .1, duur, 1.62, .5, .49, 1.78)]))
 
 # ================================================================ 3. het bewijs en de belofte
 ids = ['04', '05']
@@ -473,7 +473,7 @@ HELM = dict(helm=1, bril=1)
 DRAAG = dict(R=[-.40, -.26, 1.00], L=[.34, -.14, .95], eigen_armen=1)
 resi = figuur('resi', P, Y1, HG, [[0, los()], [V['26'] - .1, dict(eigen_armen=1, L=[.36, -.12, .93], R=[-.34, -.34, 1.12], mond=[0, .4, .3], verr=1)], [E('26', .1), los()], [E('27', .1), los(knip=.5)]], ids, x=drijf('resi', .012, .9), pas=.43, wereld=grond, acties=[(E('27', .1), 'lach', .8)], kijk=[(V['26'] - .2, E('27', .5), 'onkel')])
 onkel = figuur('onkel', P, Y1, HG, [[0, {**DRAAG, 'mond': LACH}], [V['25'], {**DRAAG, 'mond': [0, .5, .3]}], [T('25', 'Und', -.1), {**DRAAG, 'L': [.36, -.32, 1.14], 'mond': [0, .5, .3], 'verr': 1}], [E('25', .1), {**DRAAG, 'mond': LACH}], [V['27'] - .1, {**DRAAG, 'L': [.14, -.36, 1.20], 'mond': LACH, 'knip': .5}]], ids, x=drijf('onkel', .010, .7), pas=.46, wereld=grond, uitrusting='ski',
-               vast=[pak('raketten', 'R', .23, [.5, .74], draai=16)], acties=[(V['27'] + .1, 'knik', 1)])
+               vast=[pak('raketten', 'R', .20, [.5, .50], draai=16)], acties=[(V['27'] + .1, 'knik', 1)])
 wastl = figuur('wastl', P, Y2, HG, [[0, los()], [V['26'] + .6, los(verr=1)]], ids, x=drijf('wastl', .022, 1.3), pas=.33, wereld=grond, acties=[(.9, 'hop', .10), (2.6, 'hop', .11), (5.2, 'hop', .10), (E('26'), 'lach', .9), (E('27', .1), 'hop', .10)])
 poldi = figuur('poldi', P, Y2, HG, [[0, los()], [3.2, los(verr=1)]], ids, x=drijf('poldi', .020, 1.1), pas=.34, wereld=grond, acties=[(1.7, 'hop', .10), (4.0, 'hop', .11), (6.4, 'hop', .10), (E('26', .1), 'lach', .9)])
 for l in (onkel,):
@@ -482,15 +482,15 @@ for l in (onkel,):
         h.pop('sjaal', None)
 lagen = [ding('dorpsstraat', mee(.42, 1.62), .430, 4.7, belicht=False), ding('sneeuwstrook', mee(1., 2.1), .780, 5.0, belicht=False), dict(soort='sneeuw', aantal=130), resi, onkel, wastl, poldi,
          dict(soort='voorgrond', naam='denneboom', x=mee(1.75, 2.1), y=1.06, breedte=.50, wazig=9, donker=.35), dict(soort='voorgrond', naam='denneboom', x=mee(1.75, 4.3), y=1.08, breedte=.56, wazig=11, donker=.35),
-         bord('Vuurwerk', 'alleen buiten het dorp', T('25', 'Und', -.1), V['26'] - .15), *ondertitels(ids, duur)]
+         {**bord('Vuurwerk', 'alleen buiten het dorp', T('25', 'Und', -.1), V['26'] - .15), 'y': .105}, *ondertitels(ids, duur)]
 NACHT = dict(ramen_vanaf=.45)
 scenes.append(schrijf('s09', ids, duur, achtergrond=dict(naam='kerstpad', zoom=1.5, x=lijn((0, .40), (duur, .52)), y=.40), lagen=lagen, licht=MAAN, nacht=NACHT,
-                      shots=[shot(0, T('25', 'Und'), 1.0, .5, .5, 1.05), shot(T('25', 'Und', -.1), E('25', .1), 1.30, .60, .50, 1.38), shot(V['26'] - .2, V['27'] - .15, 1.45, .74, .49, 1.52), shot(V['27'] - .12, duur, 1.60, .605, .47, 1.75)]))
+                      shots=[shot(0, T('25', 'Und'), 1.12, .5, .55, 1.17), shot(T('25', 'Und', -.1), E('25', .1), 1.18, .57, .53, 1.24), shot(V['26'] - .2, V['27'] - .15, 1.45, .74, .55, 1.52), shot(V['27'] - .12, duur, 1.60, .605, .52, 1.75)]))
 
 # ================================================================ 10. de lont
 ids = ['28']
 P = dict(onkel=.34)
-VELD = dict(naam='bergdorp', zoom=1.0)
+VELD = dict(naam='feestveld', zoom=1.0)
 HG = .44
 POTX, POTY = .76, .735
 aan = 1.55
@@ -500,12 +500,12 @@ duur = E('28', 1.35)
 KF['s10'] = dict(aan=aan, weg=weg)
 steek = dict(L=[.40, -.42, .72], R=[-.20, -.34, .92], romp=[24, 0, 8], heup=[0, .06, -.12], mond=[.2, 0, .3], kijk=[1, -.8], hoofd=[0, 0, 12])
 onkel = figuur('onkel', P, .800, HG, [[0, los()], [.55, dict(L=[.28, -.40, 1.0], R=[-.24, -.36, 1.0], mond=LACH, kijk=[1, -.5])], [aan - .65, steek], [aan + .35, dict(basis='schrik', L=[.34, -.30, 1.22], R=[-.34, -.30, 1.22])], [V['28'] + .5, dict(basis='pasop', frons=.4)], [weg, los(mond=[0, .8, .3], verr=1)]], ids, uitrusting='ski',
-               x=lijn((-3, -.6), (-1, -.15), (.5, .34), (weg + .05, .34), (weg + .5, .27), (weg + 1.6, -.36), (weg + 9, -.37)), pas=.27, vast=[pak('lontstok', 'L', .27, [.88, .32], .35, aan + .35, spiegel=True)], acties=[(aan + .35, 'hop', .10)], kijk=[(0, V['28'], POTX)])
+               x=lijn((-3, -.6), (-1, -.15), (.5, .34), (weg + .05, .34), (weg + .5, .27), (weg + 1.6, -.36), (weg + 9, -.37)), pas=.27, vast=[pak('lontstok', 'L', .25, [.88, .32], .35, aan + .35, spiegel=True, draai=-14)], acties=[(aan + .35, 'hop', .10)], kijk=[(0, V['28'], POTX)])
 for _, h in onkel['houding']:
     h.update(HELM)
     h.pop('sjaal', None)
 LONT = [(POTX - .150, POTY + .010), (POTX - .140, POTY - .012), (POTX - .115, POTY - .034), (POTX - .080, POTY - .046)]
-vonk = dict(soort='lantaarn', x=lijn(*((aan + .1 + (duur - aan) * i / 3, p[0]) for i, p in enumerate(LONT))), y=lijn(*((aan + .1 + (duur - aan) * i / 3, p[1]) for i, p in enumerate(LONT))), straal=[[0, .02], [aan + .4, .05], [aan + .8, .03], [aan + 1.2, .05], [aan + 1.7, .03], [aan + 2.4, .055], [duur, .04]], sterkte=.95, van=round(aan + .1, 2))
+vonk = dict(soort='lantaarn', x=lijn(*((aan + .1 + (duur - aan) * i / 3, p[0]) for i, p in enumerate(LONT))), y=lijn(*((aan + .1 + (duur - aan) * i / 3, p[1]) for i, p in enumerate(LONT))), straal=[[0, .012], [aan + .4, .026], [aan + .8, .016], [aan + 1.2, .026], [aan + 1.7, .016], [aan + 2.4, .028], [duur, .02]], sterkte=.95, van=round(aan + .1, 2))
 lagen = [ding('vuurpot', POTX, POTY, .34, belicht=False, helder=True), onkel, vonk, dict(soort='sneeuw', aantal=70), *ondertitels(ids, duur)]
 scenes.append(schrijf('s10', ids, duur, achtergrond=VELD, lagen=lagen, licht=MAAN, nacht=NACHT, shots=[shot(0, aan - .6, 1.0, .5, .5, 1.04), shot(aan - .55, V['28'] - .1, 1.42, .53, .60, 1.55), shot(V['28'] - .08, duur, 1.0, .5, .5)]))
 
@@ -569,7 +569,7 @@ while q < duur - .1:
 VW += [[proosten + .8, .5, .20, .20, 'hart']]
 PAD = dict(naam='kerstpad', zoom=1.0)
 lagen = [resi, onkel, poldi, wastl, dict(soort='sneeuw', aantal=60), *[{**z, 'helder': True} for i, (a, b) in enumerate(((.2, boem), (.8, boem + .2), (.5, V['32']), (.15, E('32')), (.85, E('32', .3)))) for z in snippers(b, a, .50, 60 + i, 14)], *ondertitels(ids, duur)]
-scenes.append(schrijf('s12', ids, duur, achtergrond=PAD, lagen=lagen, licht=MAAN, nacht=NACHT, vuurwerk=VW, shots=[shot(0, stuk2 - .1, 1.0, .5, .5), shot(V['33'] - .12, T('33', 'Und', -.1), 1.55, .625, .54, 1.68), shot(T('33', 'Und', -.08), duur, 1.0, .5, .5, 1.05)]))
+scenes.append(schrijf('s12', ids, duur, achtergrond=VELD, lagen=lagen, licht=MAAN, nacht=NACHT, vuurwerk=VW, shots=[shot(0, stuk2 - .1, 1.0, .5, .5), shot(V['33'] - .12, T('33', 'Und', -.1), 1.55, .625, .54, 1.68), shot(T('33', 'Und', -.08), duur, 1.0, .5, .5, 1.05)]))
 
 # ================================================================ 12b. het grote vuurwerk
 ids = ['42']
