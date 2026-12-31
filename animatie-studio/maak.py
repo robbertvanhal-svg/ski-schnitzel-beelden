@@ -33,6 +33,7 @@ import keuze as Kz
 import weerbeeld as Wb
 import maatslag
 import naast
+import opkomst as Ok
 import slotzin
 from plekken import plekken
 import stem
@@ -633,17 +634,24 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     z *= zs / tekenmaat(shot_basis(spec, t))                           # de tekening is voor dit shot al groter gemaakt
     x, y, m = nu(laag.get('x', .5), t) * W, nu(laag.get('y', .95), t) * H, hoogte * H / LENGTE
     x, y, m, hoogte = ((x / W - cx) * zs + .5) * W, ((y / H - cy) * zs + .5) * H, m * zs, hoogte * zs
+    x0, y0, (dx, dy) = x, y, Ok.verzet(spec, t, W, hoogte * H)          # de eerste seconde: hij springt uit de sneeuw of het beeld in
+    x, y = x + dx, y + dy
+    diep = Ok.onder_de_grond(spec, t)
     if lichtspec(spec):
-        if laag.get('schaduw', True) and y < H * 1.3:
+        if laag.get('schaduw', True) and y < H * 1.3 and not diep:
             slagschaduw(fr, l, info['voet'], x, y, z, spec, W, H)
         sleutel = (o['uit'], shot_basis(spec, t), int(t * tekeningen(spec) + 1e-6))      # het licht verandert per tekening, niet per beeld
         if T._cache.get('belicht', (None,))[0] != sleutel:
             T._cache['belicht'] = (sleutel, belicht(l, info['voet'], x, y, spec, t, W, H))
         l = T._cache['belicht'][1]
     lucht = min(1, max(0, info['sprong']))
-    if laag.get('schaduw', True):
-        T.schaduw(fr, x, y + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
+    if laag.get('schaduw', True) and not diep:
+        T.schaduw(fr, x, y0 + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
+    grond = fr[max(0, int(y0)):].copy() if diep else None
     T.leg(fr, l, info['voet'], x, y, z)
+    if diep:                                                            # wat onder de sneeuw zit zie je niet
+        fr[max(0, int(y0)):] = grond
+    Ok.ervoor(fr, spec, t, x0, y0, hoogte * H, bool(spec.get('nacht') and lichtspec(spec)))
     spec['_hoed'] = *((np.array(info['hoed']) - info['voet']) * z + (x, y)), m      # daar kan het maatje op zitten
     ademwolkjes(fr, spec, laag, t, info, x, y, z, film)
     if laag.get('vast'):           # ding in de hand, bv. {"naam": "pint", "hand": "L", "breedte": .2}
@@ -1582,7 +1590,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, skishot.plan, Kz.plan, Vw.plan, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED)):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED)):
         spec = stap(spec)
     return spec
 

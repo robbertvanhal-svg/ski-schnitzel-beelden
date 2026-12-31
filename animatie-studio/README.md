@@ -134,6 +134,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,
   een naadloos rondje van 2 seconden).
 - Prentjes `gondel` (vanzelf als de zin over een gondel of cabinelift gaat), `fakkels` ("17:00" of niets) en `noodset` (lawinepieper, schep en sonde). Dezelfde `@naam` komt nooit twee keer op één bord.
+- `"opkomst": "auto"` (bij een titel met vorm `vraag`) wisselt de eerste seconde af: `sneeuw` (hij springt uit een hoop sneeuw), `hup` (met twee sprongetjes het beeld in)
+  of `sta` (zoals altijd). Kiest per vraag; geef een naam om zelf te kiezen. Nooit bij een ernstig bericht (`opkomst.py`).
 - `"dichtbij": "auto"` (bij `"regie": "auto"`) laat de camera in een lange zin naar Onkels gezicht springen. Een kaartje staat er dan alleen in het deel van de
   zin waar het over gaat; hooguit twee keer per film (`dichtbij.py`). Staat uit in een weerbericht met kaart.
 - `"geluidjes": true` zet kleine, zelf uitgerekende tekenfilmgeluidjes op de beweging: de hoed wipt op, een bord tikt, een prent plopt, de vogel
