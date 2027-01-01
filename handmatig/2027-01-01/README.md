@@ -103,3 +103,13 @@ Bron: skiresort.com, sneeuwberichten van 30 en 31 dec 2026.
 #wintersport #sneeuwhoogte #skivakantie #oostenrijk #skien
 ```
 
+---
+
+## 6. 16:35 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-10-vr-1jan-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1635-story-story-10-vr-1jan-sneeuwhoogtes/01-story-10-vr-1jan-sneeuwhoogtes.mp4)
+- Tags: @soelden.official @ischgl_com @kitzski @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
