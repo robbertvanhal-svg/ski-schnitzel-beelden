@@ -267,9 +267,9 @@ def op_een_regel(tekst, font, sz, breed, kleinst=.74):
     return sz
 
 
-def bord(kop, tekst, breed, stijl='papier', tag='', plat=False):
+def bord(kop, tekst, breed, stijl='papier', tag='', plat=False, klein=''):
     """Papieren of houten bord met kop en tekst; hoogte volgt uit de tekst. tag: een @naam, in het rood onderaan. plat: kop en tekst liever iets kleiner dan op
-    twee regels, en altijd even hoog als een bord met gewone letters. Geeft een laag terug."""
+    twee regels, en altijd even hoog als een bord met gewone letters. klein: een kleine grijze regel onderaan, voor de bron. Geeft een laag terug."""
     def maak():
         sk, st, rand = int(breed * .098), int(breed * .062), int(breed * .07)
         hk, ht, sk0 = int(sk * 1.12), int(st * 1.32), sk
@@ -279,7 +279,8 @@ def bord(kop, tekst, breed, stijl='papier', tag='', plat=False):
         T = (regels(tekst, TEKST, st, breed - 1.6 * rand) if plat and tekst else bord_regels(tekst, breed)) + ([tag] if tag else [])
         balk = len(K) * hk + int(sk0 * .5) if K else 0
         ruit_h = int(breed * .04)
-        h = balk + (len(T) * ht + int(int(breed * .062) * 1.05) if T else 0) + ruit_h + 12
+        hb = int(ht * .72) if klein else 0
+        h = balk + (len(T) * ht + hb + int(int(breed * .062) * 1.05) if T else 0) + ruit_h + 12
         g = np.zeros((h, breed, 3), np.float32)
         rng = np.random.default_rng(5)
         if stijl == 'hout':
@@ -311,10 +312,13 @@ def bord(kop, tekst, breed, stijl='papier', tag='', plat=False):
             kl = (168, 38, 40) if tag and i == len(T) - 1 else (52, 44, 44)
             d.text((breed / 2, y + ht / 2), r, font=f, fill=kl, anchor='mm', stroke_width=max(1, st // 40), stroke_fill=kl)
             y += ht
+        if klein:
+            f = ImageFont.truetype(os.path.join(FONTS, TEKST), op_een_regel(klein, TEKST, int(st * .66), breed - 1.6 * rand, .6))
+            d.text((breed / 2, y + hb * .62), klein, font=f, fill=(112, 98, 90), anchor='mm')
         g = np.array(im)[..., ::-1].copy()
         cv2.rectangle(g, (0, 0), (breed - 1, h - 1), INKT, 14)
         return np.dstack([g, np.full(g.shape[:2], 255, np.uint8)])
-    return onthoud(('bord', kop, tekst, breed, stijl, tag, plat), maak)
+    return onthoud(('bord', kop, tekst, breed, stijl, tag, plat, klein), maak)
 
 
 def foto(pad, breed, hoog=None):

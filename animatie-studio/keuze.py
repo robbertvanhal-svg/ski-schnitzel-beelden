@@ -1,7 +1,8 @@
 """De vraag aan het eind in beeld: "keuze": "auto" zet bij "Dus: sauna of buitenbad?" twee kaartjes naast Onkel, A en B, precies wanneer hij ze zegt.
 
 De tekst komt letterlijk uit de laatste ondertitel, in dezelfde volgorde als in het bijschrift. Is de vraag niet in twee korte keuzes te delen,
-dan komt er niets. Zelf schrijven kan ook: "keuze": ["sauna", "buitenbad"]."""
+dan komt er niets. Hangt er dan een bord met alleen "Bron", dan vraagt dat bord zelf om het antwoord en staat de bron er klein onder;
+"slotbord": false laat het bord zoals het was. Zelf schrijven kan ook: "keuze": ["sauna", "buitenbad"]."""
 import math
 import re
 
@@ -12,6 +13,7 @@ import maatje
 import prent as Pr
 import teken as T
 
+SLOT = ('Wat kies jij?', 'Zet A of B in de reacties!')      # het bord in de laatste zin
 LANGST = 32                                            # tekens op een kaartje
 BR, HG = 460, 190                                      # maat van een kaartje
 PLEK = dict(x=.735, y=(.375, .500), breedte=.45)
@@ -67,6 +69,11 @@ def plan(spec):
     weg = tot - .5                                     # ze blijven staan, zodat de kijker kan kiezen
     for n, (t, tekst) in enumerate(((a, ab[0]), (b, ab[1]))):
         lagen.append(dict(soort='keuze', letter='AB'[n], tekst=tekst, x=PLEK['x'], y=PLEK['y'][n], breedte=PLEK['breedte'], van=round(max(.01, t), 3), tot=round(weg, 3), wiebel=round(b + .9 + .55 * n, 3)))
+    if spec.get('slotbord', True):
+        for l in lagen:
+            if l['soort'] == 'bord' and re.fullmatch(r'bron(?:nen)?:?', l.get('kop', '').strip(), re.I) and l.get('van', 0) > van - .6 and l.get('tekst'):
+                bron, naam = l['tekst'].replace('\n', ' ').strip(), l.pop('tag', '')
+                l.update(kop=SLOT[0], tekst=SLOT[1], klein='Bron: ' + bron + (f' · {naam}' if naam and naam.lower() not in bron.lower() else ''))
     return spec
 
 

@@ -849,7 +849,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
                 yb = min(yb, .83 if spec.get('_naast') and 'x' in l else .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
         T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
-        g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), bool(l.get('plat')))
+        g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), bool(l.get('plat')), l.get('klein', ''))
         zwaai = 0.
         if l.get('touw') and spec.get('vloeiend') and film:      # zakt aan zijn touwen naar beneden, schommelt uit en gaat weer omhoog
             pop, weg = 1., y + g.shape[0] / 2 + 30
