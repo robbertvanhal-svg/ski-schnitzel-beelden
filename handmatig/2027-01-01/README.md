@@ -174,3 +174,13 @@ Bron: skiresort.com (sneeuwbericht van 31 dec 2026) en Open-Meteo (verwachting o
 #wintersport #skivakantie #oostenrijk #skien #schladming
 ```
 
+---
+
+## 11. 18:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-11-vr-1jan-weekendtip-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1805-story-story-11-vr-1jan-weekendtip-schladming/01-story-11-vr-1jan-weekendtip-schladming.mp4)
+- Tags: @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
