@@ -13,6 +13,7 @@ bad           niets                   dampend buitenbad
 snowpark      niets                   schans en rail
 ding          naam uit beelden/dingen gondel, schnitzel, strudel, soep, pint ...
 telefoon      "140"                   telefoon die overgaat, het nummer op het scherm
+klok          "14 uur"                klok die dat uur aanwijst, met het uur ernaast
 klok          "18-21"                 klok met het stuk tussen die uren gekleurd (hele of halve uren, 18.30)
 kalender      "2 jan"                 scheurkalender met de dag en de maand; ook "3-7 jan" of "30 dec - 1 jan"
 huis          "1507" of niets         oud houten huis, het jaartal boven de deur
@@ -41,6 +42,8 @@ noodset       niets                   lawinepieper, schep en sonde: de vaste uit
 stolp         niets                   zilveren stolp die omhooggaat van een bord met schnitzel: goed restaurant, menu, chef-kok
 ontbijt       niets                   koffie, kaisersemmel en een eitje bij zonsopkomst
 helm          niets                   skihelm met bril
+mok           "glühwein"              dampende glazen mok; ook "jagertee", "chocolade", "koffie"
+thermometer   "-10°"                  thermometer met het getal ernaast
 
 Een kaartje `lift` in een zin over een gondel of cabinelift wordt vanzelf `gondel`, ook `ding` gondel (maak.py, "regie": "auto").
 
@@ -61,10 +64,10 @@ ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 4
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
            'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm')
+           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm', 'mok', 'thermometer')
 STAPPEN = 24                                              # tekeningen in een rondje leven, 12 per seconde: een rondje duurt 2 tellen
 LEVEND = ('lawine', 'status', 'getal', 'bad', 'ding', 'telefoon', 'huis', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-          'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm')
+          'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm', 'mok')
 F = 0.                                                    # waar we in dat rondje zijn (0 tot 2 pi); 0 = het prentje zoals het stilstaat
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
@@ -240,8 +243,28 @@ def _telefoon(v, w, u, l):
             streep(v, q, ROOD, 8)
 
 
+def _uur(v, w, u, t):
+    """Eén tijdstip: de wijzers lopen er het laatste stuk naartoe, het uur staat ernaast."""
+    x0, y0, r = 138, 168, 112
+    rond(v, x0, y0, r, HOUTD, 7)
+    rond(v, x0, y0, r - 18, SNEEUW, 4)
+    for i in range(12):
+        c, s = math.cos(i * math.pi / 6), math.sin(i * math.pi / 6)
+        streep(v, [(x0 + (r - (38 if i % 3 == 0 else 32)) * c, y0 + (r - (38 if i % 3 == 0 else 32)) * s), (x0 + (r - 25) * c, y0 + (r - 25) * s)], T.INKT, 7 if i % 3 == 0 else 4)
+    nu_ = t - 1.5 * (1 - u)
+    m, h = math.radians(nu_ % 1 * 360 - 90), math.radians(nu_ % 12 * 30 - 90)
+    streep(v, [(x0, y0), (x0 + 70 * math.cos(m), y0 + 70 * math.sin(m))], T.INKT, 8)
+    streep(v, [(x0, y0), (x0 + 48 * math.cos(h), y0 + 48 * math.sin(h))], ROOD, 13)
+    rond(v, x0, y0, 9, T.INKT, 0)
+    g = re.search(r'\d{1,2}(?:[.:]\d\d)?', str(w))[0]
+    schrift(v, g, 346, 148, 92, ROOD_, 172)
+    schrift(v, 'uur', 346, 222, 50, INKT_, 160)
+
+
 def _klok(v, w, u, l):
     t = [int(q[0]) + int(q[1] or 0) / 60 for q in re.findall(r'(\d{1,2})(?:[.:](\d\d))?', str(w))]
+    if len(t) == 1 and 0 <= t[0] <= 24:
+        return _uur(v, w, u, t[0])
     if len(t) != 2 or not 0 < t[1] - t[0] <= 12:             # niet te lezen als twee tijden: dan het getal zelf
         return _getal(v, w, u, l)
     a, b = t
@@ -928,6 +951,84 @@ def _helm(v, w, u, l):
     vlak(v, 441, 4, 456, 396, PAPIER, 0)
     vlak(v, 4, 306, 456, 396, PAPIER, 0)
     streep(v, [(20, 24), (440, 24), (440, 306), (20, 306), (20, 24)], T.INKT, 4)
+
+
+DRANK = {'glühwein': (40, 30, 150), 'jagertee': (34, 84, 168), 'chocolade': (44, 66, 110), 'koffie': (30, 46, 78)}      # kleur in het glas
+
+
+def _mok(v, w, u, l):
+    """Een glazen mok die volloopt, met damp; glühwein met sinaasappel en kaneel, chocolade met slagroom."""
+    w = str(w).lower() if str(w).lower() in DRANK else 'glühwein'
+    kl = DRANK[w]
+    vlak(v, 20, 24, 440, 306, (150, 196, 232), 0)
+    for x in range(20, 440, 84):                              # houten wand
+        streep(v, [(x, 24), (x, 250)], (124, 170, 210), 4)
+    vlak(v, 20, 250, 440, 306, HOUT, 5)
+    streep(v, [(40, 282), (180, 282)], HOUTD, 4)
+    streep(v, [(290, 272), (420, 272)], HOUTD, 4)
+    ell = lambda x, y, a, b, van=0, tot=360: [(x + a * math.cos(math.radians(t)), y + b * math.sin(math.radians(t))) for t in np.linspace(van, tot, 49)]
+    for i, x in enumerate((182, 226, 270)):
+        _damp(v, x, 96, 66 * u, 11, (248, 250, 252), 1.9 * i)
+    streep(v, ell(304, 186, 44, 46, -80, 80), T.INKT, 27)      # oor
+    streep(v, ell(304, 186, 44, 46, -80, 80), (238, 232, 222), 15)
+    glas = [(142, 112), (310, 112), (300, 262), (288, 276), (164, 276), (152, 262)]
+    if w == 'glühwein':                                      # kaneelstokje erachter
+        vorm(v, [(258, 128), (290, 52), (306, 58), (276, 134)], (44, 84, 142), 5)
+        streep(v, [(276, 110), (294, 66)], (74, 124, 184), 4)
+    vorm(v, glas, (240, 236, 228), 6)
+    top = 262 - 122 * u
+    b = lambda y: 142 + 10 * (y - 112) / 150 + 10
+    vorm(v, [(b(top), top), (452 - b(top), top), (290, 256), (282, 266), (170, 266), (162, 256)], kl, 0)
+    licht = tuple(int(c + .35 * (255 - c)) for c in kl)
+    vorm(v, ell(226, top, 226 - b(top), 10), licht, 3)
+    if u >= .99 and w == 'glühwein':                         # schijf sinaasappel op de rand
+        rond(v, 158, 118, 39, (60, 150, 244), 5)
+        rond(v, 158, 118, 30, (150, 212, 252), 0)
+        for i in range(8):
+            t = i * math.pi / 4 + .2
+            streep(v, [(158, 118), (158 + 29 * math.cos(t), 118 + 29 * math.sin(t))], (60, 150, 244), 4)
+    if u >= .99 and w == 'chocolade':
+        for x, y, r in ((180, 122, 26), (226, 112, 32), (270, 122, 26), (206, 98, 20), (244, 96, 20), (226, 82, 15)):
+            rond(v, x, y, r, (250, 252, 254), 4)
+        for x, y, r in ((180, 122, 22), (226, 112, 28), (270, 122, 22), (206, 98, 16), (244, 96, 16)):
+            rond(v, x, y, r, (250, 252, 254), 0)
+    if u >= .99 and w == 'jagertee':                         # citroen op de rand
+        rond(v, 158, 116, 33, (90, 220, 248), 5)
+        rond(v, 158, 116, 25, (190, 246, 254), 0)
+        for i in range(8):
+            t = i * math.pi / 4 + .2
+            streep(v, [(158, 116), (158 + 24 * math.cos(t), 116 + 24 * math.sin(t))], (90, 220, 248), 3)
+    streep(v, [(174, 172), (180, 244)], tuple(int(c + .55 * (255 - c)) for c in kl), 9)
+    vlak(v, 4, 4, 456, 23, PAPIER, 0)
+    streep(v, [(20, 24), (440, 24), (440, 306), (20, 306), (20, 24)], T.INKT, 4)
+
+
+def _thermometer(v, w, u, l):
+    """De kolom loopt naar het getal: onder nul blauw, erboven rood. Boven 40 graden is het een schaal tot 100."""
+    g = float((re.search(r'-?\d+', str(w)) or ['0'])[0])
+    a, b = (0, 100) if g > 40 else (-20, 20) if abs(g) <= 20 else (-40, 40)
+    y = lambda t: 226 - 170 * (min(b, max(a, t)) - a) / (b - a)
+    koud = g < 0
+    kl = (196, 128, 40) if koud else ROOD
+    streep(v, [(120, 60), (120, 252)], T.INKT, 62)
+    streep(v, [(120, 60), (120, 252)], SNEEUW, 50)
+    rond(v, 120, 262, 44, T.INKT, 0)
+    rond(v, 120, 262, 38, SNEEUW, 0)
+    rond(v, 120, 262, 29, kl, 0)
+    streep(v, [(120, 262), (120, y(a + (g - a) * u))], kl, 22)
+    for i in range(9):
+        t = a + (b - a) * i / 8
+        streep(v, [(160, y(t)), (182 if i % 4 == 0 else 173, y(t))], T.INKT, 6 if i % 4 == 0 else 4)
+    schrift(v, w, 326, 156, 108, (40, 92, 150) if koud else ROOD_, 200)
+    if koud:                                                 # sneeuwkristal
+        for i in range(3):
+            c, s = math.cos(i * math.pi / 3 + .52), math.sin(i * math.pi / 3 + .52)
+            streep(v, [(326 - 34 * c, 262 - 34 * s), (326 + 34 * c, 262 + 34 * s)], (196, 128, 40), 7)
+            for k in (-1, 1):
+                for d in (-.6, .6):
+                    x0, y0 = 326 + 20 * k * c, 262 + 20 * k * s
+                    q = math.atan2(k * s, k * c) + d
+                    streep(v, [(x0, y0), (x0 + 13 * math.cos(q), y0 + 13 * math.sin(q))], (196, 128, 40), 5)
 
 
 def kaartje(l, u, na=0.):

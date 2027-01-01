@@ -28,6 +28,7 @@ import leefdecor as Ld
 import maatje as Mj
 import vuurwerk as Vw
 import zonlucht as Zl
+import aanvullen
 import skishot
 import keuze as Kz
 import weerbeeld as Wb
@@ -1593,7 +1594,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, skishot.plan, Kz.plan, Vw.plan, plekken,
+    for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, aanvullen.plan, skishot.plan, Kz.plan, Vw.plan, plekken,
                  lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED)):
         spec = stap(spec)
     return spec
