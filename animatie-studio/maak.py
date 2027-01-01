@@ -29,6 +29,7 @@ import maatje as Mj
 import vuurwerk as Vw
 import zonlucht as Zl
 import aanvullen
+import kijkmee
 import skishot
 import keuze as Kz
 import weerbeeld as Wb
@@ -158,6 +159,8 @@ def _onkel_houding(spec, laag, t, film):
         p = {**Hd.RUST, **Hd.houding(h)}
     if laag.get('bezoek'):                   # het maatje op zijn hoed
         p = Mj.invloed(p, laag['bezoek'], t)
+    if laag.get('kijkmee'):                  # er springt een kaartje in beeld
+        p = kijkmee.invloed(p, laag['kijkmee'], t)
     if film and laag.get('leven', True):
         p = Hd.leven(p, t, laag.get('tempo', 1.0), laag.get('veerkracht', 2.2 if spec.get('stijl') == 'jaren50' else 1.0),
                      None if 'tempo' in laag else spec.get('_tellen'), zwiep=not veert_mee(spec, film))
@@ -1595,7 +1598,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, aanvullen.plan, skishot.plan, Kz.onthoud, Kz.plan, Vw.plan, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED)):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED), kijkmee.plan):
         spec = stap(spec)
     return spec
 
