@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (1 jan 2027).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2027-01-01.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/0831-story-weerbericht-2027-01-01/01-weerbericht-2027-01-01.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1400-reel-reel-08-vr-1jan-skihotel-montanara/01-reel-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
@@ -55,7 +66,7 @@ Bron: montanara.com, gelezen op 31 dec 2026.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1405-story-story-08-vr-1jan-skihotel-montanara/01-story-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
