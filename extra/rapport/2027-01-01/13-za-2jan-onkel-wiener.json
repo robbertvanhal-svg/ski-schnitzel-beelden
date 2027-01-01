@@ -1,0 +1,611 @@
+{
+ "formaat": "reel",
+ "duur": 34.04,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    34.04,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-13-za-2jan-onkel-wiener-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.2,
+       "Habe"
+      ],
+      [
+       0.21,
+       0.04,
+       "die"
+      ],
+      [
+       0.25,
+       0.3,
+       "Ehre"
+      ],
+      [
+       0.88,
+       0.2,
+       "Heute"
+      ],
+      [
+       1.1068,
+       0.1832,
+       "hab"
+      ],
+      [
+       1.2989,
+       0.0911,
+       "ich"
+      ],
+      [
+       1.3931,
+       0.1169,
+       "ein"
+      ],
+      [
+       1.64,
+       0.28,
+       "echtes"
+      ],
+      [
+       1.9637,
+       0.5263,
+       "Problem"
+      ],
+      [
+       2.78,
+       0.55,
+       "Jagertee"
+      ],
+      [
+       3.3949,
+       0.2351,
+       "oder"
+      ],
+      [
+       3.662,
+       0.498,
+       "Glühwein"
+      ]
+     ],
+     "tekst": "Hawidere! Heute hab ich ein echtes Problem: Jagertee oder Glühwein?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-13-za-2jan-onkel-wiener-stem/zin02.wav",
+     "van": 5.148,
+     "woorden": [
+      [
+       0.0,
+       0.58,
+       "Jagertee"
+      ],
+      [
+       0.58,
+       0.15,
+       "ist"
+      ],
+      [
+       0.74,
+       0.35,
+       "schwarzer"
+      ],
+      [
+       1.1634,
+       0.1866,
+       "Tee"
+      ],
+      [
+       1.3898,
+       0.1302,
+       "mit"
+      ],
+      [
+       1.6067,
+       0.6833,
+       "Inländer-Rum"
+      ],
+      [
+       2.45,
+       0.11,
+       "eine"
+      ],
+      [
+       2.6254,
+       0.3846,
+       "typisch"
+      ],
+      [
+       3.04,
+       0.63,
+       "österreichische"
+      ],
+      [
+       3.7186,
+       0.7114,
+       "Spezialität"
+      ]
+     ],
+     "tekst": "Jagertee ist schwarzer Tee mit Inländer-Rum, eine typisch österreichische Spezialität.",
+     "gevoel": "trots"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-13-za-2jan-onkel-wiener-stem/zin03.wav",
+     "van": 10.197,
+     "woorden": [
+      [
+       0.0,
+       0.15,
+       "Und"
+      ],
+      [
+       0.15,
+       0.04,
+       "der"
+      ],
+      [
+       0.2351,
+       0.2749,
+       "Name"
+      ],
+      [
+       0.5363,
+       0.1337,
+       "ist"
+      ],
+      [
+       0.7291,
+       0.4209,
+       "geschützt"
+      ],
+      [
+       1.43,
+       0.5,
+       "Jagertee"
+      ],
+      [
+       2.0022,
+       0.2878,
+       "darf"
+      ],
+      [
+       2.3015,
+       0.2085,
+       "nur"
+      ],
+      [
+       2.5419,
+       0.1181,
+       "in"
+      ],
+      [
+       2.69,
+       0.5,
+       "Österreich"
+      ],
+      [
+       3.2087,
+       0.1213,
+       "so"
+      ],
+      [
+       3.3893,
+       0.3507,
+       "heißen"
+      ]
+     ],
+     "tekst": "Und der Name ist geschützt: Jagertee darf nur in Österreich so heißen.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-13-za-2jan-onkel-wiener-stem/zin04.wav",
+     "van": 14.553,
+     "woorden": [
+      [
+       0.0,
+       0.5,
+       "Glühwein"
+      ],
+      [
+       0.5,
+       0.09,
+       "ist"
+      ],
+      [
+       0.65,
+       0.27,
+       "roter"
+      ],
+      [
+       1.0949,
+       0.2251,
+       "oder"
+      ],
+      [
+       1.3813,
+       0.3087,
+       "weißer"
+      ],
+      [
+       1.7037,
+       0.2463,
+       "Wein"
+      ],
+      [
+       1.9559,
+       0.1441,
+       "mit"
+      ],
+      [
+       2.24,
+       0.46,
+       "Gewürzen"
+      ],
+      [
+       3.07,
+       0.05,
+       "wie"
+      ],
+      [
+       3.1673,
+       0.3327,
+       "Zimt"
+      ],
+      [
+       3.89,
+       0.35,
+       "Nelken"
+      ],
+      [
+       4.2949,
+       0.1451,
+       "und"
+      ],
+      [
+       4.446,
+       0.734,
+       "Sternanis"
+      ]
+     ],
+     "tekst": "Glühwein ist roter oder weißer Wein mit Gewürzen, wie Zimt, Nelken und Sternanis.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-13-za-2jan-onkel-wiener-stem/zin05.wav",
+     "van": 20.35,
+     "woorden": [
+      [
+       0.0,
+       0.24,
+       "Aber"
+      ],
+      [
+       0.24,
+       0.15,
+       "nicht"
+      ],
+      [
+       0.4,
+       0.15,
+       "über"
+      ],
+      [
+       0.61,
+       0.34,
+       "achtzig"
+      ],
+      [
+       0.98,
+       0.24,
+       "Grad"
+      ],
+      [
+       1.228,
+       0.452,
+       "erhitzen"
+      ],
+      [
+       2.07,
+       0.04,
+       "denn"
+      ],
+      [
+       2.1639,
+       0.1161,
+       "ab"
+      ],
+      [
+       2.4,
+       0.64,
+       "achtundsiebzig"
+      ],
+      [
+       3.1035,
+       0.2365,
+       "Grad"
+      ],
+      [
+       3.3587,
+       0.5413,
+       "verdampft"
+      ],
+      [
+       3.93,
+       0.04,
+       "der"
+      ],
+      [
+       4.1067,
+       0.5133,
+       "Alkohol"
+      ]
+     ],
+     "tekst": "Aber nicht über achtzig Grad erhitzen, denn ab achtundsiebzig Grad verdampft der Alkohol!",
+     "gevoel": [
+      "pasop",
+      "terzijde"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-13-za-2jan-onkel-wiener-stem/zin06.wav",
+     "van": 25.62,
+     "woorden": [
+      [
+       0.0,
+       0.25,
+       "Helft"
+      ],
+      [
+       0.32,
+       0.15,
+       "mir"
+      ],
+      [
+       0.84,
+       0.55,
+       "Jagertee"
+      ],
+      [
+       1.444,
+       0.156,
+       "oder"
+      ],
+      [
+       1.6407,
+       0.5293,
+       "Glühwein"
+      ],
+      [
+       2.6,
+       0.07,
+       "Ich"
+      ],
+      [
+       2.6798,
+       0.3402,
+       "überleg"
+      ],
+      [
+       3.0568,
+       0.2132,
+       "noch"
+      ],
+      [
+       3.29,
+       0.13,
+       "aber"
+      ],
+      [
+       3.4675,
+       0.3625,
+       "zuerst"
+      ],
+      [
+       3.846,
+       0.104,
+       "ein"
+      ],
+      [
+       3.9672,
+       0.4228,
+       "Schnitzel"
+      ],
+      [
+       4.84,
+       0.1,
+       "Bis"
+      ],
+      [
+       4.9878,
+       0.3422,
+       "bald"
+      ],
+      [
+       5.48,
+       0.09,
+       "und"
+      ],
+      [
+       5.6219,
+       0.4481,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Helft mir: Jagertee oder Glühwein? Ich überleg noch, aber zuerst ein Schnitzel! Bis bald, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Onkel Wiener twijfelt",
+   "tekst": "Jagertee of glühwein?",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.148
+  },
+  {
+   "soort": "bord",
+   "kop": "A · Jagertee",
+   "tekst": "zwarte thee · Inländer-rum",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.148,
+   "tot": 10.197
+  },
+  {
+   "soort": "bord",
+   "kop": "A · Jagertee",
+   "tekst": "beschermde naam in de EU",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 10.197,
+   "tot": 14.553
+  },
+  {
+   "soort": "bord",
+   "kop": "B · Glühwein",
+   "tekst": "rode of witte wijn · kruiden",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.553,
+   "tot": 20.35
+  },
+  {
+   "soort": "bord",
+   "kop": "B · Glühwein",
+   "tekst": "niet heter dan 80 °C",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 20.35,
+   "tot": 25.62
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "de.wikipedia.org",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.62,
+   "tot": 34.04
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Ik heb vandaag een echt probleem: jagertee of glühwein?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.148
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Jagertee is zwarte thee met Inländer-rum, een typisch Oostenrijkse specialiteit.",
+   "y": 0.975,
+   "van": 5.148,
+   "tot": 10.197
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En de naam is beschermd: alleen in Oostenrijk mag het jagertee heten.",
+   "y": 0.975,
+   "van": 10.197,
+   "tot": 14.553
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Glühwein is rode of witte wijn met kruiden, zoals kaneel, kruidnagel en steranijs.",
+   "y": 0.975,
+   "van": 14.553,
+   "tot": 20.35
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar niet boven 80° verwarmen, want vanaf 78° verdampt de alcohol!",
+   "y": 0.975,
+   "van": 20.35,
+   "tot": 25.62
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Help me: jagertee of glühwein? Ik denk nog na, maar eerst een schnitzel! Tot gauw, Tschüss!",
+   "y": 0.975,
+   "van": 25.62,
+   "tot": 34.04
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Jagertee of glühwein?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/almhuettn-liacht.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

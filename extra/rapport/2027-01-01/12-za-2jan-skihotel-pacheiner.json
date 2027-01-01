@@ -1,0 +1,615 @@
+{
+ "formaat": "reel",
+ "duur": 34.62,
+ "achtergrond": {
+  "naam": "berghut_buiten",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    34.62,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-12-za-2jan-skihotel-pacheiner-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.21,
+       "Habe"
+      ],
+      [
+       0.22,
+       0.04,
+       "die"
+      ],
+      [
+       0.27,
+       0.3,
+       "Ehre"
+      ],
+      [
+       1.05,
+       0.04,
+       "Vom"
+      ],
+      [
+       1.15,
+       0.24,
+       "Bett"
+      ],
+      [
+       1.48,
+       0.1,
+       "auf"
+      ],
+      [
+       1.63,
+       0.08,
+       "die"
+      ],
+      [
+       1.7467,
+       0.3033,
+       "Piste"
+      ],
+      [
+       2.09,
+       0.09,
+       "in"
+      ],
+      [
+       2.2025,
+       0.7275,
+       "fünfundvierzig"
+      ],
+      [
+       2.93,
+       0.49,
+       "Sekunden"
+      ],
+      [
+       3.49,
+       0.11,
+       "geht"
+      ],
+      [
+       3.6022,
+       0.2678,
+       "das"
+      ]
+     ],
+     "tekst": "Hawidere! Vom Bett auf die Piste in fünfundvierzig Sekunden, geht das?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-12-za-2jan-skihotel-pacheiner-stem/zin02.wav",
+     "van": 4.879,
+     "woorden": [
+      [
+       0.0,
+       0.16,
+       "Im"
+      ],
+      [
+       0.16,
+       0.65,
+       "Alpinhotel"
+      ],
+      [
+       0.82,
+       0.55,
+       "Pacheiner"
+      ],
+      [
+       1.4555,
+       0.1845,
+       "auf"
+      ],
+      [
+       1.67,
+       0.04,
+       "der"
+      ],
+      [
+       1.7544,
+       0.5956,
+       "Gerlitzen"
+      ],
+      [
+       2.42,
+       0.25,
+       "Alpe"
+      ],
+      [
+       2.7248,
+       0.1152,
+       "in"
+      ],
+      [
+       2.9035,
+       0.3065,
+       "Kärnten"
+      ],
+      [
+       3.29,
+       0.35,
+       "schon"
+      ],
+      [
+       4.07,
+       0.04,
+       "Die"
+      ],
+      [
+       4.1506,
+       0.3094,
+       "Piste"
+      ],
+      [
+       4.51,
+       0.22,
+       "liegt"
+      ],
+      [
+       4.73,
+       0.3,
+       "direkt"
+      ],
+      [
+       5.09,
+       0.07,
+       "an"
+      ],
+      [
+       5.17,
+       0.04,
+       "der"
+      ],
+      [
+       5.2866,
+       0.5234,
+       "Haustür"
+      ]
+     ],
+     "tekst": "Im Alpinhotel Pacheiner auf der Gerlitzen Alpe in Kärnten schon! Die Piste liegt direkt an der Haustür.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-12-za-2jan-skihotel-pacheiner-stem/zin03.wav",
+     "van": 11.362,
+     "woorden": [
+      [
+       0.0,
+       0.2,
+       "Das"
+      ],
+      [
+       0.2,
+       0.35,
+       "Hotel"
+      ],
+      [
+       0.579,
+       0.181,
+       "liegt"
+      ],
+      [
+       0.76,
+       0.16,
+       "auf"
+      ],
+      [
+       1.0,
+       0.99,
+       "tausendneunhundert"
+      ],
+      [
+       2.0002,
+       0.4598,
+       "Metern"
+      ],
+      [
+       2.58,
+       0.14,
+       "mit"
+      ],
+      [
+       2.7502,
+       0.2498,
+       "vier"
+      ],
+      [
+       3.07,
+       0.48,
+       "Sternen"
+      ],
+      [
+       3.5761,
+       0.1539,
+       "und"
+      ],
+      [
+       3.7581,
+       0.2419,
+       "einem"
+      ],
+      [
+       4.0031,
+       0.5369,
+       "beheizten"
+      ],
+      [
+       4.58,
+       0.81,
+       "Infinity-Pool"
+      ],
+      [
+       5.4113,
+       0.1287,
+       "im"
+      ],
+      [
+       5.5649,
+       0.4051,
+       "Freien"
+      ]
+     ],
+     "tekst": "Das Hotel liegt auf tausendneunhundert Metern, mit vier Sternen und einem beheizten Infinity-Pool im Freien.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-12-za-2jan-skihotel-pacheiner-stem/zin04.wav",
+     "van": 17.976,
+     "woorden": [
+      [
+       0.0,
+       0.15,
+       "Und"
+      ],
+      [
+       0.18,
+       0.2,
+       "gleich"
+      ],
+      [
+       0.4024,
+       0.3276,
+       "daneben"
+      ],
+      [
+       0.77,
+       0.06,
+       "der"
+      ],
+      [
+       0.947,
+       0.783,
+       "Alpengasthof"
+      ],
+      [
+       1.99,
+       0.18,
+       "seit"
+      ],
+      [
+       2.18,
+       1.45,
+       "neunzehnhundertdreiunddreißig"
+      ],
+      [
+       3.6316,
+       0.0784,
+       "in"
+      ],
+      [
+       3.7505,
+       0.0495,
+       "der"
+      ],
+      [
+       3.8383,
+       0.5317,
+       "Familie"
+      ],
+      [
+       4.67,
+       0.04,
+       "mit"
+      ],
+      [
+       4.81,
+       0.36,
+       "Kärntner"
+      ],
+      [
+       5.1981,
+       0.7619,
+       "Spezialitäten"
+      ],
+      [
+       6.0635,
+       0.1265,
+       "und"
+      ],
+      [
+       6.207,
+       0.323,
+       "Pizza"
+      ],
+      [
+       6.5681,
+       0.1219,
+       "aus"
+      ],
+      [
+       6.7158,
+       0.1242,
+       "dem"
+      ],
+      [
+       6.8572,
+       0.4728,
+       "Holzofen"
+      ]
+     ],
+     "tekst": "Und gleich daneben der Alpengasthof, seit neunzehnhundertdreiunddreißig in der Familie, mit Kärntner Spezialitäten und Pizza aus dem Holzofen.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-12-za-2jan-skihotel-pacheiner-stem/zin05.wav",
+     "van": 26.057,
+     "woorden": [
+      [
+       0.0,
+       0.43,
+       "Also"
+      ],
+      [
+       0.58,
+       0.34,
+       "zuerst"
+      ],
+      [
+       0.9601,
+       0.2799,
+       "Pool"
+      ],
+      [
+       1.2768,
+       0.3932,
+       "oder"
+      ],
+      [
+       1.7614,
+       0.4586,
+       "Piste"
+      ],
+      [
+       2.7,
+       0.04,
+       "In"
+      ],
+      [
+       2.8067,
+       0.1033,
+       "der"
+      ],
+      [
+       2.9814,
+       0.3586,
+       "Sauna"
+      ],
+      [
+       3.4509,
+       0.2191,
+       "kriegt"
+      ],
+      [
+       3.76,
+       0.11,
+       "mein"
+      ],
+      [
+       3.8898,
+       0.5002,
+       "Schnurrbart"
+      ],
+      [
+       4.4085,
+       0.3215,
+       "Locken"
+      ],
+      [
+       5.09,
+       0.44,
+       "Servus"
+      ],
+      [
+       5.78,
+       0.07,
+       "und"
+      ],
+      [
+       5.8753,
+       0.3747,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also: zuerst Pool oder Piste? In der Sauna kriegt mein Schnurrbart Locken! Servus, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Alpinhotel Pacheiner · Gerlitzen",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 4.879
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging · @alpinhotel_pacheiner",
+   "tekst": "Gerlitzen Alpe · @gerlitzenalpe",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 4.879,
+   "tot": 11.362
+  },
+  {
+   "soort": "bord",
+   "kop": "Hoog en warm",
+   "tekst": "1.900 m · 4 sterren",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 11.362,
+   "tot": 17.976
+  },
+  {
+   "soort": "bord",
+   "kop": "Alpengasthof",
+   "tekst": "sinds 1933 · Kärntner keuken",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 17.976,
+   "tot": 26.057
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "pacheiner.at · @alpinhotel_pacheiner",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 26.057,
+   "tot": 34.621
+  },
+  {
+   "soort": "prent",
+   "prent": "huis",
+   "bij": "voordeur",
+   "van": 4.879,
+   "tot": 11.362
+  },
+  {
+   "soort": "prent",
+   "prent": "pizza",
+   "bij": "houtovenpizza",
+   "van": 17.976,
+   "tot": 26.057
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@alpinhotel_pacheiner",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Van je bed op de piste in 45 seconden, kan dat?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 4.879
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In Alpinhotel Pacheiner op de Gerlitzen Alpe wel! De piste ligt direct aan de voordeur.",
+   "y": 0.975,
+   "van": 4.879,
+   "tot": 11.362
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het hotel ligt op 1.900 meter, met vier sterren en een verwarmd infinity-buitenbad.",
+   "y": 0.975,
+   "van": 11.362,
+   "tot": 17.976
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Ernaast de Alpengasthof, al sinds 1933 van de familie: Karinthische specialiteiten en houtovenpizza.",
+   "y": 0.975,
+   "van": 17.976,
+   "tot": 26.057
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: eerst het bad of de piste? In de sauna krijgt mijn snor krullen! Dag hoor, Tschüss!",
+   "y": 0.975,
+   "van": 26.057,
+   "tot": 34.621
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "sneeuw",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "In 45 seconden op de piste?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
