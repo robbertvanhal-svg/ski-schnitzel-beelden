@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2027-01-01.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/0830-reel-weerbericht-2027-01-01/01-weerbericht-2027-01-01.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, vrijdag 1 januari, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 3 cm verse sneeuw, -10° op de berg, -1° in het dal
+🌤️ Sölden (@soelden.official): de zon komt geregeld kijken, -12° op de berg, 0° in het dal
+☀️ Kitzbühel (@kitzbuehel_tirol): de zon komt geregeld kijken, -4° op de berg, 3° in het dal
+🌨️ Nassfeld (@nassfeld_presseggersee): rond de 6 cm verse sneeuw, -5° op de berg, 4° in het dal
+☀️ Obertauern: de zon komt geregeld kijken, -7° op de berg, -3° in het dal
+☀️ Ramsau am Dachstein (@schladmingdachstein): de zon komt geregeld kijken, -2° op de berg, 1° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in Nassfeld (6 cm) of 🅱 de zon in Kitzbühel (6 uur)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (1 jan 2027).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1400-reel-reel-08-vr-1jan-skihotel-montanara/01-reel-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
@@ -26,7 +55,7 @@ Bron: montanara.com, gelezen op 31 dec 2026.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1405-story-story-08-vr-1jan-skihotel-montanara/01-story-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
