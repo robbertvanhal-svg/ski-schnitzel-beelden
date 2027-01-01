@@ -1,0 +1,715 @@
+{
+ "formaat": "reel",
+ "duur": 39.54,
+ "achtergrond": {
+  "naam": "loipe",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    39.54,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-09-vr-1jan-nieuwjaar-kitzbuehel-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.02,
+       0.25,
+       "Habe"
+      ],
+      [
+       0.27,
+       0.04,
+       "die"
+      ],
+      [
+       0.39,
+       0.23,
+       "Ehre"
+      ],
+      [
+       0.99,
+       0.04,
+       "Ein"
+      ],
+      [
+       1.1322,
+       0.3778,
+       "gutes"
+      ],
+      [
+       1.53,
+       0.26,
+       "neues"
+      ],
+      [
+       1.8307,
+       0.2693,
+       "Jahr"
+      ],
+      [
+       2.59,
+       0.11,
+       "Was"
+      ],
+      [
+       2.729,
+       0.211,
+       "macht"
+      ],
+      [
+       2.9569,
+       0.1231,
+       "man"
+      ],
+      [
+       3.0816,
+       0.3584,
+       "heute"
+      ],
+      [
+       3.76,
+       0.04,
+       "am"
+      ],
+      [
+       3.85,
+       0.67,
+       "Neujahrstag"
+      ],
+      [
+       4.66,
+       0.04,
+       "in"
+      ],
+      [
+       4.79,
+       0.66,
+       "Kitzbühel"
+      ]
+     ],
+     "tekst": "Hawidere! Ein gutes neues Jahr! Was macht man heute, am Neujahrstag, in Kitzbühel?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-09-vr-1jan-nieuwjaar-kitzbuehel-stem/zin02.wav",
+     "van": 6.449,
+     "woorden": [
+      [
+       0.0,
+       0.11,
+       "Ab"
+      ],
+      [
+       0.2,
+       0.19,
+       "zwei"
+      ],
+      [
+       0.4611,
+       0.1389,
+       "Uhr"
+      ],
+      [
+       0.6378,
+       0.2422,
+       "gibt's"
+      ],
+      [
+       0.91,
+       0.06,
+       "in"
+      ],
+      [
+       0.9972,
+       0.0728,
+       "der"
+      ],
+      [
+       1.157,
+       0.393,
+       "Innenstadt"
+      ],
+      [
+       1.6103,
+       1.0297,
+       "Lichtinstallationen"
+      ],
+      [
+       2.9,
+       0.39,
+       "Walking"
+      ],
+      [
+       3.35,
+       0.31,
+       "Acts"
+      ],
+      [
+       3.7,
+       0.26,
+       "und"
+      ],
+      [
+       3.9849,
+       0.3951,
+       "Musik"
+      ]
+     ],
+     "tekst": "Ab zwei Uhr gibt's in der Innenstadt Lichtinstallationen, Walking Acts und Musik.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-09-vr-1jan-nieuwjaar-kitzbuehel-stem/zin03.wav",
+     "van": 11.53,
+     "woorden": [
+      [
+       0.0,
+       0.09,
+       "Um"
+      ],
+      [
+       0.09,
+       0.28,
+       "drei"
+      ],
+      [
+       0.403,
+       0.277,
+       "spielt"
+      ],
+      [
+       0.6983,
+       0.0417,
+       "die"
+      ],
+      [
+       0.8,
+       0.6,
+       "Stadtmusik"
+      ],
+      [
+       1.4493,
+       0.5207,
+       "Kitzbühel"
+      ],
+      [
+       2.33,
+       0.05,
+       "um"
+      ],
+      [
+       2.3906,
+       0.2794,
+       "vier"
+      ],
+      [
+       2.7602,
+       0.1998,
+       "kommt"
+      ],
+      [
+       2.9796,
+       0.2504,
+       "Wiener"
+      ],
+      [
+       3.2872,
+       0.3728,
+       "Zuckerl"
+      ],
+      [
+       3.66,
+       0.09,
+       "und"
+      ],
+      [
+       4.02,
+       0.51,
+       "Tiroler"
+      ],
+      [
+       4.5489,
+       0.4211,
+       "Charme"
+      ],
+      [
+       5.35,
+       0.05,
+       "und"
+      ],
+      [
+       5.4188,
+       0.3312,
+       "danach"
+      ],
+      [
+       5.767,
+       0.813,
+       "Straßenkunst"
+      ]
+     ],
+     "tekst": "Um drei spielt die Stadtmusik Kitzbühel, um vier kommt Wiener Zuckerl und Tiroler Charme, und danach Straßenkunst.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-09-vr-1jan-nieuwjaar-kitzbuehel-stem/zin04.wav",
+     "van": 18.727,
+     "woorden": [
+      [
+       0.0,
+       0.21,
+       "Und"
+      ],
+      [
+       0.21,
+       0.04,
+       "um"
+      ],
+      [
+       0.25,
+       0.27,
+       "halb"
+      ],
+      [
+       0.6,
+       0.17,
+       "acht"
+      ],
+      [
+       0.77,
+       0.17,
+       "am"
+      ],
+      [
+       0.9729,
+       0.3271,
+       "Abend"
+      ],
+      [
+       1.76,
+       0.28,
+       "Sound"
+      ],
+      [
+       2.0408,
+       0.4092,
+       "Escape"
+      ],
+      [
+       2.4807,
+       0.1893,
+       "X"
+      ],
+      [
+       2.76,
+       0.44,
+       "Classic"
+      ],
+      [
+       3.48,
+       0.06,
+       "mit"
+      ],
+      [
+       3.5538,
+       0.8162,
+       "Streichquartett"
+      ],
+      [
+       4.73,
+       0.55,
+       "Pianistin"
+      ],
+      [
+       5.58,
+       0.6,
+       "Operngesang"
+      ],
+      [
+       6.272,
+       0.238,
+       "und"
+      ],
+      [
+       6.53,
+       0.47,
+       "DJ"
+      ]
+     ],
+     "tekst": "Und um halb acht am Abend: Sound Escape X Classic, mit Streichquartett, Pianistin, Operngesang und DJ!",
+     "gevoel": [
+      "spanning",
+      "blij"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-09-vr-1jan-nieuwjaar-kitzbuehel-stem/zin05.wav",
+     "van": 26.352,
+     "woorden": [
+      [
+       0.0,
+       0.06,
+       "Der"
+      ],
+      [
+       0.1395,
+       0.3505,
+       "Eintritt"
+      ],
+      [
+       0.502,
+       0.188,
+       "ist"
+      ],
+      [
+       0.7055,
+       0.2945,
+       "frei"
+      ],
+      [
+       1.35,
+       0.18,
+       "ohne"
+      ],
+      [
+       1.6086,
+       0.5714,
+       "Anmeldung"
+      ],
+      [
+       2.28,
+       0.04,
+       "und"
+      ],
+      [
+       2.3211,
+       0.1389,
+       "es"
+      ],
+      [
+       2.4925,
+       0.2675,
+       "findet"
+      ],
+      [
+       2.808,
+       0.072,
+       "bei"
+      ],
+      [
+       2.9256,
+       0.2644,
+       "jedem"
+      ],
+      [
+       3.2,
+       0.2,
+       "Wetter"
+      ],
+      [
+       3.5016,
+       0.3084,
+       "statt"
+      ]
+     ],
+     "tekst": "Der Eintritt ist frei, ohne Anmeldung, und es findet bei jedem Wetter statt.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-09-vr-1jan-nieuwjaar-kitzbuehel-stem/zin06.wav",
+     "van": 30.855,
+     "woorden": [
+      [
+       0.0,
+       0.4,
+       "Also"
+      ],
+      [
+       0.52,
+       0.04,
+       "die"
+      ],
+      [
+       0.5922,
+       0.5778,
+       "Stadtmusik"
+      ],
+      [
+       1.2414,
+       0.1586,
+       "oder"
+      ],
+      [
+       1.4393,
+       0.0807,
+       "der"
+      ],
+      [
+       1.5782,
+       0.5118,
+       "DJ"
+      ],
+      [
+       2.14,
+       0.15,
+       "am"
+      ],
+      [
+       2.29,
+       0.2,
+       "Abend"
+      ],
+      [
+       2.96,
+       0.05,
+       "Wenn"
+      ],
+      [
+       3.0189,
+       0.1311,
+       "ich"
+      ],
+      [
+       3.1797,
+       0.3803,
+       "tanze"
+      ],
+      [
+       3.62,
+       0.3,
+       "wackelt"
+      ],
+      [
+       3.9339,
+       0.0861,
+       "die"
+      ],
+      [
+       4.0786,
+       0.2814,
+       "ganze"
+      ],
+      [
+       4.4123,
+       0.3477,
+       "Hütte"
+      ],
+      [
+       5.13,
+       0.07,
+       "Bis"
+      ],
+      [
+       5.2441,
+       0.3259,
+       "bald"
+      ],
+      [
+       5.88,
+       0.06,
+       "und"
+      ],
+      [
+       5.9875,
+       0.3625,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Also: die Stadtmusik oder der DJ am Abend? Wenn ich tanze, wackelt die ganze Hütte! Bis bald, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Nieuwjaar in Kitzbühel",
+   "tekst": "vrijdag 1 januari",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.449
+  },
+  {
+   "soort": "bord",
+   "kop": "Kitzbühel · @kitzbuehel_tirol",
+   "tekst": "Innenstadt · vanaf 14 uur",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.449,
+   "tot": 11.53
+  },
+  {
+   "soort": "bord",
+   "kop": "De middag",
+   "tekst": "15 uur · 16 uur · straatkunst",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 11.53,
+   "tot": 18.727
+  },
+  {
+   "soort": "bord",
+   "kop": "De avond · 19.30 uur",
+   "tekst": "Sound Escape X Classic",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.727,
+   "tot": 26.352
+  },
+  {
+   "soort": "bord",
+   "kop": "Gratis",
+   "tekst": "zonder aanmelding",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 26.352,
+   "tot": 30.855
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "kitzbuehel.com · @kitzbuehel_tirol",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 30.855,
+   "tot": 39.542
+  },
+  {
+   "soort": "prent",
+   "prent": "klok",
+   "waarde": "14 uur",
+   "bij": "centrum",
+   "van": 6.449,
+   "tot": 11.53
+  },
+  {
+   "soort": "prent",
+   "prent": "muziek",
+   "bij": "Stadtmusik",
+   "van": 11.53,
+   "tot": 18.727
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@kitzbuehel_tirol",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Gelukkig nieuwjaar! Wat doe je vandaag, op nieuwjaarsdag, in Kitzbühel?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.449
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Vanaf 14 uur in het centrum: lichtinstallaties, walking acts en muziek.",
+   "y": 0.975,
+   "van": 6.449,
+   "tot": 11.53
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Om 15 uur de Stadtmusik, om 16 uur 'Wiener Zuckerl, Tiroler Charme', daarna straatkunst.",
+   "y": 0.975,
+   "van": 11.53,
+   "tot": 18.727
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En om 19.30 uur: Sound Escape X Classic, met strijkkwartet, pianiste, operazang en dj!",
+   "y": 0.975,
+   "van": 18.727,
+   "tot": 26.352
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "De toegang is gratis, zonder aanmelding, en het gaat door bij elk weer.",
+   "y": 0.975,
+   "van": 26.352,
+   "tot": 30.855
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dus: de Stadtmusik of de dj 's avonds? Als ik dans, wiebelt de hele hut! Tot gauw, Tschüss!",
+   "y": 0.975,
+   "van": 30.855,
+   "tot": 39.542
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Nieuwjaarsdag in Kitzbühel?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/stubenlichtlied.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

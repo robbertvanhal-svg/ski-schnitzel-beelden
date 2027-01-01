@@ -54,7 +54,28 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-09-vr-1jan-nieuwjaar-kitzbuehel.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1200-reel-reel-09-vr-1jan-nieuwjaar-kitzbuehel/01-reel-09-vr-1jan-nieuwjaar-kitzbuehel.mp4)
+- Tags: @kitzbuehel_tirol
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: zo vier je nieuwjaarsdag in Kitzbühel, Tirol (@kitzbuehel_tirol) ✨ Vandaag vanaf 14.00 uur zijn er in het centrum lichtinstallaties, walking acts en muziek. Om 15.00 uur brengt de Stadtmusik Kitzbühel een muzikale groet in de Vorderstadt, van 16.00 tot 17.00 uur volgt "Wiener Zuckerl | Tiroler Charme" door Gratschi & TMP, en daarna straatkunst. Om 19.30 uur is er Sound Escape X Classic: een strijkkwartet, een pianiste, operazang en een dj in één crossover. De toegang is gratis en zonder aanmelding, en het programma gaat door bij elk weer.
+
+Jij vandaag: de Stadtmusik in de middag 🅰 of de dj met strijkkwartet 's avonds 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+nieuwjaar in de sneeuw · Kitzbühel · Tirol · nieuwjaarsdag · skivakantie Oostenrijk
+
+Bron: kitzbuehel.com, gelezen op 1 jan 2027.
+
+#wintersport #skivakantie #oostenrijk #kitzbuehel #tirol
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1400-reel-reel-08-vr-1jan-skihotel-montanara/01-reel-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
@@ -75,7 +96,7 @@ Bron: montanara.com, gelezen op 31 dec 2026.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1405-story-story-08-vr-1jan-skihotel-montanara/01-story-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
@@ -85,7 +106,7 @@ Geen caption (story).
 
 ---
 
-## 6. 16:30 · reel (muziek zit al in het filmpje)
+## 7. 16:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10-vr-1jan-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1630-reel-reel-10-vr-1jan-sneeuwhoogtes/01-reel-10-vr-1jan-sneeuwhoogtes.mp4)
 - Tags: @soelden.official @schladmingdachstein @ischgl_com @kitzski
@@ -114,7 +135,7 @@ Bron: skiresort.com, sneeuwberichten van 30 en 31 dec 2026.
 
 ---
 
-## 7. 16:35 · story (muziek zit al in het filmpje)
+## 8. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-10-vr-1jan-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1635-story-story-10-vr-1jan-sneeuwhoogtes/01-story-10-vr-1jan-sneeuwhoogtes.mp4)
 - Tags: @soelden.official @ischgl_com @kitzski @schladmingdachstein
