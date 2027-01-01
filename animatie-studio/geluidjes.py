@@ -137,6 +137,7 @@ def momenten(spec, groet=None):
         uit += [(opkomst.OMHOOG[0] + .02, pof, 1., {}), (opkomst.OMHOOG[1] + .15, plof, .5, {})]
     elif spec.get('_opkomst') == 'hup':
         uit += [(opkomst.HUP[1], plof, .7, {}), (opkomst.HUP[2], plof, 1., {})]
+    uit += [(s + opkomst.WIP['neer'], plof, .8, {}) for s in spec.get('_wissels', ())]
     met_prent = lambda t: any(p['soort'] == 'prent' and abs(p.get('van', 0) - t) < .3 for p in lagen)
     for i, l in enumerate(lagen):
         t = l.get('van', 0)

@@ -67,11 +67,13 @@ def over(fr, laag, M, op=1.):
     r[:] = cv2.add(cv2.multiply(r, cv2.merge([a, a, a]), scale=1 / 255), cv2.cvtColor(g, cv2.COLOR_BGRA2BGR))
 
 
-def leg(fr, laag, anker, x, y, z=1., draai=0., spiegel=False, op=1.):
+def leg(fr, laag, anker, x, y, z=1., draai=0., spiegel=False, op=1., pers=0.):
     """Laag met ankerpunt (in de laag) op (x, y); z = schaal, draai in graden tegen de klok in."""
     a = math.radians(draai)
     c, s = math.cos(a) * z, math.sin(a) * z
     R = np.array([[c, s], [-s, c]]) @ np.diag([-1 if spiegel else 1, 1])
+    if pers:                     # ingedrukt (> 0) of uitgerekt (< 0), de voeten blijven staan
+        R = np.diag([1 + .55 * pers, 1 - pers]) @ R
     over(fr, laag, np.hstack([R, (np.array([x, y]) - R @ np.array(anker, float))[:, None]]), op)
 
 

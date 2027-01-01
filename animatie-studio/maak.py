@@ -636,7 +636,8 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
     x, y, m = nu(laag.get('x', .5), t) * W, nu(laag.get('y', .95), t) * H, hoogte * H / LENGTE
     x, y, m, hoogte = ((x / W - cx) * zs + .5) * W, ((y / H - cy) * zs + .5) * H, m * zs, hoogte * zs
     x0, y0, (dx, dy) = x, y, Ok.verzet(spec, t, W, hoogte * H)          # de eerste seconde: hij springt uit de sneeuw of het beeld in
-    x, y = x + dx, y + dy
+    op, pers = Ok.mee(spec, t)                                          # en bij een ander decor springt hij mee
+    x, y = x + dx, y + dy - op * hoogte * H
     diep = Ok.onder_de_grond(spec, t)
     if lichtspec(spec):
         if laag.get('schaduw', True) and y < H * 1.3 and not diep:
@@ -645,15 +646,15 @@ def teken_onkel(fr, spec, laag, t, film, kwaliteit):
         if T._cache.get('belicht', (None,))[0] != sleutel:
             T._cache['belicht'] = (sleutel, belicht(l, info['voet'], x, y, spec, t, W, H))
         l = T._cache['belicht'][1]
-    lucht = min(1, max(0, info['sprong']))
+    lucht = min(1, max(0, info['sprong'], 5 * op))
     if laag.get('schaduw', True) and not diep:
         T.schaduw(fr, x, y0 + .015 * m, m * .42 * (1 - .7 * lucht), .5 * (1 - .8 * lucht))
     grond = fr[max(0, int(y0)):].copy() if diep else None
-    T.leg(fr, l, info['voet'], x, y, z)
+    T.leg(fr, l, info['voet'], x, y, z, pers=pers)
     if diep:                                                            # wat onder de sneeuw zit zie je niet
         fr[max(0, int(y0)):] = grond
     Ok.ervoor(fr, spec, t, x0, y0, hoogte * H, bool(spec.get('nacht') and lichtspec(spec)))
-    spec['_hoed'] = *((np.array(info['hoed']) - info['voet']) * z + (x, y)), m      # daar kan het maatje op zitten
+    spec['_hoed'] = *((np.array(info['hoed']) - info['voet']) * z * (1, 1 - pers) + (x, y)), m      # daar kan het maatje op zitten
     ademwolkjes(fr, spec, laag, t, info, x, y, z, film)
     if laag.get('vast'):           # ding in de hand, bv. {"naam": "pint", "hand": "L", "breedte": .2}
         v = laag['vast']

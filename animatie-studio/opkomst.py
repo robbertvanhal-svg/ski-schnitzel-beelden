@@ -5,7 +5,8 @@
     "opkomst": "hup"         hij gluurt om de rand van het beeld en komt er met twee sprongetjes in
     "opkomst": "sta"         hij staat er gewoon
 
-Na ruim een seconde is het voorbij; de rest van de film verandert niet. Bij een ernstig bericht staat hij er altijd gewoon."""
+Na ruim een seconde is het voorbij. Wisselt het decor ("decors" of "plekken"), dan springt hij mee: omhoog op de ene plek, neer op de andere.
+"meespringen": false zet dat uit. Bij een ernstig bericht staat hij er altijd gewoon."""
 import json
 import math
 import re
@@ -23,6 +24,8 @@ SOORTEN = ('sneeuw', 'hup', 'sta')
 DUUR = 1.5                                    # daarna is er niets meer van te zien
 OMHOOG, DIEP = (.10, .40), .40                # wanneer hij omhoog springt; zo diep zit hij, deel van zijn lengte
 HUP, OPZIJ = (.10, .34, .58), .11            # begin, tussenlanding en einde van de sprongetjes; zover staat hij opzij, deel van de breedte
+WIP = dict(zak=-.36, op=-.22, neer=.30, uit=.52, hoog=.11, diep=.075)      # sprong bij een decorwissel: seconden vanaf het midden van de sneeuwveeg, en delen van zijn lengte
+DICHT = 1.3                                   # is hij groter in beeld dan dit, dan springt hij niet
 WIT, SCHADUW = (252, 248, 242), (232, 206, 178)
 
 
@@ -49,7 +52,38 @@ def plan(spec):
         k = 'sta'
     if k != 'sta':
         spec['_opkomst'] = k
+    if spec.get('meespringen', True):
+        spec['_wissels'] = _wissels(spec)
+        spec['_wip'] = .035 if any(l['soort'] == 'kaart' for l in spec['lagen']) else WIP['hoog']       # onder de weerkaart is minder ruimte boven zijn hoed
     return spec
+
+
+def _wissels(spec):
+    """De decorwissels waarbij hij meespringt: niet als er een clipje speelt of als hij van dichtbij in beeld is."""
+    S = sorted(spec.get('shots') or [], key=lambda s: s.get('van', 0))
+    uit = []
+    for s in sorted(d.get('van', 0) for d in spec.get('decors') or [])[1:]:
+        a, b = s + WIP['zak'], s + WIP['uit']
+        groot = any(q.get('zoom', 1) > DICHT and q.get('van', 0) < b and (i + 1 == len(S) or S[i + 1].get('van', 0) > a) for i, q in enumerate(S))
+        clip = any(l['soort'] == 'clip' and l.get('van', 0) < b and (l.get('tot') or 1e9) > a for l in spec['lagen'])
+        if a > DUUR and not groot and not clip:
+            uit.append(s)
+    return uit
+
+
+def mee(spec, t):
+    """(omhoog, ingedrukt) bij een decorwissel, als deel van zijn lengte."""
+    for s in spec.get('_wissels', ()):
+        q = t - s
+        if WIP['zak'] < q < WIP['uit'] and spec.get('_shot', (1.,))[0] <= DICHT:
+            if q < WIP['op']:
+                return 0., WIP['diep'] * Hd.zacht((q - WIP['zak']) / (WIP['op'] - WIP['zak']))
+            if q < WIP['neer']:
+                u = (q - WIP['op']) / (WIP['neer'] - WIP['op'])
+                return spec['_wip'] * 4 * u * (1 - u), WIP['diep'] * (1 - u / .12) if u < .12 else -.03 * math.sin(math.pi * (u - .12) / .88)
+            u = (q - WIP['neer']) / (WIP['uit'] - WIP['neer'])
+            return 0., WIP['diep'] * math.sin(math.pi * min(1., u * 1.15) ** .6) if u * 1.15 < 1 else 0.
+    return 0., 0.
 
 
 def verzet(spec, t, W, hoog):
@@ -135,6 +169,9 @@ def onder_de_grond(spec, t):
 
 def ervoor(fr, spec, t, x, y, hoog, nacht):
     """De hoop en de rondvliegende sneeuw, voor Onkel langs. (x, y) = waar zijn voeten horen te staan."""
+    for s in spec.get('_wissels', ()):
+        if spec.get('_shot', (1.,))[0] <= DICHT and (spec['achtergrond'] if isinstance(spec['achtergrond'], str) else spec['achtergrond'].get('naam')) in Ld.BUITEN:
+            _kluiten(fr, x, y, hoog * .6, t - s - WIP['neer'], 0, hoog * .08, hoog * .22, nacht, 17)
     k = spec.get('_opkomst')
     if not k or t > DUUR:
         return
