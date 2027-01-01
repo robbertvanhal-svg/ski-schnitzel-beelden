@@ -135,7 +135,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
   (`weerborden` in `maak.py`). Past een kop ook iets kleiner niet op één regel, dan krijgt hij twee regels en blijft de kaart op zijn gewone plek.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,
   een naadloos rondje van 2 seconden).
-- Prentjes `gondel` (vanzelf als de zin over een gondel of cabinelift gaat), `fakkels` ("17:00" of niets) en `noodset` (lawinepieper, schep en sonde). Dezelfde `@naam` komt nooit twee keer op één bord.
+- Prentjes `gondel` (vanzelf als de zin over een gondel of cabinelift gaat), `fakkels` ("17:00" of niets) `noodset` (lawinepieper, schep en sonde), `stolp` (zilveren stolp gaat van het bord: goed restaurant, menu, chef-kok), `ontbijt` (koffie, semmel, eitje) en `helm` (skihelm met bril). Dezelfde `@naam` komt nooit twee keer op één bord.
 - Met `opkomst` springt Onkel ook mee bij een ander decor: omhoog op de ene plek, neer op de andere. Niet bij gevaar, clipjes of dichtbij; `"meespringen": false` zet het uit.
 - Bij `"geluidjes"` klinkt er een zachte plof bij `opkomst`; een ondertitel houdt een getal en zijn woord op één regel ("45 stappen").
 - `"opkomst": "auto"` (bij een titel met vorm `vraag`) wisselt de eerste seconde af: `sneeuw` (hij springt uit een hoop sneeuw), `hup` (met twee sprongetjes het beeld in)

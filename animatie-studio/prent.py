@@ -38,6 +38,9 @@ skibus        niets                   bus met ski's achterop
 drones        "23:55" of niets        droneshow: lichtjes vormen een ster boven de bergen
 fakkels       "17:00" of niets        fakkeltocht: skiërs met fakkels komen in een slinger de berg af
 noodset       niets                   lawinepieper, schep en sonde: de vaste uitrusting naast de piste
+stolp         niets                   zilveren stolp die omhooggaat van een bord met schnitzel: goed restaurant, menu, chef-kok
+ontbijt       niets                   koffie, kaisersemmel en een eitje bij zonsopkomst
+helm          niets                   skihelm met bril
 
 Een kaartje `lift` in een zin over een gondel of cabinelift wordt vanzelf `gondel`, ook `ding` gondel (maak.py, "regie": "auto").
 
@@ -58,10 +61,10 @@ ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 4
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
            'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel')
+           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm')
 STAPPEN = 24                                              # tekeningen in een rondje leven, 12 per seconde: een rondje duurt 2 tellen
 LEVEND = ('lawine', 'status', 'getal', 'bad', 'ding', 'telefoon', 'huis', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-          'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel')
+          'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm')
 F = 0.                                                    # waar we in dat rondje zijn (0 tot 2 pi); 0 = het prentje zoals het stilstaat
 B, HO, S = 460, 400, 2                                    # maat van het kaartje; er wordt op dubbele maat getekend
 
@@ -795,6 +798,136 @@ def _noodset(v, w, u, l):
     vorm(v, [(22, 304), (22, 284), (90, 272), (200, 280), (300, 268), (438, 280), (438, 304)], SNEEUW, 0)      # sneeuw ervoor
     vlak(v, 4, 306, 456, 396, PAPIER, 0)                     # wat nog onder de sneeuw zit blijft onzichtbaar
     streep(v, [(20, 306), (440, 306)], T.INKT, 4)
+
+
+def _damp(v, x, y, h, dik=9, kleur=(250, 250, 250), fase=0.):
+    """Een sliert damp: smal aan beide kanten, hij kringelt omhoog."""
+    for j in range(24):
+        k = j / 23
+        rond(v, x + 9 * math.sin(5 * k + fase - F), y - h * k, max(.8, dik * math.sin(math.pi * (.08 + .84 * k)) * .62), kleur, 0)
+
+
+def _stolp(v, w, u, l):
+    """Een keuken met allure: de zilveren stolp gaat omhoog en daar ligt de schnitzel."""
+    vlak(v, 20, 24, 440, 306, (96, 62, 74), 0)
+    vorm(v, [(20, 244), (440, 244), (440, 306), (20, 306)], (246, 250, 252), 5)                       # wit tafellaken
+    for x in range(48, 440, 62):
+        streep(v, [(x, 262), (x - 7, 304)], (222, 226, 232), 5)
+    for x0, k in ((58, 1), (402, -1)):                       # vork links, mes rechts
+        streep(v, [(x0, 196), (x0, 262)], T.INKT, 13)
+        streep(v, [(x0, 196), (x0, 262)], (214, 208, 200), 6)
+        if k > 0:
+            for d in (-11, 0, 11):
+                streep(v, [(x0 + d, 152), (x0 + d, 192)], T.INKT, 9)
+                streep(v, [(x0 + d, 152), (x0 + d, 190)], (214, 208, 200), 4)
+            streep(v, [(x0 - 11, 193), (x0 + 11, 193)], (214, 208, 200), 8)
+        else:
+            vorm(v, [(x0 - 9, 200), (x0 - 9, 158), (x0 - 2, 142), (x0 + 7, 148), (x0 + 7, 200)], (224, 218, 210), 4)
+    ell = lambda x, y, a, b, van=0, tot=360: [(x + a * math.cos(math.radians(t)), y + b * math.sin(math.radians(t))) for t in np.linspace(van, tot, 49)]
+    vorm(v, ell(230, 252, 142, 27), (236, 236, 236), 5)       # het bord
+    vorm(v, ell(230, 248, 112, 18), (252, 252, 252), 2)
+    op = max(0., (u - .25) / .75)
+    if op > 0:
+        q = [(230 + (86 + 5 * math.sin(3 * t) + 4 * math.sin(7 * t)) * math.cos(t), 226 + (24 + 2.5 * math.sin(4 * t)) * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 60)]
+        vorm(v, [(x, y + 8) for x, y in q], (52, 108, 168), 5)                                         # goudbruine schnitzel
+        vorm(v, q, (86, 166, 226), 4)
+        for x, y in ((180, 220), (204, 234), (226, 217), (250, 238), (284, 226), (160, 230)):
+            streep(v, [(x - 8, y), (x + 6, y - 3)], (60, 128, 196), 4)
+        vorm(v, [(238, 226), (286, 214), (278, 190), (254, 190)], (110, 232, 250), 4)                  # partje citroen
+        vorm(v, [(248, 220), (278, 212), (273, 198), (256, 198)], (190, 248, 255), 0)
+        rond(v, 186, 214, 8, GROEN, 3)
+        rond(v, 198, 208, 8, GROEN, 3)
+        for i, x in enumerate((176, 222, 268)):
+            _damp(v, x, 194, 44 * op, 8, (214, 208, 214), 1.7 * i)
+    y = -84 * op                                             # de stolp; hij zweeft iets op en neer
+    y += 3 * math.sin(F) * op
+    a = -.16 * op
+    dr = lambda q: [(px, py + y) for px, py in draai(q, 230, 232, a)]
+    vorm(v, dr(ell(230, 232, 112, 104, 180, 360)), (206, 198, 190), 6)
+    vorm(v, dr(ell(194, 226, 22, 66, 190, 300) + [(188, 222)]), (246, 244, 242), 0)
+    streep(v, dr(ell(230, 232, 92, 86, 308, 350)), (164, 154, 146), 9)
+    vorm(v, dr([(108, 226), (352, 226), (352, 242), (108, 242)]), (186, 176, 168), 5)
+    k = dr([(230, 118)])[0]
+    rond(v, *k, 15, (206, 198, 190), 5)
+    vlak(v, 4, 4, 456, 23, PAPIER, 0)
+    vlak(v, 4, 306, 456, 396, PAPIER, 0)
+    streep(v, [(20, 24), (440, 24), (440, 306), (20, 306), (20, 24)], T.INKT, 4)
+
+
+def _ontbijt(v, w, u, l):
+    """Koffie, een kaisersemmel en een eitje, met de zon die opkomt achter de bergen."""
+    vlak(v, 20, 24, 440, 306, (176, 214, 250), 0)
+    rond(v, 318, 150 - 62 * u, 36, (110, 214, 252), 0)
+    for i in range(12):
+        t = i * math.pi / 6 + F / 12
+        streep(v, [(318 + 46 * math.cos(t), 150 - 62 * u + 46 * math.sin(t)), (318 + 60 * math.cos(t), 150 - 62 * u + 60 * math.sin(t))], (110, 214, 252), 6)
+    vorm(v, [(20, 214), (20, 176), (76, 140), (140, 178), (222, 98), (282, 166), (346, 132), (440, 184), (440, 214)], (226, 196, 164), 4)
+    vorm(v, [(194, 125), (222, 98), (249, 129), (234, 138), (221, 126), (208, 139)], SNEEUW, 2)
+    vlak(v, 20, 206, 440, 306, (250, 250, 250), 0)             # geruit tafelkleed
+    for i in range(14):
+        for j in range(4):
+            if (i + j) % 2 == 0:
+                vlak(v, 20 + 30 * i, 206 + 25 * j, 50 + 30 * i, 231 + 25 * j, (74, 66, 206), 0)
+    streep(v, [(20, 206), (440, 206)], T.INKT, 5)
+    ell = lambda x, y, a, b: [(x + a * math.cos(t), y + b * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 49)]
+    streep(v, [(150 + 26 * math.sin(t), 204 - 24 * math.cos(t)) for t in np.linspace(.2, 2.9, 12)], T.INKT, 20)        # kop koffie
+    streep(v, [(150 + 26 * math.sin(t), 204 - 24 * math.cos(t)) for t in np.linspace(.2, 2.9, 12)], (250, 250, 250), 10)
+    vorm(v, ell(104, 250, 76, 16), (236, 236, 236), 5)
+    vorm(v, [(52, 166), (156, 166), (152, 214), (132, 244), (76, 244), (56, 214)], (252, 252, 252))
+    vorm(v, ell(104, 167, 52, 13), (236, 236, 236), 5)
+    vorm(v, ell(104, 169, 43, 9), (34, 60, 104), 2)
+    streep(v, [(58, 200), (150, 200)], ROOD, 7)
+    for i, x in enumerate((86, 118)):
+        _damp(v, x, 150, 78 * u, 11, (250, 250, 250), 2. * i)
+    vorm(v, ell(262, 262, 84, 17), (236, 236, 236), 5)        # kaisersemmel op een bordje
+    vorm(v, [(262 + 62 * math.cos(t) * (1 + .03 * math.cos(5 * t)), 230 + 36 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 49)], (92, 168, 226))
+    for i in range(5):                                       # de vijf gedraaide lijnen van een kaisersemmel
+        t = i * 2 * math.pi / 5 - .4
+        streep(v, [(262 + 54 * k * math.cos(t + .9 * k), 222 + 29 * k * math.sin(t + .9 * k)) for k in np.linspace(.08, .95, 9)], (48, 108, 168), 5)
+    vorm(v, [(366, 246), (416, 246), (406, 272), (398, 284), (412, 294), (370, 294), (384, 284), (376, 272)], ROOD)      # eitje in een dopje
+    vorm(v, [(391 + 25 * math.cos(t), 226 + (36 if math.sin(t) < 0 else 22) * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 49)], (206, 226, 246))
+    streep(v, [(378, 210), (382, 202)], (246, 250, 252), 6)
+    vlak(v, 4, 306, 456, 396, PAPIER, 0)
+    vlak(v, 4, 4, 19, 396, PAPIER, 0)
+    vlak(v, 441, 4, 456, 396, PAPIER, 0)
+    streep(v, [(20, 24), (440, 24), (440, 306), (20, 306), (20, 24)], T.INKT, 4)
+
+
+def _helm(v, w, u, l):
+    """Een skihelm met bril; de bril klikt erop en het glas vangt het licht."""
+    vlak(v, 20, 24, 440, 306, LUCHT, 0)
+    vorm(v, [(20, 306), (20, 262), (130, 238), (260, 256), (370, 236), (440, 254), (440, 306)], SNEEUW, 4)
+    ell = lambda x, y, a, b, van=0, tot=360: [(x + a * math.cos(math.radians(t)), y + b * math.sin(math.radians(t))) for t in np.linspace(van, tot, 49)]
+    ROODD = (30, 24, 130)
+    streep(v, [(150, 240), (172, 276), (206, 270), (226, 208)], T.INKT, 17)                                       # kinband met gesp
+    streep(v, [(150, 240), (172, 276), (206, 270), (226, 208)], DONKER, 9)
+    vlak(v, 176, 262, 204, 286, (60, 200, 250), 5)
+    vorm(v, ell(226, 176, 130, 122, 172, 352) + [(350, 190), (330, 206), (214, 206), (196, 226), (176, 252), (132, 250), (108, 222)], ROOD, 7)
+    vorm(v, ell(146, 214, 38, 42), DONKER, 5)                  # oorstuk
+    vorm(v, ell(146, 214, 20, 23), (92, 82, 76), 0)
+    streep(v, ell(226, 176, 98, 92, 205, 250), (150, 146, 240), 13)
+    for x, y, a in ((206, 84, -.1), (250, 80, .1), (292, 92, .3)):                                     # luchtgaten
+        vorm(v, draai([(x - 15, y - 6), (x + 15, y - 6), (x + 15, y + 6), (x - 15, y + 6)], x, y, a), ROODD, 3)
+    d = 70 * (1 - min(1., u * 1.25))                          # de bril komt van rechts
+    streep(v, [(112, 162), (170, 152), (262, 156)], T.INKT, 30)
+    streep(v, [(112, 162), (170, 152), (262, 156)], GEEL, 19)
+    bril = [(252, 130), (346, 122), (378, 138), (384, 178), (366, 206), (330, 208), (312, 196), (290, 210), (258, 204), (244, 172)]
+    glas = [(266, 144), (342, 136), (364, 148), (368, 176), (356, 192), (334, 194), (312, 180), (286, 196), (268, 190), (258, 168)]
+    vorm(v, [(x + d, y) for x, y in bril], DONKER, 6)
+    vorm(v, [(x + d, y) for x, y in glas], (196, 128, 40), 4)
+    k = (F / (2 * math.pi)) * 1.0 if F else .35                # een streep licht schuift over het glas
+    x = 262 + d + 84 * k
+    m = np.zeros(v.shape[:2], np.uint8)
+    cv2.fillPoly(m, [_p(*[(a + d, b) for a, b in glas])], 255)
+    laag = v.copy()
+    cv2.fillPoly(laag, [_p((x, 136), (x + 20, 136), (x + 2, 198), (x - 18, 198))], (246, 226, 190), cv2.LINE_AA)
+    cv2.fillPoly(laag, [_p((x + 27, 136), (x + 34, 136), (x + 16, 198), (x + 9, 198))], (246, 226, 190), cv2.LINE_AA)
+    s = math.sin(math.pi * k) * .9
+    mm = (m[..., None] > 0) * s
+    v[:] = (v * (1 - mm) + laag * mm).astype(np.uint8)
+    vlak(v, 441, 4, 456, 396, PAPIER, 0)
+    vlak(v, 4, 306, 456, 396, PAPIER, 0)
+    streep(v, [(20, 24), (440, 24), (440, 306), (20, 306), (20, 24)], T.INKT, 4)
 
 
 def kaartje(l, u, na=0.):

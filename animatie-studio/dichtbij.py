@@ -11,7 +11,7 @@ import re
 LANG, KAART, KORT, MAX = 5.4, 2.6, 1.9, 5.2          # seconden: de zin, het kaartje minstens, het shot minstens en hooguit
 ZOOM, TOP, KEREN = 1.55, .305, 2                     # TOP = waar de punt van de hoed komt, net onder het bord
 # woorden in de zin die bij de tekening horen, naast de woorden die op het kaartje zelf staan
-BIJ = dict(gondel=r'\w*gondel\w*|\w*cabine\w*', fakkels=r'\w*fakkel\w*', noodset=r'\w*pieper\w*|\bsonde\b|\bschep\b', bad=r'\w*bad(?:en)?\b|\w*pools?\b|zwem\w*|\w*spa\b', sauna=r'\w*sauna\S*', klok=r'\buur\b', kalender=r'\b(?:jan|feb|mrt|maart|apr|dec|nov)\w*', lift=r'\w*lift\w*|\w*bahn\b',
+BIJ = dict(stolp=r'\w*restaurant\w*|\w*keuken\b|\w*menu\w*|\w*diner\w*|\w*hauben\w*', ontbijt=r'\w*ontbijt\w*', helm=r'\w*helm\w*', gondel=r'\w*gondel\w*|\w*cabine\w*', fakkels=r'\w*fakkel\w*', noodset=r'\w*pieper\w*|\bsonde\b|\bschep\b', bad=r'\w*bad(?:en)?\b|\w*pools?\b|zwem\w*|\w*spa\b', sauna=r'\w*sauna\S*', klok=r'\buur\b', kalender=r'\b(?:jan|feb|mrt|maart|apr|dec|nov)\w*', lift=r'\w*lift\w*|\w*bahn\b',
            huis=r'\bhotel\b|\w*huis\b|\bhut\b', pizza=r'\w*pizza\S*', vuurwerk=r'\w*vuurwerk\w*', drones=r'\w*drone\w*', muziek=r'\w*muziek\w*|\bdj\b|\bband\b|concert\w*',
            slee=r'\w*rodel\w*|\bslee\w*', status=r'\bopen\b|\bdicht\b|gesloten|in bedrijf', ski=r"\bski's\b", nacht=r'nachtski\w*', kamer=r'\w*kamers?\b|\w*suites?\b',
            markt=r'\w*markt\w*', burger=r'\w*burgers?\b', pan=r'\bpan\b|kaiserschmarrn', skipas=r'\w*skipas\w*|\w*tickets?\b', skibus=r'\w*bus(?:sen)?\b',
