@@ -153,3 +153,24 @@ Bron: skiresort.com, sneeuwberichten van 30 en 31 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 10. 18:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-11-vr-1jan-weekendtip-schladming.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1800-reel-reel-11-vr-1jan-weekendtip-schladming/01-reel-11-vr-1jan-weekendtip-schladming.mp4)
+- Tags: @schladmingdachstein
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: weekendtip voor zaterdag 2 en zondag 3 januari is Schladming-Dachstein in Stiermarken (@schladmingdachstein) ⛷️ Op de 4-Berge-Skischaukel met Planai, Hochwurzen, Hauser Kaibling en Reiteralm zijn volgens het sneeuwbericht 103 van de 123 kilometer piste open, en 46 van de 47 liften draaien. Er ligt 120 cm sneeuw op de berg en 60 cm in het dal. Het weer op 1.800 meter: zaterdag ongeveer 7 cm verse sneeuw bij -8 tot -2 graden, zondag nog eens ongeveer 5 cm bij -10 tot -8 graden, allebei met weinig wind. Zon zit er dit weekend nergens in, maar verse sneeuw wel. Kleed je warm en check het weerbericht voor je vertrekt.
+
+Jij dit weekend: Planai 🅰 of Reiteralm 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+weekendtip skiën · Schladming · Planai · Reiteralm · sneeuwbericht Oostenrijk
+
+Bron: skiresort.com (sneeuwbericht van 31 dec 2026) en Open-Meteo (verwachting op 1.800 m, opgehaald op 1 jan 2027).
+
+#wintersport #skivakantie #oostenrijk #skien #schladming
+```
+
