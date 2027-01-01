@@ -194,6 +194,11 @@ def onthul(spec, woordtijden):
         L.insert(L.index(o), {**o, 'tekst': d.group(1), 'tot': t})
         b['van'], o['van'], o['tekst'] = t, t, d.group(2)[0].upper() + d.group(2)[1:]
         k['licht'] = [q for a, i in k['licht'] for q in ([[a, -1], [t, i]] if abs(a - van) < .05 else [[a, i]])]
+        if spec.get('slotbord', True):                     # op het laatste bord staat de winnaar nog eens, met de bron klein eronder
+            cm_ = re.search(r'\d+ cm', b['tekst'])
+            s = max((l for l in L if l['soort'] == 'bord'), key=lambda l: l.get('van', 0))
+            if s.get('kop') == 'Bron' and s.get('van', 0) > t and (zon or cm_):
+                s.update(kop='Winnaar: ' + b['kop'].split(' · ')[0], tekst='de meeste zon van vandaag' if zon else cm_[0] + ' verse sneeuw', klein='Bron: ' + s['tekst'])
     return spec
 
 

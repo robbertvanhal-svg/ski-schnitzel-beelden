@@ -279,7 +279,7 @@ def bord(kop, tekst, breed, stijl='papier', tag='', plat=False, klein=''):
         T = (regels(tekst, TEKST, st, breed - 1.6 * rand) if plat and tekst else bord_regels(tekst, breed)) + ([tag] if tag else [])
         balk = len(K) * hk + int(sk0 * .5) if K else 0
         ruit_h = int(breed * .04)
-        hb = int(ht * .72) if klein else 0
+        hb = int(ht * .72) if klein and not plat else 0           # een plat bord blijft even hoog: de twee regels schuiven dan dichter bij elkaar
         h = balk + (len(T) * ht + hb + int(int(breed * .062) * 1.05) if T else 0) + ruit_h + 12
         g = np.zeros((h, breed, 3), np.float32)
         rng = np.random.default_rng(5)
@@ -305,7 +305,7 @@ def bord(kop, tekst, breed, stijl='papier', tag='', plat=False, klein=''):
             l = letters(r, GOTISCH, sk, KLEUR['creme'], 5, 5)
             plak(g, l, breed / 2, y + hk / 2, min(1., (breed - rand) / l.shape[1]))
             y += hk
-        y = balk + int(int(breed * .062) * .45)
+        y = balk + int(int(breed * .062) * .45) - (int(ht * .27) if klein and plat else 0)
         im = Image.fromarray(g[..., ::-1])
         d, f = ImageDraw.Draw(im), ImageFont.truetype(os.path.join(FONTS, TEKST), st)
         for i, r in enumerate(T):
@@ -314,7 +314,7 @@ def bord(kop, tekst, breed, stijl='papier', tag='', plat=False, klein=''):
             y += ht
         if klein:
             f = ImageFont.truetype(os.path.join(FONTS, TEKST), op_een_regel(klein, TEKST, int(st * .66), breed - 1.6 * rand, .6))
-            d.text((breed / 2, y + hb * .62), klein, font=f, fill=(112, 98, 90), anchor='mm')
+            d.text((breed / 2, y + (hb * .62 if hb else ht * .30)), klein, font=f, fill=(112, 98, 90), anchor='mm')
         g = np.array(im)[..., ::-1].copy()
         cv2.rectangle(g, (0, 0), (breed - 1, h - 1), INKT, 14)
         return np.dstack([g, np.full(g.shape[:2], 255, np.uint8)])

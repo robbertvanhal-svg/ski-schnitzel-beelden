@@ -40,6 +40,24 @@ def deel(tekst):
     return None
 
 
+def _slot(l, kop, tekst):
+    """Van het bronbord een slotbord maken; de bron blijft er klein onder staan."""
+    bron, naam = l['tekst'].replace('\n', ' ').strip(), l.pop('tag', '')
+    l.update(kop=kop, tekst=tekst, klein=(f'{naam} · ' if naam and naam.lower() not in bron.lower() else '') + 'Bron: ' + bron)
+
+
+def _bronbord(spec, na):
+    return [l for l in spec.get('lagen', []) if l['soort'] == 'bord' and re.fullmatch(r'bron(?:nen)?:?', str(l.get('kop', '')).strip(), re.I) and l.get('van', 0) > na and l.get('tekst')]
+
+
+def onthoud(spec):
+    """"onthoud": "Blijf op de gemarkeerde piste" (bij een pisteregel): de regel in één zin op het laatste bord, in plaats van alleen de bron."""
+    if spec.get('onthoud') and spec.get('slotbord', True):
+        for l in _bronbord(spec, spec.get('duur', 0) / 2):
+            _slot(l, 'Onthoud', str(spec['onthoud']).strip())
+    return spec
+
+
 def plan(spec):
     wens, lagen = spec.get('keuze'), spec.get('lagen', [])
     if not wens or spec.get('stijl') != 'jaren50' or 'duur' not in spec:
@@ -70,10 +88,8 @@ def plan(spec):
     for n, (t, tekst) in enumerate(((a, ab[0]), (b, ab[1]))):
         lagen.append(dict(soort='keuze', letter='AB'[n], tekst=tekst, x=PLEK['x'], y=PLEK['y'][n], breedte=PLEK['breedte'], van=round(max(.01, t), 3), tot=round(weg, 3), wiebel=round(b + .9 + .55 * n, 3)))
     if spec.get('slotbord', True):
-        for l in lagen:
-            if l['soort'] == 'bord' and re.fullmatch(r'bron(?:nen)?:?', l.get('kop', '').strip(), re.I) and l.get('van', 0) > van - .6 and l.get('tekst'):
-                bron, naam = l['tekst'].replace('\n', ' ').strip(), l.pop('tag', '')
-                l.update(kop=SLOT[0], tekst=SLOT[1], klein=(f'{naam} · ' if naam and naam.lower() not in bron.lower() else '') + 'Bron: ' + bron)
+        for l in _bronbord(spec, van - .6):
+            _slot(l, *SLOT)
     return spec
 
 

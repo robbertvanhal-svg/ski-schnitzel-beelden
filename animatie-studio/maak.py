@@ -402,7 +402,7 @@ def weerborden(spec):
     for k in kaarten:
         bij = [l for l in borden if l.get('van', 0) < (k.get('tot') or 1e9) and (l.get('tot') or 1e9) > k.get('van', 0)]
         if bij:
-            onder = max(l.get('y', .5) * H + T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), True).shape[0] / 2 for l in bij)
+            onder = max(l.get('y', .5) * H + T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), True, l.get('klein', '')).shape[0] / 2 for l in bij)
             hoog = _kaart_proj(int(k.get('breedte', .86) * W))[1] / H
             k['y'] = min(k.get('y', .5), round((onder + 14) / H + hoog / 2, 4))
             for o in spec['lagen']:                    # zijn hoed blijft net onder de kaart
@@ -1594,7 +1594,7 @@ def lees_spec(pad):
     if isinstance(f, str) and f not in FORMATEN:
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
-    for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, aanvullen.plan, skishot.plan, Kz.plan, Vw.plan, plekken,
+    for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, aanvullen.plan, skishot.plan, Kz.onthoud, Kz.plan, Vw.plan, plekken,
                  lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED)):
         spec = stap(spec)
     return spec
