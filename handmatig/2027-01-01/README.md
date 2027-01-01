@@ -45,7 +45,16 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 3. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2027-01-01-19.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/0915-story-pisteregel-2027-01-01-19/01-pisteregel-2027-01-01-19.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1400-reel-reel-08-vr-1jan-skihotel-montanara/01-reel-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
@@ -66,7 +75,7 @@ Bron: montanara.com, gelezen op 31 dec 2026.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-08-vr-1jan-skihotel-montanara.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1405-story-story-08-vr-1jan-skihotel-montanara/01-story-08-vr-1jan-skihotel-montanara.mp4)
 - Tags: @hotel.montanara.flachau @snowspacesalzburg
@@ -76,7 +85,7 @@ Geen caption (story).
 
 ---
 
-## 5. 16:30 · reel (muziek zit al in het filmpje)
+## 6. 16:30 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-10-vr-1jan-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1630-reel-reel-10-vr-1jan-sneeuwhoogtes/01-reel-10-vr-1jan-sneeuwhoogtes.mp4)
 - Tags: @soelden.official @schladmingdachstein @ischgl_com @kitzski
@@ -105,7 +114,7 @@ Bron: skiresort.com, sneeuwberichten van 30 en 31 dec 2026.
 
 ---
 
-## 6. 16:35 · story (muziek zit al in het filmpje)
+## 7. 16:35 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-10-vr-1jan-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1635-story-story-10-vr-1jan-sneeuwhoogtes/01-story-10-vr-1jan-sneeuwhoogtes.mp4)
 - Tags: @soelden.official @ischgl_com @kitzski @schladmingdachstein

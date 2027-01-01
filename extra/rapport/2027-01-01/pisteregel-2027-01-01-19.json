@@ -1,0 +1,438 @@
+{
+ "formaat": "reel",
+ "duur": 20.13,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    20.13,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-01-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.21,
+       "Habe"
+      ],
+      [
+       0.22,
+       0.04,
+       "die"
+      ],
+      [
+       0.27,
+       0.26,
+       "Ehre"
+      ],
+      [
+       1.01,
+       0.54,
+       "Skiroute"
+      ],
+      [
+       1.5877,
+       0.2223,
+       "oder"
+      ],
+      [
+       1.89,
+       0.44,
+       "Piste"
+      ],
+      [
+       2.76,
+       0.08,
+       "wo"
+      ],
+      [
+       2.8657,
+       0.1343,
+       "ist"
+      ],
+      [
+       3.08,
+       0.31,
+       "eigentlich"
+      ],
+      [
+       3.4293,
+       0.0307,
+       "der"
+      ],
+      [
+       3.5684,
+       0.5116,
+       "Unterschied"
+      ]
+     ],
+     "tekst": "Hawidere! Skiroute oder Piste: wo ist eigentlich der Unterschied?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-01-stem/zin02.wav",
+     "van": 5.054,
+     "woorden": [
+      [
+       0.0,
+       0.27,
+       "Eine"
+      ],
+      [
+       0.27,
+       0.4,
+       "Skiroute"
+      ],
+      [
+       0.7312,
+       0.1688,
+       "ist"
+      ],
+      [
+       0.91,
+       0.49,
+       "markiert"
+      ],
+      [
+       1.4247,
+       0.1153,
+       "und"
+      ],
+      [
+       1.5435,
+       0.1565,
+       "vor"
+      ],
+      [
+       1.7514,
+       0.4286,
+       "Lawinen"
+      ],
+      [
+       2.237,
+       0.543,
+       "gesichert"
+      ]
+     ],
+     "tekst": "Eine Skiroute ist markiert und vor Lawinen gesichert.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-01-stem/zin03.wav",
+     "van": 8.525,
+     "woorden": [
+      [
+       0.005,
+       0.275,
+       "Aber"
+      ],
+      [
+       0.28,
+       0.09,
+       "sie"
+      ],
+      [
+       0.39,
+       0.17,
+       "wird"
+      ],
+      [
+       0.5636,
+       0.1564,
+       "nicht"
+      ],
+      [
+       0.74,
+       0.58,
+       "präpariert"
+      ]
+     ],
+     "tekst": "Aber sie wird nicht präpariert.",
+     "gevoel": [
+      "feit",
+      "pasop"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-01-stem/zin04.wav",
+     "van": 10.472,
+     "woorden": [
+      [
+       0.0,
+       0.16,
+       "Und"
+      ],
+      [
+       0.16,
+       0.04,
+       "sie"
+      ],
+      [
+       0.2325,
+       0.1775,
+       "wird"
+      ],
+      [
+       0.426,
+       0.184,
+       "nicht"
+      ],
+      [
+       0.6509,
+       0.6191,
+       "kontrolliert"
+      ],
+      [
+       1.71,
+       0.3,
+       "Also"
+      ],
+      [
+       2.32,
+       0.11,
+       "gut"
+      ],
+      [
+       2.4796,
+       0.5504,
+       "aufpassen"
+      ]
+     ],
+     "tekst": "Und sie wird nicht kontrolliert. Also: gut aufpassen!",
+     "gevoel": [
+      "pasop",
+      "spanning"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-01-stem/zin05.wav",
+     "van": 14.125,
+     "woorden": [
+      [
+       0.01,
+       0.19,
+       "Wenn"
+      ],
+      [
+       0.2,
+       0.24,
+       "sogar"
+      ],
+      [
+       0.4477,
+       0.2023,
+       "ich"
+      ],
+      [
+       0.7009,
+       0.1391,
+       "mich"
+      ],
+      [
+       0.88,
+       0.18,
+       "dran"
+      ],
+      [
+       1.0679,
+       0.4221,
+       "halte"
+      ],
+      [
+       1.55,
+       0.25,
+       "schafft"
+      ],
+      [
+       1.818,
+       0.062,
+       "ihr"
+      ],
+      [
+       1.8912,
+       0.1888,
+       "das"
+      ],
+      [
+       2.1347,
+       0.2353,
+       "auch"
+      ],
+      [
+       2.62,
+       0.12,
+       "Bis"
+      ],
+      [
+       2.79,
+       0.32,
+       "bald"
+      ],
+      [
+       3.34,
+       0.06,
+       "und"
+      ],
+      [
+       3.4484,
+       0.2916,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Wenn sogar ich mich dran halte, schafft ihr das auch! Bis bald, und Tschüss!",
+     "gevoel": [
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Skiroutes",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.054
+  },
+  {
+   "soort": "bord",
+   "kop": "Gemarkeerd",
+   "tekst": "beveiligd tegen lawines",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.054,
+   "tot": 8.525
+  },
+  {
+   "soort": "bord",
+   "kop": "Niet geprepareerd",
+   "tekst": "geen pistenmachine",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 8.525,
+   "tot": 10.472
+  },
+  {
+   "soort": "bord",
+   "kop": "Niet gecontroleerd",
+   "tekst": "let zelf goed op",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 10.472,
+   "tot": 14.125
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "soelden.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 14.125,
+   "tot": 20.126
+  },
+  {
+   "soort": "prent",
+   "prent": "ski",
+   "bij": "skiroute",
+   "van": 5.054,
+   "tot": 8.525
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Skiroute of piste: wat is eigenlijk het verschil?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.054
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Een skiroute is gemarkeerd en beveiligd tegen lawines.",
+   "y": 0.975,
+   "van": 5.054,
+   "tot": 8.525
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maar ze wordt niet geprepareerd.",
+   "y": 0.975,
+   "van": 8.525,
+   "tot": 10.472
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "En ze wordt niet gecontroleerd. Dus: goed opletten!",
+   "y": 0.975,
+   "van": 10.472,
+   "tot": 14.125
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Als zelfs ik me eraan houd, dan lukt het jou ook! Tot gauw, Tschüss!",
+   "y": 0.975,
+   "van": 14.125,
+   "tot": 20.126
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Skiroute of piste?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel-2.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
