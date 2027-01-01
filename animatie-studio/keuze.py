@@ -73,7 +73,7 @@ def plan(spec):
         for l in lagen:
             if l['soort'] == 'bord' and re.fullmatch(r'bron(?:nen)?:?', l.get('kop', '').strip(), re.I) and l.get('van', 0) > van - .6 and l.get('tekst'):
                 bron, naam = l['tekst'].replace('\n', ' ').strip(), l.pop('tag', '')
-                l.update(kop=SLOT[0], tekst=SLOT[1], klein='Bron: ' + bron + (f' · {naam}' if naam and naam.lower() not in bron.lower() else ''))
+                l.update(kop=SLOT[0], tekst=SLOT[1], klein=(f'{naam} · ' if naam and naam.lower() not in bron.lower() else '') + 'Bron: ' + bron)
     return spec
 
 
