@@ -74,3 +74,32 @@ Bron: montanara.com, gelezen op 31 dec 2026.
 
 Geen caption (story).
 
+---
+
+## 5. 16:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-10-vr-1jan-sneeuwhoogtes.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-01/1630-reel-reel-10-vr-1jan-sneeuwhoogtes/01-reel-10-vr-1jan-sneeuwhoogtes.mp4)
+- Tags: @soelden.official @schladmingdachstein @ischgl_com @kitzski
+
+Caption:
+
+```text
+Skinieuws Oostenrijk: de sneeuwhoogtes op nieuwjaarsdag in Salzburgerland, Tirol en Stiermarken ❄️ Zoveel sneeuw ligt er volgens de sneeuwberichten (berg / dal):
+
+❄️ Obertauern, Salzburgerland: 200 / 120 cm
+❄️ Sölden, Ötztal, Tirol (@soelden.official): 150 / 20 cm
+❄️ Schladming-Dachstein, Stiermarken (@schladmingdachstein): 120 / 60 cm
+❄️ Ischgl, Paznaun, Tirol (@ischgl_com): 110 / 30 cm
+❄️ Kitzbühel, Tirol (@kitzski): 90 / 60 cm
+
+Obertauern stond een week geleden op 105 / 75 cm en staat nu op 200 / 120 cm, Kitzbühel ging van 60 / 30 naar 90 / 60 cm. De berichten zijn van 30 en 31 december.
+
+Jij: liever een dik pak sneeuw op de berg 🅰 of wit tot in het dal 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+sneeuwhoogte Oostenrijk · sneeuwbericht · Obertauern · Sölden · Schladming · skivakantie
+
+Bron: skiresort.com, sneeuwberichten van 30 en 31 dec 2026.
+
+#wintersport #sneeuwhoogte #skivakantie #oostenrijk #skien
+```
+
