@@ -24,3 +24,13 @@ Bron: feuerberg.at, gelezen op 2 jan 2027.
 #wintersport #skivakantie #oostenrijk #skihotel #karinthie
 ```
 
+---
+
+## 2. 14:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-14-zo-3jan-skihotel-feuerberg.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-03/1405-story-story-14-zo-3jan-skihotel-feuerberg/01-story-14-zo-3jan-skihotel-feuerberg.mp4)
+- Tags: @feuerberg.mountain.resort @gerlitzenalpe
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
