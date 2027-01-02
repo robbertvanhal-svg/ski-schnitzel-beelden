@@ -106,7 +106,17 @@ Bron: de.wikipedia.org en ischgl.com, gelezen op 2 jan 2027.
 
 ---
 
-## 7. 18:00 · reel (muziek zit al in het filmpje)
+## 7. 15:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-17-za-2jan-huettenmenu-groestl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1505-story-story-17-za-2jan-huettenmenu-groestl/01-story-17-za-2jan-huettenmenu-groestl.mp4)
+- Tags: @ischgl_com
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 8. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
