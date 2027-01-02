@@ -30,6 +30,7 @@ import vuurwerk as Vw
 import zonlucht as Zl
 import aanvullen
 import kijkmee
+import slotakkoord
 import skishot
 import keuze as Kz
 import weerbeeld as Wb
@@ -1558,6 +1559,10 @@ def met_doorlopen(spec):
         try:
             pad = pad_van(spec, g['bestand'])
             if g.get('uitvloeien') and g.get('herhaal', True) and nodig > 3:
+                slot = met_slot(spec, g, pad, nodig)
+                if slot:
+                    lijst_.append(slot)
+                    continue
                 lang = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', pad], capture_output=True, check=True, text=True).stdout)
                 if lang < nodig - .1:
                     os.makedirs(CACHE, exist_ok=True)
@@ -1570,6 +1575,26 @@ def met_doorlopen(spec):
         lijst_.append(g)
     spec['geluid'] = lijst_
     return spec
+
+
+def met_slot(spec, g, pad, nodig):
+    """De muziek eindigt met het echte slot van het liedje, na het laatste woord. Aan zodra er een "opkomst" is; "slotakkoord": false zet het uit."""
+    if not spec.get('opkomst') or spec.get('slotakkoord') is False or g.get('van'):
+        return None
+    if re.search(Mj.ERNST, ' '.join(str(l.get(k, '')) for l in spec['lagen'] for k in ('kop', 'tekst')), re.I):
+        return None                                                  # bij een ernstig bericht geen vrolijk slot
+    eind = [z['van'] + w[-1][0] + w[-1][1] for l in spec['lagen'] if l['soort'] == 'onkel' for z in stemmen(spec, l) for w in [woordtijden(z)] if w]
+    stil = round(voorduur(spec) + max(eind) + .05, 2) if eind else None
+    os.makedirs(CACHE, exist_ok=True)
+    sleutel = json.dumps([os.path.basename(pad), os.path.getsize(pad), round(nodig, 2), stil, 'slot', 2])
+    uit = os.path.join(CACHE, 'slot-' + hashlib.sha1(sleutel.encode()).hexdigest()[:16] + '.wav')
+    try:
+        if not os.path.exists(uit) and not slotakkoord.maak(pad, nodig, uit, stil):
+            return None
+    except Exception as e:                                           # dan vloeit de muziek uit zoals altijd
+        print('geen eigen slot:', e)
+        return None
+    return {**{k: w for k, w in g.items() if k != 'uitvloeien'}, 'bestand': uit, 'volume': g.get('volume', 1) * slotakkoord.OP}
 
 
 def met_maat(spec):
