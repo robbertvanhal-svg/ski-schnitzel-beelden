@@ -1,0 +1,666 @@
+{
+ "formaat": "reel",
+ "duur": 38.23,
+ "achtergrond": {
+  "naam": "bergtop",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    38.23,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-15-za-2jan-weltcup-flachau-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.26,
+       "Habe"
+      ],
+      [
+       0.27,
+       0.04,
+       "die"
+      ],
+      [
+       0.32,
+       0.35,
+       "Ehre"
+      ],
+      [
+       1.32,
+       0.49,
+       "Weltcup"
+      ],
+      [
+       1.93,
+       0.12,
+       "unter"
+      ],
+      [
+       2.1129,
+       0.6371,
+       "Flutlicht"
+      ],
+      [
+       3.02,
+       0.04,
+       "und"
+      ],
+      [
+       3.0686,
+       0.1914,
+       "das"
+      ],
+      [
+       3.3289,
+       0.2711,
+       "gleich"
+      ],
+      [
+       3.63,
+       0.26,
+       "zwei"
+      ],
+      [
+       3.9364,
+       0.3136,
+       "Abende"
+      ],
+      [
+       4.3119,
+       0.2281,
+       "lang"
+      ]
+     ],
+     "tekst": "Hawidere! Weltcup unter Flutlicht, und das gleich zwei Abende lang?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-15-za-2jan-weltcup-flachau-stem/zin02.wav",
+     "van": 5.579,
+     "woorden": [
+      [
+       0.0,
+       0.18,
+       "Am"
+      ],
+      [
+       0.18,
+       0.48,
+       "Montag"
+      ],
+      [
+       0.99,
+       0.12,
+       "dem"
+      ],
+      [
+       1.1421,
+       0.3079,
+       "vierten"
+      ],
+      [
+       1.5887,
+       0.3113,
+       "Jänner"
+      ],
+      [
+       2.23,
+       0.15,
+       "fahren"
+      ],
+      [
+       2.4871,
+       0.0329,
+       "die"
+      ],
+      [
+       2.5918,
+       0.3382,
+       "Damen"
+      ],
+      [
+       2.957,
+       0.113,
+       "in"
+      ],
+      [
+       3.0902,
+       0.4198,
+       "Flachau"
+      ],
+      [
+       3.576,
+       0.394,
+       "einen"
+      ],
+      [
+       3.97,
+       0.99,
+       "Nacht-Riesenslalom"
+      ],
+      [
+       5.33,
+       0.11,
+       "Zum"
+      ],
+      [
+       5.4962,
+       0.3038,
+       "ersten"
+      ],
+      [
+       5.8075,
+       0.2925,
+       "Mal"
+      ],
+      [
+       6.1324,
+       0.2576,
+       "unter"
+      ],
+      [
+       6.4547,
+       0.5453,
+       "Flutlicht"
+      ]
+     ],
+     "tekst": "Am Montag, dem vierten Jänner, fahren die Damen in Flachau einen Nacht-Riesenslalom. Zum ersten Mal unter Flutlicht!",
+     "gevoel": [
+      "blij",
+      "spanning"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-15-za-2jan-weltcup-flachau-stem/zin03.wav",
+     "van": 13.202,
+     "woorden": [
+      [
+       0.0,
+       0.11,
+       "Am"
+      ],
+      [
+       0.11,
+       0.5,
+       "Dienstag"
+      ],
+      [
+       0.6173,
+       0.2827,
+       "folgt"
+      ],
+      [
+       0.95,
+       0.04,
+       "der"
+      ],
+      [
+       1.0259,
+       0.7641,
+       "Nachtslalom"
+      ],
+      [
+       2.11,
+       0.04,
+       "um"
+      ],
+      [
+       2.2304,
+       0.4396,
+       "achtzehn"
+      ],
+      [
+       2.7368,
+       0.2032,
+       "und"
+      ],
+      [
+       3.06,
+       0.07,
+       "um"
+      ],
+      [
+       3.2034,
+       0.6766,
+       "einundzwanzig"
+      ],
+      [
+       3.9789,
+       0.1811,
+       "Uhr"
+      ]
+     ],
+     "tekst": "Am Dienstag folgt der Nachtslalom, um achtzehn und um einundzwanzig Uhr.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-15-za-2jan-weltcup-flachau-stem/zin04.wav",
+     "van": 18.047,
+     "woorden": [
+      [
+       0.01,
+       0.31,
+       "Dazu"
+      ],
+      [
+       0.32,
+       0.27,
+       "Musik"
+      ],
+      [
+       0.6163,
+       0.1037,
+       "im"
+      ],
+      [
+       0.76,
+       0.62,
+       "Zielgelände"
+      ],
+      [
+       1.74,
+       0.72,
+       "LaBrassBanda"
+      ],
+      [
+       2.6253,
+       0.0647,
+       "am"
+      ],
+      [
+       2.7375,
+       0.5725,
+       "Montag"
+      ],
+      [
+       3.57,
+       0.19,
+       "Esther"
+      ],
+      [
+       3.8115,
+       0.2785,
+       "Graf"
+      ],
+      [
+       4.15,
+       0.05,
+       "am"
+      ],
+      [
+       4.2532,
+       0.4968,
+       "Dienstag"
+      ],
+      [
+       5.38,
+       0.04,
+       "Für"
+      ],
+      [
+       5.4204,
+       0.0896,
+       "die"
+      ],
+      [
+       5.5416,
+       0.2784,
+       "Rennen"
+      ],
+      [
+       5.8354,
+       0.3746,
+       "braucht"
+      ],
+      [
+       6.215,
+       0.115,
+       "man"
+      ],
+      [
+       6.3673,
+       0.1327,
+       "ein"
+      ],
+      [
+       6.5532,
+       0.3768,
+       "Ticket"
+      ]
+     ],
+     "tekst": "Dazu Musik im Zielgelände: LaBrassBanda am Montag, Esther Graf am Dienstag. Für die Rennen braucht man ein Ticket.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-15-za-2jan-weltcup-flachau-stem/zin05.wav",
+     "van": 25.577,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "Und"
+      ],
+      [
+       0.14,
+       0.04,
+       "am"
+      ],
+      [
+       0.1991,
+       0.7409,
+       "Sonntagabend"
+      ],
+      [
+       1.01,
+       0.07,
+       "ist"
+      ],
+      [
+       1.0977,
+       0.1323,
+       "die"
+      ],
+      [
+       1.25,
+       0.8,
+       "Weltcupparty"
+      ],
+      [
+       2.06,
+       0.04,
+       "mit"
+      ],
+      [
+       2.16,
+       1.41,
+       "Startnummernauslosung"
+      ],
+      [
+       3.81,
+       0.32,
+       "Eintritt"
+      ],
+      [
+       4.14,
+       0.33,
+       "frei"
+      ]
+     ],
+     "tekst": "Und am Sonntagabend ist die Weltcupparty mit Startnummernauslosung, Eintritt frei.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-15-za-2jan-weltcup-flachau-stem/zin06.wav",
+     "van": 30.725,
+     "woorden": [
+      [
+       0.02,
+       0.45,
+       "Montag"
+      ],
+      [
+       0.47,
+       0.14,
+       "oder"
+      ],
+      [
+       0.68,
+       0.57,
+       "Dienstag"
+      ],
+      [
+       1.66,
+       0.07,
+       "Wer"
+      ],
+      [
+       1.7963,
+       0.3737,
+       "zuletzt"
+      ],
+      [
+       2.198,
+       0.552,
+       "antwortet"
+      ],
+      [
+       2.85,
+       0.2,
+       "zahlt"
+      ],
+      [
+       3.06,
+       0.05,
+       "den"
+      ],
+      [
+       3.239,
+       0.401,
+       "Kakao"
+      ],
+      [
+       3.95,
+       0.1,
+       "Bis"
+      ],
+      [
+       4.0825,
+       0.3175,
+       "bald"
+      ],
+      [
+       4.76,
+       0.04,
+       "und"
+      ],
+      [
+       4.8558,
+       0.3242,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Montag oder Dienstag? Wer zuletzt antwortet, zahlt den Kakao! Bis bald, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Nieuws",
+   "tekst": "Wereldbeker dames · Flachau",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.579
+  },
+  {
+   "soort": "bord",
+   "kop": "Maandag 4 januari",
+   "tekst": "reuzenslalom · 17:45 en 20:45",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.579,
+   "tot": 13.202
+  },
+  {
+   "soort": "bord",
+   "kop": "Dinsdag 5 januari",
+   "tekst": "nachtslalom · 18:00 en 21:00",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 13.202,
+   "tot": 18.047
+  },
+  {
+   "soort": "bord",
+   "kop": "Muziek",
+   "tekst": "19:15 · ticket nodig",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.047,
+   "tot": 25.577
+  },
+  {
+   "soort": "bord",
+   "kop": "Zondag 3 januari",
+   "tekst": "wereldbekerfeest · gratis",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 25.577,
+   "tot": 30.725
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "skiweltcup-flachau.at · @snowspacesalzburg",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 30.725,
+   "tot": 38.228
+  },
+  {
+   "soort": "prent",
+   "prent": "nacht",
+   "bij": "flutlicht",
+   "van": 5.579,
+   "tot": 13.202
+  },
+  {
+   "soort": "prent",
+   "prent": "beker",
+   "bij": "nachtslalom",
+   "van": 13.202,
+   "tot": 18.047
+  },
+  {
+   "soort": "prent",
+   "prent": "muziek",
+   "bij": "live",
+   "van": 18.047,
+   "tot": 25.577
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@snowspacesalzburg",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Wereldbeker onder flutlicht, en dat twee avonden lang?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.579
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maandag 4 januari: nachtelijke reuzenslalom in Flachau. Voor het eerst onder flutlicht!",
+   "y": 0.975,
+   "van": 5.579,
+   "tot": 13.202
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Dinsdag volgt de nachtslalom, om 18 en om 21 uur.",
+   "y": 0.975,
+   "van": 13.202,
+   "tot": 18.047
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Live muziek: LaBrassBanda maandag, Esther Graf dinsdag. Voor de races: ticket nodig.",
+   "y": 0.975,
+   "van": 18.047,
+   "tot": 25.577
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zondagavond: wereldbekerfeest met de loting van de startnummers. Gratis!",
+   "y": 0.975,
+   "van": 25.577,
+   "tot": 30.725
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Maandag of dinsdag? Wie laatst antwoordt, trakteert! Tot gauw, Tschüss!",
+   "y": 0.975,
+   "van": 30.725,
+   "tot": 38.228
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "auto",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Wereldbeker onder flutlicht?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/abendrot-zirland.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

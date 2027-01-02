@@ -1,0 +1,11 @@
+1 {'gevoel': 'groet', 'toon': 220, 'melodie': 3.62, 'doel': 5.0, 'kracht': 8.1, 'tempo': 5.7, 'doeltempo': 5.0, 'pauzes': 2, 'langste_pauze': 0.4}
+2 {'gevoel': 'blij', 'toon': 220, 'melodie': 2.84, 'doel': 5.2, 'kracht': 7.3, 'tempo': 5.9, 'doeltempo': 5.2, 'pauzes': 2, 'langste_pauze': 0.38}
+3 {'gevoel': 'gezellig', 'toon': 200, 'melodie': 3.68, 'doel': 3.4, 'kracht': 7.7, 'tempo': 5.7, 'doeltempo': 4.2, 'pauzes': 2, 'langste_pauze': 0.26}
+4 {'gevoel': 'feit', 'toon': 210, 'melodie': 3.58, 'doel': 4.0, 'kracht': 7.1, 'tempo': 5.7, 'doeltempo': 4.9, 'pauzes': 1, 'langste_pauze': 0.52}
+5 {'gevoel': 'afscheid', 'toon': 240, 'melodie': 2.79, 'doel': 5.0, 'kracht': 7.7, 'tempo': 5.9, 'doeltempo': 4.4, 'pauzes': 4, 'langste_pauze': 0.32}
+mimiek {'houdingen': 9, 'langst_zelfde': 4.2, 'knippert': 16, 'blikken': 31, 'wenkbrauwen': 0.5, 'onveilige_armen': 0}
+- zin 1 (groet) klinkt vlak: melodie 3.62 waar 5.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 2 (blij) klinkt vlak: melodie 2.84 waar 5.2 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 3 (gezellig) is te snel: 5.7 lettergrepen per seconde, 4.2 past beter
+- zin 5 (afscheid) klinkt vlak: melodie 2.79 waar 5.0 past; knip hem in twee stukken of geef een sprekender gevoel
+- zin 5 (afscheid) is te snel: 5.9 lettergrepen per seconde, 4.4 past beter

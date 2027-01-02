@@ -1,0 +1,417 @@
+{
+ "formaat": "reel",
+ "duur": 21.45,
+ "achtergrond": {
+  "naam": "piste",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    21.45,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "zon",
+   "x": 0.84,
+   "y": 0.42,
+   "straal": 0.055
+  },
+  {
+   "soort": "sneeuw",
+   "aantal": 120
+  },
+  {
+   "soort": "onkel",
+   "uitrusting": "pak",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-02-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.01,
+       0.27,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.36,
+       0.33,
+       "Ehre"
+      ],
+      [
+       1.26,
+       0.36,
+       "Blau"
+      ],
+      [
+       1.89,
+       0.34,
+       "rot"
+      ],
+      [
+       2.5,
+       0.41,
+       "schwarz"
+      ],
+      [
+       3.49,
+       0.04,
+       "was"
+      ],
+      [
+       3.5315,
+       0.2585,
+       "sagt"
+      ],
+      [
+       3.8067,
+       0.1033,
+       "dir"
+      ],
+      [
+       3.9487,
+       0.3013,
+       "eigentlich"
+      ],
+      [
+       4.2668,
+       0.0932,
+       "die"
+      ],
+      [
+       4.3922,
+       0.2978,
+       "Farbe"
+      ],
+      [
+       4.71,
+       0.07,
+       "der"
+      ],
+      [
+       4.8547,
+       0.3453,
+       "Piste"
+      ]
+     ],
+     "tekst": "Hawidere! Blau, rot, schwarz: was sagt dir eigentlich die Farbe der Piste?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-02-stem/zin02.wav",
+     "van": 6.256,
+     "woorden": [
+      [
+       0.01,
+       0.21,
+       "Blau"
+      ],
+      [
+       0.22,
+       0.3,
+       "heißt"
+      ],
+      [
+       0.82,
+       1.35,
+       "bis zu 25 Prozent"
+      ],
+      [
+       2.2314,
+       0.3386,
+       "Gefälle"
+      ]
+     ],
+     "tekst": "Blau heißt: bis zu 25 Prozent Gefälle.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-02-stem/zin03.wav",
+     "van": 9.474,
+     "woorden": [
+      [
+       0.01,
+       0.24,
+       "Rot"
+      ],
+      [
+       0.28,
+       0.1,
+       "geht"
+      ],
+      [
+       0.456,
+       1.014,
+       "bis 40 Prozent"
+      ]
+     ],
+     "tekst": "Rot geht bis 40 Prozent.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-02-stem/zin04.wav",
+     "van": 11.589,
+     "woorden": [
+      [
+       0.01,
+       0.45,
+       "Schwarz"
+      ],
+      [
+       0.46,
+       0.1,
+       "ist"
+      ],
+      [
+       0.5608,
+       0.1492,
+       "noch"
+      ],
+      [
+       0.7418,
+       0.4682,
+       "steiler"
+      ],
+      [
+       1.48,
+       0.08,
+       "Und"
+      ],
+      [
+       1.7141,
+       0.2959,
+       "kurze"
+      ],
+      [
+       2.0394,
+       0.3306,
+       "Stücke"
+      ],
+      [
+       2.399,
+       0.221,
+       "dürfen"
+      ],
+      [
+       2.6764,
+       0.3736,
+       "steiler"
+      ],
+      [
+       3.0898,
+       0.3102,
+       "sein"
+      ]
+     ],
+     "tekst": "Schwarz ist noch steiler. Und kurze Stücke dürfen steiler sein!",
+     "gevoel": [
+      "pasop",
+      "spanning"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/kit/pisteregel/film-2027-01-02-stem/zin05.wav",
+     "van": 15.569,
+     "woorden": [
+      [
+       0.03,
+       0.22,
+       "Mein"
+      ],
+      [
+       0.25,
+       0.45,
+       "Schnurrbart"
+      ],
+      [
+       0.7019,
+       0.1581,
+       "hat"
+      ],
+      [
+       1.0,
+       0.26,
+       "genickt"
+      ],
+      [
+       1.5,
+       0.23,
+       "also"
+      ],
+      [
+       1.74,
+       0.32,
+       "stimmt"
+      ],
+      [
+       2.07,
+       0.28,
+       "es"
+      ],
+      [
+       2.6,
+       0.43,
+       "Servus"
+      ],
+      [
+       3.14,
+       0.08,
+       "und"
+      ],
+      [
+       3.252,
+       0.318,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Mein Schnurrbart hat genickt, also stimmt es! Servus, und Tschüss!",
+     "gevoel": [
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Pisteregel van de dag",
+   "tekst": "Pistekleuren",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 6.256
+  },
+  {
+   "soort": "bord",
+   "kop": "Blauw",
+   "tekst": "tot 25 procent",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 6.256,
+   "tot": 9.474
+  },
+  {
+   "soort": "bord",
+   "kop": "Rood",
+   "tekst": "tot 40 procent",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 9.474,
+   "tot": 11.589
+  },
+  {
+   "soort": "bord",
+   "kop": "Zwart",
+   "tekst": "steiler dan rood",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 11.589,
+   "tot": 15.569
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "soelden.com",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 15.569,
+   "tot": 21.446
+  },
+  {
+   "soort": "prent",
+   "prent": "ski",
+   "bij": "blauw",
+   "van": 6.256,
+   "tot": 9.474
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Blauw, rood, zwart: wat zegt de kleur van de piste je eigenlijk?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 6.256
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Blauw betekent: tot 25 procent helling.",
+   "y": 0.975,
+   "van": 6.256,
+   "tot": 9.474
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Rood gaat tot 40 procent.",
+   "y": 0.975,
+   "van": 9.474,
+   "tot": 11.589
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Zwart is nog steiler. En korte stukken mogen steiler zijn!",
+   "y": 0.975,
+   "van": 11.589,
+   "tot": 15.569
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Mijn snor heeft geknikt, dus het klopt! Dag hoor, Tschüss!",
+   "y": 0.975,
+   "van": 15.569,
+   "tot": 21.446
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "auto",
+ "onthoud": "Blauw tot 25%, rood tot 40%",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Wat betekent de kleur?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/de-ski-schnitzel.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}
