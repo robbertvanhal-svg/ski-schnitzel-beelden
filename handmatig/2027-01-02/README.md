@@ -5,7 +5,36 @@ Tik op de link om het filmpje of beeld te openen, en bewaar het in Foto's. Tik o
 
 ---
 
-## 1. 14:00 · reel (muziek zit al in het filmpje)
+## 1. 08:30 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2027-01-02.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/0830-reel-weerbericht-2027-01-02/01-weerbericht-2027-01-02.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+
+Caption:
+
+```text
+Bergweer Oostenrijk met Onkel Wiener 🎿 Zo ziet het er vandaag, zaterdag 2 januari, uit op de berg:
+
+🌨️ St. Anton am Arlberg (@stantonamarlberg): rond de 5 cm verse sneeuw, -11° op de berg, -2° in het dal
+🌨️ Sölden (@soelden.official): rond de 3 cm verse sneeuw, -12° op de berg, 0° in het dal
+🌨️ Kitzbühel (@kitzbuehel_tirol): rond de 1 cm verse sneeuw, -6° op de berg, 2° in het dal
+🌨️ Nassfeld (@nassfeld_presseggersee): rond de 19 cm verse sneeuw, -5° op de berg, 4° in het dal
+🌨️ Obertauern: rond de 8 cm verse sneeuw, -7° op de berg, -3° in het dal
+🌨️ Ramsau am Dachstein (@schladmingdachstein): rond de 4 cm verse sneeuw, -3° op de berg, 0° in het dal
+
+Jij vandaag: 🅰 de verse sneeuw in Nassfeld (19 cm) of 🅱 het mildere Ramsau (-3° op de berg)? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+bergweer Oostenrijk · weerbericht skigebieden · verse sneeuw · wintersport · Tirol · Karinthië
+
+Bron: Open-Meteo, MET Norway en GeoSphere Austria (2 jan 2027).
+
+#wintersport #skivakantie #oostenrijk #bergweer #skinieuws
+```
+
+---
+
+## 2. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1400-reel-reel-12-za-2jan-skihotel-pacheiner/01-reel-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -26,7 +55,7 @@ Bron: pacheiner.at, gelezen op 1 jan 2027.
 
 ---
 
-## 2. 14:05 · story (muziek zit al in het filmpje)
+## 3. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1405-story-story-12-za-2jan-skihotel-pacheiner/01-story-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -36,7 +65,7 @@ Geen caption (story).
 
 ---
 
-## 3. 18:00 · reel (muziek zit al in het filmpje)
+## 4. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
