@@ -45,7 +45,16 @@ Geen caption (story).
 
 ---
 
-## 3. 14:00 · reel (muziek zit al in het filmpje)
+## 3. 09:15 · story (muziek zit al in het filmpje)
+
+- Filmpje: [pisteregel-2027-01-02-20.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/0915-story-pisteregel-2027-01-02-20/01-pisteregel-2027-01-02-20.mp4)
+- Tags: geen
+
+Geen caption (story).
+
+---
+
+## 4. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1400-reel-reel-12-za-2jan-skihotel-pacheiner/01-reel-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -66,7 +75,7 @@ Bron: pacheiner.at, gelezen op 1 jan 2027.
 
 ---
 
-## 4. 14:05 · story (muziek zit al in het filmpje)
+## 5. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1405-story-story-12-za-2jan-skihotel-pacheiner/01-story-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -76,7 +85,7 @@ Geen caption (story).
 
 ---
 
-## 5. 18:00 · reel (muziek zit al in het filmpje)
+## 6. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
