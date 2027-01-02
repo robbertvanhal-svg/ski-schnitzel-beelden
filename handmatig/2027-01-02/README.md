@@ -85,7 +85,28 @@ Geen caption (story).
 
 ---
 
-## 6. 18:00 · reel (muziek zit al in het filmpje)
+## 6. 15:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-17-za-2jan-huettenmenu-groestl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1500-reel-reel-17-za-2jan-huettenmenu-groestl/01-reel-17-za-2jan-huettenmenu-groestl.mp4)
+- Tags: @ischgl_com
+
+Caption:
+
+```text
+Hüttenmenü van de week: Tiroler Gröstl 🍳 Een echt Oostenrijks pannengerecht: gekookte aardappels met stukjes rund- of varkensvlees, ui en spek, gebakken in geklaarde boter en op smaak gebracht met majoraan en karwij. Oorspronkelijk maakte je het op maandag van de restjes van het zondagse braadstuk. Vaak ligt er een spiegelei bovenop. Op de Idalp in Ischgl (@ischgl_com) staat het op de kaart als "Gröstl Tiroler Art", met koolsla.
+
+Jij: met spiegelei 🅰 of zonder 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+hüttenmenü · skihut Oostenrijk · Tiroler Gröstl · Ischgl · wintersport
+
+Bron: de.wikipedia.org en ischgl.com, gelezen op 2 jan 2027.
+
+#wintersport #skihut #oostenrijk #ischgl #huttenmenu
+```
+
+---
+
+## 7. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
