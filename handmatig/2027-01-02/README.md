@@ -34,7 +34,18 @@ Bron: Open-Meteo, MET Norway en GeoSphere Austria (2 jan 2027).
 
 ---
 
-## 2. 14:00 · reel (muziek zit al in het filmpje)
+## 2. 08:31 · story (muziek zit al in het filmpje)
+
+- Filmpje: [weerbericht-2027-01-02.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/0831-story-weerbericht-2027-01-02/01-weerbericht-2027-01-02.mp4)
+- Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein
+  (in de story: vermeldingssticker met deze @)
+- Let op: Onkel Wiener-weerbericht van vandaag (Onkel-tekenfilm (animatie-studio)). Tags: @stantonamarlberg @soelden.official @kitzbuehel_tirol @nassfeld_presseggersee @schladmingdachstein (vermeldingssticker)
+
+Geen caption (story).
+
+---
+
+## 3. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1400-reel-reel-12-za-2jan-skihotel-pacheiner/01-reel-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -55,7 +66,7 @@ Bron: pacheiner.at, gelezen op 1 jan 2027.
 
 ---
 
-## 3. 14:05 · story (muziek zit al in het filmpje)
+## 4. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1405-story-story-12-za-2jan-skihotel-pacheiner/01-story-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -65,7 +76,7 @@ Geen caption (story).
 
 ---
 
-## 4. 18:00 · reel (muziek zit al in het filmpje)
+## 5. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
