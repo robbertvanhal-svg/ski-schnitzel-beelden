@@ -1,7 +1,8 @@
 """De muziek eindigt samen met de film: het echte slot van het liedje klinkt na "Tschüss!", in plaats van dat de muziek halverwege wegzakt.
 
 Het liedje begint gewoon bij het begin en springt ergens op de maat naar een plek die bijna hetzelfde klinkt, zó dat het laatste
-akkoord samenvalt met het eind van de film. Is er geen goede plek, dan vloeit de muziek uit zoals altijd.
+akkoord samenvalt met het eind van de film. Is er geen goede plek, dan wisselt ze onder het
+woord "Tschüss!" naar het slot: daar bedekt de stem de las. Kan ook dat niet, dan vloeit de muziek uit zoals altijd.
 
     python slotakkoord.py lied.mp3 34 uit.wav        maakt het liedje 34 seconden lang, met het eigen slot, en zegt waar de sprong zit
 """
@@ -20,6 +21,7 @@ REK = .02                                 # zoveel mag het hele liedje sneller o
 GOED = .6                                 # slechter dan dit past de sprong niet: dan liever uitvloeien
 BEGIN, SLOT = 5., 3.5                     # de sprong valt niet in de eerste 5 seconden en niet in het slot zelf
 OP = 4.                                   # na de stem mag de muziek zoveel sterker: onder de stem is ze zo zacht dat je haar op een telefoon bijna niet hoort
+ONDER, WISSEL = .4, .3                     # het vangnet: zoveel seconden voor het eind van de stem wisselt de muziek, in zoveel seconden
 GALM = 1.3                                # zoveel seconden mag het laatste akkoord naklinken
 
 
@@ -91,11 +93,14 @@ def maak(pad, lengte, uit, stil=None):
         finally:
             if os.path.exists(lus):
                 os.remove(lus)
-    if not p or p[3] > GOED:
-        return None
+    l = int(Dl.LAS * HZ)
+    if not p or p[3] > GOED:                                                      # past nergens op de maat: dan wisselen onder het laatste woord, waar de stem de las bedekt
+        van, naar = (int((stil - ONDER) * HZ), int((_eind(x) - lengte + stil - ONDER) * HZ)) if stil else (0, 0)
+        if not stil or not 1.2 < lengte - stil < 4 or naar < 0 or van + WISSEL * HZ > len(y):
+            return None
+        p, l = (1., van, naar, 9.), int(WISSEL * HZ)
     rek, van, naar, w = p
     if van is not None:
-        l = int(Dl.LAS * HZ)
         f = np.linspace(0, 1, l, dtype=np.float32)[:, None]
         x = np.concatenate([y[:van], y[van:van + l] * (1 - f) + x[naar:naar + l] * f, x[naar + l:]])
     if abs(rek - 1) > .002:

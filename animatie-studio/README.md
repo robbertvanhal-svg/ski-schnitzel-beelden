@@ -81,7 +81,7 @@ automatisch, ook tijdens overgangen. Zwaaien (`zwaai`) is wuiven met de hand naa
 - Houdingen ook: `"houding": [[0, "sta"], [1.5, "zwaai"]]`.
 - `"stem": {"bestand": "zin.wav", "van": 1.0}` bij Onkel speelt de zin af en laat zijn mond meebewegen op het volume.
 - `"geluid": [{"bestand": "muziek.mp3", "volume": 0.3}]` op het hoogste niveau voegt muziek toe. Met `"uitvloeien": 2.5` vloeit de muziek de laatste seconden uit. Is het liedje dan korter dan de film, dan loopt het vanzelf door (`doorlopen.py` zoekt een plek die bijna hetzelfde klinkt en last op de maat); `"herhaal": false` zet dat uit.
-- Staat er een `opkomst` in de film, dan eindigt muziek met `uitvloeien` met het echte slot van het liedje, ongeveer een seconde na "Tschüss!", en mag ze na het laatste woord sterker klinken (`slotakkoord.py`). Past er geen sprong op de maat, of gaat de film over gevaar, dan vloeit ze uit zoals altijd. `"slotakkoord": false` zet het uit.
+- Staat er een `opkomst` in de film, dan eindigt muziek met `uitvloeien` met het echte slot van het liedje, ongeveer een seconde na "Tschüss!", en mag ze na het laatste woord sterker klinken (`slotakkoord.py`). Past er geen sprong op de maat, dan wisselt ze onder het woord "Tschüss!". Gaat de film over gevaar, dan vloeit ze uit zoals altijd. `"slotakkoord": false` zet het uit.
 - Decors `dalstation_leeg`, `skihut_buiten_leeg` en `skihut_deur_leeg` zijn dezelfde tekeningen zonder het opschrift (Rittisbergbahn/Rittisstadl): die mogen bij elk gebied. De versies met opschrift alleen bij Rittisberg.
 - `"stijl": "jaren50"` (optioneel): sfeer van een oude kersttekenfilm. Verzadigder, warmer decor met gloed rond lichtbronnen, decor en voorgrond bewegen apart (multiplane) met een trage camerabeweging, sterker meeveren van Onkel, lichte flikkering, donkere hoeken en een fijn raster. Onkel zelf wordt niet anders getekend. Borden, tekst en ondertitels liggen vast op het beeld.
 - `"titel": {"duur": 2.4, "regels": [["De Ski-Schnitzel", .13, "gotisch"], ["presenteert", .06, "gewoon"]]}` (optioneel): openingstitel op een rood doek, met een iris naar het eerste shot.
@@ -117,7 +117,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Op de maat (alleen bij `jaren50`): Onkel veert op de tellen van het eerste bestand in `geluid`. Zit daar al stem in gemengd, geef dan het lied zelf als
   `"maat": "lied.mp3"`. `"maat": false` zet het uit. Is de maat niet duidelijk, dan veert hij zoals eerst. Meten: `python maatslag.py lied.mp3`.
 - Levend decor (alleen bij `jaren50`): rook bij `berghut_buiten` en `bergdorp`, vuur in `berghut_kachel` en buiten een ademwolkje na elk stuk zin. De grote bomen in `bergdorp`, `loipe` en `piste` wiegen in de wind.
-  Code en plekken staan in `leefdecor.py`; `"leefdecor": false` zet het uit.
+  Code en plekken staan in `leefdecor.py`; `"leefdecor": false` zet het uit. Op de lege sneeuw van `piste` en `bergtop` komen overdag kleine skiërs naar beneden (`pistegasten.py`, aan zodra er een `opkomst` is, niet bij gevaar of een gesloten piste); `"pistegasten": false` zet dat uit.
 - `"houding": "auto"` bij Onkel: per zin een houding die past bij het gevoel. Zet bij elke `stem` een `"gevoel"` of de Duitse
   `"tekst"`. De lijst staat in `BIJ_GEVOEL` in `houdingen.py`.
 - Begint de eerste zin (`"tekst"` van zijn stem) met "Hawidere", dan groet hij vanzelf: hand op het hart, een buiging en de hoed wipt

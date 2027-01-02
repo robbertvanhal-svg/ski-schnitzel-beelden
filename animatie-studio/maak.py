@@ -30,6 +30,7 @@ import vuurwerk as Vw
 import zonlucht as Zl
 import aanvullen
 import kijkmee
+import pistegasten
 import slotakkoord
 import skishot
 import keuze as Kz
@@ -1515,6 +1516,8 @@ def beeld(spec, t, film, kwaliteit):
         spec['_plek'] = T.decor_plek(W, H, naam, *stand)
         if spec.get('stijl') == 'jaren50' and spec.get('leefdecor', True) and not a.get('wazig'):
             Ld.decor(fr, naam, int(t * tekeningen(spec) + 1e-6) / tekeningen(spec), T.decor_plek(W, H, naam, *stand))
+            if film and spec.get('_gasten'):
+                pistegasten.teken(fr, naam, t, spec['_plek'])
     if spec.get('stijl') == 'jaren50':
         fr = beeld_jaren50(fr, spec, t, film, kwaliteit)
     else:
@@ -1589,7 +1592,7 @@ def met_slot(spec, g, pad, nodig):
     eind = [z['van'] + w[-1][0] + w[-1][1] for l in spec['lagen'] if l['soort'] == 'onkel' for z in stemmen(spec, l) for w in [woordtijden(z)] if w]
     stil = round(voorduur(spec) + max(eind) + .05, 2) if eind else None
     os.makedirs(CACHE, exist_ok=True)
-    sleutel = json.dumps([os.path.basename(pad), os.path.getsize(pad), round(nodig, 2), stil, 'slot', 2])
+    sleutel = json.dumps([os.path.basename(pad), os.path.getsize(pad), round(nodig, 2), stil, 'slot', 3])
     uit = os.path.join(CACHE, 'slot-' + hashlib.sha1(sleutel.encode()).hexdigest()[:16] + '.wav')
     try:
         if not os.path.exists(uit) and not slotakkoord.maak(pad, nodig, uit, stil):
@@ -1626,7 +1629,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, aanvullen.plan, skishot.plan, Kz.onthoud, Kz.plan, Vw.plan, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED), kijkmee.plan):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED), kijkmee.plan, pistegasten.plan):
         spec = stap(spec)
     return spec
 
