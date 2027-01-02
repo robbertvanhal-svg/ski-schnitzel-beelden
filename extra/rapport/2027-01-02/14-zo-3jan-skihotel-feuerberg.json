@@ -1,0 +1,607 @@
+{
+ "formaat": "reel",
+ "duur": 32.21,
+ "achtergrond": {
+  "naam": "slaapkamer",
+  "zoom": [
+   [
+    0,
+    1.0
+   ],
+   [
+    32.21,
+    1.08
+   ]
+  ],
+  "y": 0.55
+ },
+ "lagen": [
+  {
+   "soort": "onkel",
+   "uitrusting": "dracht",
+   "x": 0.34,
+   "y": 0.9,
+   "hoogte": 0.48,
+   "houding": "auto",
+   "stem": [
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-14-zo-3jan-skihotel-feuerberg-stem/zin01.wav",
+     "van": 0.35,
+     "woorden": [
+      [
+       0.02,
+       0.26,
+       "Habe"
+      ],
+      [
+       0.28,
+       0.04,
+       "die"
+      ],
+      [
+       0.32,
+       0.29,
+       "Ehre"
+      ],
+      [
+       1.01,
+       0.36,
+       "Dreizehn"
+      ],
+      [
+       1.43,
+       0.33,
+       "Pools"
+      ],
+      [
+       1.77,
+       0.13,
+       "und"
+      ],
+      [
+       1.9562,
+       0.1938,
+       "elf"
+      ],
+      [
+       2.2002,
+       0.3898,
+       "Saunen"
+      ],
+      [
+       2.6178,
+       0.1822,
+       "auf"
+      ],
+      [
+       2.8014,
+       0.2286,
+       "einem"
+      ],
+      [
+       3.05,
+       0.32,
+       "Berg"
+      ],
+      [
+       3.63,
+       0.13,
+       "gibt's"
+      ],
+      [
+       3.8216,
+       0.2984,
+       "das"
+      ]
+     ],
+     "tekst": "Hawidere! Dreizehn Pools und elf Saunen auf einem Berg, gibt's das?",
+     "gevoel": [
+      "groet",
+      "vraag"
+     ]
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-14-zo-3jan-skihotel-feuerberg-stem/zin02.wav",
+     "van": 5.126,
+     "woorden": [
+      [
+       0.0,
+       0.14,
+       "Im"
+      ],
+      [
+       0.14,
+       0.32,
+       "Mountain"
+      ],
+      [
+       0.5158,
+       0.3842,
+       "Resort"
+      ],
+      [
+       0.92,
+       0.57,
+       "Feuerberg"
+      ],
+      [
+       1.5075,
+       0.1325,
+       "auf"
+      ],
+      [
+       1.6789,
+       0.0311,
+       "der"
+      ],
+      [
+       1.7592,
+       0.4908,
+       "Gerlitzen"
+      ],
+      [
+       2.335,
+       0.245,
+       "Alpe"
+      ],
+      [
+       2.6158,
+       0.1042,
+       "in"
+      ],
+      [
+       2.8485,
+       0.2815,
+       "Kärnten"
+      ],
+      [
+       3.2007,
+       0.3093,
+       "schon"
+      ],
+      [
+       3.89,
+       0.31,
+       "Echtes"
+      ],
+      [
+       4.21,
+       0.51,
+       "Ski-in"
+      ],
+      [
+       4.85,
+       0.49,
+       "Ski-out"
+      ],
+      [
+       5.52,
+       0.22,
+       "direkt"
+      ],
+      [
+       5.76,
+       0.11,
+       "an"
+      ],
+      [
+       5.9158,
+       0.0542,
+       "der"
+      ],
+      [
+       6.0405,
+       0.3895,
+       "Piste"
+      ]
+     ],
+     "tekst": "Im Mountain Resort Feuerberg auf der Gerlitzen Alpe in Kärnten schon! Echtes Ski-in, Ski-out, direkt an der Piste.",
+     "gevoel": "blij"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-14-zo-3jan-skihotel-feuerberg-stem/zin03.wav",
+     "van": 12.234,
+     "woorden": [
+      [
+       0.0,
+       0.22,
+       "Das"
+      ],
+      [
+       0.22,
+       0.35,
+       "Resort"
+      ],
+      [
+       0.66,
+       0.15,
+       "liegt"
+      ],
+      [
+       0.84,
+       0.1,
+       "auf"
+      ],
+      [
+       0.98,
+       1.6,
+       "tausendsiebenhundertneunundsechzig"
+      ],
+      [
+       2.5981,
+       0.4119,
+       "Metern"
+      ],
+      [
+       3.27,
+       0.06,
+       "mit"
+      ],
+      [
+       3.4158,
+       0.4342,
+       "Almsee"
+      ],
+      [
+       4.01,
+       0.32,
+       "dreizehn"
+      ],
+      [
+       4.3741,
+       0.3859,
+       "Pools"
+      ],
+      [
+       4.77,
+       0.13,
+       "und"
+      ],
+      [
+       4.98,
+       0.18,
+       "elf"
+      ],
+      [
+       5.1739,
+       0.4161,
+       "Saunen"
+      ]
+     ],
+     "tekst": "Das Resort liegt auf tausendsiebenhundertneunundsechzig Metern, mit Almsee, dreizehn Pools und elf Saunen.",
+     "gevoel": "gezellig"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-14-zo-3jan-skihotel-feuerberg-stem/zin04.wav",
+     "van": 18.446,
+     "woorden": [
+      [
+       0.075,
+       0.615,
+       "Skiverleih"
+      ],
+      [
+       0.69,
+       0.07,
+       "und"
+      ],
+      [
+       0.7697,
+       0.6203,
+       "Skischule"
+      ],
+      [
+       1.4497,
+       0.1903,
+       "sind"
+      ],
+      [
+       1.6966,
+       0.2834,
+       "gleich"
+      ],
+      [
+       1.9845,
+       0.0655,
+       "im"
+      ],
+      [
+       2.0691,
+       0.3709,
+       "Haus"
+      ],
+      [
+       2.96,
+       0.04,
+       "Und"
+      ],
+      [
+       3.0156,
+       0.0944,
+       "die"
+      ],
+      [
+       3.1626,
+       0.4474,
+       "Familie"
+      ],
+      [
+       3.63,
+       0.37,
+       "Berger"
+      ],
+      [
+       4.0561,
+       0.1139,
+       "ist"
+      ],
+      [
+       4.2148,
+       0.0952,
+       "hier"
+      ],
+      [
+       4.3488,
+       0.2012,
+       "seit"
+      ],
+      [
+       4.5692,
+       1.1208,
+       "neunzehnhundertsiebzehn"
+      ]
+     ],
+     "tekst": "Skiverleih und Skischule sind gleich im Haus. Und die Familie Berger ist hier seit neunzehnhundertsiebzehn.",
+     "gevoel": "feit"
+    },
+    {
+     "bestand": "/root/De-Ski-Schnitzel/week5-alpen/reels/reel-14-zo-3jan-skihotel-feuerberg-stem/zin05.wav",
+     "van": 24.795,
+     "woorden": [
+      [
+       0.01,
+       0.57,
+       "Skischule"
+      ],
+      [
+       0.58,
+       0.16,
+       "oder"
+      ],
+      [
+       0.7773,
+       0.3927,
+       "Spa"
+      ],
+      [
+       1.49,
+       0.06,
+       "Ich"
+      ],
+      [
+       1.6066,
+       0.1234,
+       "geh"
+      ],
+      [
+       1.7568,
+       0.1232,
+       "mit"
+      ],
+      [
+       1.9044,
+       0.1756,
+       "Hut"
+      ],
+      [
+       2.0894,
+       0.1606,
+       "ins"
+      ],
+      [
+       2.3158,
+       0.3142,
+       "Wasser"
+      ],
+      [
+       2.84,
+       0.05,
+       "dann"
+      ],
+      [
+       2.9377,
+       0.3023,
+       "bleibt"
+      ],
+      [
+       3.2591,
+       0.0309,
+       "der"
+      ],
+      [
+       3.3607,
+       0.2093,
+       "Kopf"
+      ],
+      [
+       3.67,
+       0.24,
+       "warm"
+      ],
+      [
+       4.07,
+       0.19,
+       "Pfiat"
+      ],
+      [
+       4.32,
+       0.16,
+       "enk"
+      ],
+      [
+       4.67,
+       0.08,
+       "und"
+      ],
+      [
+       4.7888,
+       0.3612,
+       "Tschüss"
+      ]
+     ],
+     "tekst": "Skischule oder Spa? Ich geh mit Hut ins Wasser, dann bleibt der Kopf warm! Pfiat enk, und Tschüss!",
+     "gevoel": [
+      "vraag",
+      "grap",
+      "afscheid"
+     ]
+    }
+   ]
+  },
+  {
+   "soort": "bord",
+   "kop": "Skihotel van de dag",
+   "tekst": "Mountain Resort Feuerberg · Gerlitzen",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 0.35,
+   "tot": 5.126
+  },
+  {
+   "soort": "bord",
+   "kop": "Ligging · @feuerberg.mountain.resort",
+   "tekst": "Gerlitzen Alpe · @gerlitzenalpe",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 5.126,
+   "tot": 12.234
+  },
+  {
+   "soort": "bord",
+   "kop": "Hoog en warm",
+   "tekst": "1.769 m · 13 zwembaden",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 12.234,
+   "tot": 18.446
+  },
+  {
+   "soort": "bord",
+   "kop": "Familie Berger",
+   "tekst": "sinds 1917 · vijfde generatie",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 18.446,
+   "tot": 24.795
+  },
+  {
+   "soort": "bord",
+   "kop": "Bron",
+   "tekst": "feuerberg.at · @feuerberg.mountain.resort",
+   "x": 0.5,
+   "y": 0.19,
+   "breedte": 0.86,
+   "touw": true,
+   "van": 24.795,
+   "tot": 32.211
+  },
+  {
+   "soort": "prent",
+   "prent": "huis",
+   "bij": "aan de piste",
+   "van": 5.126,
+   "tot": 12.234
+  },
+  {
+   "soort": "prent",
+   "prent": "sauna",
+   "bij": "11 sauna's",
+   "van": 12.234,
+   "tot": 18.446
+  },
+  {
+   "soort": "prent",
+   "prent": "kalender",
+   "bij": "sinds 1917",
+   "van": 18.446,
+   "tot": 24.795
+  },
+  {
+   "soort": "tekst",
+   "tekst": "@feuerberg.mountain.resort",
+   "x": 0.5,
+   "y": 0.37,
+   "grootte": 0.052,
+   "kleur": "creme",
+   "letter": "gewoon"
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Goeiedag! Dertien zwembaden en elf sauna's op een berg, bestaat dat?",
+   "y": 0.975,
+   "van": 0.35,
+   "tot": 5.126
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "In Mountain Resort Feuerberg op de Gerlitzen Alpe wel! Echt ski-in, ski-out, direct aan de piste.",
+   "y": 0.975,
+   "van": 5.126,
+   "tot": 12.234
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Het resort ligt op 1.769 meter, met een bergmeer, dertien zwembaden en elf sauna's.",
+   "y": 0.975,
+   "van": 12.234,
+   "tot": 18.446
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Skiverhuur en skischool zitten in het huis. En de familie Berger zit hier al sinds 1917.",
+   "y": 0.975,
+   "van": 18.446,
+   "tot": 24.795
+  },
+  {
+   "soort": "ondertitel",
+   "tekst": "Skischool of spa? Ik ga met mijn hoed het water in, dan blijft mijn hoofd warm! Tot ziens, Tschüss!",
+   "y": 0.975,
+   "van": 24.795,
+   "tot": 32.211
+  }
+ ],
+ "stijl": "jaren50",
+ "regie": "auto",
+ "dichtbij": "auto",
+ "plekken": "auto",
+ "maatje": "auto",
+ "ondertitelplek": "naast",
+ "vuurwerk": "auto",
+ "geluidjes": true,
+ "clips": "auto",
+ "keuze": "auto",
+ "opkomst": "sneeuw",
+ "vloeiend": "licht",
+ "titel": {
+  "vorm": "vraag",
+  "tekst": "Dertien zwembaden op 1.769 m?",
+  "duur": 3.0
+ },
+ "rondje": true,
+ "geluid": [
+  {
+   "bestand": "/root/De-Ski-Schnitzel/kit/muziek/vierter-dezember.mp3",
+   "volume": 0.12,
+   "uitvloeien": 2.5
+  }
+ ]
+}

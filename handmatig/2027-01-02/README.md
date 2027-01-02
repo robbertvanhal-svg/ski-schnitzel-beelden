@@ -54,7 +54,28 @@ Geen caption (story).
 
 ---
 
-## 4. 14:00 · reel (muziek zit al in het filmpje)
+## 4. 12:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-15-za-2jan-weltcup-flachau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1200-reel-reel-15-za-2jan-weltcup-flachau/01-reel-15-za-2jan-weltcup-flachau.mp4)
+- Tags: @snowspacesalzburg @visitflachau
+
+Caption:
+
+```text
+Wereldbeker onder flutlicht in Flachau (@snowspacesalzburg, @visitflachau) ⛷️🌙 Maandag 4 januari rijden de dames een nachtelijke reuzenslalom: voor het eerst gaan ze bij een reuzenslalom onder flutlicht van start. Eerste run om 17:45, tweede om 20:45. Dinsdag 5 januari volgt de nachtslalom, om 18:00 en 21:00 uur, met daarna de titel "Snow Space Salzburg Princess". Vanaf 15:30 draait een dj in het finishgebied en om 19:15 speelt er live muziek: LaBrassBanda op maandag, Esther Graf op dinsdag. Voor de races heb je een ticket nodig. Zondagavond 3 januari is er het wereldbekerfeest met de loting van de startnummers, met gratis toegang.
+
+Welke avond kies jij: maandag 🅰 of dinsdag 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+wereldbeker skiën · Flachau · nachtslalom · Snow Space Salzburg · skivakantie Oostenrijk
+
+Bron: skiweltcup-flachau.at en snow-space.com, gelezen op 2 jan 2027.
+
+#wintersport #skiweltcup #oostenrijk #flachau #skivakantie
+```
+
+---
+
+## 5. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1400-reel-reel-12-za-2jan-skihotel-pacheiner/01-reel-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -75,7 +96,7 @@ Bron: pacheiner.at, gelezen op 1 jan 2027.
 
 ---
 
-## 5. 14:05 · story (muziek zit al in het filmpje)
+## 6. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1405-story-story-12-za-2jan-skihotel-pacheiner/01-story-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -85,7 +106,7 @@ Geen caption (story).
 
 ---
 
-## 6. 15:00 · reel (muziek zit al in het filmpje)
+## 7. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-2jan-huettenmenu-groestl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1500-reel-reel-17-za-2jan-huettenmenu-groestl/01-reel-17-za-2jan-huettenmenu-groestl.mp4)
 - Tags: @ischgl_com
@@ -106,7 +127,7 @@ Bron: de.wikipedia.org en ischgl.com, gelezen op 2 jan 2027.
 
 ---
 
-## 7. 15:05 · story (muziek zit al in het filmpje)
+## 8. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-17-za-2jan-huettenmenu-groestl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1505-story-story-17-za-2jan-huettenmenu-groestl/01-story-17-za-2jan-huettenmenu-groestl.mp4)
 - Tags: @ischgl_com
@@ -116,7 +137,7 @@ Geen caption (story).
 
 ---
 
-## 8. 18:00 · reel (muziek zit al in het filmpje)
+## 9. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
