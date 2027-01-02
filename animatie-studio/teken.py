@@ -252,6 +252,47 @@ def ondertitel(fr, tekst, sz, y, breed, x=None):
         plak(fr, g, x, y - h + sz * .25 + (i + .5) * stap)
 
 
+def tekstballon(fr, tekst, sz, y, breed, x=None, punt=True, pop=1.):
+    """De ondertitel op een papieren tekstballon, met dezelfde inktlijn als de kaartjes; punt = het puntje wijst naar Onkels mond (links boven)."""
+    x = fr.shape[1] / 2 if x is None else x
+    R = regels(bijeen(tekst, sz, breed), TEKST, sz, breed)
+    stap, f = sz * 1.16, ImageFont.truetype(os.path.join(FONTS, TEKST), sz)
+    w, h = int(max(f.getlength(r) for r in R) + sz * 1.05), int(len(R) * stap + sz * .62)
+    w = max(w, int(sz * 4.6))
+    def maak():
+        k, m = 2, int(sz * 1.3)                                        # dubbel zo groot getekend, dan zijn de lijnen glad
+        W, H, l, r = w + 2 * m, h + 2 * m, max(5, sz // 11), int(sz * .55)
+        def vlak(dik, dx=0, dy=0):
+            im = Image.new('L', (W * k, H * k), 0)
+            d = ImageDraw.Draw(im)
+            o = np.array((m + dx, m + dy))
+            d.rounded_rectangle([int(c * k) for c in (*(o - dik), *(o + (w + dik, h + dik)))], int((r + dik) * k), fill=255)
+            if punt:
+                q = np.array([(.10 * w, 2), (.10 * w + sz * .85, 2), (-.12 * sz, -sz * .86)]) + o
+                c = q.mean(0)
+                d.polygon([tuple(float(z) * k for z in p) for p in q], fill=255)
+                if dik:                                                 # de inktlijn om het puntje
+                    d.line([tuple(float(z) * k for z in p) for p in (q[0], q[2], q[1])], fill=255, width=int(2 * dik * k), joint='curve')
+                    d.ellipse([float(z) * k for z in (q[2][0] - dik, q[2][1] - dik, q[2][0] + dik, q[2][1] + dik)], fill=255)
+            return np.asarray(im.resize((W, H), Image.LANCZOS), np.float32) / 255.
+        schaduw = cv2.GaussianBlur(vlak(l, 5, 8), (0, 0), 5) * .38
+        ink, wit = vlak(l), vlak(0)
+        g = np.zeros((H, W, 3), np.float32)
+        al = ink + (1 - ink) * schaduw
+        g[:] = np.array(INKT, np.float32)
+        g = g * ink[..., None]
+        g = g * (1 - wit[..., None]) + np.array((226, 244, 250), np.float32) * wit[..., None]
+        im = Image.new('L', (W * k, H * k), 0)
+        d, F = ImageDraw.Draw(im), ImageFont.truetype(os.path.join(FONTS, TEKST), sz * k)
+        for i, z in enumerate(R):
+            d.text((W * k / 2, (m + sz * .31 + (i + .5) * stap) * k), z, font=F, fill=255, anchor='mm', stroke_width=1, stroke_fill=255)
+        t = np.asarray(im.resize((W, H), Image.LANCZOS), np.float32)[..., None] / 255.
+        g = g * (1 - t) + np.array((34, 38, 58), np.float32) * t
+        return np.dstack([g, al * 255]).clip(0, 255).astype(np.uint8)
+    g = onthoud(('ballon', tuple(R), w, h, sz, punt), maak)
+    plak(fr, g, x, y - h / 2, pop)
+
+
 def bord_regels(tekst, breed):
     """De regels waarin de tekst op een bord van deze breedte valt."""
     return regels(tekst, TEKST, int(breed * .062), breed - 2 * int(breed * .07)) if tekst else []

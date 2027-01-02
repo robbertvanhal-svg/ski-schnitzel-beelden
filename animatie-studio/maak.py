@@ -851,7 +851,10 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
             tekst = T.ondertitel_deel(tekst, sz, breed, max_regels=l.get('regels', 2), voortgang=(t - van) / max(.1, (tot or spec.get('duur', t + 1)) - van))
             if H / W > 1.6 and not l.get('vrij'):
                 yb = min(yb, .83 if spec.get('_naast') and 'x' in l else .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
-        T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
+        if spec.get('tekstballon'):
+            T.tekstballon(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W, punt='x' in l, pop=.9 + .1 * min(1., (t - van) / .14) if film else 1.)
+        else:
+            T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
         g = T.bord(l.get('kop', ''), l.get('tekst', ''), int(l.get('breedte', .8) * W), l.get('stijl', 'papier'), l.get('tag', ''), bool(l.get('plat')), l.get('klein', ''))
         zwaai = 0.
