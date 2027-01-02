@@ -7,7 +7,7 @@ import re
 
 import maatje as Mj
 
-MAX, KORTST = 4, 3.                                     # kaartjes per film; zo lang (seconden) moet de zin minstens duren
+MAX, KORTST, KORT = 4, 3., 2.                           # kaartjes per film; zo lang (seconden) moet de zin minstens duren; een kleur of een getal lees je sneller
 GRAAD = r'(?<![\d.,])(-?\d{1,3}) ?°(?: ?C)?'
 # van bijzonder naar gewoon: (wat hij zegt, prentje, waarde). Zonder waarde komt alleen het woord onder de tekening.
 REGELS = [
@@ -30,9 +30,27 @@ def _sneeuw(t):
         return dict(prent='sneeuw', waarde=f'{d[1]} tot {b[1]} cm', bij='van dal tot berg')
 
 
+def _piste(t):
+    """Hoe steil, hoeveel hoogtemeters, of welke kleur: het kaartje met precies dat getal of die kleur."""
+    procent = re.search(r'(?<![\d.,])(\d{1,3}(?:,\d)?) ?(?:%|procent)', t)
+    kleur = re.match(r'(?:en )?(blauw|rood|zwart)(?= (?:betekent|gaat|is|heeft|heet|mag)\b)', t, re.I) or re.search(r'\b(blauw|rood|rode|zwart)e? pistes?\b', t, re.I)
+    if kleur and not re.search(r'\b(?:geen|zonder|niet)\b', t[:kleur.start()], re.I) and len(set(re.findall(r'\b(blauw|ro(?:od|de)|zwart)', t.lower()))) == 1:
+        k = {'rode': 'rood'}.get(kleur[1].lower(), kleur[1].lower())
+        tot = re.search(r'\btot (\d{1,3} ?(?:%|procent))', t)
+        return dict(prent='piste', kleur=k, waarde='', bij=f'tot {tot[1]}' if tot else k)
+    if procent and re.search(r'\b(?:helling|steil\w*)\b', t, re.I) and 5 <= float(procent[1].replace(',', '.')) <= 130:
+        return dict(prent='helling', waarde=procent[1], bij='helling' if 'helling' in t else 'steil')
+    hm = re.search(r'(?<![\d.,])(\d{1,2}\.\d{3}|\d{2,4}) hoogtemeters', t)
+    if hm:
+        return dict(prent='getal', waarde=hm[1], bij='hoogtemeters')
+
+
 def kies(tekst):
     """Het kaartje bij deze zin, of None."""
     s = _sneeuw(tekst)
+    if s:
+        return s
+    s = _piste(tekst)
     if s:
         return s
     for woord, prent, waarde in REGELS:
@@ -54,10 +72,12 @@ def plan(spec):
     P = [l for l in lagen if l['soort'] == 'prent']
     for z in Z[1:-1]:
         van, tot = z.get('van', 0), z.get('tot') or spec.get('duur', 0)
-        if len(P) >= MAX or tot - van < KORTST or any(l['soort'] in ('prent', 'clip', 'keuze', 'kaart') and l.get('van', 0) < tot - .3 and (l.get('tot') or 1e9) > van + .3 for l in lagen):
+        if len(P) >= MAX or tot - van < KORT or any(l['soort'] in ('prent', 'clip', 'keuze', 'kaart') and l.get('van', 0) < tot - .3 and (l.get('tot') or 1e9) > van + .3 for l in lagen):
             continue
         k = kies(z.get('tekst', ''))
-        if k and not any((p['prent'], p.get('waarde', '')) == (k['prent'], k.get('waarde', '')) for p in P):
+        if k and tot - van < KORTST and k['prent'] not in ('piste', 'helling', 'getal'):
+            continue
+        if k and not any((p['prent'], p.get('waarde', ''), p.get('kleur')) == (k['prent'], k.get('waarde', ''), k.get('kleur')) for p in P):
             k = {'soort': 'prent', **k, 'van': van, 'tot': tot, '_aangevuld': True}
             P.append(k)
             lagen.insert(max(i for i, l in enumerate(lagen) if l['soort'] in ('bord', 'prent')) + 1, k)

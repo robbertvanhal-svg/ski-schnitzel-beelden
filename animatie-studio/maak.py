@@ -300,7 +300,7 @@ def sneeuwveeg(a, b, u):
     return (fr * (1 - wit) + np.array((250, 246, 240), np.float32) * wit).astype(np.uint8)
 
 
-NACHTWOORDEN = r'nachtski|nachtrodel|nachtpiste|sterrenhemel|fakkeltocht|vuurwerk'
+NACHTWOORDEN = r'nachtski|nachtrodel|nachtpiste|sterrenhemel|fakkeltocht|vuurwerk|flutlicht|nacht(?:elijke )?(?:reuzen)?slalom|nachtrace|nightrace'
 
 
 def opgeruimd(spec):

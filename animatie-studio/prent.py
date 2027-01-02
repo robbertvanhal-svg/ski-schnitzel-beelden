@@ -286,13 +286,18 @@ def _klok(v, w, u, l):
 
 def _kalender(v, w, u, l):
     # "3 – 7 jan" is één blaadje met "3–7"; loopt het over twee maanden ("30 dec – 1 jan"), dan staan beide dagen er voluit op
+    jaar = not str(w).strip() and re.fullmatch(r'([^\W\d]+) (\d{4})', str(l.get('bij', '')).strip())      # alleen "sinds 1917" eronder: dan staat dat ook op het blaadje
+    if jaar:
+        w = f'{jaar[2]} {jaar[1]}'
     w = re.sub(r'\s*(?:[-–—]|t/m|tot)\s*', '–', str(w).strip())
     twee = re.fullmatch(r'(\d+ [^\W\d]+)\.?–(\d+ [^\W\d]+)\.?', w)
     dag, _, maand = w.partition(' ')
     vlak(v, 128, 66, 344, 304, (206, 214, 222))
     vlak(v, 118, 54, 334, 294, SNEEUW, 6)
     vlak(v, 118, 54, 334, 116, ROOD, 6)
-    if twee:
+    if re.fullmatch(r'\d{4}', dag):
+        schrift(v, dag, 226, 206, 92, ROOD_, 192)                # een jaartal
+    elif twee:
         schrift(v, 'VAN – T/M', 226, 88, 36, (255, 255, 255), 196)
         schrift(v, twee[1], 226, 164, 74, INKT_, 190)
         schrift(v, twee[2], 226, 242, 74, INKT_, 190)
