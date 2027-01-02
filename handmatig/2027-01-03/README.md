@@ -34,3 +34,24 @@ Bron: feuerberg.at, gelezen op 2 jan 2027.
 
 Geen caption (story).
 
+---
+
+## 3. 17:00 · reel (muziek zit al in het filmpje)
+
+- Filmpje: [reel-16-zo-3jan-afdaling-soelden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-03/1700-reel-reel-16-zo-3jan-afdaling-soelden/01-reel-16-zo-3jan-afdaling-soelden.mp4)
+- Tags: @soelden.official
+
+Caption:
+
+```text
+Moeilijkste afdalingen van Oostenrijk: de wereldbekerpiste op de Rettenbachgletsjer in Sölden (@soelden.official) ⛷️ Piste 31 is de steilste van het hele skigebied. Je start op 3.040 meter en finisht op 2.670 meter: 370 hoogtemeters op 1.198 meter piste, met op het steilste stuk 68,2 procent helling. Het is een van de weinige wereldbekerpistes waar dames en heren op dezelfde piste racen. De stukken hebben namen als de ijsval en de "Elefantentränke", de olifantendrinkplaats. Alleen voor ervaren skiërs!
+
+Jij: zelf rijden 🅰 of liever kijken 🅱? Zet het in de reacties!
+Stuur dit naar je skimaatje 👇
+moeilijkste piste · Sölden · Rettenbachgletsjer · zwarte piste · skivakantie Oostenrijk
+
+Bron: soelden.com, gelezen op 2 jan 2027.
+
+#wintersport #skivakantie #oostenrijk #soelden #zwartepiste
+```
+
