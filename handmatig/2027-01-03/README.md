@@ -55,3 +55,13 @@ Bron: soelden.com, gelezen op 2 jan 2027.
 #wintersport #skivakantie #oostenrijk #soelden #zwartepiste
 ```
 
+---
+
+## 4. 17:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-16-zo-3jan-afdaling-soelden.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-03/1705-story-story-16-zo-3jan-afdaling-soelden/01-story-16-zo-3jan-afdaling-soelden.mp4)
+- Tags: @soelden.official
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
