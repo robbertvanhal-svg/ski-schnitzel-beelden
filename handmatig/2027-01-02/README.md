@@ -75,7 +75,17 @@ Bron: skiweltcup-flachau.at en snow-space.com, gelezen op 2 jan 2027.
 
 ---
 
-## 5. 14:00 · reel (muziek zit al in het filmpje)
+## 5. 12:05 · story (muziek zit al in het filmpje)
+
+- Filmpje: [story-15-za-2jan-weltcup-flachau.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1205-story-story-15-za-2jan-weltcup-flachau/01-story-15-za-2jan-weltcup-flachau.mp4)
+- Tags: @snowspacesalzburg @visitflachau
+  (in de story: vermeldingssticker met deze @)
+
+Geen caption (story).
+
+---
+
+## 6. 14:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1400-reel-reel-12-za-2jan-skihotel-pacheiner/01-reel-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -96,7 +106,7 @@ Bron: pacheiner.at, gelezen op 1 jan 2027.
 
 ---
 
-## 6. 14:05 · story (muziek zit al in het filmpje)
+## 7. 14:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-12-za-2jan-skihotel-pacheiner.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1405-story-story-12-za-2jan-skihotel-pacheiner/01-story-12-za-2jan-skihotel-pacheiner.mp4)
 - Tags: @alpinhotel_pacheiner @gerlitzenalpe
@@ -106,7 +116,7 @@ Geen caption (story).
 
 ---
 
-## 7. 15:00 · reel (muziek zit al in het filmpje)
+## 8. 15:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-17-za-2jan-huettenmenu-groestl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1500-reel-reel-17-za-2jan-huettenmenu-groestl/01-reel-17-za-2jan-huettenmenu-groestl.mp4)
 - Tags: @ischgl_com
@@ -127,7 +137,7 @@ Bron: de.wikipedia.org en ischgl.com, gelezen op 2 jan 2027.
 
 ---
 
-## 8. 15:05 · story (muziek zit al in het filmpje)
+## 9. 15:05 · story (muziek zit al in het filmpje)
 
 - Filmpje: [story-17-za-2jan-huettenmenu-groestl.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1505-story-story-17-za-2jan-huettenmenu-groestl/01-story-17-za-2jan-huettenmenu-groestl.mp4)
 - Tags: @ischgl_com
@@ -137,7 +147,7 @@ Geen caption (story).
 
 ---
 
-## 9. 18:00 · reel (muziek zit al in het filmpje)
+## 10. 18:00 · reel (muziek zit al in het filmpje)
 
 - Filmpje: [reel-13-za-2jan-onkel-wiener.mp4](https://raw.githubusercontent.com/robbertvanhal-svg/ski-schnitzel-beelden/main/handmatig/2027-01-02/1800-reel-reel-13-za-2jan-onkel-wiener/01-reel-13-za-2jan-onkel-wiener.mp4)
 - Tags: geen
