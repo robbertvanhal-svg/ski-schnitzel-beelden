@@ -31,6 +31,7 @@ import zonlucht as Zl
 import aanvullen
 import kijkmee
 import pistegasten
+import perzin
 import slotakkoord
 import skishot
 import keuze as Kz
@@ -853,7 +854,7 @@ def teken_laag(fr, spec, l, t, film, kwaliteit):
             if H / W > 1.6 and not l.get('vrij'):
                 yb = min(yb, .83 if spec.get('_naast') and 'x' in l else .80)          # de onderste 320 van 1920 beeldpunten zijn voor de knoppen van Instagram
         if spec.get('tekstballon'):
-            T.tekstballon(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W, punt='x' in l, pop=.9 + .1 * min(1., (t - van) / .14) if film else 1.)
+            T.tekstballon(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W, punt='x' in l or bool(spec.get('_naast') and not clip_op(spec, t)), hoogste=l.get('regels', 2) if 'x' in l else 0, pop=.9 + .1 * min(1., (t - van) / .14) if film else 1.)
         else:
             T.ondertitel(fr, tekst, sz, yb * H, breed, l.get('x', .5) * W)
     elif s == 'bord':
@@ -1629,7 +1630,7 @@ def lees_spec(pad):
         raise SystemExit(f"Onbekend formaat '{f}'. Keuze: {', '.join(FORMATEN)} of [breedte, hoogte]")
     spec['_maat'] = FORMATEN[f] if isinstance(f, str) else tuple(f)
     for stap in (met_vraag, lambda s: weerpraat.onthul(s, woordtijden), slotzin.herken, met_houdingen, Wb.plan, met_doorlopen, met_maat, opgeruimd, aanvullen.plan, skishot.plan, Kz.onthoud, Kz.plan, Vw.plan, plekken,
-                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED), kijkmee.plan, pistegasten.plan):
+                 lambda s: slotzin.ondertitels(s, woordtijden), naast.plan, weerborden, regie, Ok.plan, met_decors, Mj.maatje, lambda s: Db.plan(s, BREED), kijkmee.plan, pistegasten.plan, lambda s: perzin.plan(s, woordtijden)):
         spec = stap(spec)
     return spec
 

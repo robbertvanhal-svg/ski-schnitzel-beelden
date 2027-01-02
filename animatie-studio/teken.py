@@ -252,13 +252,15 @@ def ondertitel(fr, tekst, sz, y, breed, x=None):
         plak(fr, g, x, y - h + sz * .25 + (i + .5) * stap)
 
 
-def tekstballon(fr, tekst, sz, y, breed, x=None, punt=True, pop=1.):
-    """De ondertitel op een papieren tekstballon, met dezelfde inktlijn als de kaartjes; punt = het puntje wijst naar Onkels mond (links boven)."""
+def tekstballon(fr, tekst, sz, y, breed, x=None, punt=True, pop=1., hoogste=0):
+    """De ondertitel op een papieren tekstballon, met dezelfde inktlijn als de kaartjes; punt = het puntje wijst naar Onkels mond (links boven).
+    hoogste: zoveel regels passen er hooguit; een kortere zin hangt dan even hoog als een lange, dicht bij zijn mond, in plaats van bij zijn knieën."""
     x = fr.shape[1] / 2 if x is None else x
     R = regels(bijeen(tekst, sz, breed), TEKST, sz, breed)
     stap, f = sz * 1.16, ImageFont.truetype(os.path.join(FONTS, TEKST), sz)
     w, h = int(max(f.getlength(r) for r in R) + sz * 1.05), int(len(R) * stap + sz * .62)
     w = max(w, int(sz * 4.6))
+    y -= max(0, hoogste - len(R)) * stap
     def maak():
         k, m = 2, int(sz * 1.3)                                        # dubbel zo groot getekend, dan zijn de lijnen glad
         W, H, l, r = w + 2 * m, h + 2 * m, max(5, sz // 11), int(sz * .55)

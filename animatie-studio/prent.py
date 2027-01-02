@@ -44,6 +44,7 @@ ontbijt       niets                   koffie, kaisersemmel en een eitje bij zons
 helm          niets                   skihelm met bril
 mok           "glühwein"              dampende glazen mok; ook "jagertee", "chocolade", "koffie"
 thermometer   "-10°"                  thermometer met het getal ernaast
+hoogte        "3.040 - 2.670"         berg met de start bovenaan en de finish beneden, in meters
 
 Een kaartje `lift` in een zin over een gondel of cabinelift wordt vanzelf `gondel`, ook `ding` gondel (maak.py, "regie": "auto").
 
@@ -64,7 +65,7 @@ ROOD, BLAUW, GROEN, DONKER = (43, 38, 179), (150, 92, 40), (83, 130, 47), (52, 4
 SCHAAL = [(96, 190, 130), (70, 222, 250), (50, 150, 245), (44, 44, 214), (36, 24, 110)]      # Europese lawineschaal 1 tot 5
 SOORTEN = ('lawine', 'sneeuw', 'helling', 'piste', 'status', 'getal', 'bad', 'snowpark', 'ding',
            'telefoon', 'klok', 'kalender', 'huis', 'ski', 'racket', 'schans', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
-           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm', 'mok', 'thermometer')
+           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skipas', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm', 'mok', 'thermometer', 'hoogte')
 STAPPEN = 24                                              # tekeningen in een rondje leven, 12 per seconde: een rondje duurt 2 tellen
 LEVEND = ('lawine', 'status', 'getal', 'bad', 'ding', 'telefoon', 'huis', 'nacht', 'slee', 'beker', 'mensen', 'lift', 'sauna', 'pizza', 'vuurwerk',
           'muziek', 'markt', 'kamer', 'pan', 'burger', 'skibus', 'drones', 'fakkels', 'noodset', 'gondel', 'stolp', 'ontbijt', 'helm', 'mok')
@@ -182,6 +183,24 @@ def _status(v, w, u, l):
     rond(v, 230, 34, 11, (150, 170, 180), 4)
     vorm(v, [d(48, 126), d(412, 126), d(412, 252), d(48, 252)], (40, 36, 190) if dicht else GROEN, 7)
     schrift(v, str(w).upper(), *d(230, 189), 66, (255, 255, 255), 320)
+
+
+def _hoogte(v, w, u, l):
+    """Van de start boven naar de finish beneden; het rode spoor loopt langzaam naar het dal."""
+    top, dal = (q.strip() for q in re.split(r'\s+(?:-|–|tot)\s+', str(w))[:2])
+    K = [(62, 96), (104, 104), (140, 138), (168, 188), (206, 232), (262, 258), (330, 272), (412, 280)]
+    vorm(v, [(20, 306), (20, 128)] + K + [(440, 282), (440, 306)], SNEEUW, 6)
+    vorm(v, [(20, 306), (20, 200), (64, 232), (110, 218), (150, 252), (214, 276), (250, 306)], (240, 214, 190), 0)
+    L = np.cumsum([0] + [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(K, K[1:])])
+    bij_ = lambda s: (float(np.interp(s, L, [k[0] for k in K])), float(np.interp(s, L, [k[1] for k in K])) - 9)
+    ver = L[-1] * u
+    streep(v, [bij_(s) for s in np.linspace(0, ver, 24)] if u > .02 else [bij_(0), bij_(1)], ROOD, 9)
+    for (x, y), kl in ((K[0], GROEN), (K[-1], ROOD)):                # vlaggetjes bij start en finish
+        streep(v, [(x, y), (x, y - 62)], T.INKT, 6)
+        vorm(v, [(x, y - 62), (x + (34 if kl is GROEN else -34), y - 50), (x, y - 38)], kl, 4)
+    rond(v, *bij_(ver), 11, BLAUW, 4)
+    schrift(v, top + ' m', 222, 62, 64, INKT_, 210)
+    schrift(v, dal + ' m', 318, 176, 64, ROOD_, 210)
 
 
 def _getal(v, w, u, l):

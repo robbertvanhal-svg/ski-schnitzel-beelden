@@ -41,6 +41,9 @@ def _piste(t):
     if procent and re.search(r'\b(?:helling|steil\w*)\b', t, re.I) and 5 <= float(procent[1].replace(',', '.')) <= 130:
         return dict(prent='helling', waarde=procent[1], bij='helling' if 'helling' in t else 'steil')
     hm = re.search(r'(?<![\d.,])(\d{1,2}\.\d{3}|\d{2,4}) hoogtemeters', t)
+    af = re.search(r'\bstart op (\d\.\d{3}) meter,? (?:en )?(?:de )?finish op (\d\.\d{3}|\d{3}) meter', t, re.I)
+    if af and float(af[1].replace('.', '')) > float(af[2].replace('.', '')):
+        return dict(prent='hoogte', waarde=f'{af[1]} - {af[2]}', bij=f'{hm[1]} hoogtemeters' if hm else 'start en finish')
     if hm:
         return dict(prent='getal', waarde=hm[1], bij='hoogtemeters')
 
@@ -75,7 +78,7 @@ def plan(spec):
         if len(P) >= MAX or tot - van < KORT or any(l['soort'] in ('prent', 'clip', 'keuze', 'kaart') and l.get('van', 0) < tot - .3 and (l.get('tot') or 1e9) > van + .3 for l in lagen):
             continue
         k = kies(z.get('tekst', ''))
-        if k and tot - van < KORTST and k['prent'] not in ('piste', 'helling', 'getal'):
+        if k and tot - van < KORTST and k['prent'] not in ('piste', 'helling', 'getal', 'hoogte'):
             continue
         if k and not any((p['prent'], p.get('waarde', ''), p.get('kleur')) == (k['prent'], k.get('waarde', ''), k.get('kleur')) for p in P):
             k = {'soort': 'prent', **k, 'van': van, 'tot': tot, '_aangevuld': True}

@@ -14,6 +14,7 @@ ONKEL_X = .26                # zijn plek als er tekst naast hem staat
 ZOOM = 1.16                  # dichterbij mag de camera dan niet komen, anders schuift zijn elleboog onder de tekst
 KOLOM = dict(x=.685, y=.825, breedte=.42, regels=4)
 MATEN = (.055, .050)         # letterhoogte, als deel van de breedte
+KLEIN = .046                 # op een tekstballon mag een zin met een heel lang woord nog iets kleiner, liever dan over zijn buik
 
 
 def _past(tekst, sz, breed):
@@ -45,7 +46,7 @@ def plan(spec):
         if ski > tot - van - .3:
             continue
         breed = KOLOM['breedte'] * W
-        kan = next(((m, x) for m in MATEN for x in [_splits(l['tekst'], int(m * W), breed)] if _past(x, int(m * W), breed)), None)
+        kan = next(((m, x) for m in MATEN + ((KLEIN,) if spec.get('tekstballon') else ()) for x in [_splits(l['tekst'], int(m * W), breed)] if _past(x, int(m * W), breed)), None)
         if kan:
             kolom = dict(KOLOM, grootte=kan[0], tekst=kan[1])
             l.update({'_buiten_clip': kolom} if ski > .1 else kolom)          # deels tijdens een clipje: daar in het midden, daarna naast Onkel

@@ -123,7 +123,8 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Begint de eerste zin (`"tekst"` van zijn stem) met "Hawidere", dan groet hij vanzelf: hand op het hart, een buiging en de hoed wipt
   even op (`hoedgroet` in `houdingen.py`). In een film over gevaar alleen de buiging. Uitzetten: `"hoedgroet": false` bij Onkel.
 - `"ondertitelplek": "naast"`: de ondertitel staat rechts naast Onkel in korte regels, niet meer over zijn handen en broek (`naast.py`).
-- `"tekstballon": true` zet de ondertitels op een papieren tekstballon met een puntje naar Onkel, in plaats van op een donker vlak. Staat standaard uit.
+- `"tekstballon": true` zet de ondertitels op een papieren tekstballon met een puntje naar Onkel, in plaats van op een donker vlak. Staat standaard uit. Een korte zin hangt even hoog als een lange, dicht bij zijn mond.
+- Twee zinnen in één ondertitel verschijnen na elkaar, elk op het moment dat Onkel hem zegt (`perzin.py`, aan zodra er een `opkomst` is; `"perzin": false` zet het uit).
   Bij een clipje of een heel lang woord blijft de zin in het midden.
 - Mimiek: `kijk` (waar hij heen kijkt, de ogen gaan voor het hoofd uit), `frons` (1 streng, -1 bezorgd), `knip` .5 = ogen half dicht.
   Hij knippert vanzelf en kijkt na een seconde weer naar de kijker.
@@ -138,7 +139,7 @@ Alles hieronder is optioneel. Zie `voorbeelden/kerst-shots.json`.
 - Prentjes blijven in een film zachtjes bewegen zolang ze in beeld zijn: de gondel schommelt, eten dampt, vuurwerk gaat opnieuw open (`LEVEND` in `prent.py`,
   een naadloos rondje van 2 seconden).
 - Prentjes `gondel` (vanzelf als de zin over een gondel of cabinelift gaat), `fakkels` ("17:00" of niets) `noodset` (lawinepieper, schep en sonde), `stolp` (zilveren stolp gaat van het bord: goed restaurant, menu, chef-kok), `ontbijt` (koffie, semmel, eitje) en `helm` (skihelm met bril). Dezelfde `@naam` komt nooit twee keer op één bord.
-- Ontbrekende prentjes komen er vanzelf bij als de zin over iets gaat waar een tekening van bestaat (`aanvullen.py`, aan zodra er een `opkomst` is): hooguit 4 per film, met een woord of getal uit de zin zelf. `"aanvullen": false` zet het uit. Nieuw: `mok` (glühwein, jagertee, chocolade, koffie), `thermometer` ("-10°") en een `klok` met één tijd ("14 uur"). Ook een pistekleur ("Zwart is nog steiler"), een helling ("68,2 procent helling") en hoogtemeters krijgen een kaartje.
+- Ontbrekende prentjes komen er vanzelf bij als de zin over iets gaat waar een tekening van bestaat (`aanvullen.py`, aan zodra er een `opkomst` is): hooguit 4 per film, met een woord of getal uit de zin zelf. `"aanvullen": false` zet het uit. Nieuw: `mok` (glühwein, jagertee, chocolade, koffie), `thermometer` ("-10°") en een `klok` met één tijd ("14 uur"). Ook een pistekleur ("Zwart is nog steiler"), een helling ("68,2 procent helling") en hoogtemeters krijgen een kaartje. Bij "start op 3.040 meter, finish op 2.670 meter" komt de berg met start en finish (`hoogte`).
 - Springt er een kaartje in beeld, dan kijkt Onkel er even naar en daarna weer naar de kijker (`kijkmee.py`, aan zodra er een `opkomst` is; `"kijkmee": false` zet het uit). Bij A en B kijkt hij naar allebei.
 - Staan de kaartjes A en B in beeld (`keuze`), dan zegt het laatste bord "Wat kies jij? Zet A of B in de reacties!" met de bron klein eronder. `"slotbord": false` zet het uit. Los te gebruiken: `"klein": "Bron: ..."` bij een bord.
 - Pisteregel: `"onthoud": "Blijf op de gemarkeerde piste"` zet de regel in één zin op het laatste bord, met de bron klein eronder. Alleen wat in de bron staat, en met het verbod erbij. In het weerbericht met een winnaar staat daar vanzelf "Winnaar: Nassfeld · 6 cm verse sneeuw".
